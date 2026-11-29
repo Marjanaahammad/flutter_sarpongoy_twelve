@@ -1,5 +1,1891 @@
 import '../model/independent_practice_model.dart';
 
+final IndependentPracticeModel careerJhs2S6Ss2Lesson1IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS2_s6_ss2_L1/6. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. What is the maximum startup capital limit defined for a micro business enterprise in Ghana?",
+          options: [
+            "Up to 10,000 Ghana Cedis",
+            "Up to 50,000 Ghana Cedis",
+            "Up to 100,000 Ghana Cedis",
+            "Up to 250,000 Ghana Cedis",
+          ],
+          correctIndex: 0,
+          difficulty: "Easy",
+          explanation: "The classification used in this lesson places the maximum startup capital for a micro enterprise at 10,000 Ghana Cedis.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. A poultry farm in Dormaa Ahenkro employs 18 full-time workers and uses automated feeding troughs. How is this enterprise classified?",
+          options: [
+            "Cottage enterprise",
+            "Micro enterprise",
+            "Small enterprise",
+            "Medium enterprise",
+          ],
+          correctIndex: 2,
+          difficulty: "Medium",
+          explanation: "The farm has 18 workers, which falls within the 6 to 29 workforce range used for small enterprises in this lesson.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. Which workforce range correctly defines a medium-sized enterprise under national standards?",
+          options: [
+            "Exactly 1 to 5 workers",
+            "Exactly 6 to 15 workers",
+            "Exactly 16 to 29 workers",
+            "30 or more workers",
+          ],
+          correctIndex: 3,
+          difficulty: "Easy",
+          explanation: "The classification used in this lesson defines medium-sized enterprises as employing 30 or more workers.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. Which activity belongs directly to the legal obligations step of setting up a small business enterprise?",
+          options: [
+            "Determining a unique selling price",
+            "Procuring manual processing tools",
+            "Registering for local business permits",
+            "Calculating expected profit margins",
+          ],
+          correctIndex: 2,
+          difficulty: "Easy",
+          explanation: "Registering for local business permits addresses the legal requirements for operating, while pricing and profit calculations belong to business planning.",
+        ),
+        IndependentPracticeQuestion(
+          question: "5. What type of technology is primarily associated with small business enterprises?",
+          options: [
+            "Fully automated robotics",
+            "Simple manual tools only",
+            "Appropriate technology",
+            "Heavy industrial plant",
+          ],
+          correctIndex: 2,
+          difficulty: "Easy",
+          explanation: "Small enterprises use appropriate technology suited to their scale, production needs, and available resources.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel careerJhs2S6Ss1Lesson1IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS2_s6_ss_L1/7. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. Which of the following best defines a career pathway?",
+          options: [
+            "A random assortment of temporary jobs taken up during school vacations",
+            "A structured route combining education, skill training, and work progression",
+            "A government list containing only office-based civil service occupations",
+            "A single examination taken at the end of basic education to secure work",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "A career pathway connects education and practical skills training with progressive work experience and opportunities for advancement.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. A craftsperson who uses specialized machines to smooth, grind, and treat surfaces belongs to which pathway?",
+          options: [
+            "Garment and Textile Design",
+            "Food and Commercial Catering",
+            "Creative Arts and Finishing",
+            "Building and Civil Plumbing",
+          ],
+          correctIndex: 2,
+          difficulty: "Medium",
+          explanation: "Smoothing, grinding, and treating surfaces are finishing operations used to improve the appearance and condition of crafted products.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. Which factor relates directly to an individual's personal standards and principles when choosing a career?",
+          options: [
+            "Personal values",
+            "Technical tools",
+            "Equipment cost",
+            "Transport route",
+          ],
+          correctIndex: 0,
+          difficulty: "Easy",
+          explanation: "Personal values are the standards and principles that guide decisions about suitable work and career goals.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. A technical student who excels at spatial visualization, calculation, and pipe layout is best suited for which trade?",
+          options: [
+            "Commercial pastry baking",
+            "Fabric cutting and sewing",
+            "Domestic building plumbing",
+            "Upholstery surface dyeing",
+          ],
+          correctIndex: 2,
+          difficulty: "Medium",
+          explanation: "Plumbing requires interpreting layouts, calculating measurements, and visualizing how pipes connect within a building.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel careerJhs2S5Ss4Lesson4IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS2_s5_ss4_L4/7. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. What is the first operational step in converting raw timber or metal into finished parts?",
+          options: [
+            "Applying a protective lacquer coating",
+            "Subjecting parts to maximum stress testing",
+            "Measuring and marking out cutting lines",
+            "Gluing joints before checking alignment",
+          ],
+          correctIndex: 2,
+          difficulty: "Easy",
+          explanation: "Measuring and marking out transfer the required dimensions onto the raw material before cutting begins.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. Which document provides the itemized dimensions and material quantities required for an artefact?",
+          options: [
+            "Workshop sign-in roster",
+            "Itemized cutting list",
+            "Tool inventory sheet",
+            "Safety policy handbook",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "A cutting list records the required component materials, quantities, and dimensions so each part can be prepared accurately.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. Why is sandpaper or abrasive paper rubbed parallel along the grain direction of wood?",
+          options: [
+            "To avoid leaving unsightly scratch marks",
+            "To increase the moisture content inside",
+            "To change the timber species classification",
+            "To dull the cutting edge of the plane iron",
+          ],
+          correctIndex: 0,
+          difficulty: "Medium",
+          explanation: "Sanding along the grain reduces visible scratches across the wood fibres and produces a smoother surface for finishing.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. What is the main objective of testing an artefact after assembly is complete?",
+          options: [
+            "To break the joints using sledgehammers",
+            "To verify that it meets the design specifications",
+            "To strip away the applied surface coats",
+            "To increase the retail selling price tenfold",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "Testing checks whether the assembled artefact meets the required design specifications and performs its intended function.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel
+careerJhs2S5Ss4Lesson3IndependentQuizData = IndependentPracticeModel(
+  audioPath: "assets/audio/career/JHS2_s5_ss4_L3/7. INDEPENDENT PRACTICE.mp3",
+  questions: [
+    IndependentPracticeQuestion(
+      question: "1. Which shaping technique uses triangular stitched folds to fit cloth to the curves of the body?",
+      options: ["Edge hems", "Bias folds", "Wedge darts", "Loop stitches"],
+      correctIndex: 2,
+      difficulty: "Easy",
+      explanation: "Wedge darts are triangular stitched folds that remove excess fabric so a flat piece of cloth fits the curves of the body.",
+    ),
+    IndependentPracticeQuestion(
+      question: "2. What elastic technique uses multiple parallel rows of gathering to produce a stretchy bodice?",
+      options: ["Shirring", "Basting", "Pinking", "Felling"],
+      correctIndex: 0,
+      difficulty: "Easy",
+      explanation: "Shirring uses parallel rows of stitching with elastic thread to gather fabric and create a stretchy section.",
+    ),
+    IndependentPracticeQuestion(
+      question: "3. Why is unbleached calico commonly used to sew practice specimens in school workshops?",
+      options: [
+        "It dissolves instantly in water",
+        "It is cheap and easy to mark",
+        "It has permanent rubber stretch",
+        "It requires zero edge neatening",
+      ],
+      correctIndex: 1,
+      difficulty: "Easy",
+      explanation: "Unbleached calico is inexpensive and its plain surface makes construction markings easy to see during sewing practice.",
+    ),
+    IndependentPracticeQuestion(
+      question:
+          "4. How are the thread ends secured at the tapered point of a dart?",
+      options: [
+        "Glued with fabric adhesive",
+        "Melted with a hot iron",
+        "Stitched in reverse ten times",
+        "Tied off neatly by hand",
+      ],
+      correctIndex: 3,
+      difficulty: "Medium",
+      explanation: "Tying the thread ends by hand secures the dart point without adding the bulk or puckering caused by backstitching.",
+    ),
+  ],
+);
+
+final IndependentPracticeModel careerJhs2S5Ss4Lesson2IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS2_s5_ss4_L2/7. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. What is the first step when preparing fabric to sew a standard open plain seam?",
+          options: [
+            "Trimming both raw allowances with shears",
+            "Ironing the seam allowances fully apart",
+            "Placing right sides of the fabric together",
+            "Turning a double hem along the raw edges",
+          ],
+          correctIndex: 2,
+          difficulty: "Easy",
+          explanation: "A standard open plain seam begins with the right sides of the fabric together, so the seam allowances remain on the inside after stitching.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. Which seam is most suitable for heavy sports shorts and workwear requiring high strength?",
+          options: [
+            "The overlaid lace joint",
+            "The run and fell seam",
+            "The open machine tack",
+            "The loose basting seam",
+          ],
+          correctIndex: 1,
+          difficulty: "Medium",
+          explanation: "A run and fell seam encloses the raw edges and provides a flat, strong join suited to garments exposed to heavy pulling and wear.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. What tool is used to create a zigzag, fray-resistant edge finish on a plain seam allowance?",
+          options: [
+            "Pinking shears",
+            "Tracing wheel",
+            "Tailor chalk",
+            "Rotary punch",
+          ],
+          correctIndex: 0,
+          difficulty: "Easy",
+          explanation: "Pinking shears have serrated blades that cut a zigzag edge, helping reduce fraying along woven seam allowances.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. How does the initial fabric placement for a French seam differ from a plain seam?",
+          options: [
+            "French seams require right sides together",
+            "French seams leave both raw folds loose",
+            "French seams need diagonal bias folding",
+            "French seams begin with wrong sides together",
+          ],
+          correctIndex: 3,
+          difficulty: "Medium",
+          explanation: "A French seam starts with wrong sides together. The fabric is then turned so the second row of stitching encloses the trimmed raw edges.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel careerJhs2S5Ss4Lesson1IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS2_s5_ss4_L1/6. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. Where should a folded table napkin be positioned in a standard one-person cover?",
+          options: [
+            "Directly inside the drinking tumbler",
+            "Above the plate at twelve o'clock",
+            "On the left side of the dinner plate",
+            "To the right of the soup spoon",
+          ],
+          correctIndex: 2,
+          difficulty: "Easy",
+          explanation: "A folded napkin is commonly placed on the left side of the dinner plate as part of a standard cover.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. In what sequence should a diner use the utensils arranged on a table setting?",
+          options: [
+            "From the outer edges toward the centre",
+            "From the centre plate moving outwards",
+            "By picking the largest utensil first",
+            "By selecting items in random order",
+          ],
+          correctIndex: 0,
+          difficulty: "Medium",
+          explanation: "Cutlery is arranged in course order, so diners begin with the outermost utensils and work inward toward the plate.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. Which clock face position correctly describes the placement of drinking glasses?",
+          options: [
+            "Six o'clock below the placemat",
+            "One o'clock above the plate",
+            "Nine o'clock to the left side",
+            "Four o'clock near the knives",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "Drinking glasses sit above and to the right of the plate, approximately at the one o'clock position.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. What is the primary purpose of a placemat or tablecloth in table setting?",
+          options: [
+            "To hold redundant cutlery pieces",
+            "To eliminate the need for plates",
+            "To elevate glasses during dining",
+            "To define and protect the cover space",
+          ],
+          correctIndex: 3,
+          difficulty: "Easy",
+          explanation: "A placemat or tablecloth helps define the dining area and protects the table surface from spills, heat, and scratches.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel careerJhs2S5Ss3Lesson4IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS2_s5_ss3_L4/7. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. Which rule describes the order in which utensils are picked up and used during a multi-course meal?",
+          options: [
+            "Utensils are used from the outside inward toward the plate",
+            "Utensils are picked at random depending on the meal colour",
+            "Utensils are selected starting from the dessert spoon down",
+            "Utensils are chosen based on the weight of the metal handles",
+          ],
+          correctIndex: 0,
+          difficulty: "Medium",
+          explanation: "Utensils are arranged in course order, so diners use the outermost utensils first and work inward toward the plate.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. Which tableware item is classified as crockery?",
+          options: [
+            "Stainless steel fork",
+            "Ceramic dinner plate",
+            "Cotton dinner napkin",
+            "Glass water tumbler",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "Crockery includes ceramic dishes such as plates, bowls, and cups. Forks are cutlery, napkins are linen, and tumblers are glassware.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. Where is the drinking water tumbler typically positioned on a properly laid cover?",
+          options: [
+            "Just below the left handle of the main dinner fork",
+            "Directly underneath the centre base of the soup bowl",
+            "Above the plate near the tip of the dinner knife",
+            "On the outermost left edge beside the bread napkin",
+          ],
+          correctIndex: 2,
+          difficulty: "Easy",
+          explanation: "The water tumbler is normally placed above the dinner knife on the upper right side of the cover.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. Why is setting a table considered an important practice in dining?",
+          options: [
+            "It makes the kitchen cook food at double its normal speed",
+            "It guarantees that food will stay boiling hot for hours",
+            "It eliminates the need for washing utensils after meals",
+            "It stimulates appetite and brings orderly comfort to dining",
+          ],
+          correctIndex: 3,
+          difficulty: "Easy",
+          explanation: "A neatly arranged table makes a meal inviting and keeps tableware within comfortable reach, creating an orderly dining experience.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel
+careerJhs2S5Ss3Lesson3IndependentQuizData = IndependentPracticeModel(
+  audioPath: "assets/audio/career/JHS2_s5_ss3_L3/7. INDEPENDENT PRACTICE.mp3",
+  questions: [
+    IndependentPracticeQuestion(
+      question: "1. What is the space between the permanent stitching line and the raw cut fabric edge called?",
+      options: [
+        "Seam allowance",
+        "Hemline border",
+        "Garment facing",
+        "Bias grainline",
+      ],
+      correctIndex: 0,
+      difficulty: "Easy",
+      explanation: "The seam allowance is the fabric between the permanent stitching line and the raw cut edge, providing space to join and finish the seam.",
+    ),
+    IndependentPracticeQuestion(
+      question: "2. Which seam displays two parallel rows of visible stitching on the right side of the fabric?",
+      options: [
+        "Plain open seam",
+        "French flat seam",
+        "Run and fell seam",
+        "Overcast hand seam",
+      ],
+      correctIndex: 2,
+      difficulty: "Medium",
+      explanation: "A run and fell seam encloses the raw edges and is secured with two parallel rows of stitching visible on the right side.",
+    ),
+    IndependentPracticeQuestion(
+      question: "3. Which basic rule must always be observed when choosing thread for standard seam construction?",
+      options: [
+        "The thread must always be much thicker than the woven fabric",
+        "The thread must match the exact colour and texture of the cloth",
+        "The thread should have a bright contrasting colour for identification",
+        "The thread should be made of untreated natural plant fibres only",
+      ],
+      correctIndex: 1,
+      difficulty: "Easy",
+      explanation: "Matching the thread to the colour and texture of the cloth helps the stitching blend into the fabric and gives a neat finish.",
+    ),
+    IndependentPracticeQuestion(
+      question: "4. Why should seam allowances be pressed open with an iron after stitching?",
+      options: [
+        "To prevent the sewing thread from fading in natural sunlight",
+        "To bleach out any chalk markings left by pattern drafters",
+        "To increase the overall weight and thickness of the textile",
+        "To flatten the seam line and give a smooth, tailored finish",
+      ],
+      correctIndex: 3,
+      difficulty: "Easy",
+      explanation: "Pressing seam allowances open reduces bulk along the seam and helps the finished garment lie smooth and flat.",
+    ),
+  ],
+);
+
+final IndependentPracticeModel careerJhs2S5Ss3Lesson2IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS2_s5_ss3_L2/7. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. Which set of information must be recorded for every part listed on a workshop cutting list?",
+          options: [
+            "Part name, retail supplier, weight, and assembly date",
+            "Part name, quantity, finished dimensions, and material",
+            "Drawing designer, paint colour, screw type, and retail cost",
+            "Wood grain pattern, moisture level, density, and tool used",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "A cutting list records each component name, the quantity required, finished dimensions, and material to guide preparation.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. What is the correct action to take upon discovering a wood chisel with a mushroomed metal striking head?",
+          options: [
+            "Strike the mushroomed head firmly against a concrete floor",
+            "Wrap insulating tape over the damaged head and continue working",
+            "Grind off the curled metal rim before using the tool again",
+            "Submerge the chisel in cold engine oil to soften the steel",
+          ],
+          correctIndex: 2,
+          difficulty: "Medium",
+          explanation: "The curled metal rim can break off when struck. Report the damaged tool to the teacher and have the rim ground off by a competent person before reuse.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. Which document in the design folio contains the detailed requirements and constraints of the product?",
+          options: [
+            "The design brief and project specification list",
+            "The receipt collection and store supplier invoice",
+            "The workshop attendance sheet and daily logbook",
+            "The tool cabinet maintenance inventory checklist",
+          ],
+          correctIndex: 0,
+          difficulty: "Easy",
+          explanation: "The design brief describes the project goal, while the specification list records the detailed product requirements and constraints.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. Why should long, loose sleeves be rolled up tightly before using a workshop machine?",
+          options: [
+            "To stop cooling air currents from deflecting wood chips",
+            "To keep fabric from absorbing machine lubricating oil",
+            "To improve arm flexibility while measuring metal sheets",
+            "To prevent clothing from tangling in revolving spindles",
+          ],
+          correctIndex: 3,
+          difficulty: "Easy",
+          explanation: "Securing loose sleeves prevents fabric from becoming caught in rotating machine parts.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel careerJhs2S5Ss3Lesson1IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS2_s5_ss3_L1/7. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. Which set of information must be recorded for every part listed on a workshop cutting list?",
+          options: [
+            "Part name, retail supplier, weight, and assembly date",
+            "Part name, quantity, finished dimensions, and material",
+            "Drawing designer, paint colour, screw type, and retail cost",
+            "Wood grain pattern, moisture level, density, and tool used",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "A cutting list records each component name, the quantity required, finished dimensions, and material to guide preparation.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. What is the correct action to take upon discovering a wood chisel with a mushroomed metal striking head?",
+          options: [
+            "Strike the mushroomed head firmly against a concrete floor",
+            "Wrap insulating tape over the damaged head and continue working",
+            "Grind off the curled metal rim before using the tool again",
+            "Submerge the chisel in cold engine oil to soften the steel",
+          ],
+          correctIndex: 2,
+          difficulty: "Medium",
+          explanation: "The curled metal rim can break off when struck. Report the damaged tool to the teacher and have the rim ground off by a competent person before reuse.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. Which document in the design folio contains the detailed requirements and constraints of the product?",
+          options: [
+            "The design brief and project specification list",
+            "The receipt collection and store supplier invoice",
+            "The workshop attendance sheet and daily logbook",
+            "The tool cabinet maintenance inventory checklist",
+          ],
+          correctIndex: 0,
+          difficulty: "Easy",
+          explanation: "The design brief describes the project goal, while the specification list records the detailed product requirements and constraints.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. Why should long, loose sleeves be rolled up tightly before using a workshop machine?",
+          options: [
+            "To stop cooling air currents from deflecting wood chips",
+            "To keep fabric from absorbing machine lubricating oil",
+            "To improve arm flexibility while measuring metal sheets",
+            "To prevent clothing from tangling in revolving spindles",
+          ],
+          correctIndex: 3,
+          difficulty: "Easy",
+          explanation: "Securing loose sleeves prevents fabric from becoming caught in rotating machine parts.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel
+careerJhs2S5Ss2Lesson7IndependentQuizData = IndependentPracticeModel(
+  audioPath: "assets/audio/career/JHS2_s5_ss2_L7/7. INDEPENDENT PRACTICE.mp3",
+  questions: [
+    IndependentPracticeQuestion(
+      question: "1. What is meant by the free-hand cutting technique in garment making?",
+      options: [
+        "Cutting directly on fabric using body measurements without paper patterns",
+        "Cutting fabric pieces using electric industrial laser cutters in factories",
+        "Tearing fabric quickly by hand along the grain line without using shears",
+        "Tracing shapes from factory-printed commercial paper pattern envelopes",
+      ],
+      correctIndex: 0,
+      difficulty: "Easy",
+      explanation: "Free-hand cutting uses body measurements to mark and cut garment pieces directly on fabric without paper patterns.",
+    ),
+    IndependentPracticeQuestion(
+      question: "2. Why is it essential to add seam allowances to body measurements before cutting fabric?",
+      options: [
+        "To make the cut panels heavy enough to stay flat on the cutting bench",
+        "To provide extra cloth needed for stitching seams without shrinking size",
+        "To allow the tailor to change the dye colour of the garment after sewing",
+        "To prevent the tailor's chalk from fading away under bright sunlight",
+      ],
+      correctIndex: 1,
+      difficulty: "Easy",
+      explanation: "Seam allowances provide the extra fabric consumed by stitching so the finished garment retains its intended size.",
+    ),
+    IndependentPracticeQuestion(
+      question: "3. In the Career Technology workshop, taking body measurements must be conducted by:",
+      options: [
+        "The school headmaster supervising all students in the dining hall",
+        "Commercial clothing merchants visiting the school from the capital",
+        "Boys measuring boys, and girls measuring girls to maintain modesty",
+        "Unsupervised groups of apprentices working after normal school hours",
+      ],
+      correctIndex: 2,
+      difficulty: "Easy",
+      explanation: "The stated classroom practice pairs boys with boys and girls with girls to maintain modesty when taking body measurements.",
+    ),
+    IndependentPracticeQuestion(
+      question: "4. Why do students cut out shirt and blouse designs using paper before using fabric?",
+      options: [
+        "Paper garments are more durable and waterproof than woven cotton",
+        "To practice cutting, verify dimensions, and avoid wasting costly fabric",
+        "Because school regulations strictly prohibit the use of cotton textiles",
+        "Paper can be washed and ironed multiple times without any damage",
+      ],
+      correctIndex: 1,
+      difficulty: "Medium",
+      explanation: "Practice paper lets students check dimensions and correct cutting errors before using more costly fabric.",
+    ),
+  ],
+);
+
+final IndependentPracticeModel careerJhs2S5Ss2Lesson6IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS2_s5_ss2_L6/7. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. What serves as the primary checklist and guide when testing a completed artefact?",
+          options: [
+            "The original design specifications",
+            "The commercial sales receipt for the timber",
+            "The historical syllabus of the school workshop",
+            "The personal biography of the workshop teacher",
+          ],
+          correctIndex: 0,
+          difficulty: "Easy",
+          explanation: "The design specifications define the measurable requirements used to check whether the completed artefact performs as intended.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. Which of the following is an example of an operational weakness in an artefact?",
+          options: [
+            "A timber joint coated with clear, water-resistant varnish",
+            "A metal stool leg that wobbles on flat classroom floors",
+            "A smooth rounded wooden edge that prevents splinters",
+            "A toolbox handle secured firmly with brass machine screws",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "A wobbling stool leg reduces stability during use, making it an operational weakness that needs correction.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. What is the main purpose of proposing design modifications after testing?",
+          options: [
+            "To increase the retail price before selling the item",
+            "To correct identified weaknesses and improve performance",
+            "To avoid sharing the final results with school peers",
+            "To permanently discard the entire project portfolio",
+          ],
+          correctIndex: 1,
+          difficulty: "Medium",
+          explanation: "Modifications address faults revealed by testing to improve the safety, reliability, and performance of the artefact.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. An artefact that satisfies all specifications, functions reliably, and shows superior finish is rated as:",
+          options: ["Poor", "Fair", "Excellent", "Average"],
+          correctIndex: 2,
+          difficulty: "Easy",
+          explanation: "An Excellent rating reflects full compliance with specifications, reliable performance, and a superior finish.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel
+careerJhs2S5Ss2Lesson5IndependentQuizData = IndependentPracticeModel(
+  audioPath: "assets/audio/career/JHS2_s5_ss2_L5/7. INDEPENDENT PRACTICE.mp3",
+  questions: [
+    IndependentPracticeQuestion(
+      question:
+          "1. What is the primary purpose of a cutting list in a design folio?",
+      options: [
+        "To list exact component dimensions, materials, and quantities",
+        "To record the personal examination marks of workshop students",
+        "To serve as an official receipt for local municipal business taxes",
+        "To advertise workshop services across regional radio stations",
+      ],
+      correctIndex: 0,
+      difficulty: "Easy",
+      explanation: "A cutting list specifies the dimensions, materials, and quantities needed to prepare each component accurately.",
+    ),
+    IndependentPracticeQuestion(
+      question: "2. Which tool is used alongside a pencil to mark lines at exactly ninety degrees to a timber edge?",
+      options: ["A scriber", "A tenon saw", "A try square", "A wood chisel"],
+      correctIndex: 2,
+      difficulty: "Easy",
+      explanation: "A try square provides a right-angle reference for marking lines perpendicular to a timber edge.",
+    ),
+    IndependentPracticeQuestion(
+      question: "3. Why must timber surfaces be sanded along the direction of the grain rather than across it?",
+      options: [
+        "To make the wood absorb large amounts of water",
+        "To prevent scratches across the grain that ruin the finish",
+        "To increase the total weight of the timber piece",
+        "To allow the wood to bend easily into curved shapes",
+      ],
+      correctIndex: 1,
+      difficulty: "Medium",
+      explanation: "Sanding along the grain reduces visible cross-grain scratches and produces a smoother surface for finishing.",
+    ),
+    IndependentPracticeQuestion(
+      question: "4. What is the main function of applying varnish or paint to a completed wooden artefact?",
+      options: [
+        "To replace the need for strong glued joints",
+        "To protect the wood from moisture and enhance appearance",
+        "To make the artefact heavy enough to anchor to the floor",
+        "To allow the artefact to conduct electrical currents safely",
+      ],
+      correctIndex: 1,
+      difficulty: "Easy",
+      explanation: "Varnish or paint forms a protective surface coating that reduces moisture exposure and improves the appearance of the wood.",
+    ),
+  ],
+);
+
+final IndependentPracticeModel
+careerJhs2S5Ss2Lesson4IndependentQuizData = IndependentPracticeModel(
+  audioPath: "assets/audio/career/JHS2_s5_ss2_L4/7. INDEPENDENT PRACTICE.mp3",
+  questions: [
+    IndependentPracticeQuestion(
+      question: "1. What is the primary characteristic of a freehand sketch in Career Technology?",
+      options: [
+        "It is drawn without using rulers, compasses, or set squares",
+        "It is printed automatically using computer design machinery",
+        "It must always be painted with expensive oil-based colours",
+        "It represents a completed product ready for retail sale",
+      ],
+      correctIndex: 0,
+      difficulty: "Easy",
+      explanation: "A freehand sketch is drawn by hand without drawing instruments, allowing ideas to be recorded quickly.",
+    ),
+    IndependentPracticeQuestion(
+      question: "2. Annotated notes on a design sketch are primarily used to:",
+      options: [
+        "Record the personal home address of the workshop owner",
+        "State the national registration number of the school",
+        "Explain materials, construction methods, and functions",
+        "List the names of all students sitting in the classroom",
+      ],
+      correctIndex: 2,
+      difficulty: "Easy",
+      explanation: "Annotations explain technical details, such as materials, construction methods, and component functions, that the sketch alone may not show.",
+    ),
+    IndependentPracticeQuestion(
+      question: "3. How should a designer select the best solution from generated ideas?",
+      options: [
+        "By asking friends to vote on their favourite colour",
+        "By comparing all sketches against design specifications",
+        "By choosing the design that uses the largest amount of wood",
+        "By picking the sketch that took the longest time to shade",
+      ],
+      correctIndex: 1,
+      difficulty: "Medium",
+      explanation: "Comparing each idea against the design specifications helps identify the concept that best meets the required performance, cost, and safety criteria.",
+    ),
+    IndependentPracticeQuestion(
+      question: "4. What is the main purpose of compiling a design folio?",
+      options: [
+        "To keep all project research, sketches, and drawings organized",
+        "To submit a tax clearance document to local authorities",
+        "To replace all physical practical work in the workshop",
+        "To advertise commercial timber prices across radio stations",
+      ],
+      correctIndex: 0,
+      difficulty: "Easy",
+      explanation: "A design folio organizes project research, sketches, and drawings so the design process can be followed and reviewed.",
+    ),
+  ],
+);
+
+final IndependentPracticeModel careerJhs2S5Ss2Lesson3IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS2_s5_ss2_L3/7. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. What is the primary role of design specifications in the Career Technology design process?",
+          options: [
+            "To provide guidelines and measurable targets for generating ideas",
+            "To advertise finished goods across regional television networks",
+            "To record historical events that took place before independence",
+            "To list the final examination scores of student apprentices",
+          ],
+          correctIndex: 0,
+          difficulty: "Easy",
+          explanation: "Design specifications set measurable requirements that guide the generation and evaluation of practical design ideas.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. Which of the following belongs under the \"Safety\" category of a design specification?",
+          options: [
+            "The total retail cost of the product must be fifty Cedis",
+            "All exposed wooden parts must be free of splinters and burrs",
+            "The product must display bright secondary colour combinations",
+            "The structure must be manufactured within five school days",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "Removing splinters and burrs protects users from cuts and injuries, so this is a safety requirement.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. Why must every design specification include a clear reason or justification?",
+          options: [
+            "To guarantee that the designer gets a bank loan immediately",
+            "To ensure that every design choice is backed by research data",
+            "To force the school to purchase imported power machinery",
+            "To prevent other workshops from copying common tools",
+          ],
+          correctIndex: 1,
+          difficulty: "Medium",
+          explanation: "A justification connects each specification to research findings and explains how it addresses an identified user or technical need.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. Which statement represents a measurable and well-formulated design specification?",
+          options: [
+            "The unit should look very nice and please everybody",
+            "The product must be made as cheaply as humanly possible",
+            "The device must weigh under two kilograms for easy portability",
+            "The artefact should be built using some kind of strong metal",
+          ],
+          correctIndex: 2,
+          difficulty: "Medium",
+          explanation: "A mass limit of under two kilograms can be measured objectively and is linked to the functional need for portability.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel careerJhs2S5Ss2Lesson2IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS2_s5_ss2_L2/7. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. What is the primary function of an analysis chart in Career Technology?",
+          options: [
+            "To set the final retail price of the manufactured item",
+            "To break a design problem down into specific areas",
+            "To replace all physical testing of the finished artefact",
+            "To provide free advertising for local timber merchants",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "An analysis chart divides a design problem into specific areas, such as users, materials, and safety, to guide research.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. Which research tool is most effective for gathering detailed personal opinions and deep operational insights from an artisan?",
+          options: [
+            "A multiple-choice survey",
+            "A commercial sales receipt",
+            "An on-site interview guide",
+            "An automated product catalogue",
+          ],
+          correctIndex: 2,
+          difficulty: "Medium",
+          explanation: "An on-site interview guide supports detailed questions and follow-up discussion about an artisan's experiences and working methods.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. During a field observation visit to a school workshop, an investigator should primarily:",
+          options: [
+            "Record sketches and take notes on actual working procedures",
+            "Instruct the school teachers on modern classroom management",
+            "Sell imported measuring tools and protective clothing to staff",
+            "Grade the academic examination scripts of final-year pupils",
+          ],
+          correctIndex: 0,
+          difficulty: "Easy",
+          explanation: "Field observation records actual working procedures through notes and sketches to provide evidence for design decisions.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. Why is a research report presented for appraisal before designing begins?",
+          options: [
+            "To obtain immediate patent copyright from central government",
+            "To evaluate the feasibility and relevance of the findings",
+            "To calculate the exact amount of personal income tax owed",
+            "To prevent any other student from studying similar subjects",
+          ],
+          correctIndex: 1,
+          difficulty: "Medium",
+          explanation: "Appraisal checks whether the findings are relevant and support a feasible design direction before development begins.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel
+careerJhs2S5Ss2Lesson1IndependentQuizData = IndependentPracticeModel(
+  audioPath: "assets/audio/career/JHS2_s5_ss2_L1/7. INDEPENDENT PRACTICE.mp3",
+  questions: [
+    IndependentPracticeQuestion(
+      question: "1. What is the first step a designer takes before writing a design brief?",
+      options: [
+        "Buying workshop materials",
+        "Observing a problem situation",
+        "Constructing a working model",
+        "Selling the finished product",
+      ],
+      correctIndex: 1,
+      difficulty: "Easy",
+      explanation: "Observing a problem situation helps the designer identify user needs before defining the project goal in a design brief.",
+    ),
+    IndependentPracticeQuestion(
+      question: "2. Which of the following statements represents a well-defined problem situation?",
+      options: [
+        "Pupils need comfortable plastic chairs with cushions",
+        "We must construct a modern concrete footbridge immediately",
+        "A carpenter should buy an electric sander to work quickly",
+        "Day students walk long distances under rain, getting their books wet",
+      ],
+      correctIndex: 3,
+      difficulty: "Medium",
+      explanation: "The statement identifies the affected users, the difficult conditions, and the resulting damage without prescribing a finished product.",
+    ),
+    IndependentPracticeQuestion(
+      question: "3. Why is empathy considered an essential skill during the design process?",
+      options: [
+        "It allows the designer to understand the user's true struggles",
+        "It guarantees that the materials chosen will be very cheap",
+        "It helps the designer copy existing items from the market",
+        "It ensures that the product sells for a massive profit margin",
+      ],
+      correctIndex: 0,
+      difficulty: "Easy",
+      explanation: "Empathy helps designers understand users' experiences and difficulties so that solutions address their actual needs.",
+    ),
+    IndependentPracticeQuestion(
+      question: "4. Which of the following is the best example of an open design brief?",
+      options: [
+        "Make a four-legged wooden desk using cedar wood",
+        "Weld a two-compartment iron box for storing books",
+        "Design a portable unit for keeping learning tools tidy",
+        "Produce a rectangular blue plastic bucket with handles",
+      ],
+      correctIndex: 2,
+      difficulty: "Medium",
+      explanation: "The brief specifies portability and tidiness while leaving materials, shape, and construction open to creative solutions.",
+    ),
+  ],
+);
+
+final IndependentPracticeModel careerJhs2S5Ss1Lesson2IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS2_s5_ss1_L2/7. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. At what angle to the horizontal baseline are the two receding axes drawn in an isometric projection?",
+          options: [
+            "Exactly 45 degrees",
+            "Exactly 30 degrees",
+            "Exactly 60 degrees",
+            "Exactly 90 degrees",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "The two receding isometric axes are each drawn at 30 degrees to the horizontal baseline.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. Which pictorial drawing method represents the front face of an object parallel to the projection plane with true dimensions?",
+          options: [
+            "Perspective view",
+            "Isometric view",
+            "Oblique view",
+            "Sectional view",
+          ],
+          correctIndex: 2,
+          difficulty: "Easy",
+          explanation: "In oblique projection, the front face is parallel to the projection plane and retains its true dimensions.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. In a cabinet oblique drawing of a timber block 80 mm deep, what length is measured along the receding axis?",
+          options: [
+            "Exactly 80 mm",
+            "Exactly 20 mm",
+            "Exactly 60 mm",
+            "Exactly 40 mm",
+          ],
+          correctIndex: 3,
+          difficulty: "Medium",
+          explanation: "Cabinet oblique uses half the actual depth along the receding axis; half of 80 mm is 40 mm.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. What happens to parallel receding lines in a perspective drawing as they travel into the distance?",
+          options: [
+            "They meet at a point",
+            "They stay parallel",
+            "They curve outward",
+            "They bend down 90 deg",
+          ],
+          correctIndex: 0,
+          difficulty: "Easy",
+          explanation: "Parallel receding lines appear to converge at a vanishing point in perspective drawing.",
+        ),
+        IndependentPracticeQuestion(
+          question: "5. Which instrument combination is used to construct the 30-degree axes on an isometric drawing board?",
+          options: [
+            "Compass and ruler",
+            "T-square and 30 deg",
+            "Protractor and rule",
+            "45 deg set square",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "A T-square provides a horizontal reference for a 30/60-degree set square to draw the receding axes.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel
+careerJhs2S5Ss1Lesson1IndependentQuizData = IndependentPracticeModel(
+  audioPath: "assets/audio/career/JHS2_s5_ss1_L1/7. INDEPENDENT PRACTICE.mp3",
+  questions: [
+    IndependentPracticeQuestion(
+      question: "1. What is the sum of the interior angles of any triangle drawn on a flat surface?",
+      options: ["360 degrees", "180 degrees", "270 degrees", "90 degrees"],
+      correctIndex: 1,
+      difficulty: "Easy",
+      explanation: "The three interior angles of a triangle on a flat surface always add up to 180 degrees.",
+    ),
+    IndependentPracticeQuestion(
+      question: "2. Which instrument is primarily used to draw smooth, accurate circular arcs of defined radii?",
+      options: ["Set square", "Protractor", "Compass", "T-square"],
+      correctIndex: 2,
+      difficulty: "Easy",
+      explanation: "A compass maintains a fixed distance from its centre point to draw circles and arcs of a defined radius.",
+    ),
+    IndependentPracticeQuestion(
+      question: "3. How many sides of equal length does an isosceles triangle possess?",
+      options: ["Exactly zero", "Exactly one", "Exactly three", "Exactly two"],
+      correctIndex: 3,
+      difficulty: "Easy",
+      explanation: "An isosceles triangle has two equal sides and two equal base angles.",
+    ),
+    IndependentPracticeQuestion(
+      question: "4. A quadrilateral with opposite sides parallel and equal, but without right angles, is classified as a:",
+      options: ["Parallelogram", "Rectangle", "Trapezium", "Square"],
+      correctIndex: 0,
+      difficulty: "Medium",
+      explanation: "A parallelogram has equal, parallel opposite sides. Rectangles and squares require right angles.",
+    ),
+    IndependentPracticeQuestion(
+      question: "5. What is the name given to a regular polygon that possesses eight sides of equal length?",
+      options: ["Heptagon", "Octagon", "Pentagon", "Hexagon"],
+      correctIndex: 1,
+      difficulty: "Easy",
+      explanation: "An octagon has eight sides; a regular octagon has equal sides and equal interior angles.",
+    ),
+  ],
+);
+
+final IndependentPracticeModel careerJhs2S4Ss1Lesson2IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS2_s4_ss1_L2/6. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. What is the primary objective of the \"Empathise\" stage at the start of a technology design project?",
+          options: [
+            "Building a full-sized functional prototype",
+            "Testing the breaking strength of materials",
+            "Understanding the real needs of end users",
+            "Calculating the total market retail price",
+          ],
+          correctIndex: 2,
+          difficulty: "Easy",
+          explanation: "The Empathise stage explores the experiences and needs of end users so the project addresses a real problem.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. Which everyday item is best suited for modeling vertical supporting columns that must resist heavy downward compressive loads?",
+          options: [
+            "Clean cylindrical metal cans",
+            "Single-layer tissue papers",
+            "Thin elastic rubber cords",
+            "Flat polythene food wraps",
+          ],
+          correctIndex: 0,
+          difficulty: "Medium",
+          explanation: "Cylindrical metal cans provide stiff walls that can model columns carrying downward compressive loads.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. Why do technologists produce three-dimensional mock-ups before manufacturing actual full-scale structures?",
+          options: [
+            "To avoid preparing a project design folio",
+            "To skip the final evaluation design stage",
+            "To test form and spot flaws at low cost",
+            "To eliminate all need for measurements",
+          ],
+          correctIndex: 2,
+          difficulty: "Medium",
+          explanation: "Mock-ups let designers inspect form and test ideas using inexpensive materials before committing to full-scale construction.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. Which group of factors should a student consider first when choosing a technology project to construct in school?",
+          options: [
+            "Materials available, tools, and skills",
+            "Paint colors, paper weight, and brand",
+            "Foreign imports, weather, and season",
+            "Export value, factory size, and road",
+          ],
+          correctIndex: 0,
+          difficulty: "Easy",
+          explanation: "Available materials, tools, and skills determine whether students can realistically and successfully construct the project.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel
+careerJhs2S4Ss1Lesson1IndependentQuizData = IndependentPracticeModel(
+  audioPath: "assets/audio/career/JHS2_s4_ss1_L1/6. INDEPENDENT PRACTICE.mp3",
+  questions: [
+    IndependentPracticeQuestion(
+      question: "1. Which type of force is directly applied to a steel brake cable when a cyclist squeezes the brake lever on a bicycle?",
+      options: [
+        "Shear force",
+        "Bending force",
+        "Torsion force",
+        "Tension force",
+      ],
+      correctIndex: 3,
+      difficulty: "Easy",
+      explanation: "Squeezing the brake lever pulls on and stretches the steel cable, placing it under tension.",
+    ),
+    IndependentPracticeQuestion(
+      question: "2. What primary force acts on a vertical sandcrete pillar supporting a heavy reinforced concrete balcony?",
+      options: ["Compression", "Torsion load", "Shear stress", "Tensile pull"],
+      correctIndex: 0,
+      difficulty: "Easy",
+      explanation: "The weight of the balcony pushes down on the pillar, compressing it between the load and its foundation.",
+    ),
+    IndependentPracticeQuestion(
+      question: "3. A sheet metal worker uses heavy hand shears to cut through a flat strip of galvanised roofing sheet. What force causes the metal to slice along the cut line?",
+      options: ["Torsion", "Tension", "Shear", "Squashing"],
+      correctIndex: 2,
+      difficulty: "Medium",
+      explanation: "The opposing blades apply forces across adjacent planes of the metal, shearing it along the cut line.",
+    ),
+    IndependentPracticeQuestion(
+      question: "4. Why do civil engineers place ribbed steel rods inside the lower section of horizontal concrete foundation beams?",
+      options: [
+        "To resist the strong compressive loads acting there",
+        "To resist the strong tensile forces acting there",
+        "To prevent water from soaking through the concrete",
+        "To allow the beam to twist freely under wind load",
+      ],
+      correctIndex: 1,
+      difficulty: "Medium",
+      explanation: "Under downward bending between supports, the lower part of a beam experiences tension; steel reinforcement helps resist these pulling forces.",
+    ),
+  ],
+);
+
+final IndependentPracticeModel careerJhs2S3Ss5Lesson2IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS2_s3_ss5_L2/7. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. Which sewing tool is designed with zigzag blades to retard fabric unravelling?",
+          options: [
+            "Pinking shears",
+            "Rotary trimmers",
+            "Tailor scissors",
+            "Thread clippers",
+          ],
+          correctIndex: 0,
+          difficulty: "Easy",
+          explanation: "Pinking shears cut a zigzag edge that helps slow the unravelling of woven fabric threads.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. What is the recommended depth of hem allowance to avoid creating excessive bulk?",
+          options: [
+            "12.0 centimetres",
+            "08.0 centimetres",
+            "02.5 centimetres",
+            "00.5 centimetres",
+          ],
+          correctIndex: 2,
+          difficulty: "Medium",
+          explanation: "The lesson recommends a 2.5-centimetre hem allowance to provide enough fabric for finishing without excessive bulk.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. Which item represents a savoury garnish suitable for a plate of boiled rice?",
+          options: [
+            "Whipped cream dollop",
+            "Fine chopped parsley",
+            "Sweet fruit currants",
+            "Candied lemon wedges",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "Finely chopped parsley provides a savoury herb garnish that complements boiled rice.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. What is the process of creating an edge finish by pulling out crosswise threads?",
+          options: ["Fluting", "Pleating", "Shirring", "Fringing"],
+          correctIndex: 3,
+          difficulty: "Medium",
+          explanation: "Fringing removes crosswise threads from a narrow band of fabric to leave decorative hanging threads along the edge.",
+        ),
+        IndependentPracticeQuestion(
+          question: "5. Why must all food garnishes used on a served dish be completely edible?",
+          options: [
+            "Prevents meal spoilage",
+            "Speeds up dish cooking",
+            "Protects diner safety",
+            "Softens crunchy foods",
+          ],
+          correctIndex: 2,
+          difficulty: "Easy",
+          explanation: "Diners may eat any garnish on their plate, so using edible garnishes helps protect them from unsafe decorative materials.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel careerJhs2S3Ss5Lesson1IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS2_s3_ss5_L1/7. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. Which solvent is appropriate for thinning water-based emulsion paint?",
+          options: [
+            "Mineral turpentine",
+            "Clean pure water",
+            "Paint lacquer thinner",
+            "Methylated spirit",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "Water-based emulsion paint uses water as its thinning solvent, so clean water is the appropriate choice.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. What is the recommended ratio of thinner added when diluting wood lacquer?",
+          options: [
+            "40% to 50% thinner",
+            "25% to 35% thinner",
+            "10% to 15% thinner",
+            "01% to 05% thinner",
+          ],
+          correctIndex: 2,
+          difficulty: "Medium",
+          explanation: "The lesson specifies adding 10% to 15% thinner when diluting wood lacquer to achieve the required working consistency.",
+        ),
+        IndependentPracticeQuestion(
+          question:
+              "3. What tool should be used to mix paint and test its fluidity?",
+          options: [
+            "Paint stirring rod",
+            "Steel hand trowel",
+            "Fine abrasive file",
+            "Metal scriber tool",
+          ],
+          correctIndex: 0,
+          difficulty: "Easy",
+          explanation: "A paint stirring rod mixes the finish evenly and allows the user to observe how freely the paint flows or drips from it.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. Which piece of personal protective equipment protects against splash hazards during solvent mixing?",
+          options: [
+            "Leather work apron",
+            "Safety eye goggles",
+            "Thick cotton socks",
+            "High-visibility vest",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "Safety eye goggles shield the eyes from splashes while finishes and solvents are poured and mixed.",
+        ),
+        IndependentPracticeQuestion(
+          question: "5. What happens when too much solvent is mixed into an oil-based finish?",
+          options: [
+            "The paint solidifies",
+            "The colour turns dark",
+            "The paint runs easily",
+            "The sheen stays rough",
+          ],
+          correctIndex: 2,
+          difficulty: "Medium",
+          explanation: "Excess solvent lowers the viscosity too far, causing the finish to flow excessively and form runs during application.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel careerJhs2S3Ss4Lesson1IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS2_s3_ss4_L1/7. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. What is the most suitable method for drying wooden cooking utensils after washing?",
+          options: [
+            "Heat them in an oven",
+            "Leave them in the sink",
+            "Air-dry in open racks",
+            "Wrap them inside cloth",
+          ],
+          correctIndex: 2,
+          difficulty: "Easy",
+          explanation: "Air-drying on open racks allows moisture to evaporate from wooden utensils instead of remaining trapped against the wood.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. Which substance can be used as a gentle household abrasive to brighten stainless steel utensils?",
+          options: [
+            "Coarse sea gravel",
+            "Sifted eggshell",
+            "Concentrated acid",
+            "Uncrushed sea salt",
+          ],
+          correctIndex: 1,
+          difficulty: "Medium",
+          explanation: "Finely sifted eggshell provides a mild abrasive action that helps remove surface stains from stainless steel utensils.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. Why should a hot aluminium saucepan be allowed to cool before it is immersed in cold water?",
+          options: [
+            "It loses its shine",
+            "It rusts instantly",
+            "It will melt quickly",
+            "The base will warp",
+          ],
+          correctIndex: 3,
+          difficulty: "Medium",
+          explanation: "Sudden cooling causes uneven contraction in the hot metal, which can distort or warp the saucepan base.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. How long should pre-cleaned kitchen tools remain in rolling boiling water to be sterilised properly?",
+          options: [
+            "Thirty seconds only",
+            "At least five mins",
+            "Exactly one minute",
+            "Over two full hours",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "The lesson specifies keeping pre-cleaned kitchen tools in rolling boiling water for at least five minutes before air-drying them.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel careerJhs2S3Ss3Lesson3IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS2_s3_ss3_L3/7. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. Why should the bobbin race of a sewing machine be brushed clean after every use?",
+          options: [
+            "To keep the electrical motor cool",
+            "To polish the exterior finish daily",
+            "To prevent lint from jamming gears",
+            "To sharpen the needle tip automatically",
+          ],
+          correctIndex: 2,
+          difficulty: "Easy",
+          explanation: "Fabric shedding generates lint and loose threads that accumulate around the bobbin case, absorbing oil and creating gummy clogs that jam machine parts.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. How should the wooden handles of workshop tools be cared for to prevent splintering?",
+          options: [
+            "Rubbing handles periodically with linseed oil",
+            "Leaving wooden handles soaking in cold water",
+            "Heating handles over a hot charcoal furnace",
+            "Painting handles with thick waterproof cement",
+          ],
+          correctIndex: 0,
+          difficulty: "Medium",
+          explanation: "Applying linseed oil moisturises timber fibres, preserving natural flexibility and preventing wood handles from drying out, shrinking, and splitting.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. What position should a bench vice be left in at the end of a practical session?",
+          options: [
+            "Clamped shut as tight as possible",
+            "Slightly loose with a jaw gap left open",
+            "Disassembled into separate components",
+            "Submerged in a bucket of soapy water",
+          ],
+          correctIndex: 1,
+          difficulty: "Medium",
+          explanation: "Leaving vice jaws slightly apart relieves continuous mechanical tension on the screw threads and cast iron frame, extending tool lifespan.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. What is the final step in the rust removal process before putting a steel tool into storage?",
+          options: [
+            "Scrubbing the tool with wet sand",
+            "Washing the blade in cold vinegar",
+            "Leaving the tool in open sunlight",
+            "Applying a light film of clean oil",
+          ],
+          correctIndex: 3,
+          difficulty: "Easy",
+          explanation: "Applying a light coat of clean machine or motor oil creates an airtight barrier that protects fresh, bare metal from ambient moisture and oxygen.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel careerJhs2S3Ss3Lesson2IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS2_s3_ss3_l2/7. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. What is the main purpose of practising on paper without thread when first learning to sew?",
+          options: [
+            "To check needle sharpness on paper",
+            "To save machine oil during initial runs",
+            "To master steady machine speed control",
+            "To prevent thread jamming in feed dogs",
+          ],
+          correctIndex: 2,
+          difficulty: "Easy",
+          explanation: "Practising on unthreaded paper allows beginners to master controlling machine speed and steering straight or curved lines without tangling thread.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. Which crochet stitch creates a flat foundation and joins garment edges with a single loop draw?",
+          options: ["Slip stitch", "Half treble", "Chain loop", "Shell ridge"],
+          correctIndex: 0,
+          difficulty: "Easy",
+          explanation: "The slip stitch draws yarn directly through the work and the active loop on the hook in one step, making it ideal for joining seams and neat edge finishes.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. What technique prevents dry timber from splitting when driving several nails into a board?",
+          options: [
+            "Driving all nails deep into the edges",
+            "Staggering nails across the grain lines",
+            "Using a steel mallet with rapid blows",
+            "Aligning nails in a single straight row",
+          ],
+          correctIndex: 1,
+          difficulty: "Medium",
+          explanation: "Staggering nails ensures that wedge forces are distributed across different grain channels rather than concentrating along one timber fracture plane.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. What arrangement defines the courses of a masonry wall built in Flemish bond?",
+          options: [
+            "Stacked vertical blocks without overlap",
+            "Continuous header courses through walls",
+            "Alternating headers and stretchers per course",
+            "Only stretcher faces exposed on every course",
+          ],
+          correctIndex: 2,
+          difficulty: "Medium",
+          explanation: "Flemish bond is constructed by laying alternating headers and stretchers along every individual course of brickwork.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel
+careerJhs2S3Ss3Lesson1IndependentQuizData = IndependentPracticeModel(
+  audioPath: "assets/audio/career/JHS2_s3_ss3_L1/7. INDEPENDENT PRACTICE.mp3",
+  questions: [
+    IndependentPracticeQuestion(
+      question: "1. Which additive is mixed into packaged dry food powders like table salt to prevent lumps from forming?",
+      options: [
+        "Powdered gelatin",
+        "Silicon dioxide",
+        "Ground oatmeal",
+        "Sodium chloride",
+      ],
+      correctIndex: 1,
+      difficulty: "Easy",
+      explanation: "Silicon dioxide is a safe, food-grade mineral compound utilized as an anti-caking agent that absorbs moisture and prevents powdered foods from sticking together into clumps.",
+    ),
+    IndependentPracticeQuestion(
+      question: "2. What mechanical advantage does a treadle sewing machine provide over a hand crank sewing machine?",
+      options: [
+        "It operates without using any sewing needle",
+        "It leaves both hands free to guide the fabric",
+        "It produces automated embroidery stitches",
+        "It relies directly on external wall power",
+      ],
+      correctIndex: 1,
+      difficulty: "Medium",
+      explanation: "A treadle machine is driven by rocking a foot pedal, leaving both of the operator's hands completely free to position and steer the cloth under the presser foot.",
+    ),
+    IndependentPracticeQuestion(
+      question: "3. Which component of a concrete mix provides the coarse bulk strength that distinguishes it from masonry mortar?",
+      options: [
+        "Hydrated lime",
+        "Crushed rock",
+        "Ground cement",
+        "Fine pit sand",
+      ],
+      correctIndex: 1,
+      difficulty: "Medium",
+      explanation: "Concrete includes coarse aggregate (crushed stone or gravel) along with cement, sand, and water. Mortar contains only sand, cement, and water, lacking coarse stones.",
+    ),
+    IndependentPracticeQuestion(
+      question: "4. Which tool is used to tighten a threaded bolt through two pieces of sheet metal?",
+      options: ["Claw hammer", "Wood mallet", "Open wrench", "Rivet set gun"],
+      correctIndex: 2,
+      difficulty: "Easy",
+      explanation: "Bolts require a spanner or open-ended wrench to grip and turn the outer nut against the threaded shaft to clamp workpieces securely together.",
+    ),
+  ],
+);
+
+final IndependentPracticeModel careerJhs2S3Ss2Lesson3IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS2_s3_ss2_L3/7. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. Which tool is used to remove soft metal filings clogged inside the teeth of a hand file?",
+          options: [
+            "Steel try square",
+            "Wire file card",
+            "Wooden jack plane",
+            "Butcher steel rod",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "A wire file card brushes trapped metal filings out of the spaces between file teeth.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. Why should blackboard chalk be rubbed across the teeth of a file before working on soft metals?",
+          options: [
+            "To stop metal shavings clogging teeth",
+            "To sharpen dull file teeth instantly",
+            "To soften hard metals before filing",
+            "To increase friction against the vice",
+          ],
+          correctIndex: 0,
+          difficulty: "Medium",
+          explanation: "Chalk helps prevent soft metal particles from sticking between the file teeth, reducing clogging or pinning.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. What maintenance step must be performed on a mushroomed cold chisel before it can be struck safely?",
+          options: [
+            "Soak the chisel head in warm machine oil",
+            "Heat the steel head over a strip heater",
+            "Grind mushroomed edges back to a bevel",
+            "Polish the blade surface using wire wool",
+          ],
+          correctIndex: 2,
+          difficulty: "Medium",
+          explanation: "Grinding away the mushroomed edges removes brittle overhanging metal that could chip off when struck.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. Why should kitchen knives never be stored loose together inside a cutlery drawer?",
+          options: [
+            "Moisture accumulates and melts knife steel",
+            "Knives lose magnetic tension in drawers",
+            "Sliding metal items nick and blunt edges",
+            "Kitchen handles dry out and crack inside",
+          ],
+          correctIndex: 2,
+          difficulty: "Medium",
+          explanation: "Loose knives can collide with other metal utensils, damaging and dulling their cutting edges.",
+        ),
+        IndependentPracticeQuestion(
+          question: "5. What is the correct way to rest a hand plane on a carpentry workbench when pausing work?",
+          options: [
+            "Resting sole-down on a wooden block",
+            "Resting sole-down on the bench surface",
+            "Hanging by the cutter from a vice jaw",
+            "Resting flat on its side on the bench",
+          ],
+          correctIndex: 3,
+          difficulty: "Easy",
+          explanation: "Resting the plane on its side keeps the projecting cutting edge clear of the bench surface, protecting it from damage.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel
+careerJhs2S3Ss2Lesson2IndependentQuizData = IndependentPracticeModel(
+  audioPath: "assets/audio/career/JHS2_s3_ss2_L2/7. INDEPENDENT PRACTICE.mp3",
+  questions: [
+    IndependentPracticeQuestion(
+      question: "1. Which tool is used to draw smooth, accurate curved lines for armholes and necklines during pattern drafting?",
+      options: ["Try square", "Steel ruler", "French curve", "Sliding bevel"],
+      correctIndex: 2,
+      difficulty: "Easy",
+      explanation: "A French curve provides smooth curved edges for drafting armholes and necklines.",
+    ),
+    IndependentPracticeQuestion(
+      question: "2. Why must a workpiece be clamped close to the jaws of a bench vice when being cut with a hacksaw?",
+      options: [
+        "To prevent excessive vibration and blade breakage",
+        "To allow the cut metal to cool down rapidly",
+        "To increase the flexibility of the saw frame",
+        "To let the blade cut on the backward stroke",
+      ],
+      correctIndex: 0,
+      difficulty: "Medium",
+      explanation: "Clamping near the vice jaws supports the workpiece, reducing vibration that can snag or break the hacksaw blade.",
+    ),
+    IndependentPracticeQuestion(
+      question: "3. What technique produces a smooth, clean final finish on the edge of a metal workpiece after cross-filing?",
+      options: [
+        "Line bending",
+        "Chiffonade slicing",
+        "Annealing",
+        "Draw-filing",
+      ],
+      correctIndex: 3,
+      difficulty: "Medium",
+      explanation: "Draw-filing moves the file sideways along the metal edge to remove cross-filing marks and produce a smooth finish.",
+    ),
+    IndependentPracticeQuestion(
+      question: "4. What is the primary purpose of dipping hands or bowls into cold water when portioning and shaping hot banku?",
+      options: [
+        "To rapidly cool the dough so it hardens instantly",
+        "To create a barrier that prevents hot dough sticking",
+        "To dissolve the coarse outer starch of the swallow",
+        "To soften dry lumps of cassava inside the mixture",
+      ],
+      correctIndex: 1,
+      difficulty: "Medium",
+      explanation: "Water forms a thin barrier between the sticky banku and the hands or bowl, making portioning and shaping easier.",
+    ),
+    IndependentPracticeQuestion(
+      question: "5. Which saw is best suited for cutting internal curves and complex shapes in thin wooden panels?",
+      options: ["Rip saw", "Coping saw", "Backsaw", "Sheet saw"],
+      correctIndex: 1,
+      difficulty: "Easy",
+      explanation: "A coping saw has a narrow blade that follows tight curves and can be threaded through a starter hole for internal cuts.",
+    ),
+  ],
+);
+
+final IndependentPracticeModel
+careerJhs2S3Ss2Lesson1IndependentQuizData = IndependentPracticeModel(
+  audioPath: "assets/audio/career/JHS2_s3_ss2_L1/7. INDEPENDENT PRACTICE.mp3",
+  questions: [
+    IndependentPracticeQuestion(
+      question: "1. Which tool is specifically designed to shape hollow depressions and carve grooves in timber?",
+      options: ["Jack plane", "Wood gouge", "Rip saw", "Cold chisel"],
+      correctIndex: 1,
+      difficulty: "Easy",
+      explanation: "A wood gouge has a curved cutting edge for carving grooves and hollow depressions in timber.",
+    ),
+    IndependentPracticeQuestion(
+      question: "2. What is the primary purpose of fitting a stiff metal spine along the top of a backsaw?",
+      options: [
+        "To prevent the thin blade from bending during delicate joinery cuts",
+        "To allow the craftsperson to cut deep curves through thick timber boards",
+        "To enable the saw to cut cleanly on both the push and pull strokes",
+        "To increase the flexibility of the blade when sawing large timbers",
+      ],
+      correctIndex: 0,
+      difficulty: "Medium",
+      explanation: "The stiff metal spine supports the thin blade, keeping it straight during precise joinery cuts.",
+    ),
+    IndependentPracticeQuestion(
+      question: "3. Which hammer features a square striking face on one side and a chisel-shaped peen on the other?",
+      options: [
+        "Claw hammer",
+        "Lump hammer",
+        "Ball-peen hammer",
+        "Brick hammer",
+      ],
+      correctIndex: 3,
+      difficulty: "Easy",
+      explanation: "A brick hammer combines a square striking face with a chisel-shaped peen for chipping and dressing masonry.",
+    ),
+    IndependentPracticeQuestion(
+      question: "4. When using a standard hacksaw to cut a length of mild steel pipe, on which stroke does the cutting action take place?",
+      options: [
+        "On the backward pull stroke only",
+        "On the downward rocking stroke only",
+        "On the forward push stroke only",
+        "On both the forward and pull strokes",
+      ],
+      correctIndex: 2,
+      difficulty: "Easy",
+      explanation: "A standard hacksaw has forward-pointing teeth and cuts on the forward push stroke.",
+    ),
+    IndependentPracticeQuestion(
+      question: "5. Which file cross-section is best suited for enlarging round holes or smoothing tight concave curves?",
+      options: ["Flat file", "Hand file", "Mill file", "Round file"],
+      correctIndex: 3,
+      difficulty: "Medium",
+      explanation: "A round file has a circular cross-section that fits round holes and tight concave curves.",
+    ),
+  ],
+);
+
+final IndependentPracticeModel careerJhs2S3Ss1Lesson4IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS2_s3_ss1_L4/7. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. Which cleaning substance is suitable for polishing clear plastic rulers without scratching the surface?",
+          options: [
+            "Coarse emery grinding powder",
+            "Baking soda paste with water",
+            "Undiluted caustic car battery acid",
+            "Concentrated liquid bleach wash",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "In this lesson, baking soda paste with water is the selected cleaning substance for plastic rulers, applied gently to preserve the surface and calibration markings.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. Why should wooden marking tools never be left soaking submerged in water for long periods?",
+          options: [
+            "The water hardens the wood permanently",
+            "The wood turns directly into charcoal",
+            "The wood absorbs water, swells, and warps",
+            "Water causes wooden beams to catch fire",
+          ],
+          correctIndex: 2,
+          difficulty: "Easy",
+          explanation: "Wood absorbs water during prolonged soaking, causing swelling and warping that can affect the accuracy of marking tools.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. What is the primary function of applying a thin coat of machine oil to a metal measuring tape blade?",
+          options: [
+            "To make calibrations darker to read",
+            "To soften the metal ribbon edges",
+            "To prevent the steel from stretching",
+            "To protect the steel surface from rust",
+          ],
+          correctIndex: 3,
+          difficulty: "Easy",
+          explanation: "A thin coat of machine oil forms a protective barrier against moisture, helping prevent rust on the steel blade.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. Which metal polish should be chosen to clean and polish a soft aluminium kitchen scale pan safely?",
+          options: ["Silvo", "Brasso", "Caustic soda", "Kerosene"],
+          correctIndex: 0,
+          difficulty: "Medium",
+          explanation: "In this lesson, Silvo is selected as the gentler polish for soft aluminium surfaces rather than the stronger Brasso polish.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel
+careerJhs2S3Ss1Lesson3IndependentQuizData = IndependentPracticeModel(
+  audioPath: "assets/audio/career/JHS2_s3_ss1_L3/7. INDEPENDENT PRACTICE.mp3",
+  questions: [
+    IndependentPracticeQuestion(
+      question: "1. What is the standard portion of cooked rice recommended for a single person in food service planning?",
+      options: ["113.40 grams", "226.80 grams", "350.00 grams", "500.00 grams"],
+      correctIndex: 0,
+      difficulty: "Easy",
+      explanation: "In this lesson, the standard cooked-rice portion used for food service planning is 113.40 grams per person.",
+    ),
+    IndependentPracticeQuestion(
+      question: "2. Which material is classified as a compliant material when making workshop mock-ups?",
+      options: [
+        "Solid mahogany timber",
+        "Corrugated cardboard sheet",
+        "Cast iron bracket plate",
+        "Rigid steel rule blade",
+      ],
+      correctIndex: 1,
+      difficulty: "Easy",
+      explanation: "Corrugated cardboard is a compliant material that can be cut, folded, and shaped easily to make a mock-up.",
+    ),
+    IndependentPracticeQuestion(
+      question: "3. What occurs when an engine component is manufactured using a faulty calliper that reads two millimetres too small?",
+      options: [
+        "The engine runs smoothly without oil",
+        "Fuel consumption drops noticeably",
+        "The component jams or breaks down",
+        "The machine requires zero repairs",
+      ],
+      correctIndex: 2,
+      difficulty: "Medium",
+      explanation: "A faulty calliper produces incorrect dimensions, so the component may not fit correctly and can jam or fail during operation.",
+    ),
+    IndependentPracticeQuestion(
+      question: "4. Why should community education campaigns focus on teaching market shoppers to inspect scale dials before weighing?",
+      options: [
+        "To make sure scales are painted green",
+        "To check if the scale frame is heavy",
+        "To verify the vendor has a trade licence",
+        "To ensure the pointer rests on zero mark",
+      ],
+      correctIndex: 3,
+      difficulty: "Medium",
+      explanation: "Checking that an unloaded scale reads zero helps shoppers avoid paying for an incorrect weight.",
+    ),
+  ],
+);
+
+final IndependentPracticeModel careerJhs2S3Ss1Lesson2IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS2_s3_ss1_L2/6. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. Which of the following is the standard guideline regarding personal comfort when measuring the waist or chest of a client?",
+          options: [
+            "Pull the tape as tightly as possible around the torso",
+            "Have the client exhale completely and hold their breath",
+            "Keep the tape flat and allow two fingers under the tape",
+            "Take the waist measurement while the client sits on a stool",
+          ],
+          correctIndex: 2,
+          difficulty: "Easy",
+          explanation: "Keeping the tape flat with room for two fingers avoids compressing the body and allows comfortable movement in the finished garment.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. What is the standard unit of measurement used when recording dimensions of technical workshop artefacts?",
+          options: ["Centimetres", "Millimetres", "Metres", "Inches"],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "Millimetres are used for technical workshop dimensions because they provide precise measurements without frequent fractions or decimal points.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. How should an artisan view the calibration mark on a steel rule to avoid parallax reading error?",
+          options: [
+            "From an acute angle from the left side",
+            "From an acute angle from the right side",
+            "From any comfortable distance in the shop",
+            "Directly perpendicular to the measurement line",
+          ],
+          correctIndex: 3,
+          difficulty: "Medium",
+          explanation: "Viewing the mark directly perpendicularly prevents the apparent shift in the reading caused by looking from an angle.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. Which body landmark is measured horizontally from the tip of one shoulder bone across to the opposite shoulder bone?",
+          options: [
+            "Across-back measurement",
+            "High shoulder seam line",
+            "Chest girth circumference",
+            "Front shoulder-to-waist",
+          ],
+          correctIndex: 0,
+          difficulty: "Medium",
+          explanation: "The across-back measurement runs horizontally across the back between the shoulder bone tips.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel careerJhs2S3Ss1Lesson1IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS2_s3_ss1_L1/7. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. Which tool is specifically designed to measure small volumes of liquid ingredients such as vanilla essence or vegetable oil in a food laboratory?",
+          options: [
+            "Measuring spoon",
+            "Spouted cup",
+            "Kitchen scale",
+            "Straight edge",
+          ],
+          correctIndex: 0,
+          difficulty: "Easy",
+          explanation: "Measuring spoons measure small volumes of liquid ingredients accurately, while kitchen scales measure mass.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. What is the primary function of a spirit level when laying concrete blocks on a building site?",
+          options: [
+            "Scribing straight layout lines",
+            "Checking horizontal and plumb alignment",
+            "Measuring overall trench perimeter",
+            "Setting foundation corner right angles",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "A spirit level uses an air bubble in a liquid vial to check that blocks are horizontal or vertically plumb.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. Which marking tool features an adjustable wooden stock, a stem, and a sharp steel spur pin to scribe lines parallel to a planed edge?",
+          options: [
+            "Engineer's scriber",
+            "Builder's straight edge",
+            "Carpenter's marking gauge",
+            "Dressmaker's tracing wheel",
+          ],
+          correctIndex: 2,
+          difficulty: "Medium",
+          explanation: "A marking gauge has an adjustable stock that slides along a planed edge while its spur scribes a parallel line at a set distance.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. Which measuring instrument is best suited to measure the internal diameter of a hollow metal drainage pipe?",
+          options: [
+            "Yard rule",
+            "Try square",
+            "Marking knife",
+            "Internal callipers",
+          ],
+          correctIndex: 3,
+          difficulty: "Medium",
+          explanation: "Internal callipers contact the inside walls of a hollow pipe to measure its internal diameter.",
+        ),
+      ],
+    );
+
 final IndependentPracticeModel
 careerJhs2S2Ss4Lesson1IndependentQuizData = IndependentPracticeModel(
   audioPath: "assets/audio/career/JHS2_s2_ss4_L1/6. INDEPENDENT PRACTICE.mp3",

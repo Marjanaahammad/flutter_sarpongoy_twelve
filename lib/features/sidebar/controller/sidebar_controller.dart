@@ -1237,6 +1237,7 @@ class SidebarController extends GetxController {
               "topics": [
                 "TOOLS AND EQUIPMENT FOR CUTTING AND SHAPING",
                 "DEMONSTRATING THE USE, CARE, AND MAINTENANCE OF CUTTING AND SHAPING TOOLS",
+                "Care and Maintenance of Cutting and Shaping Tools",
               ],
             },
             {
@@ -1244,6 +1245,7 @@ class SidebarController extends GetxController {
               "topics": [
                 "Identifying and Classifying Joining and Assembling Materials, Tools, and Equipment",
                 "Practical Skills and Maintenance in Joining and Assembling Artefacts",
+                "Care and Maintenance of Joining and Assembling Tools",
               ],
             },
             {
@@ -1255,7 +1257,10 @@ class SidebarController extends GetxController {
             },
             {
               "subtitle": "FINISHES AND FINISHING",
-              "topics": ["Finishing Edges of Articles in Sewing"],
+              "topics": [
+                "MIXING VARIOUS FINISHES",
+                "Finishing Fabric Edges and Garnishing Food",
+              ],
             },
           ],
         },
@@ -1266,7 +1271,7 @@ class SidebarController extends GetxController {
               "subtitle":
                   "SIMPLE STRUCTURES AND MECHANISMS, ELECTRIC AND ELECTRONIC SYSTEMS",
               "topics": [
-                "Identifying and Describing Mechanisms in Everyday Artefacts",
+                "EXPERIMENTS ON PRINCIPLES OF FORCES ON STRUCTURES",
                 "Features, Principles of Operation, Advantages, and Disadvantages of Mechanisms",
                 "Designing and Making Simple School Technology Projects Using Mechanisms",
               ],
@@ -4659,6 +4664,448 @@ class SidebarController extends GetxController {
               var practiceData = defaultPracticeData;
               var independentPracticeData = defaultIndependentQuizData;
               var quizData = defaultQuizData;
+
+              if (grade == "JHS 2" &&
+                  courseTitle == "CAREER" &&
+                  sIndex == 5 &&
+                  ssIndex == 1 &&
+                  lIndex == 0) {
+                getReadyData = careerJhs2S6Ss2Lesson1GetReadyData;
+                learnData = careerJhs2S6Ss2Lesson1LearnData;
+                practiceData = careerJhs2S6Ss2Lesson1PracticeData;
+                independentPracticeData =
+                    careerJhs2S6Ss2Lesson1IndependentQuizData;
+                quizData = careerJhs2S6Ss2Lesson1QuizData;
+              }
+
+              if (grade == "JHS 2" &&
+                  courseTitle == "CAREER" &&
+                  sIndex == 5 &&
+                  ssIndex == 0 &&
+                  lIndex == 0) {
+                getReadyData = careerJhs2S6Ss1Lesson1GetReadyData;
+                learnData = careerJhs2S6Ss1Lesson1LearnData;
+                practiceData = careerJhs2S6Ss1Lesson1PracticeData;
+                independentPracticeData =
+                    careerJhs2S6Ss1Lesson1IndependentQuizData;
+                quizData = careerJhs2S6Ss1Lesson1QuizData;
+              }
+
+              if (grade == "JHS 2" &&
+                  courseTitle == "CAREER" &&
+                  sIndex == 4 &&
+                  ssIndex == 3 &&
+                  lIndex == 3) {
+                getReadyData = careerJhs2S5Ss4Lesson4GetReadyData;
+                learnData = careerJhs2S5Ss4Lesson4LearnData;
+                practiceData = careerJhs2S5Ss4Lesson4PracticeData;
+                independentPracticeData =
+                    careerJhs2S5Ss4Lesson4IndependentQuizData;
+                quizData = careerJhs2S5Ss4Lesson4QuizData;
+              }
+
+              if (grade == "JHS 2" &&
+                  courseTitle == "CAREER" &&
+                  sIndex == 4 &&
+                  ssIndex == 3 &&
+                  lIndex == 2) {
+                getReadyData = careerJhs2S5Ss4Lesson3GetReadyData;
+                learnData = careerJhs2S5Ss4Lesson3LearnData;
+                practiceData = careerJhs2S5Ss4Lesson3PracticeData;
+                independentPracticeData =
+                    careerJhs2S5Ss4Lesson3IndependentQuizData;
+                quizData = careerJhs2S5Ss4Lesson3QuizData;
+              }
+
+              if (grade == "JHS 2" &&
+                  courseTitle == "CAREER" &&
+                  sIndex == 4 &&
+                  ssIndex == 3 &&
+                  lIndex == 1) {
+                getReadyData = careerJhs2S5Ss4Lesson2GetReadyData;
+                learnData = careerJhs2S5Ss4Lesson2LearnData;
+                practiceData = careerJhs2S5Ss4Lesson2PracticeData;
+                independentPracticeData =
+                    careerJhs2S5Ss4Lesson2IndependentQuizData;
+                quizData = careerJhs2S5Ss4Lesson2QuizData;
+              }
+
+              if (grade == "JHS 2" &&
+                  courseTitle == "CAREER" &&
+                  sIndex == 4 &&
+                  ssIndex == 3 &&
+                  lIndex == 0) {
+                getReadyData = careerJhs2S5Ss4Lesson1GetReadyData;
+                learnData = careerJhs2S5Ss4Lesson1LearnData;
+                practiceData = careerJhs2S5Ss4Lesson1PracticeData;
+                independentPracticeData =
+                    careerJhs2S5Ss4Lesson1IndependentQuizData;
+                quizData = careerJhs2S5Ss4Lesson1QuizData;
+              }
+
+              if (grade == "JHS 2" &&
+                  courseTitle == "CAREER" &&
+                  sIndex == 4 &&
+                  ssIndex == 2 &&
+                  lIndex == 3) {
+                getReadyData = careerJhs2S5Ss3Lesson4GetReadyData;
+                learnData = careerJhs2S5Ss3Lesson4LearnData;
+                practiceData = careerJhs2S5Ss3Lesson4PracticeData;
+                independentPracticeData =
+                    careerJhs2S5Ss3Lesson4IndependentQuizData;
+                quizData = careerJhs2S5Ss3Lesson4QuizData;
+              }
+
+              if (grade == "JHS 2" &&
+                  courseTitle == "CAREER" &&
+                  sIndex == 4 &&
+                  ssIndex == 2 &&
+                  lIndex == 2) {
+                getReadyData = careerJhs2S5Ss3Lesson3GetReadyData;
+                learnData = careerJhs2S5Ss3Lesson3LearnData;
+                practiceData = careerJhs2S5Ss3Lesson3PracticeData;
+                independentPracticeData =
+                    careerJhs2S5Ss3Lesson3IndependentQuizData;
+                quizData = careerJhs2S5Ss3Lesson3QuizData;
+              }
+
+              if (grade == "JHS 2" &&
+                  courseTitle == "CAREER" &&
+                  sIndex == 4 &&
+                  ssIndex == 2 &&
+                  lIndex == 1) {
+                getReadyData = careerJhs2S5Ss3Lesson2GetReadyData;
+                learnData = careerJhs2S5Ss3Lesson2LearnData;
+                practiceData = careerJhs2S5Ss3Lesson2PracticeData;
+                independentPracticeData =
+                    careerJhs2S5Ss3Lesson2IndependentQuizData;
+                quizData = careerJhs2S5Ss3Lesson2QuizData;
+              }
+
+              if (grade == "JHS 2" &&
+                  courseTitle == "CAREER" &&
+                  sIndex == 4 &&
+                  ssIndex == 2 &&
+                  lIndex == 0) {
+                getReadyData = careerJhs2S5Ss3Lesson1GetReadyData;
+                learnData = careerJhs2S5Ss3Lesson1LearnData;
+                practiceData = careerJhs2S5Ss3Lesson1PracticeData;
+                independentPracticeData =
+                    careerJhs2S5Ss3Lesson1IndependentQuizData;
+                quizData = careerJhs2S5Ss3Lesson1QuizData;
+              }
+
+              if (grade == "JHS 2" &&
+                  courseTitle == "CAREER" &&
+                  sIndex == 4 &&
+                  ssIndex == 1 &&
+                  lIndex == 6) {
+                getReadyData = careerJhs2S5Ss2Lesson7GetReadyData;
+                learnData = careerJhs2S5Ss2Lesson7LearnData;
+                practiceData = careerJhs2S5Ss2Lesson7PracticeData;
+                independentPracticeData =
+                    careerJhs2S5Ss2Lesson7IndependentQuizData;
+                quizData = careerJhs2S5Ss2Lesson7QuizData;
+              }
+
+              if (grade == "JHS 2" &&
+                  courseTitle == "CAREER" &&
+                  sIndex == 4 &&
+                  ssIndex == 1 &&
+                  lIndex == 5) {
+                getReadyData = careerJhs2S5Ss2Lesson6GetReadyData;
+                learnData = careerJhs2S5Ss2Lesson6LearnData;
+                practiceData = careerJhs2S5Ss2Lesson6PracticeData;
+                independentPracticeData =
+                    careerJhs2S5Ss2Lesson6IndependentQuizData;
+                quizData = careerJhs2S5Ss2Lesson6QuizData;
+              }
+
+              if (grade == "JHS 2" &&
+                  courseTitle == "CAREER" &&
+                  sIndex == 4 &&
+                  ssIndex == 1 &&
+                  lIndex == 4) {
+                getReadyData = careerJhs2S5Ss2Lesson5GetReadyData;
+                learnData = careerJhs2S5Ss2Lesson5LearnData;
+                practiceData = careerJhs2S5Ss2Lesson5PracticeData;
+                independentPracticeData =
+                    careerJhs2S5Ss2Lesson5IndependentQuizData;
+                quizData = careerJhs2S5Ss2Lesson5QuizData;
+              }
+
+              if (grade == "JHS 2" &&
+                  courseTitle == "CAREER" &&
+                  sIndex == 4 &&
+                  ssIndex == 1 &&
+                  lIndex == 3) {
+                getReadyData = careerJhs2S5Ss2Lesson4GetReadyData;
+                learnData = careerJhs2S5Ss2Lesson4LearnData;
+                practiceData = careerJhs2S5Ss2Lesson4PracticeData;
+                independentPracticeData =
+                    careerJhs2S5Ss2Lesson4IndependentQuizData;
+                quizData = careerJhs2S5Ss2Lesson4QuizData;
+              }
+
+              if (grade == "JHS 2" &&
+                  courseTitle == "CAREER" &&
+                  sIndex == 4 &&
+                  ssIndex == 1 &&
+                  lIndex == 2) {
+                getReadyData = careerJhs2S5Ss2Lesson3GetReadyData;
+                learnData = careerJhs2S5Ss2Lesson3LearnData;
+                practiceData = careerJhs2S5Ss2Lesson3PracticeData;
+                independentPracticeData =
+                    careerJhs2S5Ss2Lesson3IndependentQuizData;
+                quizData = careerJhs2S5Ss2Lesson3QuizData;
+              }
+
+              if (grade == "JHS 2" &&
+                  courseTitle == "CAREER" &&
+                  sIndex == 4 &&
+                  ssIndex == 1 &&
+                  lIndex == 1) {
+                getReadyData = careerJhs2S5Ss2Lesson2GetReadyData;
+                learnData = careerJhs2S5Ss2Lesson2LearnData;
+                practiceData = careerJhs2S5Ss2Lesson2PracticeData;
+                independentPracticeData =
+                    careerJhs2S5Ss2Lesson2IndependentQuizData;
+                quizData = careerJhs2S5Ss2Lesson2QuizData;
+              }
+
+              if (grade == "JHS 2" &&
+                  courseTitle == "CAREER" &&
+                  sIndex == 4 &&
+                  ssIndex == 1 &&
+                  lIndex == 0) {
+                getReadyData = careerJhs2S5Ss2Lesson1GetReadyData;
+                learnData = careerJhs2S5Ss2Lesson1LearnData;
+                practiceData = careerJhs2S5Ss2Lesson1PracticeData;
+                independentPracticeData =
+                    careerJhs2S5Ss2Lesson1IndependentQuizData;
+                quizData = careerJhs2S5Ss2Lesson1QuizData;
+              }
+
+              if (grade == "JHS 2" &&
+                  courseTitle == "CAREER" &&
+                  sIndex == 4 &&
+                  ssIndex == 0 &&
+                  lIndex == 1) {
+                getReadyData = careerJhs2S5Ss1Lesson2GetReadyData;
+                learnData = careerJhs2S5Ss1Lesson2LearnData;
+                practiceData = careerJhs2S5Ss1Lesson2PracticeData;
+                independentPracticeData =
+                    careerJhs2S5Ss1Lesson2IndependentQuizData;
+                quizData = careerJhs2S5Ss1Lesson2QuizData;
+              }
+
+              if (grade == "JHS 2" &&
+                  courseTitle == "CAREER" &&
+                  sIndex == 4 &&
+                  ssIndex == 0 &&
+                  lIndex == 0) {
+                getReadyData = careerJhs2S5Ss1Lesson1GetReadyData;
+                learnData = careerJhs2S5Ss1Lesson1LearnData;
+                practiceData = careerJhs2S5Ss1Lesson1PracticeData;
+                independentPracticeData =
+                    careerJhs2S5Ss1Lesson1IndependentQuizData;
+                quizData = careerJhs2S5Ss1Lesson1QuizData;
+              }
+
+              if (grade == "JHS 2" &&
+                  courseTitle == "CAREER" &&
+                  sIndex == 3 &&
+                  ssIndex == 0 &&
+                  lIndex == 1) {
+                getReadyData = careerJhs2S4Ss1Lesson2GetReadyData;
+                learnData = careerJhs2S4Ss1Lesson2LearnData;
+                practiceData = careerJhs2S4Ss1Lesson2PracticeData;
+                independentPracticeData =
+                    careerJhs2S4Ss1Lesson2IndependentQuizData;
+                quizData = careerJhs2S4Ss1Lesson2QuizData;
+              }
+
+              if (grade == "JHS 2" &&
+                  courseTitle == "CAREER" &&
+                  sIndex == 3 &&
+                  ssIndex == 0 &&
+                  lIndex == 0) {
+                getReadyData = careerJhs2S4Ss1Lesson1GetReadyData;
+                learnData = careerJhs2S4Ss1Lesson1LearnData;
+                practiceData = careerJhs2S4Ss1Lesson1PracticeData;
+                independentPracticeData =
+                    careerJhs2S4Ss1Lesson1IndependentQuizData;
+                quizData = careerJhs2S4Ss1Lesson1QuizData;
+              }
+
+              if (grade == "JHS 2" &&
+                  courseTitle == "CAREER" &&
+                  sIndex == 2 &&
+                  ssIndex == 4 &&
+                  lIndex == 1) {
+                getReadyData = careerJhs2S3Ss5Lesson2GetReadyData;
+                learnData = careerJhs2S3Ss5Lesson2LearnData;
+                practiceData = careerJhs2S3Ss5Lesson2PracticeData;
+                independentPracticeData =
+                    careerJhs2S3Ss5Lesson2IndependentQuizData;
+                quizData = careerJhs2S3Ss5Lesson2QuizData;
+              }
+
+              if (grade == "JHS 2" &&
+                  courseTitle == "CAREER" &&
+                  sIndex == 2 &&
+                  ssIndex == 4 &&
+                  lIndex == 0) {
+                getReadyData = careerJhs2S3Ss5Lesson1GetReadyData;
+                learnData = careerJhs2S3Ss5Lesson1LearnData;
+                practiceData = careerJhs2S3Ss5Lesson1PracticeData;
+                independentPracticeData =
+                    careerJhs2S3Ss5Lesson1IndependentQuizData;
+                quizData = careerJhs2S3Ss5Lesson1QuizData;
+              }
+
+              if (grade == "JHS 2" &&
+                  courseTitle == "CAREER" &&
+                  sIndex == 2 &&
+                  ssIndex == 3 &&
+                  lIndex == 0) {
+                getReadyData = careerJhs2S3Ss4Lesson1GetReadyData;
+                learnData = careerJhs2S3Ss4Lesson1LearnData;
+                practiceData = careerJhs2S3Ss4Lesson1PracticeData;
+                independentPracticeData =
+                    careerJhs2S3Ss4Lesson1IndependentQuizData;
+                quizData = careerJhs2S3Ss4Lesson1QuizData;
+              }
+
+              if (grade == "JHS 2" &&
+                  courseTitle == "CAREER" &&
+                  sIndex == 2 &&
+                  ssIndex == 2 &&
+                  lIndex == 2) {
+                getReadyData = careerJhs2S3Ss3Lesson3GetReadyData;
+                learnData = careerJhs2S3Ss3Lesson3LearnData;
+                practiceData = careerJhs2S3Ss3Lesson3PracticeData;
+                independentPracticeData =
+                    careerJhs2S3Ss3Lesson3IndependentQuizData;
+                quizData = careerJhs2S3Ss3Lesson3QuizData;
+              }
+
+              if (grade == "JHS 2" &&
+                  courseTitle == "CAREER" &&
+                  sIndex == 2 &&
+                  ssIndex == 2 &&
+                  lIndex == 1) {
+                getReadyData = careerJhs2S3Ss3Lesson2GetReadyData;
+                learnData = careerJhs2S3Ss3Lesson2LearnData;
+                practiceData = careerJhs2S3Ss3Lesson2PracticeData;
+                independentPracticeData =
+                    careerJhs2S3Ss3Lesson2IndependentQuizData;
+                quizData = careerJhs2S3Ss3Lesson2QuizData;
+              }
+
+              if (grade == "JHS 2" &&
+                  courseTitle == "CAREER" &&
+                  sIndex == 2 &&
+                  ssIndex == 2 &&
+                  lIndex == 0) {
+                getReadyData = careerJhs2S3Ss3Lesson1GetReadyData;
+                learnData = careerJhs2S3Ss3Lesson1LearnData;
+                practiceData = careerJhs2S3Ss3Lesson1PracticeData;
+                independentPracticeData =
+                    careerJhs2S3Ss3Lesson1IndependentQuizData;
+                quizData = careerJhs2S3Ss3Lesson1QuizData;
+              }
+
+              if (grade == "JHS 2" &&
+                  courseTitle == "CAREER" &&
+                  sIndex == 2 &&
+                  ssIndex == 1 &&
+                  lIndex == 2) {
+                getReadyData = careerJhs2S3Ss2Lesson3GetReadyData;
+                learnData = careerJhs2S3Ss2Lesson3LearnData;
+                practiceData = careerJhs2S3Ss2Lesson3PracticeData;
+                independentPracticeData =
+                    careerJhs2S3Ss2Lesson3IndependentQuizData;
+                quizData = careerJhs2S3Ss2Lesson3QuizData;
+              }
+
+              if (grade == "JHS 2" &&
+                  courseTitle == "CAREER" &&
+                  sIndex == 2 &&
+                  ssIndex == 1 &&
+                  lIndex == 1) {
+                getReadyData = careerJhs2S3Ss2Lesson2GetReadyData;
+                learnData = careerJhs2S3Ss2Lesson2LearnData;
+                practiceData = careerJhs2S3Ss2Lesson2PracticeData;
+                independentPracticeData =
+                    careerJhs2S3Ss2Lesson2IndependentQuizData;
+                quizData = careerJhs2S3Ss2Lesson2QuizData;
+              }
+
+              if (grade == "JHS 2" &&
+                  courseTitle == "CAREER" &&
+                  sIndex == 2 &&
+                  ssIndex == 1 &&
+                  lIndex == 0) {
+                getReadyData = careerJhs2S3Ss2Lesson1GetReadyData;
+                learnData = careerJhs2S3Ss2Lesson1LearnData;
+                practiceData = careerJhs2S3Ss2Lesson1PracticeData;
+                independentPracticeData =
+                    careerJhs2S3Ss2Lesson1IndependentQuizData;
+                quizData = careerJhs2S3Ss2Lesson1QuizData;
+              }
+
+              if (grade == "JHS 2" &&
+                  courseTitle == "CAREER" &&
+                  sIndex == 2 &&
+                  ssIndex == 0 &&
+                  lIndex == 3) {
+                getReadyData = careerJhs2S3Ss1Lesson4GetReadyData;
+                learnData = careerJhs2S3Ss1Lesson4LearnData;
+                practiceData = careerJhs2S3Ss1Lesson4PracticeData;
+                independentPracticeData =
+                    careerJhs2S3Ss1Lesson4IndependentQuizData;
+                quizData = careerJhs2S3Ss1Lesson4QuizData;
+              }
+
+              if (grade == "JHS 2" &&
+                  courseTitle == "CAREER" &&
+                  sIndex == 2 &&
+                  ssIndex == 0 &&
+                  lIndex == 2) {
+                getReadyData = careerJhs2S3Ss1Lesson3GetReadyData;
+                learnData = careerJhs2S3Ss1Lesson3LearnData;
+                practiceData = careerJhs2S3Ss1Lesson3PracticeData;
+                independentPracticeData =
+                    careerJhs2S3Ss1Lesson3IndependentQuizData;
+                quizData = careerJhs2S3Ss1Lesson3QuizData;
+              }
+
+              if (grade == "JHS 2" &&
+                  courseTitle == "CAREER" &&
+                  sIndex == 2 &&
+                  ssIndex == 0 &&
+                  lIndex == 1) {
+                getReadyData = careerJhs2S3Ss1Lesson2GetReadyData;
+                learnData = careerJhs2S3Ss1Lesson2LearnData;
+                practiceData = careerJhs2S3Ss1Lesson2PracticeData;
+                independentPracticeData =
+                    careerJhs2S3Ss1Lesson2IndependentQuizData;
+                quizData = careerJhs2S3Ss1Lesson2QuizData;
+              }
+
+              if (grade == "JHS 2" &&
+                  courseTitle == "CAREER" &&
+                  sIndex == 2 &&
+                  ssIndex == 0 &&
+                  lIndex == 0) {
+                getReadyData = careerJhs2S3Ss1Lesson1GetReadyData;
+                learnData = careerJhs2S3Ss1Lesson1LearnData;
+                practiceData = careerJhs2S3Ss1Lesson1PracticeData;
+                independentPracticeData =
+                    careerJhs2S3Ss1Lesson1IndependentQuizData;
+                quizData = careerJhs2S3Ss1Lesson1QuizData;
+              }
 
               if (grade == "JHS 2" &&
                   courseTitle == "CAREER" &&

@@ -110,6 +110,74 @@ flutter:
 
   # To add assets to your application, add an assets section, like this:
   assets:
+    - assets/images/Career/JHS2_s6_ss2_L1/
+    - assets/audio/career/JHS2_s6_ss2_L1/
+    - assets/images/Career/JHS2_s6_ss1_L1/
+    - assets/audio/career/JHS2_s6_ss_L1/
+    - assets/images/Career/JHS2_s5_ss4_L4/
+    - assets/audio/career/JHS2_s5_ss4_L4/
+    - assets/images/Career/JHS2_s5_ss4_L3/
+    - assets/audio/career/JHS2_s5_ss4_L3/
+    - assets/images/Career/JHS2_s5_ss4_L2/
+    - assets/audio/career/JHS2_s5_ss4_L2/
+    - assets/images/Career/JHS2_s5_ss4_L1/
+    - assets/audio/career/JHS2_s5_ss4_L1/
+    - assets/images/Career/JHS2_s5_ss3_L4/
+    - assets/audio/career/JHS2_s5_ss3_L4/
+    - assets/images/Career/JHS2_s5_ss3_L3/
+    - assets/audio/career/JHS2_s5_ss3_L3/
+    - assets/images/Career/JHS2_s5_ss3_L2/
+    - assets/audio/career/JHS2_s5_ss3_L2/
+    - assets/images/Career/JHS2_s5_ss3_L1/
+    - assets/audio/career/JHS2_s5_ss3_L1/
+    - assets/images/Career/JHS2_s5_ss2_L7/
+    - assets/audio/career/JHS2_s5_ss2_L7/
+    - assets/images/Career/JHS2_s5_ss2_L6/
+    - assets/audio/career/JHS2_s5_ss2_L6/
+    - assets/images/Career/JHS2_s5_ss2_L5/
+    - assets/audio/career/JHS2_s5_ss2_L5/
+    - assets/images/Career/JHS2_s5_ss2_L4/
+    - assets/audio/career/JHS2_s5_ss2_L4/
+    - assets/images/Career/JHS2_s5_ss2_L3/
+    - assets/audio/career/JHS2_s5_ss2_L3/
+    - assets/images/Career/JHS2_s5_ss2_L2/
+    - assets/audio/career/JHS2_s5_ss2_L2/
+    - assets/images/Career/JHS2_s5_ss2_L1/
+    - assets/audio/career/JHS2_s5_ss2_L1/
+    - assets/images/Career/JHS2_s5_ss1_L2/
+    - assets/audio/career/JHS2_s5_ss1_L2/
+    - assets/images/Career/JHS2_s5_ss1_L1/
+    - assets/audio/career/JHS2_s5_ss1_L1/
+    - assets/images/Career/JHS2_s4_ss1_L2/
+    - assets/audio/career/JHS2_s4_ss1_L2/
+    - assets/images/Career/JHS2_s4_ss1_L1/
+    - assets/audio/career/JHS2_s4_ss1_L1/
+    - assets/images/Career/JHS2_s3_ss5_L2/
+    - assets/audio/career/JHS2_s3_ss5_L2/
+    - assets/images/Career/JHS2_s3_ss5_L1/
+    - assets/audio/career/JHS2_s3_ss5_L1/
+    - assets/images/Career/JHS2_s3_ss4_L1/
+    - assets/audio/career/JHS2_s3_ss4_L1/
+    - assets/images/Career/JHS2_s3_ss3_L3/
+    - assets/audio/career/JHS2_s3_ss3_L3/
+    - assets/images/Career/JHS2_s3_ss3_L2/
+    - assets/audio/career/JHS2_s3_ss3_l2/
+    - assets/images/Career/JHS2_s3_ss3_L1/
+    - assets/audio/career/JHS2_s3_ss3_L1/
+    - assets/images/Career/JHS2_s3_ss2_L3/
+    - assets/audio/career/JHS2_s3_ss2_L3/
+    - assets/images/Career/JHS2_s3_ss2_L2/
+    - assets/audio/career/JHS2_s3_ss2_L2/
+    - assets/images/Career/JHS2_s3_ss2_L1/
+    - assets/audio/career/JHS2_s3_ss2_L1/
+    - assets/images/Career/JHS2_s3_ss1_L4/
+    - assets/audio/career/JHS2_s3_ss1_L4/
+    - assets/images/Career/JHS2_s3_ss1_L3/
+    - assets/audio/career/JHS2_s3_ss1_L3/
+    - assets/images/Career/JHS2_s3_ss1_L2/
+    - assets/audio/career/JHS2_s3_ss1_L2/
+    - assets/images/Career/JHS2_s3_ss1_L1/
+    - assets/audio/career/JHS2_s3_ss1_L1/
     - assets/images/Career/JHS2_s2_ss4_L1/
     - assets/audio/career/JHS2_s2_ss4_L1/
     - assets/images/Career/JHS2_s2_ss3_L1/

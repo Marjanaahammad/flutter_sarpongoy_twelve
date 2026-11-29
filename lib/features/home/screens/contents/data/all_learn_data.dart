@@ -1,5 +1,563 @@
 import '../model/learn__model.dart';
 
+final LearnModel careerJhs2S6Ss2Lesson1LearnData = LearnModel(
+  parts: [
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s6_ss2_L1/P A.jpg",
+      audioPath: "assets/audio/career/JHS2_s6_ss2_L1/3. TEACH Part - A.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s6_ss2_L1/P B.jpg",
+      audioPath: "assets/audio/career/JHS2_s6_ss2_L1/4. TEACH Part - B.mp3",
+    ),
+  ],
+);
+
+final LearnModel careerJhs2S6Ss1Lesson1LearnData = LearnModel(
+  parts: [
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s6_ss1_L1/P A.jpg",
+      audioPath: "assets/audio/career/JHS2_s6_ss_L1/3. TEACH Part - A.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s6_ss1_L1/P B.jpg",
+      audioPath: "assets/audio/career/JHS2_s6_ss_L1/4. TEACH Part - B.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s6_ss1_L1/P C.jpg",
+      audioPath: "assets/audio/career/JHS2_s6_ss_L1/5. TEACH Part - C.mp3",
+    ),
+  ],
+);
+
+final LearnModel careerJhs2S5Ss4Lesson4LearnData = LearnModel(
+  parts: [
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss4_L4/P A.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss4_L4/3. TEACH Part - A.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss4_L4/P B.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss4_L4/4. TEACH Part - B.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss4_L4/P C.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss4_L4/5. TEACH Part - C.mp3",
+    ),
+  ],
+);
+
+final LearnModel careerJhs2S5Ss4Lesson3LearnData = LearnModel(
+  parts: [
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss4_L3/P A.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss4_L3/3. TEACH Part - A.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss4_L3/P B.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss4_L3/4. TEACH Part - B.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss4_L3/P C.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss4_L3/5. TEACH Part - C.mp3",
+    ),
+  ],
+);
+
+final LearnModel careerJhs2S5Ss4Lesson2LearnData = LearnModel(
+  parts: [
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss4_L2/P A.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss4_L2/3. TEACH Part - A.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss4_L2/P B.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss4_L2/4. TEACH Part - B.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss4_L2/P C.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss4_L2/5. TEACH Part - C.mp3",
+    ),
+  ],
+);
+
+final LearnModel careerJhs2S5Ss4Lesson1LearnData = LearnModel(
+  parts: [
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss4_L1/P A.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss4_L1/3. TEACH Part - A.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss4_L1/P B.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss4_L1/4. TEACH Part - B.mp3",
+    ),
+  ],
+);
+
+final LearnModel careerJhs2S5Ss3Lesson4LearnData = LearnModel(
+  parts: [
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss3_L4/P A.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss3_L4/3. TEACH Part - A.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss3_L4/P B.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss3_L4/4. TEACH Part - B.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss3_L4/P C.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss3_L4/5. TEACH Part - C.mp3",
+    ),
+  ],
+);
+
+final LearnModel careerJhs2S5Ss3Lesson3LearnData = LearnModel(
+  parts: [
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss3_L3/P A.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss3_L3/3. TEACH Part - A.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss3_L3/P B.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss3_L3/4. TEACH Part - B.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss3_L3/P C.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss3_L3/5. TEACH Part - C.mp3",
+    ),
+  ],
+);
+
+final LearnModel careerJhs2S5Ss3Lesson2LearnData = LearnModel(
+  parts: [
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss3_L2/P A.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss3_L2/3. TEACH Part - A.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss3_L2/P B.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss3_L2/4. TEACH Part - B.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss3_L2/P C.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss3_L2/5. TEACH Part - C.mp3",
+    ),
+  ],
+);
+
+final LearnModel careerJhs2S5Ss3Lesson1LearnData = LearnModel(
+  parts: [
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss3_L1/P A.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss3_L1/3. TEACH Part - A.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss3_L1/P B.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss3_L1/4. TEACH Part - B.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss3_L1/P C.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss3_L1/5. TEACH Part - C.mp3",
+    ),
+  ],
+);
+
+final LearnModel careerJhs2S5Ss2Lesson7LearnData = LearnModel(
+  parts: [
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss2_L7/P A.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss2_L7/3. TEACH Part - A.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss2_L7/P B.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss2_L7/4. TEACH Part - B.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss2_L7/P C.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss2_L7/5. TEACH Part - C.mp3",
+    ),
+  ],
+);
+
+final LearnModel careerJhs2S5Ss2Lesson6LearnData = LearnModel(
+  parts: [
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss2_L6/P A.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss2_L6/3. TEACH Part - A.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss2_L6/P B.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss2_L6/4. TEACH Part - B.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss2_L6/P C.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss2_L6/5. TEACH Part - C.mp3",
+    ),
+  ],
+);
+
+final LearnModel careerJhs2S5Ss2Lesson5LearnData = LearnModel(
+  parts: [
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss2_L5/P A.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss2_L5/3. TEACH Part - A.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss2_L5/P B.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss2_L5/4. TEACH Part - B.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss2_L5/P C.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss2_L5/5. TEACH Part - C.mp3",
+    ),
+  ],
+);
+
+final LearnModel careerJhs2S5Ss2Lesson4LearnData = LearnModel(
+  parts: [
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss2_L4/P A.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss2_L4/3. TEACH Part - A.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss2_L4/P B.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss2_L4/4. TEACH Part - B.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss2_L4/P C.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss2_L4/5. TEACH Part - C.mp3",
+    ),
+  ],
+);
+
+final LearnModel careerJhs2S5Ss2Lesson3LearnData = LearnModel(
+  parts: [
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss2_L3/P A.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss2_L3/3. TEACH Part - A.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss2_L3/P B.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss2_L3/4. TEACH Part - B.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss2_L3/P C.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss2_L3/5. TEACH Part - C.mp3",
+    ),
+  ],
+);
+
+final LearnModel careerJhs2S5Ss2Lesson2LearnData = LearnModel(
+  parts: [
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss2_L2/P A.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss2_L2/3. TEACH Part - A.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss2_L2/P B.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss2_L2/4. TEACH Part - B.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss2_L2/P C.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss2_L2/5. TEACH Part - C.mp3",
+    ),
+  ],
+);
+
+final LearnModel careerJhs2S5Ss2Lesson1LearnData = LearnModel(
+  parts: [
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss2_L1/P A.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss2_L1/3. TEACH Part - A.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss2_L1/P B.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss2_L1/4. TEACH Part - B.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss2_L1/P C.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss2_L1/5. TEACH Part - C.mp3",
+    ),
+  ],
+);
+
+final LearnModel careerJhs2S5Ss1Lesson2LearnData = LearnModel(
+  parts: [
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss1_L2/P A.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss1_L2/3. TEACH Part - A.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss1_L2/P B.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss1_L2/4. TEACH Part - B.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss1_L2/P C.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss1_L2/5. TEACH Part - C.mp3",
+    ),
+  ],
+);
+
+final LearnModel careerJhs2S5Ss1Lesson1LearnData = LearnModel(
+  parts: [
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss1_L1/P A.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss1_L1/3. TEACH Part - A.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss1_L1/P B.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss1_L1/4. TEACH Part - B.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s5_ss1_L1/P C.jpg",
+      audioPath: "assets/audio/career/JHS2_s5_ss1_L1/5. TEACH Part - C.mp3",
+    ),
+  ],
+);
+
+final LearnModel careerJhs2S4Ss1Lesson2LearnData = LearnModel(
+  parts: [
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s4_ss1_L2/P A.jpg",
+      audioPath: "assets/audio/career/JHS2_s4_ss1_L2/3. TEACH Part - A.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s4_ss1_L2/P B.jpg",
+      audioPath: "assets/audio/career/JHS2_s4_ss1_L2/4. TEACH Part - B.mp3",
+    ),
+  ],
+);
+
+final LearnModel careerJhs2S4Ss1Lesson1LearnData = LearnModel(
+  parts: [
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s4_ss1_L1/P A.jpg",
+      audioPath: "assets/audio/career/JHS2_s4_ss1_L1/3. TEACH Part - A.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s4_ss1_L1/P B.jpg",
+      audioPath: "assets/audio/career/JHS2_s4_ss1_L1/4. TEACH Part - B.mp3",
+    ),
+  ],
+);
+
+final LearnModel careerJhs2S3Ss5Lesson2LearnData = LearnModel(
+  parts: [
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s3_ss5_L2/P A.jpg",
+      audioPath: "assets/audio/career/JHS2_s3_ss5_L2/3. TEACH Part - A.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s3_ss5_L2/P B.jpg",
+      audioPath: "assets/audio/career/JHS2_s3_ss5_L2/4. TEACH Part - B.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s3_ss5_L2/P C.jpg",
+      audioPath: "assets/audio/career/JHS2_s3_ss5_L2/5. TEACH Part - C.mp3",
+    ),
+  ],
+);
+
+final LearnModel careerJhs2S3Ss5Lesson1LearnData = LearnModel(
+  parts: [
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s3_ss5_L1/P A.jpg",
+      audioPath: "assets/audio/career/JHS2_s3_ss5_L1/3. TEACH Part - A.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s3_ss5_L1/P B.jpg",
+      audioPath: "assets/audio/career/JHS2_s3_ss5_L1/4. TEACH Part - B.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s3_ss5_L1/P C.jpg",
+      audioPath: "assets/audio/career/JHS2_s3_ss5_L1/5. TEACH Part - C.mp3",
+    ),
+  ],
+);
+
+final LearnModel careerJhs2S3Ss4Lesson1LearnData = LearnModel(
+  parts: [
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s3_ss4_L1/P A.jpg",
+      audioPath: "assets/audio/career/JHS2_s3_ss4_L1/3. TEACH Part - A.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s3_ss4_L1/P B.jpg",
+      audioPath: "assets/audio/career/JHS2_s3_ss4_L1/4. TEACH Part - B.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s3_ss4_L1/P C.jpg",
+      audioPath: "assets/audio/career/JHS2_s3_ss4_L1/5. TEACH Part - C.mp3",
+    ),
+  ],
+);
+
+final LearnModel careerJhs2S3Ss3Lesson3LearnData = LearnModel(
+  parts: [
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s3_ss3_L3/P A.jpg",
+      audioPath: "assets/audio/career/JHS2_s3_ss3_L3/3. TEACH Part - A.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s3_ss3_L3/P B.jpg",
+      audioPath: "assets/audio/career/JHS2_s3_ss3_L3/4. TEACH Part - B.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s3_ss3_L3/P C.jpg",
+      audioPath: "assets/audio/career/JHS2_s3_ss3_L3/5. TEACH Part - C.mp3",
+    ),
+  ],
+);
+
+final LearnModel careerJhs2S3Ss3Lesson2LearnData = LearnModel(
+  parts: [
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s3_ss3_L2/P A.jpg",
+      audioPath: "assets/audio/career/JHS2_s3_ss3_l2/3. TEACH Part - A.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s3_ss3_L2/P B.jpg",
+      audioPath: "assets/audio/career/JHS2_s3_ss3_l2/4. TEACH Part - B.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s3_ss3_L2/P C.jpg",
+      audioPath: "assets/audio/career/JHS2_s3_ss3_l2/5. TEACH Part - C.mp3",
+    ),
+  ],
+);
+
+final LearnModel careerJhs2S3Ss3Lesson1LearnData = LearnModel(
+  parts: [
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s3_ss3_L1/P A.jpg",
+      audioPath: "assets/audio/career/JHS2_s3_ss3_L1/3. TEACH Part - A.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s3_ss3_L1/P B.jpg",
+      audioPath: "assets/audio/career/JHS2_s3_ss3_L1/4. TEACH Part - B.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s3_ss3_L1/P C.jpg",
+      audioPath: "assets/audio/career/JHS2_s3_ss3_L1/5. TEACH Part - C.mp3",
+    ),
+  ],
+);
+
+final LearnModel careerJhs2S3Ss2Lesson3LearnData = LearnModel(
+  parts: [
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s3_ss2_L3/P A.jpg",
+      audioPath: "assets/audio/career/JHS2_s3_ss2_L3/3. TEACH Part - A.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s3_ss2_L3/P B.jpg",
+      audioPath: "assets/audio/career/JHS2_s3_ss2_L3/4. TEACH Part - B.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s3_ss2_L3/P C.jpg",
+      audioPath: "assets/audio/career/JHS2_s3_ss2_L3/5. TEACH Part - C.mp3",
+    ),
+  ],
+);
+
+final LearnModel careerJhs2S3Ss2Lesson2LearnData = LearnModel(
+  parts: [
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s3_ss2_L2/P A.jpg",
+      audioPath: "assets/audio/career/JHS2_s3_ss2_L2/3. TEACH Part - A.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s3_ss2_L2/P B.jpg",
+      audioPath: "assets/audio/career/JHS2_s3_ss2_L2/4. TEACH Part - B.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s3_ss2_L2/P C.jpg",
+      audioPath: "assets/audio/career/JHS2_s3_ss2_L2/5. TEACH Part - C.mp3",
+    ),
+  ],
+);
+
+final LearnModel careerJhs2S3Ss2Lesson1LearnData = LearnModel(
+  parts: [
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s3_ss2_L1/P A.jpg",
+      audioPath: "assets/audio/career/JHS2_s3_ss2_L1/3. TEACH Part - A.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s3_ss2_L1/P B.jpg",
+      audioPath: "assets/audio/career/JHS2_s3_ss2_L1/4. TEACH Part - B.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s3_ss2_L1/P C.jpg",
+      audioPath: "assets/audio/career/JHS2_s3_ss2_L1/5. TEACH Part - C.mp3",
+    ),
+  ],
+);
+
+final LearnModel careerJhs2S3Ss1Lesson4LearnData = LearnModel(
+  parts: [
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s3_ss1_L4/P A.jpg",
+      audioPath: "assets/audio/career/JHS2_s3_ss1_L4/3. TEACH Part - A.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s3_ss1_L4/P B.jpg",
+      audioPath: "assets/audio/career/JHS2_s3_ss1_L4/4. TEACH Part - B.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s3_ss1_L4/P C.jpg",
+      audioPath: "assets/audio/career/JHS2_s3_ss1_L4/5. TEACH Part - C.mp3",
+    ),
+  ],
+);
+
+final LearnModel careerJhs2S3Ss1Lesson3LearnData = LearnModel(
+  parts: [
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s3_ss1_L3/P A.jpg",
+      audioPath: "assets/audio/career/JHS2_s3_ss1_L3/3. TEACH Part - A.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s3_ss1_L3/P B.jpg",
+      audioPath: "assets/audio/career/JHS2_s3_ss1_L3/4. TEACH Part - B.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s3_ss1_L3/P C.jpg",
+      audioPath: "assets/audio/career/JHS2_s3_ss1_L3/5. TEACH Part - C.mp3",
+    ),
+  ],
+);
+
+final LearnModel careerJhs2S3Ss1Lesson2LearnData = LearnModel(
+  parts: [
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s3_ss1_L2/P A.jpg",
+      audioPath: "assets/audio/career/JHS2_s3_ss1_L2/3. TEACH Part - A.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s3_ss1_L2/P B.jpg",
+      audioPath: "assets/audio/career/JHS2_s3_ss1_L2/4. TEACH Part - B.mp3",
+    ),
+  ],
+);
+
+final LearnModel careerJhs2S3Ss1Lesson1LearnData = LearnModel(
+  parts: [
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s3_ss1_L1/P A.jpg",
+      audioPath: "assets/audio/career/JHS2_s3_ss1_L1/3. TEACH Part - A.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s3_ss1_L1/P B.jpg",
+      audioPath: "assets/audio/career/JHS2_s3_ss1_L1/4. TEACH Part - B.mp3",
+    ),
+    LearnPart(
+      imagePath: "assets/images/Career/JHS2_s3_ss1_L1/P C.jpg",
+      audioPath: "assets/audio/career/JHS2_s3_ss1_L1/5. TEACH Part - C.mp3",
+    ),
+  ],
+);
+
 final LearnModel careerJhs2S2Ss4Lesson1LearnData = LearnModel(
   parts: [
     LearnPart(

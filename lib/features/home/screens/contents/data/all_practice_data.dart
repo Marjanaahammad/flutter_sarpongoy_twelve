@@ -1,5 +1,742 @@
 import '../model/practice_model.dart';
 
+final PracticeModel careerJhs2S6Ss2Lesson1PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS2_s6_ss2_L1/5. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Akwasi operates an auto-body repair shop in Takoradi with four assistants. His total tools and equipment are valued at 8,500 Ghana Cedis, and his team uses hand hammers and manual spray guns. Classify Akwasi's business enterprise and give two reasons based on national standards.",
+      answer: "Akwasi runs a micro business enterprise because his capital of 8,500 Ghana Cedis is under 10,000 Ghana Cedis and his workforce of five people is within the 1 to 5 limit.",
+      explanation: "Micro enterprises require capital up to 10,000 Ghana Cedis and employ 1 to 5 people. Counting Akwasi and his four assistants gives five workers, which fits micro business standards.",
+    ),
+    PracticeQuestion(
+      scenario: "2. Explain why completing business registration with the local municipal authority is essential before opening a commercial tailoring shop.",
+      answer: "Registration provides the legal permit to operate commercially, avoids municipal fines or closure, and helps the business access formal financial services.",
+      explanation: "Fulfilling legal obligations ensures the enterprise operates legitimately within government regulations and maintains standard health, safety, and tax compliance.",
+    ),
+    PracticeQuestion(
+      scenario: "3. Adwoa wants to start a soap manufacturing business. Give two activities she must complete during the business planning phase before purchasing raw palm oil and caustic soda.",
+      answer: "She must calculate production costs to set a profitable selling price and outline a marketing plan to reach prospective customers.",
+      explanation: "A business plan requires calculating expenses, establishing selling prices to secure a profit margin, and determining how to market the finished product.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs2S6Ss1Lesson1PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS2_s6_ss_L1/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Explain the key distinction between a regular job and a professional career.",
+      answer: "A job is a specific task or employment undertaken primarily to earn immediate money, whereas a career is a continuous, planned journey of learning, progressive skills acquisition, and professional advancement over a lifetime.",
+      explanation: "While both provide income, a career involves structured growth, ongoing training, and deliberate advancement through an organized pathway.",
+    ),
+    PracticeQuestion(
+      scenario: "2. Identify two practical trade roles within the Building and Construction pathway in Ghana, and describe one primary responsibility for each.",
+      answer: "Brick mason and plumber. A brick mason lays blocks, applies mortar, and constructs building walls; a plumber installs and maintains water pipes, drainage fixtures, and sanitary fittings.",
+      explanation: "Both roles represent vital specialized trades that operate on construction sites to deliver durable and functional housing infrastructure.",
+    ),
+    PracticeQuestion(
+      scenario: "3. Why is it necessary to analyze local market demand before committing to a technical career pathway?",
+      answer: "To ensure that the community or economy genuinely requires the service, guaranteeing steady employment, customer patronage, and long-term financial viability.",
+      explanation: "Even if an individual has excellent skills and high personal interest, a career pathway must address an actual community need to provide sustainable income.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs2S5Ss4Lesson4PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS2_s5_ss4_L4/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Why must working surfaces and workshop floors be kept clean and uncluttered before starting practical work?",
+      answer: "To prevent accidental tripping, slipping, tool damage, and injuries while handling resistant materials.",
+      explanation: "A cluttered floor or crowded workbench creates immediate safety hazards, reduces workspace visibility, and increases the likelihood of human error during machining or hand tool work.",
+    ),
+    PracticeQuestion(
+      scenario: "2. Explain the primary function of a cutting list when constructing an artefact.",
+      answer: "It provides the exact quantities, materials, and finished dimensions needed to prepare all component parts accurately.",
+      explanation: "The cutting list translates the graphical design from a working drawing into an itemized schedule, ensuring materials are cut to precise dimensions without waste.",
+    ),
+    PracticeQuestion(
+      scenario: "3. State two practical reasons for applying a surface finish such as paint or varnish to a completed artefact.",
+      answer: "To protect the material against environmental decay such as moisture or rust, and to enhance its visual appearance.",
+      explanation: "Untreated resistant materials degrade when exposed to air, moisture, and handling. Finishes seal the surface, prevent corrosion or rot, and provide a smooth, aesthetic sheen.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs2S5Ss4Lesson3PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS2_s5_ss4_L3/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Why is backstitching avoided at the sharp apex of a stitched dart?",
+      answer: "Backstitching causes a bulky, puckered lump at the point of the dart on the right side of the garment.",
+      explanation: "To ensure the dart tapers smoothly into the garment surface without dimpling, the machine threads should be left long and tied off by hand.",
+    ),
+    PracticeQuestion(
+      scenario: "2. State two factors that determine whether gathers or pleats should be chosen for a skirt.",
+      answer: "The weight of the fabric and the intended style or purpose of the skirt.",
+      explanation: "Stiff and heavy fabrics form sharp pleats but bunch awkwardly in gathers, whereas lightweight fabrics gather softly and easily.",
+    ),
+    PracticeQuestion(
+      scenario: "3. What is the structural difference between a knife pleat and a box pleat?",
+      answer: "A knife pleat has folds turned in one continuous direction, while a box pleat has two folds turned outward away from each other.",
+      explanation: "Knife pleats turn uniformly around the garment, whereas a box pleat forms a raised raised panel where two side folds turn in opposite directions.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs2S5Ss4Lesson2PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS2_s5_ss4_L2/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. State two practical reasons for pressing a seam allowance open after stitching.",
+      answer: "Pressing flattens the stitched line to reduce bulk and allows the joined fabric pieces to lie smooth and neat on the garment exterior.",
+      explanation: "Without pressing, seams look puckered, stiff, and uneven. Ironing the seam allowances flat ensures a professional, tailored finish and makes subsequent assembly steps easier.",
+    ),
+    PracticeQuestion(
+      scenario:
+          "2. Explain why a French seam is described as a self-enclosing seam.",
+      answer: "It completely conceals raw cut edges within a second row of stitching without requiring separate overcasting or edge tape.",
+      explanation: "A French seam utilizes two sequential rows of stitching. The first seam holds the cut edges together, and the second seam wraps around those trimmed edges so no loose threads remain exposed.",
+    ),
+    PracticeQuestion(
+      scenario: "3. Outline the correct sequence of assembly when putting together the main body of a shirt or blouse.",
+      answer: "Join the shoulder seams first, then attach the collar or neck facing, stitch the side seams, and insert the sleeves.",
+      explanation: "Sewing the shoulders first provides a stable framework for the garment body, allowing neck finishes and side seams to align accurately.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs2S5Ss4Lesson1PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS2_s5_ss4_L1/5. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Define the term \"cover\" as used in table setting.",
+      answer: "A cover is the complete arrangement of tableware, cutlery, glassware, and linen laid out for a single diner.",
+      explanation: "In catering, an individual's place setting is technically known as a cover. It includes all necessary utensils and vessels for the courses being served to that one guest.",
+    ),
+    PracticeQuestion(
+      scenario: "2. Explain the orientation of the dinner knife blade when placed on a dining table.",
+      answer: "The blade of the dinner knife must always face inward toward the plate.",
+      explanation: "Turning the sharp cutting edge inward is a standard safety and etiquette practice to prevent accidental hand cuts and maintain an orderly look.",
+    ),
+    PracticeQuestion(
+      scenario: "3. What tableware items should be removed from a table setting if soup is not served?",
+      answer: "The soup bowl and the soup spoon must be removed.",
+      explanation: "A table must only display utensils and crockery required for the actual dishes on the menu. If no soup is being served, both the bowl and the spoon become unnecessary clutter and should be cleared.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs2S5Ss3Lesson4PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS2_s5_ss3_L4/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. What does the term \"cover\" mean in food service and table setting?\n\nA) The decorative tablecloth that protects the wooden surface\nB) The table space and tableware laid out for a single diner\nC) The plastic lid placed over hot dishes during food transport\nD) The written food menu listing the prices of different dishes",
+      answer: "B) The table space and tableware laid out for a single diner",
+      explanation: "A cover refers to the total space allocated to one guest at a dining table, including all the tableware, cutlery, and glassware provided for that person's meal.",
+    ),
+    PracticeQuestion(
+      scenario: "2. In standard table setting rules, where should the dinner fork be placed?\n\nA) Directly above the drinking tumbler on the right side\nB) Vertically along the right side beside the dinner spoon\nC) On the left side of the dinner plate with tines upward\nD) Inside the water glass with the handle pointing outward",
+      answer: "C) On the left side of the dinner plate with tines upward",
+      explanation: "Standard dining etiquette dictates that forks are placed on the left side of the plate, while knives and spoons are placed on the right side.",
+    ),
+    PracticeQuestion(
+      scenario: "3. How should the cutting blade of a dinner knife be oriented when set on a table?\n\nA) Pointing upward toward the overhead dining light fixture\nB) Facing outward toward the right side away from the plate\nC) Facing inward toward the centre edge of the dinner plate\nD) Resting flat across the centre of the folded cloth napkin",
+      answer: "C) Facing inward toward the centre edge of the dinner plate",
+      explanation: "The cutting edge of a knife must always face inward toward the plate as a standard safety precaution and convention of table etiquette.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs2S5Ss3Lesson3PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS2_s5_ss3_L3/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Which of the following is the defining feature of an inconspicuous seam?\n\nA) Stitches are clearly visible on the outside of the cloth\nB) No stitch lines or reinforcements show on the right side\nC) It is constructed using two different colours of thick thread\nD) It is only used to join thick leather and heavy felt fabrics",
+      answer: "B) No stitch lines or reinforcements show on the right side",
+      explanation: "Inconspicuous seams, such as plain and French seams, are constructed so that no stitching is visible on the right (exterior) side of the finished garment.",
+    ),
+    PracticeQuestion(
+      scenario: "2. Why is a French seam especially suited for lightweight, sheer fabrics like chiffon?\n\nA) It encloses all raw edges completely inside a folded casing\nB) It is sewn using heavy industrial metal wire instead of thread\nC) It stretches fabric pieces to make the finished garment larger\nD) It reduces the total time required to cut pattern templates",
+      answer: "A) It encloses all raw edges completely inside a folded casing",
+      explanation: "A French seam encloses the raw seam allowances within a second fold of stitching, preventing unravelling and keeping sheer fabrics neat and tidy without fraying.",
+    ),
+    PracticeQuestion(
+      scenario: "3. What is the primary function of temporary tacking stitches in seam construction?\n\nA) To permanently decorate the hemline of a tailored jacket\nB) To hold fabric layers securely in place before machine sewing\nC) To finish cut fabric edges so they never unravel in water\nD) To join thick denim panels without using a sewing machine",
+      answer:
+          "B) To hold fabric layers securely in place before machine sewing",
+      explanation: "Tacking refers to loose, temporary hand stitches that keep fabric layers aligned and prevent slippage while permanent machine stitching is carried out.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs2S5Ss3Lesson2PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS2_s5_ss3_L2/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. What is the primary technical function of an exploded view drawing when fabricating an artefact?\n\nA) To display the real-world manufacturing cost of all raw timber pieces\nB) To present the assembly order and arrangement of individual components\nC) To identify the specific retail stores where raw materials are purchased\nD) To document the commercial advertising strategy for the final project",
+      answer: "B) To present the assembly order and arrangement of individual components",
+      explanation: "An exploded view drawing shows all the separate parts of a product drawn apart from one another, highlighting how they fit together and the sequence in which they should be assembled.",
+    ),
+    PracticeQuestion(
+      scenario: "2. Why must all dimensions on a technical cutting list be stated in millimetres rather than centimetres?\n\nA) Millimetres ensure precise measurement and eliminate conversion errors\nB) Centimetres are strictly forbidden by Ghanaian commercial timber markets\nC) Millimetres make wooden boards appear substantially larger on drawings\nD) Centimetres can only be measured with sophisticated digital instruments",
+      answer: "A) Millimetres ensure precise measurement and eliminate conversion errors",
+      explanation: "Using millimetres provides a high degree of dimensional precision necessary for accurate joint fabrication, fitting, and construction without requiring clumsy fractions.",
+    ),
+    PracticeQuestion(
+      scenario: "3. Which environmental condition is most critical when using contact adhesives and chemical finishes in a school workshop?\n\nA) Complete darkness to protect light-sensitive chemical binding agents\nB) Closed windows to trap warm air and accelerate surface lacquer drying\nC) Continuous cross-ventilation to remove toxic solvent fumes and vapors\nD) Wet concrete floors to absorb flammable vapours released into the air",
+      answer: "C) Continuous cross-ventilation to remove toxic solvent fumes and vapors",
+      explanation: "Adequate ventilation and airflow prevent the buildup of toxic or flammable vapours emitted by paints, glues, and varnishes, safeguarding students from respiratory harm.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs2S5Ss3Lesson1PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS2_s5_ss3_L1/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. What is the primary technical function of an exploded view drawing when fabricating an artefact?\n\nA) To display the real-world manufacturing cost of all raw timber pieces\nB) To present the assembly order and arrangement of individual components\nC) To identify the specific retail stores where raw materials are purchased\nD) To document the commercial advertising strategy for the final project",
+      answer: "B) To present the assembly order and arrangement of individual components",
+      explanation: "An exploded view drawing shows all the separate parts of a product drawn apart from one another, highlighting how they fit together and the sequence in which they should be assembled.",
+    ),
+    PracticeQuestion(
+      scenario: "2. Why must all dimensions on a technical cutting list be stated in millimetres rather than centimetres?\n\nA) Millimetres ensure precise measurement and eliminate conversion errors\nB) Centimetres are strictly forbidden by Ghanaian commercial timber markets\nC) Millimetres make wooden boards appear substantially larger on drawings\nD) Centimetres can only be measured with sophisticated digital instruments",
+      answer: "A) Millimetres ensure precise measurement and eliminate conversion errors",
+      explanation: "Using millimetres provides a high degree of dimensional precision necessary for accurate joint fabrication, fitting, and construction without requiring clumsy fractions.",
+    ),
+    PracticeQuestion(
+      scenario: "3. Which environmental condition is most critical when using contact adhesives and chemical finishes in a school workshop?\n\nA) Complete darkness to protect light-sensitive chemical binding agents\nB) Closed windows to trap warm air and accelerate surface lacquer drying\nC) Continuous cross-ventilation to remove toxic solvent fumes and vapors\nD) Wet concrete floors to absorb flammable vapours released into the air",
+      answer: "C) Continuous cross-ventilation to remove toxic solvent fumes and vapors",
+      explanation: "Adequate ventilation and airflow prevent the buildup of toxic or flammable vapours emitted by paints, glues, and varnishes, safeguarding students from respiratory harm.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs2S5Ss2Lesson7PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS2_s5_ss2_L7/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Explain why fabric or practice paper must be folded with the \"right sides facing each other\" before marking style lines in free-hand cutting.",
+      answer: "Folding the material with the right sides facing inwards ensures that all tailor's chalk lines, correction marks, and guidelines are drawn on the wrong side of the fabric, preventing visible marks on the exterior of the finished garment.",
+      explanation: "Drafting occurs on the reverse side of the textile so that any pencil or chalk residue remains hidden inside the lining or seam allowance of the assembled clothing.",
+    ),
+    PracticeQuestion(
+      scenario: "2. A student measures a classmate's chest circumference as 80 cm. If the front panel is drafted on folded material, calculate the quarter measurement and explain why a seam allowance must be added before cutting.",
+      answer: "The quarter measurement is 20 cm (80 divided by 4). A seam allowance of approximately 1.5 cm to 2 cm must be added to this width so that the shirt retains the correct finished circumference after the side seams are stitched together.",
+      explanation: "Because folded fabric represents half of the front body (one quarter of the total chest), the base measurement must be divided by four, and seam allowances must be added so stitching does not reduce the wearer's required chest room.",
+    ),
+    PracticeQuestion(
+      scenario: "3. State two specific defects that will occur if a student cuts out an armhole too shallow and too close to the armpit during free-hand cutting.",
+      answer: "1. The garment will pinch and bind uncomfortably under the wearer's armpit, restricting natural arm movement.\n2. Straining against the tight armhole will cause excessive tension along the shoulder seams, leading to ripped stitches or torn fabric.",
+      explanation: "Armholes require sufficient depth and curvature to allow ease of articulation; cutting too shallow restricts mobility and creates destructive seam stress.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs2S5Ss2Lesson6PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS2_s5_ss2_L6/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. A student tests a newly fabricated wooden footstool by having an adult weighing seventy kilograms sit on it for ten minutes. State which testing parameter is being evaluated, and explain why this test is necessary.",
+      answer: "This test evaluates the structural durability and practical function of the footstool under load. It is necessary to verify that the joint construction and timber thickness can support human body weight safely without cracking, tipping, or collapsing.",
+      explanation: "Testing an artefact under its intended load confirms structural integrity and user safety before the item is put into regular everyday service.",
+    ),
+    PracticeQuestion(
+      scenario: "2. During testing, an artisan discovers that a portable sheet metal toolbox has sharp metal burrs along its lid seam that cut fingers during opening. Identify this finding as a strength or weakness, and propose a suitable modification to correct it.",
+      answer: "This finding is a critical safety weakness. The proposed modification is to deburr the cut edges using a smooth flat file and fold a safe hem along the lid margin to eliminate all exposed sharp edges.",
+      explanation: "Sharp burrs on handled tools present an immediate safety hazard; folding a safe hem or filing edges smooth removes the hazard and reinforces the metal edge.",
+    ),
+    PracticeQuestion(
+      scenario: "3. Explain why a designer should allow intended community users to test and appraise an artefact rather than relying solely on their own personal evaluation.",
+      answer: "Intended users provide authentic, unbiased feedback based on practical daily working conditions, revealing handling difficulties, ergonomic flaws, or operational habits that the original designer may overlook.",
+      explanation: "Designers often overlook minor defects in their own creations; real users test products under genuine operational demands and expose real-world usability challenges.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs2S5Ss2Lesson5PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS2_s5_ss2_L5/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. A student is preparing to build a small wooden notice board for a classroom. Explain why the student must carry out a \"trial assembly\" before applying glue or driving permanent nails into the joints.",
+      answer: "A trial assembly allows the student to verify that all joint shoulders fit tightly, that opposite frame members are equal in length, and that corners are perfectly square, enabling adjustments to be made before permanent adhesive sets.",
+      explanation: "Once adhesive cures or nails are driven in, correcting misaligned joints or out-of-square frames becomes difficult and frequently damages the timber components.",
+    ),
+    PracticeQuestion(
+      scenario: "2. List three essential pieces of information that must appear on a cutting list for a metal bracket, and explain why each is necessary.",
+      answer: "1. Part Description/Name: Identifies which specific component of the product is being fabricated.\n2. Material Type: Specifies whether mild steel, aluminium, or galvanized sheet is required to ensure correct strength and tool choice.\n3. Dimensions in millimetres (Length, Width, Thickness): Provides exact measurements so the craftsperson cuts raw stock to accurate sizes without waste.",
+      explanation: "A cutting list acts as a complete bill of materials; without clear component names, specific material types, and exact dimensions, fabrication errors and stock wastage will occur.",
+    ),
+    PracticeQuestion(
+      scenario: "3. Describe two safety precautions a student must take when using a firmer chisel to cut a recess in a timber board.",
+      answer: "1. Secure the timber board firmly in a bench vice or clamp it to the bench so it cannot slip under force.\n2. Always keep both hands behind the cutting edge of the chisel and chisel in a direction away from the body.",
+      explanation: "Chisels are sharp edge-cutting tools; if the workpiece slips or hands are placed ahead of the blade, serious puncture wounds or lacerations can occur.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs2S5Ss2Lesson4PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS2_s5_ss2_L4/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Explain two reasons why a designer should produce at least three distinct freehand sketches before settling on a final solution.",
+      answer: "1. Sketching multiple ideas forces the designer to explore different shapes, mechanisms, and materials rather than settling for an incomplete first thought.\n2. It allows direct comparison between different concepts, making it easier to spot structural flaws, high costs, or safety hazards on paper before wasting workshop materials.",
+      explanation: "Generating multiple ideas stimulates creative thinking, tests different technical approaches, and prevents costly manufacturing errors by exploring alternatives early.",
+    ),
+    PracticeQuestion(
+      scenario: "2. A student sketches a design for a timber footbridge over a school gutter. Write two annotated notes that should accompany this sketch to explain its construction and safety.",
+      answer: "1. Construction note: \"Cross-planks made from seasoned odum timber treated with wood preservative to withstand rain and prevent rot.\"\n2. Safety note: \"Surface grooved with parallel channels to provide grip and prevent students from slipping when walking during rainstorms.\"",
+      explanation: "Annotations must provide concrete information regarding materials, environmental protection, and user safety features.",
+    ),
+    PracticeQuestion(
+      scenario: "3. Read this comparison summary: \"Idea 1 costs forty Cedis and folds flat, but supports only five kilograms. Idea 2 costs eighty Cedis, supports thirty kilograms, but weighs fifteen kilograms. Idea 3 costs forty-five Cedis, supports twenty kilograms, weighs three kilograms, and folds flat.\" If the design specification requires an affordable, portable device carrying at least fifteen kilograms, which idea should be chosen? Justify your choice.",
+      answer: "Idea 3 should be chosen because it supports twenty kilograms, which exceeds the required fifteen-kilogram capacity, while remaining lightweight, portable, and within the low-cost price range.",
+      explanation: "Idea 1 fails to carry the required load, and Idea 2 is too heavy and expensive. Idea 3 satisfies all parameters of the specification.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs2S5Ss2Lesson3PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS2_s5_ss2_L3/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. A student designer is formulating specifications for a wooden mobile tool caddy for the school workshop. Write two functional specifications for this caddy, providing a clear reason for each.",
+      answer: "1. Specification: The caddy must incorporate compartmentalized slots to hold at least twelve hand tools upright.\nReason: To prevent cutting edges from colliding, maintain blade sharpness, and make tools easy to identify quickly.\n2. Specification: The base must be fitted with four heavy-duty castor wheels.\nReason: To allow students and instructors to roll heavy tools smoothly across workshop floors without heavy lifting.",
+      explanation: "The response defines measurable functional criteria (storing twelve tools, using four castor wheels) and links each directly to an operational advantage (protecting blades, enabling mobility).",
+    ),
+    PracticeQuestion(
+      scenario: "2. Explain why including a strict budget limit is essential when formulating design specifications for everyday community products.",
+      answer: "A strict budget limit ensures that the chosen materials and production methods remain affordable for the intended local users, preventing the designer from creating an expensive product that nobody in the community can purchase.",
+      explanation: "Products designed without financial parameters often end up using costly materials that put the final artefact out of reach of the target community.",
+    ),
+    PracticeQuestion(
+      scenario: "3. Read this specification: \"The height of a classroom study stool must be exactly forty-two centimetres.\" Provide an ergonomic justification for this specific measurement.",
+      answer: "This height allows average Junior High School students to sit with their feet resting flat on the classroom floor and their knees bent at a comfortable ninety-degree angle, preventing leg strain during long study hours.",
+      explanation: "Ergonomic justifications explain how physical dimensions match human body proportions to support health, comfort, and good posture.",
+    ),
+  ],
+);
+
+// Question 1 awaits source content; preserve supplied numbering.
+final PracticeModel careerJhs2S5Ss2Lesson2PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS2_s5_ss2_L2/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "2. Explain why taking photographs and drawing sketches during a planned observation visit provides better information than simply relying on an informal spoken conversation.",
+      answer: "Photographs and sketches capture precise physical realities, such as exact workshop layouts, posture strain, and working clearances, which users often overlook or fail to describe accurately during conversations.",
+      explanation: "Users become so accustomed to their daily physical struggles that they frequently omit critical details during interviews; visual records capture objective physical measurements and environmental factors accurately.",
+    ),
+    PracticeQuestion(
+      scenario: "3. Read this research summary: \"Survey results show that seventy percent of market vendors carry goods weighing over thirty kilograms on their heads. Local timber costs twelve Cedis per running metre, while mild steel square pipes cost twenty-eight Cedis per length. Vendors require a device that fits along narrow market alleys less than eighty centimetres wide.\" Outline two functional design conclusions that must be included in the appraisal report based on these findings.",
+      answer: "1. The overall width of the transport device must not exceed seventy centimetres to allow easy passage through narrow market aisles.\n2. The load-bearing structure should incorporate affordable local timber where possible to keep construction costs within the reach of vendors while handling thirty-kilogram loads safely.",
+      explanation: "A research appraisal report translates concrete survey and market data into measurable design constraints, such as dimensional limits and material budgets.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs2S5Ss2Lesson1PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS2_s5_ss2_L1/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. A Junior High School with sixty boarding students has only two outdoor clotheslines. During the rainy season, washed school uniforms take two days to dry and often get soaked by sudden downpours when pupils are attending class. Write a concise, clear problem situation based on this scenario.",
+      answer: "Boarding pupils at the school struggle to dry their washed uniforms during the rainy season because there are insufficient sheltered drying lines, causing wet clothing to get soaked by unexpected rainstorms while pupils are in class.",
+      explanation: "The answer identifies the specific group of users (boarding pupils), the environment and condition (school campus during the rainy season), the root problem (insufficient drying lines without shelter), and the negative result (damp uniforms ruined by unexpected downpours).",
+    ),
+    PracticeQuestion(
+      scenario: "2. Explain why a good design brief must avoid naming a specific product like \"a metal bucket\" or \"a wooden box\" right at the beginning.",
+      answer: "Naming a specific product limits creative thinking and prevents the designer from exploring different materials, shapes, and alternative solutions that might work better.",
+      explanation: "A design brief should define the functional objective and the user's need. Naming a finished object too early closes the door to better, more economical, or innovative concepts.",
+    ),
+    PracticeQuestion(
+      scenario: "3. Read this problem situation: \"Artisans at a local roadside workshop suffer cuts and eye irritation while chipping hardwood blocks on the bare ground without physical protection.\" Formulate a suitable design brief to address this issue.",
+      answer: "Design and make a safe, portable carving workstation that will protect woodcarvers from flying wood chips and sharp tool slips while working on timber blocks.",
+      explanation: "The design brief targets the users (woodcarvers/artisans), states the core function (a safe, portable workstation), and addresses the specific risk (protecting against flying debris and slips) without restricting the exact design structure.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs2S5Ss1Lesson2PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS2_s5_ss1_L2/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Explain the primary purpose of pictorial drawing in design communication, and identify the three dimensions it displays.",
+      answer: "The purpose of pictorial drawing is to show a three-dimensional object on a two-dimensional surface so that its overall shape and features are immediately understood. It displays the three dimensions of length, breadth (width), and height (thickness) simultaneously.",
+      explanation: "Unlike orthographic or plane views showing only one face at a time, pictorial drawings show all three spatial dimensions together to provide a realistic overview.",
+    ),
+    PracticeQuestion(
+      scenario: "2. Describe the axis layout used in oblique projection, and state how depth measurements are handled in cabinet oblique drawing.",
+      answer: "Oblique projection uses a flat front face with vertical and horizontal axes at 90 degrees, and a receding depth axis drawn at an angle, usually 45 degrees. In cabinet oblique, measurements along the receding axis are halved to prevent optical distortion.",
+      explanation: "The front face retains true proportions, while the 45-degree receding lines carry half-scale measurements to look natural to the human eye.",
+    ),
+    PracticeQuestion(
+      scenario: "3. State the angles at which the three principal axes are drawn in an isometric projection using drawing instruments.",
+      answer: "In an isometric drawing, one axis is drawn vertically at 90 degrees, and the other two axes are drawn receding upwards at 30 degrees to the horizontal on either side.",
+      explanation: "A 30/60-degree set square placed upon a T-square establishes the two 30-degree inclined axes, while the vertical edge provides the height axis.",
+    ),
+    PracticeQuestion(
+      scenario: "4. Explain the meaning of a horizon line and a vanishing point in two-point perspective drawing.",
+      answer: "The horizon line is a horizontal line across the drawing surface that represents the eye level of the observer. A vanishing point is a fixed point on that horizon line where parallel lines receding into the distance appear to converge.",
+      explanation: "In two-point perspective, lines representing depth angle toward two vanishing points on the horizon line to recreate depth perception.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs2S5Ss1Lesson1PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS2_s5_ss1_L1/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Explain the geometrical difference between a circle's radius and its diameter, and state how their lengths relate to one another.",
+      answer: "The radius is the straight-line distance from the centre of the circle to any point on its circumference. The diameter is a straight line passing through the centre connecting two opposite points on the circumference. The diameter is twice the length of the radius.",
+      explanation: "A radius connects the centre point to the boundary. A diameter traverses the entire span through the centre, meaning diameter equals two times radius.",
+    ),
+    PracticeQuestion(
+      scenario: "2. Describe how a draughtsperson uses a compass and a ruler to construct an equilateral triangle with 6 cm sides.",
+      answer: "The draughtsperson uses a ruler to draw a horizontal base line of 6 cm. The compass is then opened to 6 cm. The needle is placed at one end of the line to strike an arc above it, and then placed at the other end to strike an intersecting arc. Finally, straight lines are drawn from each end of the base line to the intersection point.",
+      explanation: "Because an equilateral triangle has three equal sides, sweeping arcs of identical radius (6 cm) from both ends of the base locates the third vertex.",
+    ),
+    PracticeQuestion(
+      scenario: "3. Identify two properties that distinguish a square from a general rectangle, and state one property they share.",
+      answer: "A square has four sides of equal length, whereas a rectangle has only opposite sides of equal length. They share the property that all four of their interior angles are equal to 90 degrees.",
+      explanation: "Both figures are quadrilaterals with right angles at every corner, but a square requires all four sides to be equal, while a rectangle requires only opposite sides to match.",
+    ),
+    PracticeQuestion(
+      scenario: "4. Explain the procedure for constructing a regular hexagon inside a circle using only a compass and a straightedge.",
+      answer: "Draw a circle using a compass set to the desired radius. Without changing the compass width, place the needle on any point along the circumference and strike an arc to mark the boundary. Step this same radius measurement sequentially around the circumference to mark six points, and join adjacent points with straight lines using a straightedge.",
+      explanation: "The radius of a circle equals the side length of its inscribed regular hexagon, so six successive radius steps around the circumference produce the vertices.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs2S4Ss1Lesson2PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS2_s4_ss1_L2/5. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. A JHS 2 technology team wants to build a scale model of a cantilever shade canopy for a sunny school assembly courtyard. During which stage of the design process should the team write down the precise user needs, dimensions, and weight limitations, and what is this statement called?",
+      answer: "Define the problem stage; the written statement is called a design problem statement or design brief.",
+      explanation: "In the second step of the design process, technologists articulate exactly what need must be satisfied and specify the key requirements and constraints before generating design solutions.",
+    ),
+    PracticeQuestion(
+      scenario: "2. While building a mock-up of a wooden playground seesaw, the central pivot beam sags excessively and begins to split across the bottom surface when two weights are placed on the seats. Explain what structural force caused this failure and how the students can modify the design during the evaluation stage to prevent it.",
+      answer: "Bending force caused excessive tensile stress on the bottom surface; students can modify it by increasing the beam depth or adding a lower truss brace.",
+      explanation: "A beam under downward transverse loading bends, putting the lower fibres under tension. Deepening the beam section or adding reinforcing members increases section modulus and stiffness against bending failure.",
+    ),
+    PracticeQuestion(
+      scenario: "3. State two distinct reasons why a project design folio must include working drawings with exact dimensions rather than only freehand concept sketches.",
+      answer: "Working drawings provide precise scale measurements for accurate material cutting and allow anyone to replicate or construct the model correctly.",
+      explanation: "While freehand sketches capture initial ideas during ideation, dimensioned working drawings communicate the precise specifications, part sizes, and assembly relationships required for physical fabrication.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs2S4Ss1Lesson1PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS2_s4_ss1_L1/5. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. During a heavy thunderstorm in Tamale, strong straight-line horizontal winds push hard against the tall brick gable wall of a school library, causing the horizontal mortar joints near the base to slide slightly. Which type of structural force is acting across the sliding mortar joints, and why?",
+      answer: "Shear force.",
+      explanation: "The lateral wind pushes the wall horizontally while the foundation anchors the bottom in place. This creates opposing parallel forces acting across adjacent planes, which tends to slide or separate the joint horizontally.",
+    ),
+    PracticeQuestion(
+      scenario: "2. A carpenter rests a 4-metre timber board across two support sawhorses and stands directly in the centre to saw a piece of wood. Identify the force acting on the top surface of the board and the force acting on the bottom surface of the board.",
+      answer: "The top surface experiences compression, while the bottom surface experiences tension.",
+      explanation: "When a load pushes downwards on a supported horizontal beam, the member bends. The upper fibers are squeezed and compacted together under compression, while the lower fibers are stretched apart under tension.",
+    ),
+    PracticeQuestion(
+      scenario: "3. An electrician grips the plastic handle of a screwdriver firmly to drive a heavy brass screw tightly into an Odum wood doorframe. What structural force is the metal shaft of the screwdriver undergoing while turning the screw?",
+      answer: "Torsion (twisting force).",
+      explanation: "Torsion is created when turning actions act in opposite directions along an object's longitudinal axis. The electrician's hand rotates the handle clockwise while the resistance of the wood twists the screw tip in the opposite direction.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs2S3Ss5Lesson2PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS2_s3_ss5_L2/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. State two main reasons why an unfinished, cut edge of a fabric garment must be finished before the item is worn and laundered.",
+      answer: "Finishing the edge prevents the woven threads from unravelling or fraying, and it strengthens the seam against tearing or stretching under tension.",
+      explanation: "Cut fabric edges have exposed warp and weft yarns that unravel easily when subjected to friction, wear, and washing. Finishing secures these loose yarns and reinforces the border, preserving the garment's shape and durability.",
+    ),
+    PracticeQuestion(
+      scenario: "2. A dressmaker is constructing a circular neck opening on a child's dress. Identify which edge finish is most appropriate for smoothly finishing this curved edge and explain why.",
+      answer: "Bias binding is the most appropriate finish because bias-cut fabric strips stretch and bend easily along curved raw edges without puckering.",
+      explanation: "Woven fabric cut on the bias (a 45-degree angle) has natural elasticity. This allows bias binding tape to wrap smoothly around curved seams, like necklines or armholes, encasing the raw edge neatly without forming rigid puckers.",
+    ),
+    PracticeQuestion(
+      scenario: "3. A catering student in Tamale has prepared a warm platter of boiled yam and spicy tomato stew. Suggest two suitable savoury garnishes and describe the knife cuts required to prepare them.",
+      answer: "The student can use diced carrots and sliced green bell peppers. The carrots are diced into small, uniform cubes, while the green pepper is sliced into neat, even rings or strips.",
+      explanation: "Carrots and green peppers provide complementary textures, savoury flavours, and appealing orange and green colour contrast against the pale yam and red stew. Dicing and slicing create tidy, uniform shapes that distribute evenly across the dish.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs2S3Ss5Lesson1PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS2_s3_ss5_L1/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. A student needs to thin down 10 litres of water-based emulsion paint that is clinging to the stirring rod in heavy, sluggish clumps. Describe the solvent required and the maximum quantity to add safely.",
+      answer: "The student must use clean water as the solvent. For 10 litres of emulsion paint, the student should add no more than 2 cups of water, adding it gradually while stirring.",
+      explanation: "Emulsion paint is water-based and must only be diluted with water. Because standard guidance allows at most 1 cup of water per 5 litres of emulsion paint, 10 litres of paint requires a maximum of 2 cups of water to prevent over-dilution.",
+    ),
+    PracticeQuestion(
+      scenario: "2. Explain why an artisan preparing to spray a wooden table with lacquer must never work inside an enclosed, unventilated storeroom.",
+      answer: "Lacquer thinners release toxic, volatile chemical fumes that build up in confined spaces, causing severe respiratory irritation, dizziness, and fire hazards.",
+      explanation: "Lacquer solvents consist of volatile organic compounds that emit toxic fumes. Without continuous airflow or outdoor ventilation, these fumes accumulate rapidly, posing acute health hazards to the artisan and creating a risk of ignition.",
+    ),
+    PracticeQuestion(
+      scenario: "3. A furniture maker has 10 litres of thick gloss oil paint. Using the recommended dilution standard of 10% to 30%, explain how much turpentine should be added to achieve a proper working consistency.",
+      answer: "The maker should add between 1 and 3 litres of mineral turpentine, pouring it gradually while stirring with a flat paddle.",
+      explanation: "The standard dilution ratio for oil paint is 10% to 30%. Calculating 10% to 30% of 10 litres gives a range of 1 litre (10%) to 3 litres (30%) of turpentine. The solvent must be incorporated slowly until the paint flows freely.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs2S3Ss4Lesson1PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS2_s3_ss4_L1/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Explain why wooden spoons and pestles should not be left soaking in a bowl of soapy water overnight.",
+      answer: "Soaking causes wood to absorb moisture, leading to swelling, warping, and cracking when it dries, which harbours harmful bacteria.",
+      explanation: "Wood is porous; soaking damages its physical structure and opens fissures that collect food particles and germs.",
+    ),
+    PracticeQuestion(
+      scenario: "2. A student wants to use steel wool to scrub food remains from a Teflon-coated non-stick frying pan. Why should the student avoid this?",
+      answer: "Steel wool scratches and strips away the non-stick Teflon coating, ruining the pan's surface and causing food to stick.",
+      explanation: "Non-stick coatings are delicate; harsh abrasive materials strip the protective film and can introduce chemical flakes into food.",
+    ),
+    PracticeQuestion(
+      scenario: "3. Describe the correct procedure for using boiling water to sterilise metal kitchen tongs after handling raw meat.",
+      answer: "Wash the tongs clean with soap, place them into a pot of salted boiling water for five minutes, and air-dry on a rack.",
+      explanation: "Utensils must be pre-cleaned before boiling for at least five minutes, then air-dried to prevent cross-contamination.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs2S3Ss3Lesson3PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS2_s3_ss3_L3/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Why is it essential to wash building site tools like brick trowels and mortar boards immediately after use rather than waiting until the next morning?",
+      answer: "Cement-based mortar hardens through chemical hydration into solid rock, making overnight residue extremely difficult to remove without damaging the tool blade.",
+      explanation: "Mortar cures through chemical hydration, turning into durable stone. If left overnight, the dried crust bonds tenaciously to the steel. Removing it requires forceful chipping or grinding, which scratches, bends, and ruins the smooth working face of the trowel.",
+    ),
+    PracticeQuestion(
+      scenario: "2. What can happen if a woodworker forgets to clean squeezed-out PVA glue from the steel screw threads of a G-clamp after assembling a project?",
+      answer: "The PVA glue will dry into a tough, rigid plastic barrier that jams the screw threads and prevents the clamp from turning smoothly.",
+      explanation: "PVA glue cures into a tough, water-insoluble plastic solid. When glue cures inside the tight grooves of a clamp screw rod, it fills the clearances between the screw and the threaded collar, jamming the mechanism and making rotation difficult or impossible.",
+    ),
+    PracticeQuestion(
+      scenario: "3. Describe the correct procedure for removing rust from a seized pair of workshop pliers before returning them to storage.",
+      answer: "Apply rust remover, scrub with steel wool or a wire brush, wash in warm soapy water, dry thoroughly, and coat with clean machine oil.",
+      explanation: "The rust remover loosens corroded iron oxide, while the wire brush or steel wool scrubs away pitted scale. Washing removes chemical residues, thorough drying prevents immediate re-oxidation, and applying a light film of machine oil provides an airtight barrier that protects the bare steel from future corrosion.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs2S3Ss3Lesson2PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS2_s3_ss3_l2/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Why is it essential to drill a pilot hole in hardwood before driving a wood screw?",
+      answer: "Drilling a pilot hole relieves internal grain pressure to prevent the timber from splitting and guides the screw straight into the wood.",
+      explanation: "When a screw enters timber without a pilot hole, its threaded core displaces wood fibres outward with high wedging force. In dry hardwood, this stress causes the wood grain to split along the line of insertion. A pilot hole removes a precise cylinder of waste wood, allowing the screw threads to cut clean grip grooves without splitting the timber.",
+    ),
+    PracticeQuestion(
+      scenario: "2. During soft soldering, what happens if an apprentice blows heavily on the liquid solder joint to make it cool faster?",
+      answer: "Blowing on molten solder causes premature surface chilling, resulting in a fractured, dull, and mechanically weak joint known as a cold solder joint.",
+      explanation: "Molten solder must cool and crystallise undisturbed at a uniform cooling rate. Blowing on the molten joint cools the exterior faster than the interior, shifting the metal crystals while setting. This produces a fractured, rough joint that conducts electricity poorly and fails under slight vibration.",
+    ),
+    PracticeQuestion(
+      scenario: "3. Identify the brick face that is visible on the exterior of a wall when a brick is laid in stretcher bond.",
+      answer: "The long, narrow vertical side of the brick known as the stretcher face is visible on the exterior of the wall.",
+      explanation: "In stretcher bond, every brick or sandcrete block is placed flat on its bed with its long outer face running parallel to the wall face. Therefore, only the stretcher face is exposed along the wall surface",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs2S3Ss3Lesson1PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS2_s3_ss3_L1/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Why is mortar, rather than concrete, used specifically for bedding and joining sandcrete blocks during the construction of a building wall?",
+      answer: "Mortar is a fine, workable paste made without coarse gravel aggregate, allowing it to spread smoothly and form thin, uniform adhesive joints between blocks.",
+      explanation: "Mortar contains only cement, sand, and water. This creates a smooth, spreadable consistency that fills uneven gaps between blocks without creating large voids. Concrete contains large, coarse stones which would prevent sandcrete blocks from sitting flat, level, and close together in neat wall courses.",
+    ),
+    PracticeQuestion(
+      scenario: "2. A woodworker notices that driving a steel claw hammer directly onto the bare surface of a finished mahogany drawer face leaves deep dents. Name the correct striking tool that should be used instead and explain why.",
+      answer: "A wooden or rubber mallet should be used because its softer striking head distributes the impact force without marring or denting the timber surface.",
+      explanation: "Claw hammers have hardened steel faces designed specifically for driving metal nails. When assembling delicate timber joints or tapping wooden components into place, the craftsman uses a wooden or rubber mallet. The mallet head absorbs part of the shock and spreads the blow over a wider contact area, protecting polished wooden surfaces from damage.",
+    ),
+    PracticeQuestion(
+      scenario: "3. Explain the difference between how Polyvinyl Acetate (PVA) glue and two-part epoxy resin adhesive cure to form a permanent bond.",
+      answer: "PVA glue cures by losing water through evaporation and absorption into porous materials, whereas epoxy resin cures through a chemical reaction between resin and hardener.",
+      explanation: "PVA is a water-based adhesive that requires porous surfaces like wood or paper to absorb its moisture so the polymer chains can lock together. In contrast, epoxy resin consists of two separate chemical components (resin and hardener) that must be mixed together. It cures through a chemical cross-linking reaction that produces zero shrinkage, allowing it to bond non-porous surfaces like metals, hard plastics, and glass.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs2S3Ss2Lesson3PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS2_s3_ss2_L3/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Explain why hand planes must always be placed on their sides when resting on a woodworking bench.",
+      answer: "Laying a plane on its side prevents the sharp cutting iron from striking the bench surface, which can chip or dull the blade on dirt, grit, or metal debris.",
+      explanation: "If a plane is set down sole-first, any grit, hidden screw head, or dried glue on the workbench makes contact with the projecting cutting iron. Laying the tool on its side keeps the iron elevated safely away from abrasive bench surfaces.",
+    ),
+    PracticeQuestion(
+      scenario: "2. A student in the metal workshop finds that a flat hand file is slipping over an aluminium bar without cutting. Identify the problem and describe how it should be resolved and prevented.",
+      answer: "The file is experiencing pinning; clear the teeth with a wire file card brushed along the tooth angle, and rub chalk on the file before resuming work.",
+      explanation: "Pinning occurs when soft metal filings clog the spaces between teeth. A wire file card clears the debris, and applying blackboard chalk fills the gullets, stopping future metal accumulation.",
+    ),
+    PracticeQuestion(
+      scenario: "3. Describe what happens when the striking head of a cold chisel mushrooms, and explain why this condition is hazardous to workers on a building site.",
+      answer: "Heavy hammer blows flatten the head into ragged curls; these brittle curls can break off and fly like sharp projectiles when struck.",
+      explanation: "Cold chisels absorb heavy shocks. Over time, unhardened striking heads spread outward into a mushroom shape. These thin, fatigued edges easily chip off during hammer strikes, risking severe eye or skin injuries.",
+    ),
+    PracticeQuestion(
+      scenario: "4. Why must fabric shears never be used to cut paper or cardboard in a tailoring department?",
+      answer: "Paper contains abrasive mineral fillers and wood pulp that quickly dull the finely ground shearing edges of fabric shears.",
+      explanation: "Fabric shears rely on keen, precisely matched shearing bevels to slice woven threads cleanly. Cutting paper quickly dulls the edge, causing the shears to chew and pull fabric rather than cut it.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs2S3Ss2Lesson2PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS2_s3_ss2_L2/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Explain the essential preparation step required when using a rolling pin and cookie cutter to cut shaped biscuits from raw dough.",
+      answer: "The work surface and rolling pin must be lightly dusted with flour, and the cutter pressed straight down without twisting.",
+      explanation: "Lightly dusting the bench with flour prevents the rolled dough from sticking and tearing. Pressing the cutter vertically without rotating ensures the edges remain cleanly cut and can rise uniformly during baking.",
+    ),
+    PracticeQuestion(
+      scenario: "2. Describe why a dressmaker rests the bottom blade of fabric shears flat against the cutting table when trimming out garment pieces.",
+      answer: "Resting the bottom blade flat on the table prevents the fabric layers from lifting, stretching, or shifting out of place during cutting.",
+      explanation: "If fabric is lifted off the table surface while being sheared, the upper and lower fabric layers shift unevenly. This distorts pattern lines and results in mismatched seam lengths during garment assembly.",
+    ),
+    PracticeQuestion(
+      scenario: "3. A carpenter preparing an Odum timber plank notices tear-out marks appearing on the surface while planing. What technical error has occurred, and how should it be corrected?",
+      answer: "The carpenter is planing against the grain; they must reverse the workpiece and plane in the direction of the wood grain.",
+      explanation: "Planing against the grain forces the cutting iron under the natural wood fibres, ripping them upward rather than shaving them cleanly. Planing with the grain produces smooth, uniform shavings.",
+    ),
+    PracticeQuestion(
+      scenario: "4. Explain the purpose of using an electric strip heater when fabricating an acrylic bookend, and state what must be done immediately after heating.",
+      answer: "The strip heater softens a narrow line on the acrylic sheet so it can be bent along a jig and held until it cools and hardens.",
+      explanation: "Acrylic is a thermoplastic that softens only when heated. Localized heating along a narrow line allows for a clean, sharp fold while keeping the rest of the sheet flat and rigid.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs2S3Ss2Lesson1PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS2_s3_ss2_L1/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Explain why a backsaw has a rigid brass or steel back along the top of its blade, and identify the primary type of woodworking operation it is used for.",
+      answer: "The rigid spine prevents the thin blade from bending or buckling, allowing the craftsperson to make straight, highly accurate cuts for joints like mortise-and-tenons and dovetails.",
+      explanation: "Backsaws are designed for precision joinery rather than rapid rough cutting. The stiff spine stabilizes the thin steel blade, ensuring that deep, straight cuts remain true and uniform throughout the jointing process.",
+    ),
+    PracticeQuestion(
+      scenario: "2. A mason working on a school library block in Sunyani needs to cut through a dense sandcrete foundation block cleanly. Explain why he should choose a bolster chisel rather than a standard brick hammer to execute this split.",
+      answer: "The bolster chisel features a very wide, flat bevelled edge that spreads the hammer impact along an entire marked line, splitting the block cleanly without crumbling it.",
+      explanation: "While a brick hammer has a narrow chisel peen suitable for chipping small corners, its focused blow can easily shatter a large block. A bolster's wide edge distributes force evenly across the block's face for a neat fracture.",
+    ),
+    PracticeQuestion(
+      scenario: "3. Contrast the cutting action and tooth orientation of a rip saw with that of a crosscut saw.",
+      answer: "A rip saw has chisel-like teeth designed to cut along the grain by chiseling out fibres, whereas a crosscut saw has knife-like bevelled teeth designed to slice cleanly across wood fibres.",
+      explanation: "Wood fibres run parallel to each other. Cutting along the grain requires a chisel-like wedge to tear along the grain lines, whereas cutting across the grain requires knife-like edges to sever the tough fibres without splintering the timber.",
+    ),
+    PracticeQuestion(
+      scenario: "4. Describe the direction in which a hacksaw cuts, and state the correct way to install the blade into the frame.",
+      answer: "A hacksaw cuts exclusively on the forward push stroke, so the blade must always be installed with its teeth pointing forward, away from the handle.",
+      explanation: "Installing the blade with the teeth pointing backward or applying excessive pressure during the return stroke dulls the teeth prematurely and prevents the blade from biting properly into metals and plastics.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs2S3Ss1Lesson4PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS2_s3_ss1_L4/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Explain why an artisan must never use steel wool or a harsh scouring pad to clean grease off a clear plastic measuring cylinder.",
+      answer: "Steel wool is highly abrasive and will deeply scratch the soft surface of the plastic, blurring the transparent body and wearing away the printed calibration markings.",
+      explanation: "Plastics have low surface hardness compared to steel; scratching makes the material opaque and renders the volumetric scale illegible.",
+    ),
+    PracticeQuestion(
+      scenario: "2. Describe the complete procedure for maintaining and storing an engineer's steel rule after a day of work in a damp technical workshop.",
+      answer: "Wipe the steel rule with a clean dry cloth to remove dirt, moisture, and sweat, apply a light coat of machine oil with a rag to prevent rust, and store it flat or suspended on a dry tool rack.",
+      explanation: "Sweat and humidity cause bare steel to oxidize into rust; cleaning removes contaminants while the thin oil barrier blocks air and moisture.",
+    ),
+    PracticeQuestion(
+      scenario: "3. State the key difference between Brasso and Silvo, and give one practical example of when each cleaning agent should be selected.",
+      answer: "Brasso is a stronger abrasive polish designed for harder metals like brass, copper, and steel; Silvo is a milder, gentle polish formulated for softer metals like silver and aluminium. Example: Use Brasso to polish a tarnished steel marking knife blade, and use Silvo to clean an aluminium kitchen scale pan.",
+      explanation: "Using a harsh cleaner like Brasso on soft metals causes micro-scratching, while Silvo safely cleans delicate surfaces without abrasion.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs2S3Ss1Lesson3PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS2_s3_ss1_L3/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Explain two distinct reasons why portion control is vital in a school canteen or catering business.",
+      answer: "1. It prevents food waste by ensuring served portions match customer appetite rather than being left uneaten.\n\n2. It controls food costs and enables accurate budget planning so the business remains profitable.",
+      explanation: "Portion control balances the amount of food prepared against the number of people served, which prevents both food shortages and financial loss.",
+    ),
+    PracticeQuestion(
+      scenario: "2. Describe how a student applies a 1:10 scale when creating a cardboard mock-up of a table that measures 1200 mm in length, 700 mm in width, and 800 mm in height.",
+      answer: "The student divides each full-size dimension by 10, resulting in a model length of 120 mm, a width of 70 mm, and a height of 80 mm marked out on the cardboard.",
+      explanation: "Scaling requires dividing every single dimension by the same ratio factor to keep the proportions of the model identical to the real artefact.",
+    ),
+    PracticeQuestion(
+      scenario: "3. State two ways an unscrupulous trader might tamper with a dry measuring container in a local market, and explain how this affects the buyer.",
+      answer: "1. Beating the base of the measuring tin inward with a stone or hammer to reduce its holding capacity.\n\n2. Stuffing rags, cardboard, or weeds into the bottom of the container before filling it.",
+      explanation: "Both tampering methods artificially reduce the internal volume of the measure, forcing the buyer to pay full price for less food produce.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs2S3Ss1Lesson2PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS2_s3_ss1_L2/5. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Explain why a person being measured for clothing must stand upright in fitted foundation garments rather than wearing a heavy jacket or bulky clothing.",
+      answer: "Bulky clothing adds artificial thickness, creating oversized and inaccurate measurements. Fitted foundation garments allow the tape measure to rest directly against the natural body contours, ensuring the finished garment fits properly.",
+      explanation: "If measurements are taken over loose or padded outer garments, the tailor drafts an oversized pattern, resulting in a loose, baggy, and unflattering garment.",
+    ),
+    PracticeQuestion(
+      scenario: "2. Describe the correct procedure for handling and reading a retractable steel tape measure when checking the length of a wooden board.",
+      answer: "Hook the metal tang securely over the edge of the board, extend the tape blade straight and flat across the wood, lock the slide button, and look directly over the line where the blade meets the board end to read the measurement in millimetres.",
+      explanation: "Keeping the blade flat and engaging the lock prevents blade recoil, while viewing the calibration perpendicularly prevents parallax error.",
+    ),
+    PracticeQuestion(
+      scenario: "3. State why technical artefacts in Career Technology workshops are consistently recorded in millimetres rather than centimetres.",
+      answer: "Millimetres provide a higher degree of precision for cutting and fitting parts while eliminating the need to write fractions or decimal points in dimension records.",
+      explanation: "Workshop joints and machine tolerances require exact fits; small decimal errors in centimetres can lead to loose joinery or component failure.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs2S3Ss1Lesson1PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS2_s3_ss1_L1/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Explain why a dressmaker uses a flexible fibreglass tape measure rather than a wooden metre rule when measuring the bust or waist of a client.",
+      answer: "The fibreglass tape measure is soft and flexible, allowing it to bend smoothly around curved body shapes without stretching or distorting. A wooden metre rule is completely rigid and cannot conform to rounded contours.",
+      explanation: "Body curves require a measuring tool that lies flat against the surface across curved lines to provide a true circumference reading. Fibreglass also resists stretching under tension, which prevents sizing errors.",
+    ),
+    PracticeQuestion(
+      scenario: "2. Describe how a builder uses wooden pegs, profile boards, and builder's line to mark out foundation trenches on a construction site.",
+      answer: "Wooden pegs are driven into the soil outside the proposed excavation area, and horizontal profile boards are nailed across them. Strong builder's lines are tied between opposite profile boards to define the exact outer and inner wall boundaries.",
+      explanation: "Setting the profile boards back from the trench perimeter ensures the reference lines stay in place and are not destroyed or buried when excavation begins.",
+    ),
+    PracticeQuestion(
+      scenario: "3. State two reasons why an engineer uses a scriber instead of a carpenter's pencil to mark layout lines on sheet metal.",
+      answer: "1. The hard, pointed steel tip of a scriber scratches a permanent, crisp line onto metal surfaces where soft graphite pencils fail to grip or show clearly.\n\n2. Scriber lines are much thinner and more precise than pencil marks, preventing dimensional errors during cutting or drilling.",
+      explanation: "Graphite lines smear easily on smooth metal and are often too thick for high-precision workshop assembly.",
+    ),
+  ],
+);
+
 final PracticeModel careerJhs2S2Ss4Lesson1PracticeData = PracticeModel(
   audioPath: "assets/audio/career/JHS2_s2_ss4_L1/5. GUIDED PRACTICE.mp3",
   questions: [
