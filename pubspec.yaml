@@ -16,7 +16,7 @@ publish_to: "none" # Remove this line if you wish to publish to pub.dev
 # https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
 # In Windows, build-name is used as the major, minor, and patch parts
 # of the product and file versions while build-number is used as the build suffix.
-version: 1.0.17+4
+version: 1.0.17+6
 
 environment:
   sdk: ^3.12.1
@@ -110,6 +110,76 @@ flutter:
 
   # To add assets to your application, add an assets section, like this:
   assets:
+    - assets/images/Career/JHS3_s5_ss2_L2/
+    - assets/audio/career/JHS3_s5_ss2_L2/
+    - assets/images/Career/JHS3_s5_ss2_L1/
+    - assets/audio/career/JHS3_s5_ss2_L1/
+    - assets/images/Career/JHS3_s5_ss1_L4/
+    - assets/audio/career/JHS3_s5_ss1_L4/
+    - assets/images/Career/JHS3_s5_ss1_L3/
+    - assets/audio/career/JHS3_s5_ss1_L3/
+    - assets/images/Career/JHS3_s5_ss1_L2/
+    - assets/audio/career/JHS3_s5_ss1_L2/
+    - assets/images/Career/JHS3_s5_ss1_L1/
+    - assets/audio/career/JHS3_s5_ss1_L1/
+    - assets/images/Career/JHS3_s4_ss1_L3/
+    - assets/audio/career/JHS3_s4_ss1_L3/
+    - assets/images/Career/JHS3_s4_ss1_L2/
+    - assets/audio/career/JHS3_s4_ss1_L2/
+    - assets/images/Career/JHS3_s4_ss1_L1/
+    - assets/audio/career/JHS3_s4_ss1_L1/
+    - assets/images/Career/JHS3_s3_ss5_L1/
+    - assets/audio/career/JHS3_s3_ss5_L1/
+    - assets/images/Career/JHS3_s3_ss4_L2/
+    - assets/audio/career/JHS3_s3_ss4_l2/
+    - assets/images/Career/JHS3_s3_ss4_L1/
+    - assets/audio/career/JHS3_s3_ss4_L1/
+    - assets/images/Career/JHS3_s3_ss3_L2/
+    - assets/audio/career/JHS3_s3_ss3_L2/
+    - assets/images/Career/JHS3_s3_ss3_L1/
+    - assets/audio/career/JHS3_s3_ss3_L1/
+    - assets/images/Career/JHS3_s3_ss2_L2/
+    - assets/audio/career/JHS3_s3_ss2_L2/
+    - assets/images/Career/JHS3_s3_ss2_L1/
+    - assets/audio/career/JHS3_s3_ss2_L1/
+    - assets/images/Career/JHS3_s3_ss1_L2/
+    - assets/audio/career/JHS3_s3_ss1_L2/
+    - assets/images/Career/JHS3_s3_ss1_L1/
+    - assets/audio/career/JHS3_s3_ss1_L1/
+    - assets/images/Career/JHS3_s2_ss4_L2/
+    - assets/audio/career/JHS3_s2_ss4_L2/
+    - assets/images/Career/JHS3_s2_ss4_L1/
+    - assets/audio/career/JHS3_s2_ss4_L1/
+    - assets/images/Career/JHS3_s2_ss3_L2/
+    - assets/audio/career/JHS3_s2_ss3_L2/
+    - assets/images/Career/JHS3_s2_ss3_L1/
+    - assets/audio/career/JHS3_s2_ss3_L1/
+    - assets/images/Career/JHS3_s2_ss2_L2/
+    - assets/audio/career/JHS3_s2_ss2_L2/
+    - assets/images/Career/JHS3_s2_ss2_L1/
+    - assets/audio/career/JHS3_s2_ss2_L1/
+    - assets/images/Career/JHS3_s2_ss1_L3/
+    - assets/audio/career/JHS3_s2_ss1_L3/
+    - assets/images/Career/JHS3_s2_ss1_L2/
+    - assets/audio/career/JHS3_s2_ss1_L2/
+    - assets/images/Career/JHS3_s2_ss1_L1/
+    - assets/audio/career/JHS3_s2_ss1_L1/
+    - assets/images/Career/JHS3_s1_ss3_L1/
+    - assets/audio/career/JHS3_s1_ss3_L1/
+    - assets/images/Career/JHS3_s1_ss3_L2/
+    - assets/audio/career/JHS3_s1_ss3_L2/
+    - assets/images/Career/JHS3_s1_ss3_L3/
+    - assets/audio/career/JHS3_s1_ss3_L3/
+    - assets/images/Career/JHS3_s1_ss2_L2/
+    - assets/audio/career/JHS3_s1_ss2_L2/
+    - assets/images/Career/JHS3_s1_ss2_L1/
+    - assets/audio/career/JHS3_s1_ss2_L1/
+    - assets/images/Career/JHS3_s1_ss1_L2/
+    - assets/audio/career/JHS3_s1_ss1_L2/
+    - assets/images/Career/JHS3_s1_ss2_L3/
+    - assets/audio/career/JHS3_s1_ss2_L3/
+    - assets/images/Career/JHS3_s1_ss1_L1/
+    - assets/audio/career/JHS3_s1_ss1_L1/
     - assets/images/Career/JHS2_s6_ss2_L1/
     - assets/audio/career/JHS2_s6_ss2_L1/
     - assets/images/Career/JHS2_s6_ss1_L1/

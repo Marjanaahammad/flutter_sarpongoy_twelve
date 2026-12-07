@@ -1,5 +1,2010 @@
 import '../model/independent_practice_model.dart';
 
+final IndependentPracticeModel careerJhs3S5Ss2Lesson2IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS3_s5_ss2_L2/7. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. A student designer prepares a chart with branches for user, function, environment, materials, and cost. What activity is being demonstrated?",
+          options: [
+            "Writing the manufacturing working drawings",
+            "Redesigning an existing mechanical linkage",
+            "Graphical analysis of a design challenge",
+            "Applying an oil-based protective finish",
+          ],
+          correctIndex: 2,
+          difficulty: "Easy",
+          explanation: "A branched chart visually breaks the design challenge into key factors that guide research and clarify requirements.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. Which of the following research activities is classified as a primary source of design information?",
+          options: [
+            "Reading an article in an imported trade magazine",
+            "Conducting on-site interviews with local traders",
+            "Reviewing a mechanical diagram in an old textbook",
+            "Downloading a tool specification sheet online",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "On-site interviews collect firsthand information directly from the people who will use the product.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. Which statement represents a well-formulated, measurable design specification?",
+          options: [
+            "The portable bench should look attractive and modern",
+            "The stool should be constructed to be relatively light",
+            "The carry box should be made fairly large for vegetables",
+            "The stool must support a mass of up to one hundred kilograms",
+          ],
+          correctIndex: 3,
+          difficulty: "Medium",
+          explanation: "A specified load of one hundred kilograms provides an objective performance target that can be tested, unlike vague descriptions of size or appearance.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. What is the main reason for cross-checking design specifications against the research report?",
+          options: [
+            "To ensure that all identified user requirements are captured",
+            "To calculate the final retail sales tax for the town council",
+            "To eliminate the need for freehand conceptual sketches",
+            "To reduce the number of students participating in the build",
+          ],
+          correctIndex: 0,
+          difficulty: "Medium",
+          explanation: "Cross-checking links the specifications to research evidence and helps ensure no important user requirement has been overlooked.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel
+careerJhs3S5Ss2Lesson1IndependentQuizData = IndependentPracticeModel(
+  audioPath: "assets/audio/career/JHS3_s5_ss2_L1/7. INDEPENDENT PRACTICE.mp3",
+  questions: [
+    IndependentPracticeQuestion(
+      question: "1. An aspiring designer notices that carrying firewood over long distances causes severe shoulder pain for local bread bakers. Which design step is being carried out?",
+      options: [
+        "Selecting the best finish for the timber",
+        "Redesigning an existing working machine",
+        "Identifying an existing user requirement",
+        "Producing working drawings of the device",
+      ],
+      correctIndex: 2,
+      difficulty: "Easy",
+      explanation: "Observing the bakers' shoulder pain identifies a user requirement for a safer, more comfortable way to carry firewood.",
+    ),
+    IndependentPracticeQuestion(
+      question: "2. Which of the following statements represents a genuine need rather than a want for a community health worker in a rural district?",
+      options: [
+        "A leather-bound carry pouch with custom monograms",
+        "A safe, insulated container to preserve vaccines",
+        "An air-conditioned off-road truck with leather seats",
+        "An imported sports watch with automatic timers",
+      ],
+      correctIndex: 1,
+      difficulty: "Easy",
+      explanation: "A safe, insulated container is essential for preserving vaccines so the health worker can provide effective care.",
+    ),
+    IndependentPracticeQuestion(
+      question:
+          "3. Which statement best illustrates an effective design brief?",
+      options: [
+        "Design and make a four-legged wooden chair with red enamel paint",
+        "Sell twenty plastic containers to roadside vegetable sellers",
+        "Cut five planks of wawa timber into equal rectangular strips",
+        "Design and make an ergonomic harvest carrier for smallholder farmers",
+      ],
+      correctIndex: 3,
+      difficulty: "Medium",
+      explanation: "The brief identifies the target users and the product's function while allowing the designer to explore suitable materials and construction methods.",
+    ),
+    IndependentPracticeQuestion(
+      question: "4. Why must a design brief avoid stating the exact mechanical solution upfront?",
+      options: [
+        "To allow the designer to explore multiple creative alternatives",
+        "Because users do not care how products are manufactured",
+        "So that the final product cannot be tested or evaluated",
+        "To prevent the customer from understanding the challenge",
+      ],
+      correctIndex: 0,
+      difficulty: "Medium",
+      explanation: "Stating the need without fixing a mechanical solution leaves room to compare creative alternatives and choose the most effective design.",
+    ),
+  ],
+);
+
+final IndependentPracticeModel careerJhs3S5Ss1Lesson4IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS3_s5_ss1_L4/8. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. Which lines are used to transfer corners and edges between different orthographic views?",
+          options: [
+            "Section cross lines",
+            "Dashed folding lines",
+            "Faint projection lines",
+            "Thick perimeter lines",
+          ],
+          correctIndex: 2,
+          difficulty: "Easy",
+          explanation: "Faint projection lines carry the positions of corners and edges between related views, keeping their dimensions aligned.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. Where is the plan view positioned relative to the front view in third angle projection?",
+          options: [
+            "Directly on top of it",
+            "To its right-hand side",
+            "Directly underneath it",
+            "Behind the title block",
+          ],
+          correctIndex: 0,
+          difficulty: "Easy",
+          explanation: "In third angle projection, the plan view is positioned directly above the front view.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. What must be included beneath each orthographic drawing to identify the specific view?",
+          options: [
+            "Shaded colour fills",
+            "Clear title labels",
+            "Pricing details",
+            "Freehand sketches",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "Clear title labels identify each drawing as the front, plan or side view so that the views can be interpreted correctly.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. How many community artefacts are learners required to draw for their project sketch album?",
+          options: [
+            "Ten artefacts",
+            "Six artefacts",
+            "Two artefacts",
+            "Four artefacts",
+          ],
+          correctIndex: 3,
+          difficulty: "Easy",
+          explanation: "This lesson's project requires drawings of four community artefacts, which learners compile into a sketch album for appraisal.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel careerJhs3S5Ss1Lesson3IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS3_s5_ss1_L3/8. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. Which view is produced when an observer looks directly down on an object from above?",
+          options: ["End view", "Plan view", "Front view", "Section view"],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation:
+              "The plan view shows the object as seen directly from above.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. In first angle projection, where is the plan view positioned on the drawing sheet?",
+          options: [
+            "On the left of the side view",
+            "On the right of the front view",
+            "Directly above the front view",
+            "Directly below the front view",
+          ],
+          correctIndex: 3,
+          difficulty: "Medium",
+          explanation: "In first angle projection, the top view is projected onto the plane below the object, so the plan view is placed directly below the front view.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. Which projection method is commonly referred to as the American method?",
+          options: [
+            "Third angle projection",
+            "First angle projection",
+            "Oblique perspective",
+            "Isometric projection",
+          ],
+          correctIndex: 0,
+          difficulty: "Easy",
+          explanation: "Third angle projection is commonly called the American method; its plan view is placed above the front view.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. Why are orthographic projections widely used on manufacturing blueprints?",
+          options: [
+            "They require no drawing instruments",
+            "They give exact manufacturing dimensions",
+            "They are shaded like oil paintings",
+            "They use only single perspective lines",
+          ],
+          correctIndex: 1,
+          difficulty: "Medium",
+          explanation: "Orthographic views show dimensions without perspective distortion, providing accurate measurements for manufacturing.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel
+careerJhs3S5Ss1Lesson2IndependentQuizData = IndependentPracticeModel(
+  audioPath: "assets/audio/career/JHS3_s5_ss1_L2/8. INDEPENDENT PRACTICE.mp3",
+  questions: [
+    IndependentPracticeQuestion(
+      question: "1. Which drawing instrument is best suited to verify that the corners of a square base are exactly 90 degrees?",
+      options: ["Flat ruler", "Set square", "Pair of shears", "Sharp divider"],
+      correctIndex: 1,
+      difficulty: "Easy",
+      explanation: "A set square has a right-angle corner that can be used to check whether the corners of the base are exactly 90 degrees.",
+    ),
+    IndependentPracticeQuestion(
+      question: "2. What geometric modification should be made to joining flaps to prevent them from clashing at the corners?",
+      options: [
+        "Bevel the ends at an angle",
+        "Double their outer width",
+        "Make the edges wavy",
+        "Cut them in half circles",
+      ],
+      correctIndex: 0,
+      difficulty: "Medium",
+      explanation: "Bevelling the flap ends leaves clearance at the corners, preventing adjacent flaps from overlapping or binding during assembly.",
+    ),
+    IndependentPracticeQuestion(
+      question: "3. What appears in the centre of a flat development for a standard square pyramid?",
+      options: [
+        "One equilateral triangle",
+        "One circular pattern",
+        "One square base panel",
+        "One rectangular end flap",
+      ],
+      correctIndex: 2,
+      difficulty: "Easy",
+      explanation: "The standard development places a square base panel in the centre, with a triangular side face attached to each of its four edges.",
+    ),
+    IndependentPracticeQuestion(
+      question: "4. What is the primary purpose of mounting an exhibition of finished pyramid models in class?",
+      options: [
+        "To sell boxes to visitors",
+        "To evaluate design quality",
+        "To weigh the card used",
+        "To dispose of waste paper",
+      ],
+      correctIndex: 1,
+      difficulty: "Medium",
+      explanation: "An exhibition allows learners and teachers to inspect the completed models and evaluate their accuracy, construction and design quality.",
+    ),
+  ],
+);
+
+final IndependentPracticeModel careerJhs3S5Ss1Lesson1IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS3_s5_ss1_L1/8. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. Which solid figure has two identical parallel bases and flat rectangular side faces?",
+          options: [
+            "Square pyramid",
+            "Regular cylinder",
+            "Triangular prism",
+            "Symmetrical cone",
+          ],
+          correctIndex: 2,
+          difficulty: "Easy",
+          explanation: "A triangular prism has two identical parallel triangular bases joined by flat rectangular side faces.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. What is the name of the top point where all triangular faces of a pyramid meet?",
+          options: ["Edge", "Apex", "Base", "Face"],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "The apex is the top vertex where the triangular side faces of a pyramid meet.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. Why is a cylinder excluded from being classified as a true prism?",
+          options: [
+            "It has two parallel flat ends",
+            "It can roll across a flat desk",
+            "Its cross-section is round",
+            "Its side surface is curved",
+          ],
+          correctIndex: 3,
+          difficulty: "Medium",
+          explanation: "A prism has flat polygonal faces, whereas a cylinder has a curved side surface joining its circular ends.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. How does preparing a flat development template assist a manufacturing enterprise?",
+          options: [
+            "It guarantees easier duplication of items",
+            "It increases the total weight of artefacts",
+            "It eliminates the need for joining flaps",
+            "It replaces the use of measuring rulers",
+          ],
+          correctIndex: 0,
+          difficulty: "Medium",
+          explanation: "A reusable development template provides a consistent pattern for marking and cutting, making it easier to duplicate items accurately.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel
+careerJhs3S4Ss1Lesson3IndependentQuizData = IndependentPracticeModel(
+  audioPath: "assets/audio/career/JHS3_s4_ss1_L3/7. INDEPENDENT PRACTICE.mp3",
+  questions: [
+    IndependentPracticeQuestion(
+      question: "1. Why should wheel axles and bearing uprights on a working model crane be made from resistant materials like hardwood or metal rather than compliant corrugated cardboard?",
+      options: [
+        "Resistant materials resist bending and reduce operational friction",
+        "Resistant materials eliminate the need for measuring out parts",
+        "Compliant materials are far too heavy for small school projects",
+        "Compliant materials cannot be joined with common workshop glues",
+      ],
+      correctIndex: 0,
+      difficulty: "Easy",
+      explanation: "Hardwood and metal resist bending under load, keeping axles and bearings aligned so that moving parts turn with less friction.",
+    ),
+    IndependentPracticeQuestion(
+      question: "2. Which workshop practice best demonstrates proper material economy when cutting round wooden discs from a flat timber board?",
+      options: [
+        "Sawing each circular piece directly from the middle of the sheet",
+        "Marking circles tightly against the board edges and corners",
+        "Leaving large, random gaps between individual cut markings",
+        "Cutting components freehand without drawing guideline circles",
+      ],
+      correctIndex: 1,
+      difficulty: "Easy",
+      explanation: "Placing circle markings close to the board edges and corners reduces waste and preserves larger usable offcuts, while allowing space for the saw cut.",
+    ),
+    IndependentPracticeQuestion(
+      question: "3. What combination of mechanisms is most effective for a manually powered project designed to lift heavy loads vertically with minimal human effort?",
+      options: [
+        "An eccentric cam connected to a single flat lever",
+        "An input crank driving a multi-pulley block hoist",
+        "A pair of meshing spur gears turning a lazy tongs",
+        "A single fixed pulley attached to a flexible linkage",
+      ],
+      correctIndex: 1,
+      difficulty: "Medium",
+      explanation: "The crank provides manual rotational input, while the multi-pulley block distributes the load across supporting rope strands to reduce lifting effort.",
+    ),
+    IndependentPracticeQuestion(
+      question: "4. During load testing of a model machine, a drive belt continues to slip on its pulley wheel whenever a working resistance is applied. What is the most effective modification to correct this defect?",
+      options: [
+        "Loosen the mounting bolts on the driver motor",
+        "Replace the grooved pulley with a flat axle rod",
+        "Increase belt tension or install an idler pulley",
+        "Lubricate the contact surfaces of the pulley groove",
+      ],
+      correctIndex: 2,
+      difficulty: "Medium",
+      explanation: "Increasing belt tension or adding an idler improves contact between the belt and pulley, increasing grip and reducing slippage under load.",
+    ),
+  ],
+);
+
+final IndependentPracticeModel careerJhs3S4Ss1Lesson2IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS3_s4_ss1_L2/7. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. What is the primary operational advantage of using a belt-and-pulley system over a chain-and-sprocket drive?",
+          options: [
+            "It operates quietly without needing lubrication",
+            "It guarantees zero slippage under heavy loads",
+            "It provides greater torque multiplication ratios",
+            "It never stretches or wears out during service",
+          ],
+          correctIndex: 0,
+          difficulty: "Easy",
+          explanation: "A belt-and-pulley system runs quietly and its belt does not require the lubrication needed by a chain-and-sprocket drive.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. Which mechanism is engineered specifically to convert continuous rotary motion into back-and-forth linear motion?",
+          options: [
+            "Spur gear set",
+            "Cam and follower",
+            "Single fixed pulley",
+            "Expanding linkage",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "A rotating cam profile moves its follower back and forth, converting continuous rotary motion into reciprocating linear motion.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. What occurs when an input effort moves closer to the fulcrum of a lever while the load distance remains unchanged?",
+          options: [
+            "The lever becomes significantly easier to push",
+            "The output force on the load increases sharply",
+            "More effort is required to move the load",
+            "The mechanical advantage of the system doubles",
+          ],
+          correctIndex: 2,
+          difficulty: "Medium",
+          explanation: "Moving the effort closer to the fulcrum shortens the effort arm, reducing mechanical advantage and requiring more effort to move the same load.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. A machine operator notices that an intermeshing spur gear system is overheating and wearing its teeth rapidly. What is the most likely maintenance deficiency?",
+          options: [
+            "The drive belt tension is set too loosely",
+            "The gear teeth lack proper oil lubrication",
+            "The pulley rope groove is completely unaligned",
+            "The central fulcrum pin is bent out of shape",
+          ],
+          correctIndex: 1,
+          difficulty: "Medium",
+          explanation: "Proper oil lubrication reduces friction between meshing gear teeth, preventing excessive heat and rapid wear.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel careerJhs3S4Ss1Lesson1IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS3_s4_ss1_L1/7. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. Which mechanism uses a toothed wheel meshing with a roller chain to transfer power without slipping?",
+          options: [
+            "Pulley system",
+            "Chain and sprocket",
+            "Spur gear train",
+            "Cam and follower",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "The teeth of a sprocket engage the links of a roller chain, transferring power without slipping.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. A carpenter needs to push two clamping jaws together with high axial holding force using rotational effort. Which mechanism is designed for this task?",
+          options: [
+            "Screw mechanism",
+            "Crank mechanism",
+            "Single fixed pulley",
+            "Flexible linkage",
+          ],
+          correctIndex: 0,
+          difficulty: "Medium",
+          explanation: "A screw converts rotational effort into linear motion and provides a high axial clamping force.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. What is the primary operational advantage of using a belt-driven pulley system over an intermeshing gear train?",
+          options: [
+            "It generates zero friction",
+            "It completely eliminates slip",
+            "It operates quietly without oil",
+            "It locks shafts at right angles",
+          ],
+          correctIndex: 2,
+          difficulty: "Medium",
+          explanation: "A belt-driven pulley system runs quietly and its belt does not require the oil lubrication used by intermeshing gears.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. An excavator bucket relies on multiple rigid steel bars pinned together that fold and extend via hydraulic cylinders. What mechanism does this represent?",
+          options: [
+            "Chain and sprocket",
+            "Cam and follower",
+            "Threaded screw",
+            "Linkage system",
+          ],
+          correctIndex: 3,
+          difficulty: "Medium",
+          explanation: "A linkage system uses rigid bars joined at movable pivots to transmit and control motion, as in an excavator bucket.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel careerJhs3S3Ss5Lesson1IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS3_s3_ss5_L1/7. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. What is the primary technical function of applying an edge finish to a sewn article?",
+          options: [
+            "To prevent cut fabric threads from unravelling and fraying",
+            "To alter the overall decorative dye patterns of garments",
+            "To increase the overall weight and warmth of light cloth",
+            "To join two separate garment sections into a single unit",
+          ],
+          correctIndex: 0,
+          difficulty: "Easy",
+          explanation: "An edge finish secures exposed fabric threads, preventing fraying and helping the sewn article remain neat and durable.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. Which edge finish consists of a continuous series of uniform rounded curves along a border?",
+          options: [
+            "Straight edge binding",
+            "Plain flat open seam",
+            "Continuous wrap facing",
+            "Decorative scalloping",
+          ],
+          correctIndex: 3,
+          difficulty: "Easy",
+          explanation: "Decorative scalloping forms a repeated series of evenly shaped rounded curves along an edge.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. A tailor wants to finish the straight top edge of a shirt patch pocket. Which facing should be chosen?",
+          options: [
+            "Bias strip binding",
+            "Straight edge facing",
+            "Circular shaped ring",
+            "Gathered lace edging",
+          ],
+          correctIndex: 1,
+          difficulty: "Medium",
+          explanation: "A straight edge facing matches the straight top of the pocket and provides a neat finish without needing to follow a curve.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. What happens if you do not clip the curved seam allowance of a facing before turning it?",
+          options: [
+            "The fabric changes its original dye tone",
+            "The stitches pull loose from the ends",
+            "The edge puckers and refuses to lie flat",
+            "The thread breaks immediately in the wash",
+          ],
+          correctIndex: 2,
+          difficulty: "Medium",
+          explanation: "An unclipped curved seam allowance remains under tension when turned, causing puckering and preventing the edge from lying flat.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel careerJhs3S3Ss4Lesson2IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS3_s3_ss4_l2/7. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. Which kitchen item operates primarily as an electrical labour-saving device?",
+          options: [
+            "A wooden rolling pin",
+            "A hand-held steel whisk",
+            "An earthenware asanka",
+            "An electric food mixer",
+          ],
+          correctIndex: 3,
+          difficulty: "Easy",
+          explanation: "An electric food mixer uses a motor to mix ingredients, reducing the manual effort required for food preparation.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. What primary advantage does a commercial meat mincer offer to a butcher shop?",
+          options: [
+            "It eliminates the need for knife washing",
+            "It reduces the physical strain of chopping",
+            "It lowers the monthly commercial water bill",
+            "It keeps raw meat warm during the entire day",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "A commercial meat mincer mechanically breaks down meat, reducing the repeated hand chopping and physical effort required.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. Why does machine food slicing improve the presentation of commercial dishes?",
+          options: [
+            "It imparts a sweet roasted seasoning flavour",
+            "It removes every drop of moisture from food",
+            "It produces uniform and neatly cut portions",
+            "It permanently changes dark food into yellow",
+          ],
+          correctIndex: 2,
+          difficulty: "Medium",
+          explanation: "Machine slicers produce consistent sizes and thicknesses, giving food portions a neat and uniform appearance.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. What is a major disadvantage of modern labour-saving kitchen equipment?",
+          options: [
+            "They require high purchase and repair costs",
+            "They make raw vegetables completely inedible",
+            "They produce meals that contain zero nutrients",
+            "They require outdoor fires to operate properly",
+          ],
+          correctIndex: 0,
+          difficulty: "Medium",
+          explanation: "Modern kitchen machines can be expensive to buy, and repairs may require costly specialist parts or servicing.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel careerJhs3S3Ss4Lesson1IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS3_s3_ss4_L1/7. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. Which factor is most critical when deciding between two identical saucepans of different metal gauges?",
+          options: [
+            "The decorative pattern on the lid",
+            "The long-term durability of the metal",
+            "The country where the box was printed",
+            "The popularity of the brand on television",
+          ],
+          correctIndex: 1,
+          difficulty: "Medium",
+          explanation: "Metal gauge affects how well a saucepan withstands repeated heating and daily use, so long-term durability is more important than decoration or advertising.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. What is the primary danger of buying kitchen equipment without measuring the storage area first?",
+          options: [
+            "The appliance will immediately short-circuit",
+            "The purchase cost will double at the register",
+            "The kitchen becomes overcrowded and hazardous",
+            "The manufacturer warranty becomes completely void",
+          ],
+          correctIndex: 2,
+          difficulty: "Easy",
+          explanation: "Equipment that does not fit the available space creates clutter, obstructs movement, and increases the risk of kitchen accidents.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. Why are high-grade stainless steel utensils preferred in coastal Ghanaian communities?",
+          options: [
+            "They resist rust caused by moist, salty air",
+            "They heat up faster than any other pure metal",
+            "They weigh much less than standard plastic tools",
+            "They cost significantly less than plain mild steel",
+          ],
+          correctIndex: 0,
+          difficulty: "Medium",
+          explanation: "High-grade stainless steel resists corrosion, making it suitable for the moist, salty air found in coastal communities.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. Which item represents an essential piece of equipment for a school canteen preparing hot stews daily?",
+          options: [
+            "An electric ice-cream maker",
+            "A decorative biscuit press",
+            "A heavy-duty stockpot",
+            "A specialised waffle iron",
+          ],
+          correctIndex: 2,
+          difficulty: "Easy",
+          explanation: "A heavy-duty stockpot supports the canteen's daily task of preparing large quantities of hot stew.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel careerJhs3S3Ss3Lesson2IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS3_s3_ss3_L2/7. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. Which brickwork pattern features alternating courses of stretchers and headers to achieve maximum wall strength?",
+          options: [
+            "Stretcher bond",
+            "English bond",
+            "Flemish bond",
+            "Running bond",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "English bond alternates full courses of stretchers and headers, with the headers tying the wall thicknesses together.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. Why should a woodworker drill pilot holes into timber before driving in wood screws?",
+          options: [
+            "To melt the wood glue rapidly",
+            "To keep screws from rusting",
+            "To prevent timber from splitting",
+            "To soften the natural grain",
+          ],
+          correctIndex: 2,
+          difficulty: "Easy",
+          explanation: "Pilot holes guide the screws and reduce the outward pressure that could split the timber as the threads enter.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. What practical step should a student perform on an iron tool blade after washing it with water?",
+          options: [
+            "Dry completely and apply light oil",
+            "Leave to air-dry in a closed bin",
+            "Rub with coarse wet sand immediately",
+            "Soak in soapy water overnight",
+          ],
+          correctIndex: 0,
+          difficulty: "Easy",
+          explanation: "Thorough drying removes moisture, and a light film of oil protects the iron blade from rust during storage.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. When assembling a shirt, which seams should be pinned and stitched first after cutting out parts?",
+          options: [
+            "Bottom waist hem",
+            "Sleeve cuff hems",
+            "Shoulder seams",
+            "Collar stay edge",
+          ],
+          correctIndex: 2,
+          difficulty: "Medium",
+          explanation: "The shoulder seams join the front and back shirt pieces, establishing the main garment structure before later assembly and finishing steps.",
+        ),
+        IndependentPracticeQuestion(
+          question: "5. What ingredient is beaten into egg whites to produce stiff sugar glue for cake assembly?",
+          options: [
+            "Sifted icing sugar",
+            "Ground cassava flour",
+            "Portland cement",
+            "Rolled oat powder",
+          ],
+          correctIndex: 0,
+          difficulty: "Easy",
+          explanation: "Sifted icing sugar beaten into egg whites produces a stiff icing that can hold cake decorations and assembled pieces in place.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel
+careerJhs3S3Ss3Lesson1IndependentQuizData = IndependentPracticeModel(
+  audioPath: "assets/audio/career/JHS3_s3_ss3_L1/7. INDEPENDENT PRACTICE.mp3",
+  questions: [
+    IndependentPracticeQuestion(
+      question: "1. Which tool should a carpenter select to gently tap wooden joints together without bruising the timber surfaces?",
+      options: [
+        "Ball-pein hammer",
+        "Wooden mallet",
+        "Brick trowel",
+        "Electric iron",
+      ],
+      correctIndex: 1,
+      difficulty: "Easy",
+      explanation: "A wooden mallet has a softer striking face than a steel hammer, allowing joints to be tapped together without bruising the timber.",
+    ),
+    IndependentPracticeQuestion(
+      question: "2. What is the primary function of the presser foot on an automatic sewing machine?",
+      options: [
+        "It winds thread on the bobbin",
+        "It heats fabric adhesive quickly",
+        "It holds cloth flat on the plate",
+        "It drives the needle up and down",
+      ],
+      correctIndex: 2,
+      difficulty: "Easy",
+      explanation: "The presser foot holds the cloth flat against the machine plate while the feed mechanism moves it through the stitching area.",
+    ),
+    IndependentPracticeQuestion(
+      question: "3. Which binding material is commonly extracted from cassava to bind liquids and build smooth texture in food labs?",
+      options: [
+        "Tapioca starch",
+        "Portland cement",
+        "Polyvinyl glue",
+        "Soldering flux",
+      ],
+      correctIndex: 0,
+      difficulty: "Easy",
+      explanation: "Tapioca starch is extracted from cassava and thickens liquids when heated, helping bind ingredients and produce a smooth texture.",
+    ),
+    IndependentPracticeQuestion(
+      question: "4. Which hand tool is specifically used by a mason on a building site to scoop and spread wet mortar along block courses?",
+      options: ["Sash clamp", "Wooden float", "Brick trowel", "Riveting set"],
+      correctIndex: 2,
+      difficulty: "Easy",
+      explanation: "A brick trowel has a flat blade used to scoop, place, and spread wet mortar when laying bricks or blocks.",
+    ),
+  ],
+);
+
+final IndependentPracticeModel careerJhs3S3Ss2Lesson2IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS3_s3_ss2_L2/7. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. In which direction must the teeth of a hacksaw blade point when correctly installed in its frame?",
+          options: [
+            "Toward the handle",
+            "Toward the operator",
+            "Away from the handle",
+            "Vertically upward",
+          ],
+          correctIndex: 2,
+          difficulty: "Easy",
+          explanation: "The teeth point away from the handle so the hacksaw cuts on the forward push stroke.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. What is the main reason a wooden mallet is used instead of a steel claw hammer to strike wood carving chisels?",
+          options: [
+            "It generates much greater cutting heat",
+            "It prevents split or damaged handles",
+            "It makes the cutting edge harder",
+            "It reduces the overall timber density",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "A wooden mallet delivers a controlled blow while reducing damage to the wooden handles of carving chisels.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. Where should a worker's hands always be positioned when cutting timber with a sharp-edged bench chisel?",
+          options: [
+            "One hand holding the timber front edge",
+            "Both hands resting on the timber grain",
+            "Both hands positioned behind the cutting edge",
+            "One hand directly beneath the cut line",
+          ],
+          correctIndex: 2,
+          difficulty: "Easy",
+          explanation: "Keeping both hands behind the cutting edge and securing the timber in a vice or clamp keeps hands out of the chisel's path if it slips.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. What is the safest way to store a hand plane on a workbench during a practical woodworking session?",
+          options: [
+            "Balanced upside down on its rear handle",
+            "Hung loosely over the edge of the bench",
+            "Resting flat on its side on the bench top",
+            "Resting sole-down directly on the bench",
+          ],
+          correctIndex: 2,
+          difficulty: "Easy",
+          explanation: "Resting the plane on its side on a stable bench keeps its projecting cutting edge from contacting the bench surface.",
+        ),
+        IndependentPracticeQuestion(
+          question: "5. Why must a metal workpiece be clamped securely in an engineer's vice before drilling?",
+          options: [
+            "To prevent it spinning and causing injuries",
+            "To raise the electrical conductivity of metal",
+            "To increase the flexibility of the drill bit",
+            "To soften the workpiece before cutting starts",
+          ],
+          correctIndex: 0,
+          difficulty: "Medium",
+          explanation: "A drill bit can catch the metal and make an unsecured workpiece spin. Clamping it securely prevents this dangerous movement.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel careerJhs3S3Ss2Lesson1IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS3_s3_ss2_L1/7. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. Which material property defines the ability of a substance to be drawn out into long, thin wires without fracturing?",
+          options: ["Malleability", "Brittleness", "Ductility", "Plasticity"],
+          correctIndex: 2,
+          difficulty: "Easy",
+          explanation: "Ductility is the ability of a material to be drawn into thin wires without breaking.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. Why is copper chosen over glass or wood for household electrical cabling?",
+          options: [
+            "It has superior resistance to bending forces",
+            "It conducts electrical current with low resistance",
+            "It is completely immune to high surface friction",
+            "It has a much lower density than timber stock",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "Copper is a good electrical conductor, allowing current to flow with low resistance, whereas glass and wood are insulators.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. A local artisan wants to produce a line of lightweight kitchen serving trays. Which material choice best matches this purpose?",
+          options: [
+            "High-density cast iron plates",
+            "Solid lead metal sheets",
+            "Low-density seasoned cedar wood",
+            "Unhardened high-carbon steel bars",
+          ],
+          correctIndex: 2,
+          difficulty: "Medium",
+          explanation: "Seasoned cedar has low density, making it suitable for trays that need to be light enough to carry easily.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. What is the primary purpose of marking out before cutting a resistant material?",
+          options: [
+            "To inspect the internal density of the material",
+            "To test whether the hand saw teeth are sharp",
+            "To guide precise cuts and reduce material wastage",
+            "To increase the overall hardness of the edges",
+          ],
+          correctIndex: 2,
+          difficulty: "Easy",
+          explanation: "Marking out provides clear cutting guides so components match the intended dimensions and less material is wasted.",
+        ),
+        IndependentPracticeQuestion(
+          question: "5. Which sequence correctly lists the four production processes in their proper workshop order?",
+          options: [
+            "Measuring, marking out, cutting, shaping",
+            "Shaping, cutting, measuring, marking out",
+            "Cutting, marking out, shaping, measuring",
+            "Marking out, cutting, measuring, shaping",
+          ],
+          correctIndex: 0,
+          difficulty: "Easy",
+          explanation: "Measuring establishes dimensions, marking out transfers them to the material, cutting separates the pieces, and shaping refines their final form.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel
+careerJhs3S3Ss1Lesson2IndependentQuizData = IndependentPracticeModel(
+  audioPath: "assets/audio/career/JHS3_s3_ss1_L2/7. INDEPENDENT PRACTICE.mp3",
+  questions: [
+    IndependentPracticeQuestion(
+      question: "1. Which method should be used to achieve an accurate measurement of granulated sugar in a dry measuring cup?",
+      options: [
+        "Pack the sugar down tightly using the palm of your hand",
+        "Tap the bottom of the measuring cup repeatedly on the table",
+        "Spoon the sugar in and level the top with a straight edge",
+        "Fill the cup halfway and shake it vigorously back and forth",
+      ],
+      correctIndex: 2,
+      difficulty: "Easy",
+      explanation: "Spooning granulated sugar into the cup and levelling it with a straight edge gives an even, accurate volume without compacting the sugar.",
+    ),
+    IndependentPracticeQuestion(
+      question: "2. Which set of tools is most appropriate for marking out the conical body of a sheet metal funnel?",
+      options: [
+        "Try square, marking gauge, and tailor's chalk",
+        "Pair of dividers, steel rule, and scriber",
+        "Gauge box, spirit level, and line pins",
+        "Tracing wheel, carbon paper, and pencil",
+      ],
+      correctIndex: 1,
+      difficulty: "Medium",
+      explanation: "A steel rule measures the layout, dividers scribe the required arcs, and a scriber marks clear cutting lines on the sheet metal.",
+    ),
+    IndependentPracticeQuestion(
+      question: "3. Why should precision measuring tools like steel rules and callipers be stored away from hammers and cold chisels?",
+      options: [
+        "Heavy impact tools can bend, nick, and distort accurate edges",
+        "Light striking tools can cause multi-purpose oil to evaporate",
+        "Contact with iron tools causes steel rules to lose lead markings",
+        "Storing tools together makes them absorb moisture from air rapidly",
+      ],
+      correctIndex: 0,
+      difficulty: "Easy",
+      explanation: "Heavy tools can strike and damage the edges and measuring faces of precision tools, reducing their accuracy.",
+    ),
+    IndependentPracticeQuestion(
+      question: "4. What is the proper technique for marking the shoulder of a wood joint across the grain using a try square?",
+      options: [
+        "Hold the blade loose and draw lines with a thick wax crayon",
+        "Press the stock firmly to the face and score with a marking knife",
+        "Grip the timber loosely and scratch with a dull round nail",
+        "Tilt the square sideways and tap with a small steel hammer",
+      ],
+      correctIndex: 1,
+      difficulty: "Medium",
+      explanation: "Holding the stock firmly against the reference face keeps the blade square, while a marking knife scores the fibres to produce a precise shoulder line.",
+    ),
+  ],
+);
+
+final IndependentPracticeModel careerJhs3S3Ss1Lesson1IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS3_s3_ss1_L1/7. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. Which measuring tool is specifically designed to determine whether a masonry wall is perfectly vertical or horizontal on a building site?",
+          options: ["Try square", "Spirit level", "Straight edge", "Gauge box"],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "A spirit level uses an air bubble in a liquid-filled vial to check whether a surface is horizontal or vertical.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. What is the primary trade function of a marking gauge in a woodwork workshop?",
+          options: [
+            "To test whether internal pipe diameters match stock sizes",
+            "To anchor twist drill bits during deep boring operations",
+            "To scratch circles and curves across hard sheet metals",
+            "To scribe lines parallel to a true edge along the grain",
+          ],
+          correctIndex: 3,
+          difficulty: "Medium",
+          explanation: "A marking gauge has a sharp spur on a sliding stem and a stock that follows a true edge, scribing a parallel line along the timber grain.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. Which marking instrument features a hardened conical point ground to an angle of ninety degrees?",
+          options: [
+            "Centre punch",
+            "Steel scriber",
+            "Pair of dividers",
+            "Engineer's try square",
+          ],
+          correctIndex: 0,
+          difficulty: "Easy",
+          explanation: "A centre punch has a hardened ninety-degree conical point that creates an indentation to locate a drill bit.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. Which pair of tools is standardly used on building sites to maintain correct layout boundaries outside the excavation area?",
+          options: [
+            "Scriber and steel straight edge",
+            "Profile boards and wooden pegs",
+            "Internal and external callipers",
+            "Marking knife and try square",
+          ],
+          correctIndex: 1,
+          difficulty: "Medium",
+          explanation: "Profile boards and wooden pegs preserve reference lines outside the excavation area so digging does not disturb the building layout.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel careerJhs3S2Ss4Lesson2IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS3_s2_ss4_L2/7. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. Why must meals for toddlers be enriched with body-building foods like eggs, fish, and legumes?",
+          options: [
+            "To keep their heart rates completely steady",
+            "To supply quick sugar for outdoor running",
+            "To support rapid muscle and tissue growth",
+            "To prevent them from drinking too much milk",
+          ],
+          correctIndex: 2,
+          difficulty: "Easy",
+          explanation: "Eggs, fish, and legumes provide protein needed to build and repair muscles and other tissues during a toddler's rapid growth.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. Which mineral is especially vital for adolescent girls to replace monthly menstrual blood loss?",
+          options: ["Iodine", "Calcium", "Iron", "Sodium"],
+          correctIndex: 2,
+          difficulty: "Easy",
+          explanation: "Iron is needed to make haemoglobin in red blood cells and replace iron lost through menstrual bleeding.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. What type of meal is most appropriate for a person recovering in bed from a severe illness?",
+          options: [
+            "Deep-fried pork chops with pepper sauce",
+            "Large ball of banku with heavy okro stew",
+            "Light fish soup with smooth, soft yam",
+            "Hard dry roasted groundnuts with biscuits",
+          ],
+          correctIndex: 2,
+          difficulty: "Medium",
+          explanation: "Among these options, light fish soup with smooth, soft yam provides protein and energy in a moist texture that is easier to chew and eat during recovery.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. Why should elderly individuals decrease their daily intake of heavy starches and oily foods?",
+          options: [
+            "Their digestive tracts stop working entirely",
+            "Their metabolism slows and activity drops",
+            "Their bodies cannot absorb any vitamins",
+            "Their bones require fewer mineral salts",
+          ],
+          correctIndex: 1,
+          difficulty: "Medium",
+          explanation: "Lower activity levels and a slower metabolism can reduce energy needs. Adjusting portions helps prevent excess energy intake while maintaining a balanced diet.",
+        ),
+        IndependentPracticeQuestion(
+          question: "5. Which nutrient combination is most essential for a pregnant mother to build foetal bones and red blood cells?",
+          options: [
+            "Starch and refined vegetable oil",
+            "Calcium, iron, and rich proteins",
+            "Table sugar, fibre, and sodium",
+            "Vitamin E, roughage, and water",
+          ],
+          correctIndex: 1,
+          difficulty: "Medium",
+          explanation: "Calcium supports foetal bone development, iron is needed for haemoglobin production, and protein provides building material for growing tissues.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel careerJhs3S2Ss4Lesson1IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS3_s2_ss4_L1/7. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. Which group contains only raw food commodities obtained directly from animal sources?",
+          options: [
+            "Beef, garden eggs, and mudfish",
+            "Mutton, chicken, and fresh crab",
+            "Cowpeas, chevron, and tilapia",
+            "Guinea fowl, soya beans, and pork",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "Mutton, chicken, and fresh crab all come from animals. The other groups include plant foods such as garden eggs, cowpeas, or soya beans.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. When inspecting fresh finfish at the market, which condition confirms that the fish is fresh?",
+          options: [
+            "Scales are dry and falling off easily",
+            "Gills show a pale brown slimy coating",
+            "Eyes are bright, clear, and prominent",
+            "Flesh stays deeply dented when pressed",
+          ],
+          correctIndex: 2,
+          difficulty: "Easy",
+          explanation: "Fresh fish have bright, clear, prominent eyes. Cloudy or sunken eyes, discoloured gills, and flesh that retains a dent are signs of deterioration.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. Which quality feature must you look for when purchasing fresh cassava or yam tubers?",
+          options: [
+            "Soft ends that yield to thumb pressure",
+            "Heavy weight with firm, hard texture",
+            "Extensive green shoots on the crown",
+            "Damp greyish patches along the skin",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "Sound cassava and yam tubers feel heavy and firm. Soft spots and damp discoloured patches can indicate decay.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. Why must you immediately reject a canned food product that has bulging ends?",
+          options: [
+            "The food inside has dried up completely",
+            "Added food colour has altered the tin",
+            "Gas has built up from bacterial decay",
+            "Too much seasoning was added during pack",
+          ],
+          correctIndex: 2,
+          difficulty: "Medium",
+          explanation: "Bulging ends can indicate gas produced by microbial spoilage inside the can. Reject the product because it may be unsafe to eat.",
+        ),
+        IndependentPracticeQuestion(
+          question: "5. Which observation indicates that a bundle of kontomire is fresh and suitable for cooking?",
+          options: [
+            "Leaves are deep green, firm, and crisp",
+            "Edges are soft, yellow, and weeping water",
+            "Stems are slimy with dark fungal patches",
+            "Blades are wilted and limp to the touch",
+          ],
+          correctIndex: 0,
+          difficulty: "Easy",
+          explanation: "Fresh kontomire leaves are firm, crisp, and deep green. Yellowing, wilting, slime, and fungal patches indicate reduced quality or spoilage.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel careerJhs3S2Ss3Lesson2IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS3_s2_ss3_L2/7. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. What is the primary role of a functional prototype in technological problem-solving?",
+          options: [
+            "To serve as permanent packaging for retail sale",
+            "To test and prove the working concept under real conditions",
+            "To display bright decorative artwork in showrooms",
+            "To replace all traditional workshop hand tools permanently",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "A functional prototype demonstrates whether the proposed solution works under real conditions, allowing designers to identify problems before manufacturing.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. Which compliant material is most suitable for building quick, low-cost ergonomic mock-ups?",
+          options: [
+            "Corrugated cardboard sheet",
+            "Cast bronze alloy metal",
+            "Heavy tempered safety glass",
+            "Extruded titanium bar stock",
+          ],
+          correctIndex: 0,
+          difficulty: "Easy",
+          explanation: "Corrugated cardboard is inexpensive and easy to cut, fold, and adjust, making it suitable for checking dimensions and user comfort in early mock-ups.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. Why are smart rate-of-rise thermal sensors preferred over smoke detectors in market cookstalls?",
+          options: [
+            "They cost much less than simple copper wiring",
+            "They turn into liquid plastic when exposed to rain",
+            "They ignore ambient smoke and respond to rapid heat spikes",
+            "They absorb grease and turn permanently black in food stalls",
+          ],
+          correctIndex: 2,
+          difficulty: "Medium",
+          explanation: "Rate-of-rise thermal sensors detect unusually rapid temperature increases, reducing nuisance alarms caused by ordinary cooking smoke.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. What is the final stage of the design and prototyping cycle before full manufacturing?",
+          options: [
+            "Discarding all design drawings without documentation",
+            "User appraisal and iterative product refinement",
+            "Selling low-fidelity cardboard mock-ups to consumers",
+            "Guessing the product dimensions without taking measurements",
+          ],
+          correctIndex: 1,
+          difficulty: "Medium",
+          explanation: "User appraisal and repeated refinement help resolve design flaws and confirm that the prototype meets user needs before full manufacturing.",
+        ),
+        IndependentPracticeQuestion(
+          question: "5. If a photochromic indicator on a water storage tank fails to darken in bright sun, what is wrong?",
+          options: [
+            "The tank water is too cold to drink safely",
+            "The tank was built using traditional timber beams",
+            "The material is unreactive to ambient ultraviolet radiation",
+            "The indicator was washed with clean municipal water",
+          ],
+          correctIndex: 2,
+          difficulty: "Medium",
+          explanation: "A functioning photochromic material darkens in response to ultraviolet radiation. Failure to darken indicates that the expected response to ambient UV is absent.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel
+careerJhs3S2Ss3Lesson1IndependentQuizData = IndependentPracticeModel(
+  audioPath: "assets/audio/career/JHS3_s2_ss3_L1/7. INDEPENDENT PRACTICE.mp3",
+  questions: [
+    IndependentPracticeQuestion(
+      question:
+          "1. What distinguishes a smart material from an ordinary modern material?",
+      options: [
+        "Smart materials remain permanently rigid in all climates",
+        "Smart materials respond reversibly to environmental changes",
+        "Smart materials are always produced from natural forest timber",
+        "Smart materials break down rapidly when exposed to moisture",
+      ],
+      correctIndex: 1,
+      difficulty: "Easy",
+      explanation:
+          "Smart materials change their properties reversibly in response to stimuli such as heat or light. Ordinary modern materials do not necessarily respond to environmental changes.",
+    ),
+    IndependentPracticeQuestion(
+      question:
+          "2. Which modern material is five times stronger than structural steel of equal weight and is used in protective body armor?",
+      options: ["Teak timber", "Kevlar fibre", "Cast copper", "Clear acrylic"],
+      correctIndex: 1,
+      difficulty: "Easy",
+      explanation:
+          "Kevlar fibre has a high strength-to-weight ratio and absorbs impact energy, making it suitable for protective body armor.",
+    ),
+    IndependentPracticeQuestion(
+      question:
+          "3. Photochromic spectacle lenses are engineered to perform which specific action?",
+      options: [
+        "Darken when exposed to ultraviolet light rays",
+        "Heat up when exposed to freezing rain waters",
+        "Melt when cleaned with cold tap water drops",
+        "Bend permanently out of shape in hot rooms",
+      ],
+      correctIndex: 0,
+      difficulty: "Easy",
+      explanation:
+          "Photochromic compounds darken in response to ultraviolet light and become clearer when UV exposure decreases.",
+    ),
+    IndependentPracticeQuestion(
+      question:
+          "4. Why are modern synthetic micro-porous textiles used in athletic sportswear?",
+      options: [
+        "They allow sweat vapor to escape while staying dry",
+        "They trap moisture close to the skin to keep it hot",
+        "They absorb water quickly until the shirt is heavy",
+        "They change into different bright colors every hour",
+      ],
+      correctIndex: 0,
+      difficulty: "Medium",
+      explanation:
+          "Micro-porous textiles allow water vapor from perspiration to escape, helping keep the wearer dry and comfortable during exercise.",
+    ),
+    IndependentPracticeQuestion(
+      question:
+          "5. What is the primary operational advantage of self-healing structural concrete?",
+      options: [
+        "It turns into liquid when washed with cold water",
+        "It seals surface cracks autonomously to stop decay",
+        "It bends like flexible rubber under heavy vehicles",
+        "It changes color every time the ambient air cools",
+      ],
+      correctIndex: 1,
+      difficulty: "Medium",
+      explanation:
+          "Self-healing concrete seals small cracks, limiting the entry of water and harmful substances that can cause structural deterioration.",
+    ),
+  ],
+);
+
+final IndependentPracticeModel careerJhs3S2Ss2Lesson2IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS3_s2_ss2_L2/7. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. In which direction must the teeth of a hacksaw blade point when correctly installed in its frame?",
+          options: [
+            "Toward the handle",
+            "Toward the operator",
+            "Away from the handle",
+            "Vertically upward",
+          ],
+          correctIndex: 2,
+          difficulty: "Easy",
+          explanation: "A hacksaw cuts on the forward pushing stroke, so its teeth should point away from the handle.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. What is the main reason a wooden mallet is used instead of a steel claw hammer to strike wood carving chisels?",
+          options: [
+            "It generates much greater cutting heat",
+            "It prevents split or damaged handles",
+            "It makes the cutting edge harder",
+            "It reduces the overall timber density",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "A wooden mallet delivers a controlled blow without the concentrated metal impact that can split or damage wooden chisel handles.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. Where should a worker's hands always be positioned when cutting timber with a sharp-edged bench chisel?",
+          options: [
+            "One hand holding the timber front edge",
+            "Both hands resting on the timber grain",
+            "Both hands positioned behind the cutting edge",
+            "One hand directly beneath the cut line",
+          ],
+          correctIndex: 2,
+          difficulty: "Easy",
+          explanation: "Keeping both hands behind the cutting edge and securing the timber with a vice or clamp keeps hands out of the path of a slipping chisel.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. What is the safest way to store a hand plane on a workbench during a practical woodworking session?",
+          options: [
+            "Balanced upside down on its rear handle",
+            "Hung loosely over the edge of the bench",
+            "Resting flat on its side on the bench top",
+            "Resting sole-down directly on the bench",
+          ],
+          correctIndex: 2,
+          difficulty: "Easy",
+          explanation: "Resting the plane on its side keeps the projecting cutting edge from contacting the bench and provides a stable position between uses.",
+        ),
+        IndependentPracticeQuestion(
+          question: "5. Why must a metal workpiece be clamped securely in an engineer's vice before drilling?",
+          options: [
+            "To prevent it spinning and causing injuries",
+            "To raise the electrical conductivity of metal",
+            "To increase the flexibility of the drill bit",
+            "To soften the workpiece before cutting starts",
+          ],
+          correctIndex: 0,
+          difficulty: "Medium",
+          explanation: "A drill bit can catch and rotate an unsecured workpiece. Clamping the metal prevents it from spinning and striking or cutting the operator.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel careerJhs3S2Ss2Lesson1IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS3_s2_ss2_L1/7. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. Which material property defines the ability of a substance to be drawn out into long, thin wires without fracturing?",
+          options: ["Malleability", "Brittleness", "Ductility", "Plasticity"],
+          correctIndex: 2,
+          difficulty: "Easy",
+          explanation: "Ductility is the ability of a material to stretch into thin wires without breaking, making ductile metals suitable for wire production.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. Why is copper chosen over glass or wood for household electrical cabling?",
+          options: [
+            "It has superior resistance to bending forces",
+            "It conducts electrical current with low resistance",
+            "It is completely immune to high surface friction",
+            "It has a much lower density than timber stock",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "Copper has low electrical resistance, allowing current to flow efficiently through household cables, while glass and wood are electrical insulators.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. A local artisan wants to produce a line of lightweight kitchen serving trays. Which material choice best matches this purpose?",
+          options: [
+            "High-density cast iron plates",
+            "Solid lead metal sheets",
+            "Low-density seasoned cedar wood",
+            "Unhardened high-carbon steel bars",
+          ],
+          correctIndex: 2,
+          difficulty: "Medium",
+          explanation: "Seasoned cedar has low density, making trays lighter to carry while providing a workable material for the intended product.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. What is the primary purpose of marking out before cutting a resistant material?",
+          options: [
+            "To inspect the internal density of the material",
+            "To test whether the hand saw teeth are sharp",
+            "To guide precise cuts and reduce material wastage",
+            "To increase the overall hardness of the edges",
+          ],
+          correctIndex: 2,
+          difficulty: "Easy",
+          explanation: "Marking out transfers dimensions and cutting lines onto the material so cuts are accurate and unnecessary waste is avoided.",
+        ),
+        IndependentPracticeQuestion(
+          question: "5. Which sequence correctly lists the four production processes in their proper workshop order?",
+          options: [
+            "Measuring, marking out, cutting, shaping",
+            "Shaping, cutting, measuring, marking out",
+            "Cutting, marking out, shaping, measuring",
+            "Marking out, cutting, measuring, shaping",
+          ],
+          correctIndex: 0,
+          difficulty: "Medium",
+          explanation: "Measuring establishes dimensions, marking out transfers them onto the material, cutting separates the components, and shaping refines their final form.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel careerJhs3S2Ss1Lesson3IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS3_s2_ss1_L3/7. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. What is the main purpose of testing a paper prototype before making a final compliant artefact?",
+          options: [
+            "To produce unusable workshop waste",
+            "To identify and fix design errors cheaply",
+            "To avoid using metric measuring rules",
+            "To make the final model totally fireproof",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "Testing a low-cost paper prototype reveals design problems early, allowing corrections before materials and time are spent on the final artefact.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. When appraising a cardboard document wallet, which test best evaluates structural performance?",
+          options: [
+            "Submerging the entire wallet in deep water",
+            "Leaving the wallet outdoors under torrential rain",
+            "Exposing the wallet panels to direct open flame",
+            "Loading it with maximum papers to check seams",
+          ],
+          correctIndex: 3,
+          difficulty: "Medium",
+          explanation: "Loading the wallet with the maximum intended number of papers checks whether its seams and panels can withstand normal use without splitting or deforming.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. Which question represents an effective self-reflection inquiry after completing an artefact?",
+          options: [
+            "How effectively did I handle tools and materials?",
+            "Can this paper box conduct electric power?",
+            "Will this cardboard folder survive a fire?",
+            "Why did my classmates finish earlier than me?",
+          ],
+          correctIndex: 0,
+          difficulty: "Easy",
+          explanation: "Reflecting on tool and material handling helps the maker identify strengths, recognise mistakes, and improve fabrication skills.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. Why is constructive peer feedback valuable during a classroom gallery walk?",
+          options: [
+            "It forces students to copy identical designs",
+            "It provides actionable ideas to improve work",
+            "It ensures that no measuring tools are needed",
+            "It proves that finished products never fail",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "Constructive peer feedback identifies specific strengths and weaknesses and suggests practical improvements to the design or craftsmanship.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel careerJhs3S2Ss1Lesson2IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS3_s2_ss1_L2/7. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. What is the main danger of applying excessive liquid PVA glue to thin bond paper?",
+          options: [
+            "The paper will emit poisonous fumes",
+            "The paper surface will wrinkle and buckle",
+            "The paper turns completely brittle and snaps",
+            "The adhesive refuses to dry for several weeks",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "Excess liquid PVA glue adds moisture to thin paper, causing the fibres to swell unevenly and the sheet to wrinkle or buckle.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. Which sequence shows the correct order of operations when making a folded card artefact?",
+          options: [
+            "Measure, mark, cut, score, join, finish",
+            "Finish, join, cut, score, mark, measure",
+            "Cut, measure, join, score, mark, finish",
+            "Score, join, mark, cut, measure, finish",
+          ],
+          correctIndex: 0,
+          difficulty: "Medium",
+          explanation: "Measuring and marking establish accurate dimensions before cutting. Scoring prepares neat folds, joining assembles the artefact, and finishing decorates and protects it.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. Which hand tool is specifically designed to cut large textile pieces cleanly without bunching the weave?",
+          options: [
+            "Rotary wood saw",
+            "Sheet metal cold chisel",
+            "Tailor's shears",
+            "Utility craft knife",
+          ],
+          correctIndex: 2,
+          difficulty: "Easy",
+          explanation: "Tailor's shears have long, sharp blades designed to cut fabric cleanly while keeping the cloth flat and preventing the weave from bunching.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. Why is clear varnish applied over the outer cover of an illustrated paper book?",
+          options: [
+            "To make the pages conduct electrical current",
+            "To prevent the book from opening completely",
+            "To protect against stains, oil, and moisture",
+            "To make the cardboard pages heavier for storage",
+          ],
+          correctIndex: 2,
+          difficulty: "Medium",
+          explanation: "Clear varnish forms a protective surface coating that helps keep stains, oil, and moisture from damaging the illustrated paper cover.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel careerJhs3S2Ss1Lesson1IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS3_s2_ss1_L1/8. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. Which property makes compliant materials uniquely suitable for making origami and folded carton packages?",
+          options: [
+            "Extreme thermal resistance",
+            "Ability to fold without cracking",
+            "High electrical conductivity",
+            "Complete water impermeability",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "Compliant materials bend and fold without cracking, allowing paper and card to form origami shapes and carton packages.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. When designing a durable menu card for an open-air chop bar, which environmental factor most strongly influences the choice of paper coating?",
+          options: [
+            "Exposure to grease and humid air",
+            "Total weight of the wooden table",
+            "Atmospheric barometric pressure",
+            "Loudness of surrounding traffic",
+          ],
+          correctIndex: 0,
+          difficulty: "Medium",
+          explanation: "Grease and moisture can stain and weaken paper, so the coating should protect the menu card from these conditions.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. An apprentice struggles to cut clean straight edges on three-millimetre dense greyboard using standard blunt scissors. What selection factor was overlooked?",
+          options: [
+            "Cultural meaning of greyboard",
+            "Fire safety rating of paper",
+            "Colour tone of the board core",
+            "Compatibility with user tools",
+          ],
+          correctIndex: 3,
+          difficulty: "Medium",
+          explanation: "Dense greyboard requires suitable sharp cutting tools. Material thickness and hardness must match the tools available to the maker.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. Why is locally manufactured Manila card preferred over imported craft foam for school project folders in Ghana?",
+          options: [
+            "It is totally fire retardant",
+            "It is far more affordable and accessible",
+            "It lasts longer than metal sheets",
+            "It repels heavy rainfall outdoors",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "Locally manufactured Manila card is readily available and affordable, making it a practical choice for school project folders.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel careerJhs3S1Ss3Lesson3IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS3_s1_ss3_L3/7. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. How does the use of an improved cookstove help protect the eyesight of home cooks?",
+          options: [
+            "It emits bright visible lighting",
+            "It eliminates harsh smoke fumes",
+            "It keeps cooking pots upright",
+            "It cools down cooking liquids",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "Reducing smoke exposure helps protect cooks from eye irritation and inflammation caused by fumes and fine particles.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. Which household group receives the highest health protection from adopting clean cooking technologies?",
+          options: [
+            "Women and young home children",
+            "Commercial transport drivers",
+            "High school athletic coaches",
+            "Office workers in city banks",
+          ],
+          correctIndex: 0,
+          difficulty: "Easy",
+          explanation: "Women who cook and young children who spend time near cooking areas benefit from reduced exposure to household smoke.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. Why do improved cookstoves reduce daily household expenses for Ghanaian families?",
+          options: [
+            "They cook food using salt water",
+            "They are distributed without cost",
+            "They require much less fuel",
+            "They need no cleaning or care",
+          ],
+          correctIndex: 2,
+          difficulty: "Easy",
+          explanation: "Improved cookstoves use fuel more efficiently, so families spend less on wood or charcoal to prepare meals.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. What happens to deforestation rates when a community switches to improved biomass stoves?",
+          options: [
+            "Forest destruction slows down",
+            "Tree cutting doubles weekly",
+            "All bushlands dry out faster",
+            "Forest fires erupt naturally",
+          ],
+          correctIndex: 0,
+          difficulty: "Medium",
+          explanation: "Using less biomass fuel reduces demand for firewood and charcoal, helping slow the cutting of trees.",
+        ),
+        IndependentPracticeQuestion(
+          question: "5. Which raw material can be converted into clean biomass briquettes instead of being discarded?",
+          options: [
+            "Crushed industrial glass",
+            "Old scrap iron pipes",
+            "Agricultural groundnut shells",
+            "Melted rubber motor tyres",
+          ],
+          correctIndex: 2,
+          difficulty: "Easy",
+          explanation: "Groundnut shells are agricultural biomass that can be compressed into fuel briquettes, making use of crop residues.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel careerJhs3S1Ss3Lesson2IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS3_s1_ss3_L2/7. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. What is the primary feature that makes clean energy beneficial for the environment?",
+          options: [
+            "It releases no harmful atmospheric emissions",
+            "It requires expensive imported minerals",
+            "It produces heavy clouds of grey smoke",
+            "It relies on burning ancient coal beds",
+          ],
+          correctIndex: 0,
+          difficulty: "Easy",
+          explanation: "Clean energy reduces harmful atmospheric emissions and helps protect the environment from air pollution.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. Which material is used inside a Gyapa stove to insulate the burning fuel?",
+          options: [
+            "Pounded aluminium sheets",
+            "Fired ceramic clay liner",
+            "Woven bamboo plant fibre",
+            "Recycled plastic pellets",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "The fired ceramic clay liner insulates the combustion chamber, reducing heat loss through the sides of the stove.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. Which of the following is classified as an improved clean cooking fuel?",
+          options: [
+            "Untreated damp firewood logs",
+            "Crushed raw motor car tyres",
+            "Compressed biomass briquettes",
+            "Dried green cassava leaves",
+          ],
+          correctIndex: 2,
+          difficulty: "Medium",
+          explanation: "Compressed biomass briquettes turn agricultural waste into a dense, uniform fuel that can burn more efficiently in a suitable stove.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. Why do traditional three-stone fires create high amounts of indoor smoke?",
+          options: [
+            "The wood burns too quickly and evenly",
+            "The fire receives far too much oxygen",
+            "The fuel undergoes incomplete burning",
+            "The stones absorb all carbon gases",
+          ],
+          correctIndex: 2,
+          difficulty: "Medium",
+          explanation: "Incomplete burning leaves unburned carbon particles and other pollutants that enter the air as smoke.",
+        ),
+        IndependentPracticeQuestion(
+          question: "5. How does switching to an improved cookstove support local forests?",
+          options: [
+            "It reduces the cutting of trees for fuel",
+            "It increases the demand for raw timber",
+            "It dries out wet forest soil rapidly",
+            "It encourages clearing bushes for roads",
+          ],
+          correctIndex: 0,
+          difficulty: "Easy",
+          explanation: "Improved cookstoves use less wood to cook the same amount of food, reducing the demand to cut trees for fuel.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel
+careerJhs3S1Ss3Lesson1IndependentQuizData = IndependentPracticeModel(
+  audioPath: "assets/audio/career/JHS3_s1_ss3_L1/7. INDEPENDENT PRACTICE.mp3",
+  questions: [
+    IndependentPracticeQuestion(
+      question: "1. Which of the following is an immediate danger caused by choked street drains during heavy rainfall?",
+      options: [
+        "Increase in topsoil fertility",
+        "Rapid flooding of roads",
+        "Clean underground water",
+        "Fast movement of runoff",
+      ],
+      correctIndex: 1,
+      difficulty: "Easy",
+      explanation: "Choked drains prevent rainwater from flowing away, causing water to build up and rapidly flood roads.",
+    ),
+    IndependentPracticeQuestion(
+      question: "2. What is the primary danger of leaving uncovered human excreta near open water bodies?",
+      options: [
+        "Spread of waterborne illness",
+        "Production of organic fuel",
+        "Growth of tall shade trees",
+        "Loss of soil moisture level",
+      ],
+      correctIndex: 0,
+      difficulty: "Easy",
+      explanation: "Runoff can carry pathogens from exposed human excreta into water bodies, spreading waterborne illness.",
+    ),
+    IndependentPracticeQuestion(
+      question: "3. Which practical step best prevents littering on school compound pathways?",
+      options: [
+        "Burning leaves every morning",
+        "Banning all morning meals",
+        "Placing waste bins visibly",
+        "Sweeping only once a month",
+      ],
+      correctIndex: 2,
+      difficulty: "Easy",
+      explanation: "Visible, accessible waste bins give students a convenient place to dispose of rubbish and help keep pathways clean.",
+    ),
+    IndependentPracticeQuestion(
+      question:
+          "4. How does waste sorting at school assist the local environment?",
+      options: [
+        "It speeds up waste decay",
+        "It makes garbage piles smell",
+        "It allows reuse of plastics",
+        "It creates heavy smoke daily",
+      ],
+      correctIndex: 2,
+      difficulty: "Medium",
+      explanation: "Sorting waste separates plastics from other rubbish so they can be collected for reuse or recycling.",
+    ),
+    IndependentPracticeQuestion(
+      question: "5. Which disease is directly transmitted through water contaminated by human sewage?",
+      options: ["Measles", "Sickle cell", "Ringworm", "Cholera"],
+      correctIndex: 3,
+      difficulty: "Easy",
+      explanation: "Cholera bacteria can spread when people drink water contaminated by infected human sewage.",
+    ),
+  ],
+);
+
+final IndependentPracticeModel careerJhs3S1Ss2Lesson3IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS3_s1_ss2_L3/7. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. What is the primary danger of stacking storage boxes in front of a workshop exit door?",
+          options: [
+            "Floor tiles become scratched up",
+            "It blocks escape during fires",
+            "Natural room lighting is blocked",
+            "Heavy dust collects on timber",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "Boxes stacked in front of an exit obstruct the escape route and can prevent people leaving safely during a fire.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. What must be done first before attempting any physical repair on a damaged electrical flex?",
+          options: [
+            "Disconnect the plug from power",
+            "Wrap tape around the rubber cord",
+            "Strip the wires using sharp shears",
+            "Sand down exposed copper metal",
+          ],
+          correctIndex: 0,
+          difficulty: "Easy",
+          explanation: "Disconnecting the plug isolates the equipment from power before any repair work by a qualified person.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. Why are bold warning tags attached to broken equipment in a technical workshop?",
+          options: [
+            "To record daily equipment costs",
+            "To show which student owns tool",
+            "To stop others from using them",
+            "To clean grease from handles",
+          ],
+          correctIndex: 2,
+          difficulty: "Easy",
+          explanation: "A clear warning tag identifies defective equipment and warns others not to use it until it has been made safe.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. Which environmental condition is most critical when using gas burners in a food laboratory?",
+          options: [
+            "High acoustic wall insulation",
+            "Soft decorative table lamps",
+            "Thick carpets across floors",
+            "Adequate cross air ventilation",
+          ],
+          correctIndex: 3,
+          difficulty: "Medium",
+          explanation: "Adequate cross-ventilation helps prevent unburnt gas from accumulating in the food laboratory.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel careerJhs3S1Ss2Lesson2IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS3_s1_ss2_L2/7. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. Which piece of protective gear should be worn to protect hearing when operating a noisy timber machine?",
+          options: [
+            "Insulated welding shields",
+            "Heavy over-ear earmuffs",
+            "Clear acrylic visors",
+            "Filtered cotton masks",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "Heavy over-ear earmuffs protect hearing by reducing exposure to loud machine noise.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. What is the primary function of wearing steel-capped boots on an active construction or woodwork site?",
+          options: [
+            "To absorb loud floor noise",
+            "To make walking faster",
+            "To stop foot drop injuries",
+            "To warm up cold surfaces",
+          ],
+          correctIndex: 2,
+          difficulty: "Easy",
+          explanation: "Steel toe caps help protect the toes from injuries caused by heavy objects falling onto the feet.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. Which small protective item is worn over the fingertip to prevent needle punctures during clothing construction?",
+          options: [
+            "Metal sewing thimble",
+            "Plastic finger splint",
+            "Padded leather glove",
+            "Rubber wrist band",
+          ],
+          correctIndex: 0,
+          difficulty: "Easy",
+          explanation: "A metal sewing thimble shields the fingertip when pushing a needle through fabric.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. Why must oversized, loose-fitting gloves be avoided when working near rotating machinery spindles?",
+          options: [
+            "They discolor clean materials",
+            "They cause heavy skin rash",
+            "They can get tangled in gears",
+            "They block all airflow inside",
+          ],
+          correctIndex: 2,
+          difficulty: "Medium",
+          explanation: "Loose gloves can catch in rotating gears or spindles and pull the hand into moving machinery.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel careerJhs3S1Ss1Lesson2IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS3_s1_ss1_L2/7. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. What is the primary definition of food hygiene in Career Technology?",
+          options: [
+            "Cooking meals with very expensive ingredients",
+            "Keeping food safe from production to eating",
+            "Serving meals only in brightly coloured plates",
+            "Boiling all kitchen tools in chemical agents",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "Food hygiene involves keeping food safe and clean at every stage, from production and preparation to serving and eating.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. Which practice directly prevents cross-contamination during food preparation?",
+          options: [
+            "Using the same knife for raw fish and salad",
+            "Wiping raw meat juices with your work apron",
+            "Using separate boards for meat and fresh fruit",
+            "Leaving uncovered cooked food close to the sink",
+          ],
+          correctIndex: 2,
+          difficulty: "Medium",
+          explanation: "Separate chopping boards prevent harmful micro-organisms from raw meat transferring to fresh fruit that may be eaten without cooking.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. What must every student do immediately before touching food in the lab?",
+          options: [
+            "Wash hands thoroughly using soap and water",
+            "Wipe their palms with a dry wiping napkin",
+            "Comb their hair over the food counter table",
+            "Spray heavy chemical fragrance on uniforms",
+          ],
+          correctIndex: 0,
+          difficulty: "Easy",
+          explanation: "Washing hands thoroughly with soap and water removes dirt and germs before they can contaminate food.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. Why should kitchen waste bins be emptied at the close of every practical day?",
+          options: [
+            "To make space for students' school bags",
+            "To prevent pests and stop bad smell build-up",
+            "To allow cool air to blow across the floor",
+            "To reduce the weight of kitchen cupboards",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "Removing kitchen waste daily prevents unpleasant odours and discourages flies, rodents, and other pests from entering the food laboratory.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel
+careerJhs3S1Ss1Lesson1IndependentQuizData = IndependentPracticeModel(
+  audioPath: "assets/audio/career/JHS3_s1_ss1_L1/7. INDEPENDENT PRACTICE.mp3",
+  questions: [
+    IndependentPracticeQuestion(
+      question:
+          "1. What is the main foundation upon which good grooming is built?",
+      options: [
+        "Wearing expensive shoes",
+        "Practising body hygiene",
+        "Talking with loud voices",
+        "Carrying foreign bags",
+      ],
+      correctIndex: 1,
+      difficulty: "Easy",
+      explanation: "Body hygiene keeps the body clean and free from dirt and odours, providing the foundation for good grooming.",
+    ),
+    IndependentPracticeQuestion(
+      question:
+          "2. Which habit best demonstrates good posture in the classroom?",
+      options: [
+        "Leaning across the shared wooden bench",
+        "Resting the chin directly on the desk",
+        "Sitting upright with shoulders relaxed",
+        "Slouching backward on the classroom chair",
+      ],
+      correctIndex: 2,
+      difficulty: "Easy",
+      explanation: "Sitting upright with relaxed shoulders shows good posture, confidence, and alertness in class.",
+    ),
+    IndependentPracticeQuestion(
+      question: "3. How should a well-groomed student speak during a group discussion?",
+      options: [
+        "Using a polite, calm, and clear tone",
+        "Shouting over other group members",
+        "Whispering so nobody hears ideas",
+        "Staying silent throughout the talk",
+      ],
+      correctIndex: 0,
+      difficulty: "Easy",
+      explanation: "A polite, calm, and clear tone communicates respect and allows group members to understand the speaker's ideas.",
+    ),
+    IndependentPracticeQuestion(
+      question: "4. Which action represents acceptable table manners during a class meal?",
+      options: [
+        "Chewing food with the mouth wide open",
+        "Taking food from another plate randomly",
+        "Chewing quietly with the lips closed",
+        "Speaking loudly while swallowing soup",
+      ],
+      correctIndex: 2,
+      difficulty: "Easy",
+      explanation: "Chewing quietly with closed lips prevents food from scattering and makes shared meals pleasant for others.",
+    ),
+  ],
+);
+
 final IndependentPracticeModel careerJhs2S6Ss2Lesson1IndependentQuizData =
     IndependentPracticeModel(
       audioPath:

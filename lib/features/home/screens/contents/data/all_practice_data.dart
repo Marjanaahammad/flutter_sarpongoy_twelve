@@ -1,5 +1,741 @@
 import '../model/practice_model.dart';
 
+final PracticeModel careerJhs3S5Ss2Lesson2PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS3_s5_ss2_L2/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Why is a graphical problem analysis chart, such as a spider diagram, useful before conducting design research?",
+      answer: "It breaks a complex problem into key visual sub-factors (such as user, function, materials, and safety), helping the designer formulate clear research questions without overlooking important requirements.",
+      explanation: "A graphical chart visually organizes all components of a design challenge, ensuring that subsequent investigations, interviews, and observations target every necessary detail.",
+    ),
+    PracticeQuestion(
+      scenario: "2. What is the primary difference between gathering information from primary sources and gathering information from secondary sources?",
+      answer: "Primary sources provide firsthand data collected directly from real users through questionnaires, interviews, and site observations, while secondary sources provide secondhand data collected from existing books, reports, or internet sources.",
+      explanation: "Primary research reveals specific local conditions and immediate user opinions, whereas secondary research helps the designer understand general principles, standard measurements, and previously invented solutions.",
+    ),
+    PracticeQuestion(
+      scenario: "3. Why must design specifications be written with precise, measurable values rather than vague, general statements?",
+      answer: "Measurable values provide objective criteria that can be tested, measured, and verified to confirm whether the finished product actually satisfies the user requirements.",
+      explanation: "Vague terms like \"strong\" or \"cheap\" cannot be tested accurately, but quantitative values such as \"holds 50 kilograms\" or \"costs under eighty Cedis\" allow clear evaluation during testing.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs3S5Ss2Lesson1PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS3_s5_ss2_L1/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. What is the fundamental difference between a user's need and a user's want in design?",
+      answer: "A need is an essential requirement for survival, safety, health, or performing a basic task, whereas a want is a non-essential desire or luxury that adds personal preference or comfort.",
+      explanation: "In design, solving a true need is the primary priority because failure to meet a need causes hardship or dysfunction, whereas leaving a want unfulfilled does not prevent basic life or work.",
+    ),
+    PracticeQuestion(
+      scenario: "2. Why should a designer observe and interview community members before attempting to design a product?",
+      answer: "To understand the real challenges, daily habits, and environmental constraints from the perspective of the people who will actually use the artefact.",
+      explanation: "Designers often make false assumptions if they stay in a workshop. Speaking with and observing users reveals the actual problems, physical limitations, and local resources available.",
+    ),
+    PracticeQuestion(
+      scenario: "3. What are the three essential components that must be present in an effective design brief?",
+      answer: "The target user, the primary functional requirement (what problem it solves), and the key operational constraints or conditions (such as cost, safety, or portability).",
+      explanation: "A design brief must clearly declare who the product is for, what it must achieve, and under what practical boundaries the design must operate.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs3S5Ss1Lesson4PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS3_s5_ss1_L4/7. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Explain why the front view of an object is always drawn before any other view when producing an orthographic projection.",
+      answer: "The front view establishes the overall length and height, providing the base lines from which all other views are projected.",
+      explanation: "Drawing the front view first allows the draughtsperson to project vertical lines for the plan view and horizontal lines for the side view, ensuring accurate alignment.",
+    ),
+    PracticeQuestion(
+      scenario: "2. Describe how a 45-degree mitre line is used when transferring measurements between views in orthographic projection.",
+      answer: "It reflects horizontal depth lines from the plan view into vertical lines that define the width of the side view.",
+      explanation: "Drawing a 45-degree line enables a draughtsperson to transfer depth dimensions accurately without measuring with a ruler a second time.",
+    ),
+    PracticeQuestion(
+      scenario: "3. State two essential rules to follow when adding dimension lines to a finished technical orthographic drawing.",
+      answer: "Leave a small gap between the object and extension lines, and place numbers neatly above the dimension line.",
+      explanation: "Extension lines must not touch the outline to avoid confusion, and numbers must sit above thin continuous dimension lines terminated by sharp arrowheads.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs3S5Ss1Lesson3PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS3_s5_ss1_L3/7. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Explain the difference between the placement of the plan view in first angle projection and its placement in third angle projection.",
+      answer: "In first angle projection, the plan view is drawn below the front view, while in third angle projection, the plan view is drawn above the front view.",
+      explanation: "First angle projects the top view through the object onto the plane underneath, whereas third angle projects the top view directly upward onto the plane above.",
+    ),
+    PracticeQuestion(
+      scenario: "2. What two geometric shapes make up the standard symbol used to indicate orthographic projection systems?",
+      answer: "A tapered trapezium representing a truncated cone and two concentric circles representing its end view.",
+      explanation: "The symbol depicts a cone with its apex cut off, showing the side view as a trapezium and the end view as two concentric circles.",
+    ),
+    PracticeQuestion(
+      scenario: "3. State two reasons why manufacturers prefer orthographic projection drawings over three-dimensional pictorial sketches.",
+      answer: "Orthographic drawings show true dimensions without distortion and reveal internal hidden details clearly.",
+      explanation: "Pictorial drawings distort angles and lengths to create a three-dimensional appearance, while orthographic views present accurate measurements for fabrication.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs3S5Ss1Lesson2PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS3_s5_ss1_L2/7. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Describe how a technical student locates the apex vertex for each triangular face when drawing a square pyramid development.",
+      answer: "Find the midpoint of the base edge, draw a perpendicular guideline outward, and measure the slant height along that line.",
+      explanation: "Locating the midpoint ensures the triangle is symmetrical, and measuring the slant height along the perpendicular guideline sets the exact height of the apex.",
+    ),
+    PracticeQuestion(
+      scenario: "2. Explain the functional difference between solid lines and dashed lines on a technical surface development drawing.",
+      answer: "Solid lines indicate boundaries to be cut, whereas dashed lines indicate seams to be scored and folded.",
+      explanation: "Technical drawing standards use dark continuous outlines for outer cuts and broken or dashed lines for interior fold lines.",
+    ),
+    PracticeQuestion(
+      scenario: "3. Why is it necessary to score the fold lines of a cardboard development before assembling the final artefact?",
+      answer: "Scoring compresses the cardboard fibres along the line, allowing it to bend cleanly without tearing or wrinkling.",
+      explanation: "Running a blunt point along fold lines prevents the card from cracking or creasing irregularly during manual bending.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs3S5Ss1Lesson1PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS3_s5_ss1_L1/7. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Explain the main geometric difference between the side faces of a prism and the side faces of a pyramid.",
+      answer: "The side faces of a prism are always rectangles, whereas the side faces of a pyramid are always triangles meeting at an apex.",
+      explanation: "Prisms connect two matching parallel bases using rectangular walls, while pyramids rise from a single base using triangular walls that converge at a top vertex.",
+    ),
+    PracticeQuestion(
+      scenario: "2. When viewing a regular square prism and a regular square pyramid from the front at eye level, what shape does each object present?",
+      answer: "The square prism presents a rectangular front view, whereas the square pyramid presents a triangular front view.",
+      explanation: "A prism has straight vertical edges producing a rectangular outline, while a pyramid has sloping edges converging to a point, producing a triangular outline.",
+    ),
+    PracticeQuestion(
+      scenario: "3. State two practical reasons why a sheet metal worker in Suame Magazine should draw a surface development before cutting metal sheets.",
+      answer: "Drawing a surface development minimises material waste and saves time during production.",
+      explanation: "A planned flat layout prevents cutting errors that ruin expensive sheet metal and allows the fabricator to work rapidly using an accurate template.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs3S4Ss1Lesson3PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS3_s4_ss1_L3/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. A student team is building a working model haulage cart for a school science fair. The design brief requires the cart to be propelled across a classroom floor using an onboard mechanism powered by a falling counterweight tied to a string. Which two mechanisms should the team combine to transfer the downward pull of the falling weight into forward axle rotation, and which materials are best suited for the chassis frame and wheel axles?",
+      answer: "The team should combine a fixed overhead pulley (to redirect the pulling tension of the falling counterweight cord) with an axle-mounted drum or a chain-and-sprocket system (to convert the cord tension directly into forward axle rotation). For the chassis and wheel axles, they should select resistant materials, using timber offcuts for the chassis frame to ensure structural rigidity and smooth hardwood dowels or steel bicycle spokes for the wheel axles to resist bending and wear.",
+      explanation: "A pulley redirects the linear downward gravitational pull of the falling mass, while a spool or sprocket transfers this tension directly into axle drive torque. Resistant materials like wood and steel are essential for axles and frames because compliant materials would bend and cause excessive friction or wheel misalignment.",
+    ),
+    PracticeQuestion(
+      scenario: "2. In an animated school toy project, a student wants to create an articulating crazy snake whose head snaps forward while its jaw drops open whenever a manual handle is turned. Explain how combining a crank mechanism with an expanding scissor linkage can achieve this action.",
+      answer: "The manual handle forms a crank that converts circular hand sweeping motion into rotating shaft torque. Connecting the crank pin to the base of an expanding scissor linkage transforms this continuous circular stroke into a rapid, back-and-forth linear thrust that extends the snake's body forward and pushes a secondary pivot rod to drop the jaw.",
+      explanation: "Cranks are ideal input converters for changing human sweeping effort into mechanical rotation, which can then cycle an articulating linkage back and forth through expanding strokes.",
+    ),
+    PracticeQuestion(
+      scenario: "3. A student constructs a model timber crane combining an input crank with a double-pulley hoist. When lifting a 500-gram stone, the student notices that the timber frame twists sideways and the nylon hoist cord repeatedly slips off the pulley wheel groove. Identify the specific fabrication defects causing this failure and describe how to modify the project.",
+      answer: "The defects are an unbraced, structurally weak crane frame that flexes under tension and misaligned or loose pulley sheaves that let the cord derail. The student should modify the frame by adding diagonal cross-braces across the timber uprights to prevent twisting, and realign the pulley axle, ensuring the grooved wheel sits centered and secure between parallel mounting brackets.",
+      explanation: "Testing under load reveals frame deflection and misalignment. Diagonal triangulation stiffens structural frames against rotational torsion, while centered, well-bracketed pulleys keep tensile cords running securely inside their grooves.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs3S4Ss1Lesson2PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS3_s4_ss1_L2/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. A food processing workshop in Techiman is deciding between a flat rubber belt pulley and a steel chain and sprocket to connect a 5-horsepower electric motor to a heavy cassava grating drum. Which mechanism should they select if they must guarantee that the grater drum never stalls or slips when heavy batches of wet cassava roots are dropped inside, and what maintenance must they plan for?",
+      answer: "They should select a steel chain and sprocket system because its interlocking teeth provide positive drive that cannot slip under heavy, wet loads. For ongoing maintenance, they must regularly lubricate the chain links with clean oil or grease and adjust the axle tension to prevent chain slack and tooth jumping.",
+      explanation: "Belts and pulleys depend on surface friction and can slip under heavy loading, especially in moist agricultural environments. Chain drives eliminate slippage, but require periodic oiling and tension monitoring.",
+    ),
+    PracticeQuestion(
+      scenario: "2. In an automotive steering assembly, explain how a rack and pinion mechanism operates to turn the vehicle's front road wheels when the driver rotates the steering wheel.",
+      answer: "The driver's steering wheel turns a circular pinion gear at the base of the steering column. The pinion teeth mesh with a horizontal toothed rack bar, converting the rotary turning motion of the wheel into linear sideways motion that pushes and pulls the wheel steering linkages.",
+      explanation: "The rack and pinion is a dedicated mechanism designed specifically to convert rotational movement directly into linear movement with minimal backlash.",
+    ),
+    PracticeQuestion(
+      scenario: "3. A student constructs a model timber crane using a single fixed pulley at the top of a wooden tower. The student notices that lifting a 10-kilogram weight requires pulling down with the exact same 10 kilograms of effort. Why does this setup provide no mechanical advantage, and what is its primary benefit?",
+      answer: "A single fixed pulley has a mechanical advantage of one because the load is supported by only a single line loop, meaning the effort equals the load. Its primary benefit is directional: it allows the operator to pull downward using body weight to hoist the load upward.",
+      explanation: "A fixed pulley wheel only redirects the tensile force line; it does not distribute the load across multiple moving lines. To multiply force, a movable pulley block must be added into the system.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs3S4Ss1Lesson1PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS3_s4_ss1_L1/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. A farmer in the Afram Plains uses a pair of heavy hand-held shears to prune thick branches in an orchard. Identify the primary mechanism forming these shears and describe how the arrangement helps the farmer cut tough wood.",
+      answer: "The shears operate as a pair of levers connected at a central pivot point (fulcrum). Because the handles are significantly longer than the cutting blades, the input effort applied by the farmer's hands is multiplied into a much larger output cutting force at the blades.",
+      explanation: "Cutting shears are double levers. The pivot pin serves as the shared fulcrum. Applying effort along long handles moves through a greater distance to produce an amplified shearing force over the short distance of the jaws.",
+    ),
+    PracticeQuestion(
+      scenario: "2. Explain how a hand-operated metal bench vice in a school workshop uses a screw mechanism to hold a piece of wood securely during sawing.",
+      answer: "The bench vice contains a central threaded screw shaft connected to a sliding jaw. When the operator turns the vice handle, this rotational effort is converted into a powerful, straight-line clamping force that pushes the jaw firmly against the wood.",
+      explanation: "A screw mechanism converts rotational motion into linear thrust. The helical threads advance through fixed mating threads, creating high mechanical advantage and strong holding friction that resists sliding.",
+    ),
+    PracticeQuestion(
+      scenario: "3. In an automated cocoa sorting machine, a smooth rotating shaft needs to repeatedly lift and drop a sorting gate twice every second without using an electric solenoid. Which mechanism should be installed on the drive shaft, and how does it accomplish this task?",
+      answer: "A cam and follower mechanism should be installed. A shaped cam profile mounted on the spinning shaft pushes the follower gate upward when the high point rotates past, allowing it to drop when the profile recedes.",
+      explanation: "Cams are specifically designed to convert continuous rotary motion into patterned, intermittent reciprocating or up-and-down linear movement.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs3S3Ss5Lesson1PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS3_s3_ss5_L1/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Explain why a shaped facing is selected instead of a straight facing when finishing a curved neckline on a school uniform.",
+      answer: "A shaped facing is cut to match the exact curvature and grain line of the neckline, allowing it to lie flat without pulling or puckering. A straight facing has no give and would wrinkle and twist if forced around a curve.",
+      explanation: "Straight-grain strips resist bending along circular paths, whereas shaped facings duplicate the garment's curves identically.",
+    ),
+    PracticeQuestion(
+      scenario: "2. Describe the essential step a dressmaker must take after stitching a curved facing seam but before turning the facing to the wrong side.",
+      answer: "The dressmaker must clip small notches or snips into the curved seam allowance and trim away bulky corners.",
+      explanation: "Snipping relieves tension in the seam allowance so that the edge can spread or contract smoothly when inverted, preventing puckering on the outside.",
+    ),
+    PracticeQuestion(
+      scenario: "3. State two quality criteria an examiner checks when appraising a specimen with a scalloped edge finish.",
+      answer: "The examiner checks that all scallops are equal in size and depth, and that the finished edge lies flat without puckering.",
+      explanation: "Uniformity across the curves proves accurate marking and cutting, while flatness confirms proper clipping, turning, and pressing.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs3S3Ss4Lesson2PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS3_s3_ss4_l2/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Why is a food blender classified as a labour-saving kitchen appliance?",
+      answer: "It uses electric power and spinning blades to grind ingredients that would otherwise require manual physical effort.",
+      explanation: "A blender replaces human muscle power and hand tools with motorized action, cutting down preparation effort and cooking time.",
+    ),
+    PracticeQuestion(
+      scenario: "2. How does using an electric vegetable slicer help a school canteen serve lunch on time?",
+      answer: "It slices large amounts of vegetables rapidly and evenly, greatly reducing food preparation time.",
+      explanation: "Mechanized cutting handles bulk tasks in seconds rather than hours, streamlining kitchen preparation before students arrive.",
+    ),
+    PracticeQuestion(
+      scenario: "3. State one significant risk a restaurant faces if it relies entirely on electrical kitchen appliances.",
+      answer: "A sudden electrical power outage can stop all food preparation and disrupt business operations.",
+      explanation: "Electrical appliances cannot run during power cuts, which halts kitchen production unless manual tools or generators are available.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs3S3Ss4Lesson1PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS3_s3_ss4_L1/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Why is it financially unwise for a small catering business to buy the cheapest plastic measuring cups available on the market?",
+      answer: "Cheap plastic measuring cups warp, crack, and lose their measurement markings quickly under high kitchen heat, forcing frequent replacement costs.",
+      explanation: "While the initial cost is low, inferior materials fail rapidly in busy kitchens, leading to higher cumulative expenses and inaccurate measurements.",
+    ),
+    PracticeQuestion(
+      scenario: "2. Explain one safety reason why a chef should install a magnetic knife strip or wooden knife block instead of keeping loose knives in a drawer.",
+      answer: "Storing knives in a dedicated block or strip prevents accidental cut injuries when reaching into drawers and protects blade edges from dulling.",
+      explanation: "Loose blades knock against other utensils, blunting their cutting edges and creating a severe hazard for anyone reaching into the drawer.",
+    ),
+    PracticeQuestion(
+      scenario: "3. State why a restaurant manager in Sunyani must check the local availability of replacement seals and blades before purchasing an imported commercial blender.",
+      answer: "Without locally available spare parts, the entire blender becomes unusable as soon as a single seal wears out or a blade dulls.",
+      explanation: "Mechanical kitchen appliances require routine servicing; lacking access to local components leads to costly equipment downtime and wasted investment.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs3S3Ss3Lesson2PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS3_s3_ss3_L2/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Describe the key structural difference between Flemish bond and English bond in brick masonry, and explain why English bond is regarded as stronger.",
+      answer: "Flemish bond alternates headers and stretchers within every individual course, whereas English bond alternates an entire course of stretchers with an entire course of headers. English bond is stronger because the full courses of header bricks tie the front and back thicknesses of the wall together, preventing longitudinal splitting.",
+      explanation: "Staggering entire rows of headers across the wall depth in English bond creates superior inter-brick friction and distributes weight more effectively across the structure than single alternating units.",
+    ),
+    PracticeQuestion(
+      scenario: "2. Explain the sequence of steps a carpenter must follow to assemble a wooden bookshelf using glue and screws without splitting the timber.",
+      answer: "The carpenter must first check all pieces against the cutting list and dry-fit the joints. Next, apply wood glue inside the joints, assemble the shelves, tap them into position with a rubber mallet, and clamp the frame with sash clamps. Finally, drill pilot holes into the joints before driving the wood screws flush with a matching screwdriver.",
+      explanation: "Dry-fitting verifies joint alignment, clamping holds boards square while the adhesive cures, and pilot holes prevent threaded screws from exerting excess outward pressure that splits the wood grain.",
+    ),
+    PracticeQuestion(
+      scenario: "3. Outline three maintenance procedures that must be carried out on an electric sewing machine after completing a garment assembly practical.",
+      answer: "First, disconnect the machine from the power supply. Second, remove the throat plate and brush away accumulated lint from the feed dogs and bobbin race. Third, apply drops of sewing oil to designated mechanical bearings and place a dust cover over the machine for storage.",
+      explanation: "Regular removal of fabric lint prevents mechanical jams, proper lubrication reduces gear wear, and dust covers prevent airborne grit from settling inside the delicate machine components.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs3S3Ss3Lesson1PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS3_s3_ss3_L1/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. A carpenter is assembling the outer frame of a dining chair and needs to join the mortise-and-tenon joints with wood glue. Explain which hammer-like tool should be used to tap the frame pieces together, and which clamping tool should hold the chair frame while the glue dries, giving reasons for your choices.",
+      answer: "The carpenter should use a wooden or rubber mallet to tap the pieces together because its soft face will not dent or split the finished timber. A sash clamp (or G-clamp) should be used to hold the joints tightly under pressure so the glue bonds properly without slipping.",
+      explanation: "Steel claw hammers exert concentrated force that bruises wood fibres, making a rubber or wooden mallet the standard tool for knocking wood joints together. Clamps maintain steady mechanical pressure across the joint surfaces until the chemical bond of the adhesive fully cures.",
+    ),
+    PracticeQuestion(
+      scenario: "2. Explain the mechanical difference between how a seam is joined using a sewing machine versus joining two fabric pieces using fabric glue.",
+      answer: "A sewing machine joins fabric mechanically by interlacing two distinct threads (an upper needle thread and a lower bobbin thread) to form interlocking stitches through the cloth. Fabric glue joins fabric chemically by applying a liquid polymer adhesive that penetrates the textile fibres and hardens to stick the surfaces together without thread.",
+      explanation: "Machine sewing relies on mechanical tension and looped thread structures, whereas fabric adhesives rely on chemical bonding between the surface fibres of the two textile pieces.",
+    ),
+    PracticeQuestion(
+      scenario: "3. During a practical food laboratory session, students are preparing beef burger patties that crumble into loose pieces when placed on the grill pan. Identify two food-grade binding agents from the curriculum that can be added to hold the meat mixture together, and explain how one of them functions.",
+      answer: "The students can add egg white and rolled oats (or tapioca starch) to bind the patties. Egg white works because its albumen proteins uncurl when mixed and coagulate when heated on the grill, transforming from a liquid into a firm solid gel that holds the minced meat together.",
+      explanation: "Albumen in egg whites acts as a heat-activated protein binder, while starches like oats or tapioca absorb juices, swell, and form a gelatinous web that prevents the patties from crumbling.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs3S3Ss2Lesson2PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS3_s3_ss2_L2/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Why must a hacksaw blade always be installed with its teeth pointing forward, away from the handle?",
+      answer: "The hacksaw is designed to cut on the forward pushing stroke, where the user can apply controlled body weight and arm force along the frame. If the teeth face backward, the blade will catch violently on the pulling stroke, buckle, strip teeth, or snap under pressure.",
+      explanation: "Proper blade orientation ensures cutting force aligns with the mechanical design of the frame, clearing chips cleanly and preserving the blade.",
+    ),
+    PracticeQuestion(
+      scenario: "2. Explain the safety hazard created when a craftsperson holds a wooden workpiece in one hand while using a firmer chisel with the other hand.",
+      answer: "If the chisel slips, catches on an uneven grain line, or breaks through the timber suddenly, the sharp cutting edge will travel straight into the holding hand, causing deep cuts or severe nerve damage. The workpiece must always be secured in a vice so both hands remain behind the cutting tool.",
+      explanation: "Workpieces must always be restrained mechanically with vices or clamps so the user's hands remain safely behind the direction of force.",
+    ),
+    PracticeQuestion(
+      scenario: "3. What precautions must be taken regarding the plane iron before beginning to plane a piece of timber, and why?",
+      answer: "The plane iron must be inspected to ensure it is sharp, free from nicks, and adjusted to project evenly and only a hair's breadth through the mouth of the sole. A blunt or over-projecting iron will tear the wood grain, cause the plane to jam or kick back, and strain the user's wrists.",
+      explanation: "Checking blade sharpness and projection guarantees smooth wood removal, protects timber from gouges, and prevents repetitive strain injuries.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs3S3Ss2Lesson1PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS3_s3_ss2_L1/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Explain why a workshop technician should never use a woodworking tenon saw to cut through a 10 mm mild steel reinforcement rod, citing both tool safety and material properties.",
+      answer: "A tenon saw is designed specifically for soft to medium density timber, with large, relatively soft steel teeth set to clear wood sawdust. Mild steel has much higher density, hardness, and tensile strength than timber. Forcing a tenon saw into steel will instantly dull or snap the teeth, jam the blade, and potentially slip, causing severe lacerations to the worker's hands. A high-speed steel hacksaw must be used instead.",
+      explanation: "Cutting tools must possess significantly higher hardness than the workpiece they are cutting. Mismatched tools ruin cutting edges and create immediate physical hazards in the workshop.",
+    ),
+    PracticeQuestion(
+      scenario: "2. A furniture maker in Sunyani is asked to build outdoor garden benches for a public park. State two distinct reasons why seasoned Teak or Mahogany is preferred over untreated pine or manufactured plywood for this specific product.",
+      answer: "First, dense hardwoods like Teak and Mahogany contain natural oils and dense grain structures that offer superior resistance to moisture, fungal decay, and insect attack when exposed to outdoor weather. Second, manufactured plywood and untreated softwoods delaminate, warp, and rot quickly when exposed to tropical rain and sunlight, leading to structural failure under heavy user loads.",
+      explanation: "Outdoor furniture must satisfy the purpose and function factor by resisting weather elements and humidity variations over long operational lifespans.",
+    ),
+    PracticeQuestion(
+      scenario: "3. Describe the difference between marking out lines on a planed piece of Odum timber versus marking out lines on a sheet of polished brass, naming the specific hand tool required for each material.",
+      answer: "On planed Odum timber, a craftsperson uses a joiner's marking knife or sharp pencil alongside a try square to score or draw visible lines without splitting wood fibres. On polished brass sheet, a pencil line will not adhere or provide sufficient contrast; therefore, a hardened steel scriber is used with an engineer's square to scratch a sharp, permanent line directly into the metal surface.",
+      explanation: "Marking tools must be chosen based on surface texture, hardness, and optical visibility so layout lines remain precise during subsequent cutting and shaping.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs3S3Ss1Lesson2PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS3_s3_ss1_L2/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. A student measuring four hundred millilitres of cooking oil in a food laboratory holds the measuring jug at eye level in the air above a hot frying pan. Explain two major technical errors with this method and describe the correct procedure.",
+      answer: "The student made two errors: measuring directly over the cooking pot, which risks accidental overpouring, and holding the jug in mid-air, which prevents a level, steady reading. The student should place the measuring jug flat on a level tabletop and read the liquid level at eye level before adding it to the pan.",
+      explanation: "Holding a liquid container in free air causes fluid sloshing and tilting, leading to parallax reading errors. Measuring directly above cooking vessels risks spilling excess ingredients into the dish, ruining recipe ratios.",
+    ),
+    PracticeQuestion(
+      scenario: "2. When constructing a timber bookshelf, why must a woodworker wipe sawdust off the stock of a try square before pressing it against the edge of a board?",
+      answer: "Any trapped sawdust between the stock of the try square and the timber face creates a gap that tilts the blade, resulting in an inaccurate line that is not a true ninety-degree right angle.",
+      explanation: "A try square relies on direct, flush contact between the reference face and the stock. Even a tiny grain of wood chip or sawdust forces the blade out of alignment, causing saw cuts that produce crooked joints.",
+    ),
+    PracticeQuestion(
+      scenario: "3. A mason finishes setting out wall trenches during a wet afternoon in Hohoe. State two maintenance operations that must be carried out on the steel pins and surveyor's tape before they are stored in the site office.",
+      answer: "The mason must wipe off wet soil and water using a clean rag, dry both tools thoroughly, and apply a light protective coat of oil to the steel pins to prevent corrosion.",
+      explanation: "Steel pins and tape blades exposed to damp soil rust rapidly if wound up wet. Cleaning, drying, and lightly lubricating metal parts prevents corrosion and keeps graduation marks readable.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs3S3Ss1Lesson1PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS3_s3_ss1_L1/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. An artisan in Koforidua needs to mark a series of identical fifty-centimetre measurements along the foundation trench of a new school storehouse. Explain why using a surveyor's tape is more appropriate for this task than using a thirty-centimetre steel rule.",
+      answer: "A surveyor's tape provides a continuous, long-distance measuring blade up to one hundred metres, whereas a thirty-centimetre steel rule would require multiple repositionings that accumulate progressive measurement errors along the trench.",
+      explanation: "Moving a short thirty-centimetre steel rule repeatedly over long outdoor distances introduces handling drift and human alignment error at every junction. A continuous tape measure preserves accurate linear measurement across long building distances in a single setup.",
+    ),
+    PracticeQuestion(
+      scenario: "2. Explain the specific operational difference between using a marking knife and using a carpenter's pencil when scribing a cut line across timber grain in a woodworking project.",
+      answer: "A marking knife cuts into and severs the surface wood fibres to prevent grain breakout during sawing, while a carpenter's pencil only deposits graphite on top of the surface without scoring the fibres.",
+      explanation: "When sawing across timber, the teeth of the saw can lift and splinter surface grain. Scoring a line beforehand with a sharp marking knife pre-cuts the upper cell layer, ensuring clean shoulders on the finished joint that graphite marks cannot provide.",
+    ),
+    PracticeQuestion(
+      scenario: "3. A metal fabricator in Suame Magazine is preparing to drill four fastener holes into an iron plate. Describe why striking a centre punch at the cross-line intersections is necessary before starting the drilling machine.",
+      answer: "The centre punch creates a conical dimple in the metal surface that holds the drill bit point in place, preventing the rotating bit from wandering off location when drilling begins.",
+      explanation: "High-speed twist drills have a chisel edge that easily slides or skids across smooth metal surfaces. The conical indentation created by a ninety-degree centre punch guides the drill bit tip into the exact layout coordinates.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs3S2Ss4Lesson2PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS3_s2_ss4_L2/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Explain two important reasons why meals prepared for a two-year-old child should be soft, nutrient-dense, and served in small, frequent portions rather than as a single heavy plate.",
+      answer: "1. A toddler has a very small stomach capacity, meaning bulky, heavy starches will fill their stomach before they absorb enough daily calories and vital nutrients.\n2. Toddlers have developing teeth and smaller airways, requiring soft, moist food to enable safe chewing and prevent life-threatening choking accidents.",
+      explanation: "Young children experience rapid physical growth requiring concentrated protein and energy. Because their gastric capacity is limited and their chewing abilities are still developing, soft, energy-dense meals distributed throughout the day ensure proper development without choking risks.",
+    ),
+    PracticeQuestion(
+      scenario: "2. Adolescent girls require higher daily amounts of iron than adolescent boys. Identify the physiological reason for this difference and name two local Ghanaian food items that supply this nutrient.",
+      answer: "Physiological Reason: Adolescent girls lose blood regularly each month through menstruation, requiring extra dietary iron to replace lost haemoglobin and prevent anaemia.\nLocal Food Items: Kontomire (cocoyam leaves) and cowpeas (black-eyed beans).",
+      explanation: "Menstrual blood loss depletes iron reserves in the body, leading to weakness and fatigue if not replaced. Incorporating iron-dense local plant foods like kontomire and legumes, especially alongside vitamin C, restores iron levels effectively.",
+    ),
+    PracticeQuestion(
+      scenario: "3. A family is preparing lunch for a seventy-year-old grandmother who has lost several teeth and leads a mostly sedentary lifestyle. State two dietary adjustments that must be made to her meal.",
+      answer: "1. Reduce the portion of heavy, energy-dense carbohydrates and oily fats to match her slower metabolism and lower activity level.\n2. Prepare soft, moist foods such as soft-boiled root crops, mashed vegetables, or tender fish stews that do not require forceful chewing.",
+      explanation: "Sedentary older adults burn fewer calories, so excess starch and fat can lead to unhealthy weight gain. Missing teeth make hard, tough foods difficult to masticate, requiring softer textures for comfortable chewing and smooth digestion.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs3S2Ss4Lesson1PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS3_s2_ss4_L1/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. A cook at a school canteen in Tamale goes to the local market to buy fresh beef for groundnut soup. Describe two clear physical indicators the cook must inspect to verify that the beef is truly fresh and safe for the students.",
+      answer: "1. The meat must have a bright cherry-red to deep-red colour with clean, firm, creamy-white fat, avoiding any brownish or greenish discolouration.\n2. The texture of the flesh must feel firm and elastic to the touch, springing back immediately when pressed, without any slimy, sticky, or wet residue.",
+      explanation: "Fresh meat from healthy animals retains myoglobin, giving it a vibrant red colour. Elasticity in muscle fibres confirms freshness, whereas bacterial breakdown causes meat to lose elasticity, turn discoloured, and develop a slimy surface film and foul odor.",
+    ),
+    PracticeQuestion(
+      scenario: "2. During an inspection of the home economics store cupboard, a student discovers a tin of baked beans with an outward bulge on the top lid. Explain why this canned food item must be condemned and disposed of immediately.",
+      answer: "The canned food item must be condemned and disposed of immediately because the outward bulge indicates severe bacterial contamination inside the hermetically sealed can. Microorganisms have produced gases during spoilage, creating intense pressure, which indicates the likely presence of dangerous foodborne toxins.",
+      explanation: "A bulging or swollen tin occurs when anaerobic bacteria multiply inside the food, decomposing it and producing waste gases like carbon dioxide and hydrogen. Consuming food from a swollen tin exposes individuals to deadly bacterial intoxications such as botulism.",
+    ),
+    PracticeQuestion(
+      scenario: "3. A caterer is selecting fresh whole tilapia from a fishmonger at the Tema Fishing Harbour. State two distinct features the caterer must observe on the head of the fish to confirm its freshness.",
+      answer: "1. The eyes must be prominent, bright, and clear, with transparent corneas and no sunken or milky appearance.\n2. The gills beneath the gill covers must be bright red or deep pink, clean, and moist, without any dull grey, brown, or slimy mucous deposits.",
+      explanation: "As fish deteriorates, blood decomposes and breaks down, causing bright red gills to turn dull brown or greyish-white. Similarly, moisture loss and bacterial activity cause the eyes to collapse inward and turn cloudy. Bright eyes and red gills are definitive signs of recent catch.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs3S2Ss3Lesson2PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS3_s2_ss3_L2/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. A coastal bridge in Ghana suffers from salt-water corrosion and micro-cracking in its concrete support pillars. What smart material should be incorporated into the prototype mix, and how does it function?",
+      answer: "Self-healing concrete containing embedded microcapsules of bacterial spores and nutrients should be used. When water seeps into cracks, the bacteria awaken, produce limestone autonomously, and seal the fissures to prevent internal rebar corrosion.",
+      explanation: "Traditional concrete is a resistant material that cannot mend itself once damaged by coastal salt water. Smart self-healing concrete senses moisture ingress and chemically seals fractures autonomously.",
+    ),
+    PracticeQuestion(
+      scenario: "2. Why must an instructional designer build a rapid cardboard mock-up before constructing a final functional prototype with expensive smart materials?",
+      answer: "A cardboard mock-up allows the designer to test physical dimensions, ergonomics, and structural fit inexpensively before committing costly smart materials to final assembly.",
+      explanation: "Compliant materials like cardboard are low-cost and easy to modify, eliminating dimensional errors early in the design cycle.",
+    ),
+    PracticeQuestion(
+      scenario: "3. During field appraisal, users report that a heat-warning container made with thermochromic ink remains dark even when filled with hot stew. What technical flaw does this indicate, and how should it be corrected?",
+      answer: "The thermochromic ink has an activation temperature set too high, or the container wall is too thick to conduct heat outward; the designer must formulate a lower-threshold pigment or use a thinner, higher-conductivity wall material.",
+      explanation: "Smart thermochromic materials depend entirely on reaching a precise activation temperature; if the thermal transfer rate is insufficient, the visual change will not trigger.",
+    ),
+    PracticeQuestion(
+      scenario: "4. Explain how community feedback gathered during the prototype appraisal stage leads to improved product safety.",
+      answer: "Community members identify practical operational hazards, cultural preferences, and handling difficulties that engineers may overlook in laboratory settings, allowing necessary design adjustments before distribution.",
+      explanation: "Appraisal tests the prototype in authentic real-world contexts, ensuring that the solution matches actual user behavior and local environmental constraints.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs3S2Ss3Lesson1PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS3_s2_ss3_L1/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario:
+          "1. Explain why racing vehicle manufacturers choose carbon fibre instead of mild steel to construct body panels.",
+      answer:
+          "Carbon fibre possesses an exceptionally high strength-to-weight ratio. It provides equivalent or superior structural rigidity to mild steel while reducing total vehicle mass significantly, leading to higher speeds, improved fuel economy, and better handling.",
+      explanation:
+          "Mild steel is strong but very dense and heavy. Carbon fibre is a modern composite engineered to withstand extreme mechanical forces without adding dead weight to the vehicle chassis.",
+    ),
+    PracticeQuestion(
+      scenario:
+          "2. State the key functional difference between a thermochromic feeding spoon and a standard plastic spoon.",
+      answer:
+          "A thermochromic spoon changes its color reversibly when it contacts hot substances above a set temperature, whereas a standard plastic spoon keeps its permanent color regardless of heat changes.",
+      explanation:
+          "Standard plastic is an inactive compliant/resistant polymer with fixed visual properties. Thermochromic plastics are smart materials containing additives that respond directly to thermal energy as a safety indicator.",
+    ),
+    PracticeQuestion(
+      scenario:
+          "3. Describe how a shape-memory alloy like Nitinol operates when used in medical arterial stents or dental braces.",
+      answer:
+          "Nitinol can be compressed or deformed at cool temperatures, and upon warming to human body temperature, it automatically expands and returns to its predetermined shape to apply steady corrective force or keep blood vessels open.",
+      explanation:
+          "Shape-memory alloys use a reversible crystal-phase transformation triggered by thermal changes, allowing them to exert continuous, controlled mechanical pressure without breaking.",
+    ),
+    PracticeQuestion(
+      scenario:
+          "4. Why is reflective micro-bead fabric considered an essential modern material for roadside emergency personnel at night?",
+      answer:
+          "It bounces incoming light from vehicle headlamps directly back toward the driver's eyes, making the wearer instantly visible against dark backgrounds to prevent collisions.",
+      explanation:
+          "Conventional fabrics absorb or scatter incident light in all directions, leaving pedestrians dimly lit. Engineered retro-reflective surfaces return concentrated light beams directly to their source for immediate visibility.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs3S2Ss2Lesson2PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS3_s2_ss2_L2/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Why must a hacksaw blade always be installed with its teeth pointing forward, away from the handle?",
+      answer: "The hacksaw is designed to cut on the forward pushing stroke, where the user can apply controlled body weight and arm force along the frame. If the teeth face backward, the blade will catch violently on the pulling stroke, buckle, strip teeth, or snap under pressure.",
+      explanation: "Proper blade orientation ensures cutting force aligns with the mechanical design of the frame, clearing chips cleanly and preserving the blade.",
+    ),
+    PracticeQuestion(
+      scenario: "2. Explain the safety hazard created when a craftsperson holds a wooden workpiece in one hand while using a firmer chisel with the other hand.",
+      answer: "If the chisel slips, catches on an uneven grain line, or breaks through the timber suddenly, the sharp cutting edge will travel straight into the holding hand, causing deep cuts or severe nerve damage. The workpiece must always be secured in a vice so both hands remain behind the cutting tool.",
+      explanation: "Workpieces must always be restrained mechanically with vices or clamps so the user's hands remain safely behind the direction of force.",
+    ),
+    PracticeQuestion(
+      scenario: "3. What precautions must be taken regarding the plane iron before beginning to plane a piece of timber, and why?",
+      answer: "The plane iron must be inspected to ensure it is sharp, free from nicks, and adjusted to project evenly and only a hair's breadth through the mouth of the sole. A blunt or over-projecting iron will tear the wood grain, cause the plane to jam or kick back, and strain the user's wrists.",
+      explanation: "Checking blade sharpness and projection guarantees smooth wood removal, protects timber from gouges, and prevents repetitive strain injuries.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs3S2Ss2Lesson1PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS3_s2_ss2_L1/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Explain why a workshop technician should never use a woodworking tenon saw to cut through a 10 mm mild steel reinforcement rod, citing both tool safety and material properties.",
+      answer: "A tenon saw is designed specifically for soft to medium density timber, with large, relatively soft steel teeth set to clear wood sawdust. Mild steel has much higher density, hardness, and tensile strength than timber. Forcing a tenon saw into steel will instantly dull or snap the teeth, jam the blade, and potentially slip, causing severe lacerations to the worker's hands. A high-speed steel hacksaw must be used instead.",
+      explanation: "Cutting tools must possess significantly higher hardness than the workpiece they are cutting. Mismatched tools ruin cutting edges and create immediate physical hazards in the workshop.",
+    ),
+    PracticeQuestion(
+      scenario: "2. A furniture maker in Sunyani is asked to build outdoor garden benches for a public park. State two distinct reasons why seasoned Teak or Mahogany is preferred over untreated pine or manufactured plywood for this specific product.",
+      answer: "First, dense hardwoods like Teak and Mahogany contain natural oils and dense grain structures that offer superior resistance to moisture, fungal decay, and insect attack when exposed to outdoor weather. Second, manufactured plywood and untreated softwoods delaminate, warp, and rot quickly when exposed to tropical rain and sunlight, leading to structural failure under heavy user loads.",
+      explanation: "Outdoor furniture must satisfy the purpose and function factor by resisting weather elements and humidity variations over long operational lifespans.",
+    ),
+    PracticeQuestion(
+      scenario: "3. Describe the difference between marking out lines on a planed piece of Odum timber versus marking out lines on a sheet of polished brass, naming the specific hand tool required for each material.",
+      answer: "On planed Odum timber, a craftsperson uses a joiner's marking knife or sharp pencil alongside a try square to score or draw visible lines without splitting wood fibres. On polished brass sheet, a pencil line will not adhere or provide sufficient contrast; therefore, a hardened steel scriber is used with an engineer's square to scratch a sharp, permanent line directly into the metal surface.",
+      explanation: "Marking tools must be chosen based on surface texture, hardness, and optical visibility so layout lines remain precise during subsequent cutting and shaping.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs3S2Ss1Lesson3PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS3_s2_ss1_L3/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. During a class appraisal, a student's card gift box shows dry glue stains across the front face and corners that do not sit flush. What two fabrication errors caused these defects, and how can they be corrected?",
+      answer: "The maker applied excessive liquid adhesive without wiping away overflow, and skipped scoring or checking right angles with a square prior to joining. To fix this, apply glue sparingly using a card spatula and score all fold lines along a try square to keep corners true.",
+      explanation: "Neatness and dimensional accuracy require controlled adhesive application and accurate creasing along guided ninety-degree lines.",
+    ),
+    PracticeQuestion(
+      scenario: "2. A student team constructs a folding desk lamp shade from plain bond paper. During testing, the shade sags and wilts under classroom humidity. What should the team record in their appraisal reflection regarding material selection?",
+      answer: "Plain bond paper lacks adequate grammage and moisture resistance to support a free-standing 3D structure in humid air. The reflection should recommend heavier cartridge paper, bristol board, or laminated card.",
+      explanation: "Appraisals assess whether working properties match environmental conditions; low-grammage paper absorbs atmospheric dampness and loses structural stiffness.",
+    ),
+    PracticeQuestion(
+      scenario: "3. Explain the benefit of holding a gallery walk rather than having only the teacher mark the artefacts at their private desk.",
+      answer: "A gallery walk allows all learners to compare different design approaches, discover shared fabrication mistakes, and practice giving objective, professional peer critique.",
+      explanation: "Peer appraisal builds collaborative critical thinking, communication competencies, and a shared understanding of quality craftsmanship.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs3S2Ss1Lesson2PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS3_s2_ss1_L2/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. A student wants to mark cut lines onto dark blue calico fabric before sewing. Explain why using a standard HB graphite pencil will cause problems, and identify the correct tool to use.",
+      answer: "An HB graphite pencil drags and catches on the fabric weave, leaving faint or invisible marks on dark cloth. The student should use tailor's chalk, which marks cloth smoothly without snagging and can be brushed off easily.",
+      explanation: "Marking tools must match the material's surface properties. Fabrics require smooth, non-snagging, temporary markers rather than thin graphite points.",
+    ),
+    PracticeQuestion(
+      scenario: "2. When folding a three-hundred-gram cardboard carton, a student notices that the corners look rough, crooked, and cracked. What process did the student skip, and how should it be executed correctly?",
+      answer: "The student skipped the scoring process. To fix this, the student should press a dull stylus or bone folder along a straight rule to create a neat crease before bending.",
+      explanation: "Scoring creates an indentation that weakens the inner fold line neatly, allowing the thick paper fibres to bend smoothly without cracking.",
+    ),
+    PracticeQuestion(
+      scenario: "3. Why is it hazardous to use a plastic ruler as a straightedge when slicing cardboard with a utility knife?",
+      answer: "The steel blade can bite into or climb over the soft plastic edge and slip onto the user's fingers, causing serious cuts. A rigid steel safety ruler should always be used.",
+      explanation: "Cutting dense card requires substantial downward pressure. Metal straightedges prevent the blade from wandering off track or slicing into the guide.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs3S2Ss1Lesson1PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS3_s2_ss1_L1/7. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. A student wants to create a set of flashcards for studying Career Technology terms throughout the school year. Explain why lightweight writing paper is unsuitable for this purpose, and suggest a better compliant material.",
+      answer: "Lightweight writing paper is too thin and fragile; frequent handling throughout the year will cause it to crease, tear, and degrade quickly. Manila card or index cardstock is a far better choice because its higher thickness and rigidity withstand repeated use.",
+      explanation: "The selection of materials must match the product's function and lifespan. High-frequency handling requires a durable compliant material with superior tear resistance.",
+    ),
+    PracticeQuestion(
+      scenario: "2. A designer in a rural school wants to make hanging classroom display charts on a strict budget of zero Cedis. How can this designer address the factor of material availability?",
+      answer: "The designer can salvage and repurpose clean discarded cardboard cartons from local retail shops or use flattened brown paper flour sacks.",
+      explanation: "When money is limited, local availability includes looking for clean, recyclable waste compliant materials in the immediate environment that cost nothing.",
+    ),
+    PracticeQuestion(
+      scenario: "3. An artisan is tasked with producing one hundred bespoke gift bags in two days. The artisan owns only scissors and craft glue, and has no sewing machine or needlework training. Why should the artisan choose heavy paper card over cotton fabric?",
+      answer: "Cotton fabric requires stitching tools and sewing skills to assemble rapidly, which the artisan lacks. Heavy paper card can be measured, folded, and joined quickly using the artisan's existing scissors and craft glue.",
+      explanation: "Material selection must align directly with the maker's existing technical skills and available workshop tools to ensure timely, safe, and quality production.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs3S1Ss3Lesson3PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS3_s1_ss3_L3/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Explain how adopting an improved cookstove directly benefits the educational development of school-age children in rural communities.",
+      answer: "Adopting an improved cookstove reduces the need for firewood, freeing children from spending long afternoon hours trekking into the bush to collect wood. This reclaimed time can be used for completing school homework, reading, and attending classes regularly without fatigue.",
+      explanation: "Firewood collection is a labour-intensive burden that robs children of daylight hours. Reducing fuel demand frees up their schedule for consistent study.",
+    ),
+    PracticeQuestion(
+      scenario: "2. In what way does the local manufacture of Gyapa cookstoves provide an economic advantage to Ghanaian artisans?",
+      answer: "The manufacturing process employs local metal fabricators to construct the outer metal casings and local potters to mould and fire the insulating clay liners. This generates regular income, creates technical jobs, and keeps capital circulating within local communities.",
+      explanation: "Producing stoves locally supports regional craft trades and stimulates domestic industry rather than relying on imported goods.",
+    ),
+    PracticeQuestion(
+      scenario: "3. Describe two distinct environmental problems caused by heavy reliance on traditional open wood fires that improved cookstoves help to prevent.",
+      answer: "Traditional wood fires drive rapid deforestation from excessive tree cutting and release heavy greenhouse emissions and black carbon that worsen global climate change. Improved stoves consume far less wood and produce minimal smoke, preventing both problems.",
+      explanation: "Low thermal efficiency forces consumers to cut down forest cover continuously, while incomplete combustion releases harmful atmospheric pollutants.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs3S1Ss3Lesson2PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS3_s1_ss3_L2/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Explain why a traditional three-stone open fire requires significantly more wood fuel than an improved cookstove.",
+      answer: "A traditional three-stone fire lacks insulation, allowing surrounding air currents to scatter most of the heat into the atmosphere. An improved cookstove has an insulated chamber that traps thermal energy and directs it straight to the pot, requiring far less wood to cook.",
+      explanation: "Without walls to contain the flame, open fires suffer massive radiant heat loss. Insulated combustion chambers concentrate the heat, increasing thermal efficiency and conserving fuel.",
+    ),
+    PracticeQuestion(
+      scenario: "2. How does the combustion chamber in a Gyapa stove improve fuel efficiency during cooking?",
+      answer: "The Gyapa stove uses a thick ceramic or fired-clay liner inside its metal body. This liner acts as an insulator that prevents heat from escaping through the stove sides, reflecting the heat directly upward against the base of the cooking pot.",
+      explanation: "Ceramic materials possess low thermal conductivity, meaning they retain heat inside the combustion zone rather than transferring it to the outside casing.",
+    ),
+    PracticeQuestion(
+      scenario: "3. Describe two clear advantages of using Liquefied Petroleum Gas instead of firewood for preparing household meals.",
+      answer: "LPG produces zero toxic indoor smoke, protecting the family from respiratory diseases, and it allows immediate flame control, which cooks meals much faster without requiring wood collection.",
+      explanation: "Gas fuel undergoes complete combustion, releasing heat without harmful particulate smoke, while eliminating the time and labour spent gathering firewood.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs3S1Ss3Lesson1PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS3_s1_ss3_L1/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Explain two reasons why throwing plastic rubbish into open gutters can cause health problems in a community.",
+      answer: "Plastic rubbish blocks the flow of wastewater, creating stagnant pools that breed malaria-causing mosquitoes. In addition, during heavy downpours, the choked gutters overflow into compounds and water supplies, spreading bacteria that cause waterborne diseases like cholera.",
+      explanation: "Non-biodegradable plastics trap stagnant water, which provides a prime breeding ground for insect vectors. The resulting floodwaters transport pathogens straight into homes and shallow drinking wells.",
+    ),
+    PracticeQuestion(
+      scenario: "2. How does the lack of household toilet facilities directly lead to childhood stunting?",
+      answer: "Without toilets, individuals practice open defecation, exposing living areas and water supplies to pathogens. Ingesting these germs causes repeated bouts of chronic diarrhoea in children, preventing their intestines from absorbing essential nutrients necessary for normal physical growth.",
+      explanation: "Repeated gut infections damage the lining of a growing child's digestive system, preventing optimal nutrient uptake and causing long-term stunted physical development.",
+    ),
+    PracticeQuestion(
+      scenario: "3. Describe how a Junior High School can implement a waste segregation project on its compound.",
+      answer: "The school can position separate, clearly labelled bins for plastics, paper, and organic waste in classrooms and compound areas. Students can then empty the organic waste into a school compost pit while packaging clean plastics to sell to recycling vendors.",
+      explanation: "Segregating rubbish at the point of disposal keeps recyclable materials clean and separates decomposing organic matter for agricultural use.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs3S1Ss2Lesson3PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS3_s1_ss2_L3/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Explain what is meant by maintaining a safe working environment in a Career Technology workshop.",
+      answer: "It means putting procedures and physical controls in place to keep the workspace free from hazards that can cause harm.",
+      explanation: "A safe environment actively eliminates physical, electrical, and chemical dangers through continuous inspection and proper organization.",
+    ),
+    PracticeQuestion(
+      scenario: "2. Outline the sequential steps required to tag a defective liquefied petroleum gas cylinder safely.",
+      answer: "Disconnect the regulator, attach a bold caution tag to the cylinder neck, place it in an open area, and inform the teacher.",
+      explanation: "Isolating and marking the cylinder prevents accidental lighting and ensures the teacher can arrange for professional maintenance.",
+    ),
+    PracticeQuestion(
+      scenario: "3. Describe two ways that a School Health Education Programme club promotes environmental safety on the school compound.",
+      answer: "Educating food vendors on food hygiene and inspecting working areas to ensure emergency exits and walkways remain clear.",
+      explanation: "SHEP clubs empower learners to monitor environmental hygiene and promote proactive accident prevention across the campus.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs3S1Ss2Lesson2PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS3_s1_ss2_L2/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Explain why wearing an ordinary school fabric uniform is not sufficient protection when operating an electric circular saw.",
+      answer: "School uniforms are made of light cloth that cannot stop flying sharp wood chips, fine dust, or spinning blade contact.",
+      explanation: "Specialized PPE like goggles, aprons, and ear defenders are specifically engineered to resist physical impacts and noise that regular fabric cannot block.",
+    ),
+    PracticeQuestion(
+      scenario: "2. Identify two body parts and state the specific protective equipment designed to shield each part from harm during workshop practicals.",
+      answer: "Eyes are protected by wrap-around safety goggles, and feet are protected by steel-toe safety boots.",
+      explanation: "Safety goggles prevent sharp particles from entering the eyes, while hard boots protect the feet from falling heavy items.",
+    ),
+    PracticeQuestion(
+      scenario: "3. Describe how a learner can make an effective emergency particulate face mask using local materials when commercial masks are unavailable.",
+      answer: "Fold a clean rectangular cotton cloth into three layers and secure it tightly using side elastic loops over the nose and mouth.",
+      explanation: "Layering breathable cotton creates a multi-layered filtration barrier that stops airborne dust particles from entering the airways.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs3S1Ss1Lesson2PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS3_s1_ss1_L2/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Explain the primary danger of leaving personal bags and clothing on food preparation counters.",
+      answer: "Personal bags and outdoor clothes carry dust, dirt, and micro-organisms from outside. Placing them on cooking surfaces can transfer these contaminants onto kitchen worktops and food, leading to food contamination.",
+      explanation: "Workshop rules require all personal bags and jackets to remain away from food preparation areas to avoid introducing external contaminants into the cooking environment.",
+    ),
+    PracticeQuestion(
+      scenario: "2. How does the correct placement of raw meat in a refrigerator prevent cross-contamination?",
+      answer: "Raw meat should be stored in covered containers at the bottom of the refrigerator. This prevents raw blood and juices from dripping down onto cooked foods, vegetables, and ready-to-eat leftovers.",
+      explanation: "Raw animal fluids contain harmful bacteria; keeping them below ready-to-eat items eliminates the risk of contaminated drips falling onto clean foods.",
+    ),
+    PracticeQuestion(
+      scenario: "3. State why sharp knives must never be left soaking in a sink filled with soapy water.",
+      answer: "Soapy water conceals sharp blades from view. Anyone reaching into the sink to wash dishes cannot see the blade and may suffer severe cuts or puncture injuries.",
+      explanation: "Sharp kitchen tools must be cleaned one at a time and stored safely to maintain a safe, hazard-free working environment.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs3S1Ss1Lesson1PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS3_s1_ss1_L1/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Explain the connection between personal hygiene and good grooming.",
+      answer: "Personal hygiene provides the necessary clean base for good grooming. Without regular bathing, clean teeth, and trimmed nails, clothing and composure cannot make a person presentable.",
+      explanation: "Good grooming focuses on external appearance and composure, but it cannot exist without the basic health practice of washing the body and keeping it free from dirt and odours.",
+    ),
+    PracticeQuestion(
+      scenario: "2. Why is posture considered an essential element of personal grooming?",
+      answer: "Posture reveals composure and confidence. Sitting upright and walking straight creates a positive visual impression, whereas slouching suggests carelessness or low self-esteem.",
+      explanation: "Grooming is more than clothing; body posture communicates self-respect and alertness to teachers, peers, and employers.",
+    ),
+    PracticeQuestion(
+      scenario: "3. Describe two ways poor table manners can negatively affect a student's social image.",
+      answer: "Talking while chewing can cause food spills, and making loud eating noises makes shared dining unpleasant, showing a lack of self-discipline to others.",
+      explanation: "Table manners reflect personal refinement; messy eating habits create discomfort for dining partners and harm personal respect.",
+    ),
+  ],
+);
+
 final PracticeModel careerJhs2S6Ss2Lesson1PracticeData = PracticeModel(
   audioPath: "assets/audio/career/JHS2_s6_ss2_L1/5. GUIDED PRACTICE.mp3",
   questions: [
