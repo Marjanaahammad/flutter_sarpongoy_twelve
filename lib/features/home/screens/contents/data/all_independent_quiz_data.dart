@@ -1,5 +1,813 @@
 import '../model/independent_practice_model.dart';
 
+final IndependentPracticeModel careerJhs3S6Ss2Lesson2IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS3_s6_ss2_L2/7. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. Which factor of business management addresses the need for dependable workers who perform their duties without continuous direct supervision?",
+          options: [
+            "Capital management",
+            "Labour resource",
+            "Location access",
+            "Land allocation",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "Labour resource refers to the workers an enterprise relies on, including dependable staff who carry out their duties without constant supervision.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. Which management activity involves assigning operational responsibilities to staff to improve efficiency and develop their professional skills?",
+          options: ["Delegating", "Controlling", "Financing", "Planning"],
+          correctIndex: 0,
+          difficulty: "Easy",
+          explanation: "Delegating assigns responsibilities to capable staff, improving efficiency and helping employees develop practical skills.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. Why should a retail enterprise be located near major transport links and busy footpaths?",
+          options: [
+            "To lower registered company tax rates",
+            "To reduce worker social security dues",
+            "To ensure customer safety and easy access",
+            "To avoid registering commercial deeds",
+          ],
+          correctIndex: 2,
+          difficulty: "Medium",
+          explanation: "Accessible transport links and busy footpaths make it easier for customers to reach a retail business safely and conveniently.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. What is the primary objective of the controlling process within a small business?",
+          options: [
+            "To replace formal planning documents",
+            "To eliminate employee training steps",
+            "To keep production within set budgets",
+            "To restrict all future partner shares",
+          ],
+          correctIndex: 2,
+          difficulty: "Medium",
+          explanation: "Controlling compares actual costs and production with planned targets so the business can correct errors and stay within its budget.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel careerJhs3S6Ss2Lesson1IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS3_s6_ss2_L1/7. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. Which approach to starting a business involves taking over an unprofitable enterprise and overhauling its marketing and operations to generate revenue?",
+          options: [
+            "Replicating a nearby enterprise",
+            "Modifying an existing enterprise",
+            "Launching an original business idea",
+            "Operating an unregistered franchise",
+          ],
+          correctIndex: 1,
+          difficulty: "Medium",
+          explanation: "Modifying an existing enterprise involves changing its operations or marketing to improve performance and generate revenue.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. What is the statutory limit on the number of partners permitted in a standard commercial partnership in Ghana?",
+          options: [
+            "Exactly twelve registered persons",
+            "Up to twenty registered persons",
+            "Up to fifty registered persons",
+            "An unlimited number of partners",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "A standard commercial partnership has between two and twenty partners, so the maximum is twenty registered persons.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. Which institution is responsible for issuing a Business Operating Permit to a retail enterprise?",
+          options: [
+            "Ghana Revenue Authority",
+            "Registrar General's Department",
+            "District or Municipal Assembly",
+            "Social Security Insurance Trust",
+          ],
+          correctIndex: 2,
+          difficulty: "Easy",
+          explanation: "The District or Municipal Assembly issues the Business Operating Permit authorising a business to operate within its local area.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. Why must an employer register with the Social Security and National Insurance Trust?",
+          options: [
+            "To deduct and remit worker pension dues",
+            "To receive yearly municipal tax breaks",
+            "To protect products from illegal copying",
+            "To register company names and bylaws",
+          ],
+          correctIndex: 0,
+          difficulty: "Medium",
+          explanation: "Employers register with SSNIT to deduct and remit worker pension contributions and support retirement benefits.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel careerJhs3S6Ss1Lesson3IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS3_s6_ss1_L3/7. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. What is the primary objective of formulating an effective career plan during basic school?",
+          options: [
+            "To guarantee an immediate exemption from school tests",
+            "To choose subjects based only on where friends enroll",
+            "To guide academic and skills training toward a career",
+            "To eliminate the need for future technical education",
+          ],
+          correctIndex: 2,
+          difficulty: "Easy",
+          explanation: "An effective career plan guides subject choices and skills training towards the requirements of a chosen career.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. Which activity is carried out during the first step of the career planning process?",
+          options: [
+            "Selecting a single lifelong profession without research",
+            "Assessing personal interests and listing career options",
+            "Signing a legally binding employment contract with a firm",
+            "Borrowing startup capital from a commercial credit bank",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "The first step identifies career options through self-assessment of interests and abilities and research into possible occupations.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. During Step 3 of career planning, on what basis should a student compare shortlisted career options?",
+          options: [
+            "By evaluating entry qualifications, costs, and job demand",
+            "By picking the job that has the shortest official title",
+            "By checking which trade requires zero physical equipment",
+            "By ensuring the occupation is never affected by computers",
+          ],
+          correctIndex: 0,
+          difficulty: "Medium",
+          explanation: "Comparing entry qualifications, training costs, and job demand helps students judge which shortlisted careers are realistic and achievable.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. Why is it beneficial to consider work environments before making a final career choice?",
+          options: [
+            "It allows students to avoid paying any future taxes",
+            "It ensures all careers can be done without any tools",
+            "It guarantees an individual will work only in offices",
+            "It aligns daily job conditions with personal lifestyle",
+          ],
+          correctIndex: 3,
+          difficulty: "Medium",
+          explanation: "Considering working hours, physical demands, and workplace conditions helps students choose a career that suits their lifestyle and preferences.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel careerJhs3S6Ss1Lesson2IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS3_s6_ss1_L2/7. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. Which of the following is an individual personal benefit directly earned through productive work?",
+          options: [
+            "Total exemption from paying any municipal taxes",
+            "Guaranteed entitlement to foreign travel visas",
+            "Financial self-reliance to meet household needs",
+            "Automatic ownership of state utility companies",
+          ],
+          correctIndex: 2,
+          difficulty: "Easy",
+          explanation: "Productive work earns income that helps individuals meet household needs and become financially self-reliant.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. How does productive work across various industries directly assist the wider society?",
+          options: [
+            "It eliminates the need for written statutory laws",
+            "It produces essential amenities and public wealth",
+            "It forces every family to consume identical foods",
+            "It prevents businesses from adopting modern tools",
+          ],
+          correctIndex: 1,
+          difficulty: "Medium",
+          explanation: "Productive work supplies goods and services and generates wealth and tax revenue that support public amenities.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. What is a major advantage enjoyed by an employee working for an established corporate firm?",
+          options: [
+            "Total personal freedom over organizational policy",
+            "The legal right to retain all quarterly company gains",
+            "Predictable wages and statutory retirement savings",
+            "Exemption from following instructions of managers",
+          ],
+          correctIndex: 2,
+          difficulty: "Easy",
+          explanation: "Formal employment normally provides predictable wages and contributions towards statutory retirement savings.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. Which circumstance represents a serious operational risk faced by a self-employed fashion designer?",
+          options: [
+            "Mandatory enrollment in public civil service schemes",
+            "Having to follow the rigid orders of an enterprise boss",
+            "Inability to introduce new dress patterns in the shop",
+            "Direct loss of personal income during periods of illness",
+          ],
+          correctIndex: 3,
+          difficulty: "Medium",
+          explanation: "A self-employed designer may lose earnings when illness prevents work, while business expenses can continue.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel careerJhs3S6Ss1Lesson1IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS3_s6_ss1_L1/7. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. Which term describes the practice of using machines, software, and electronic systems to carry out repetitive tasks formerly done by workers?",
+          options: [
+            "Workplace automation",
+            "Manual craftsmanship",
+            "Trade liberalization",
+            "Physical subcontracting",
+          ],
+          correctIndex: 0,
+          difficulty: "Easy",
+          explanation: "Workplace automation uses machines, software, and electronic systems to perform repetitive tasks previously carried out by workers.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. Why are industrial robots specifically deployed for vehicle assembly and metal fabrication tasks?",
+          options: [
+            "They require constant manual guidance to finish basic tasks",
+            "They handle hazardous, heavy, and repetitive duties safely",
+            "They cost much less to purchase than simple hand tools",
+            "They rely strictly on handwritten paperwork for commands",
+          ],
+          correctIndex: 1,
+          difficulty: "Medium",
+          explanation: "Industrial robots perform heavy and repetitive tasks accurately while reducing workers’ exposure to hazards in assembly and metal fabrication.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. Which device is most appropriate for conducting quick aerial surveys across vast agricultural farmland without risking personnel safety?",
+          options: [
+            "Mechanical wheelbarrow",
+            "Automated combine blade",
+            "Commercial flying drone",
+            "Stationary conveyor belt",
+          ],
+          correctIndex: 2,
+          difficulty: "Easy",
+          explanation: "A commercial flying drone captures aerial survey data across large areas quickly without requiring workers to cross potentially hazardous terrain.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. How does modern Information and Communication Technology help a manufacturing enterprise in Ghana handle international competition?",
+          options: [
+            "It eliminates the need to maintain financial accounts",
+            "It prevents foreign enterprises from advertising products",
+            "It forces consumers to purchase only locally made goods",
+            "It enables instant data sharing and trade coordination",
+          ],
+          correctIndex: 3,
+          difficulty: "Medium",
+          explanation: "ICT supports instant communication, data sharing, and trade coordination, helping enterprises respond quickly to international buyers and competitors.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel careerJhs3S5Ss4Lesson3IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS3_s5_ss4_L3/8. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. Which document in a design folio itemises the exact dimensions, materials, and quantities of parts to be cut?",
+          options: [
+            "General market survey",
+            "Project cutting list",
+            "Concept brainstorming web",
+            "Final user sales receipt",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "A project cutting list records the sizes, materials, and quantities of each component needed for accurate cutting.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. What is the primary function of top-stitching around the rim of a finished tote bag?",
+          options: [
+            "To dye raw fabric edges a different colour",
+            "To secure layers and give a neat edge finish",
+            "To eliminate the need for fusible interfacing",
+            "To shrink the container dimensions by half",
+          ],
+          correctIndex: 1,
+          difficulty: "Medium",
+          explanation: "Top-stitching holds the outer fabric and lining securely together at the rim and produces a neat, durable edge.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. Why must the making operations follow a strict sequence of measuring, marking out, cutting, and joining?",
+          options: [
+            "To increase the time spent in the workshop",
+            "To ensure components fit accurately and avoid waste",
+            "To prevent using technical working drawings",
+            "To make cutting shears dull before stitching",
+          ],
+          correctIndex: 1,
+          difficulty: "Medium",
+          explanation: "Measuring and marking guide accurate cuts, and correctly sized components can then be joined without unnecessary waste or poor alignment.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. Which rating scale is used when compiling an appraisal checklist for a Career Technology artefact?",
+          options: [
+            "Heavy, medium, light, zero",
+            "Fast, steady, delayed, broken",
+            "High, average, low, negative",
+            "Excellent, good, fair, or poor",
+          ],
+          correctIndex: 3,
+          difficulty: "Easy",
+          explanation: "Excellent, good, fair, and poor provide clear quality ratings for assessing an artefact against the checklist criteria.",
+        ),
+        IndependentPracticeQuestion(
+          question: "5. What action should a maker take if an artefact fails its weight-bearing load test during appraisal?",
+          options: [
+            "Discard the checklist and sell the product",
+            "State suggested modifications for improvement",
+            "Paint over the broken seams with thick glue",
+            "Reduce the price of the item to zero Cedis",
+          ],
+          correctIndex: 1,
+          difficulty: "Medium",
+          explanation: "A failed load test identifies a functional weakness that should be documented with suggested modifications to improve strength and safety.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel careerJhs3S5Ss4Lesson2IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS3_s5_ss4_L2/8. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. Which needlework tool is used to pull loops of yarn through other loops when crocheting?",
+          options: [
+            "Sharp seam ripper",
+            "Single crochet hook",
+            "Pointed sewing bodkin",
+            "Double knitting pin",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "A crochet hook catches the yarn and draws it through existing loops to form crochet stitches.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. What is the function of an overcasting stitch on a piece of cut cotton fabric?",
+          options: [
+            "It joins two panels together into one seam",
+            "It secures thick zipper teeth to garments",
+            "It neatens raw edges to stop fraying",
+            "It pads heavy coat shoulders with batting",
+          ],
+          correctIndex: 2,
+          difficulty: "Easy",
+          explanation: "Overcasting wraps thread over a raw fabric edge to hold loose fibres in place and prevent fraying.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. Which embroidery stitch is designed specifically to form rounded, raised floral centres?",
+          options: [
+            "Backstitch line",
+            "Running stitch",
+            "Basting stitch",
+            "French knot dot",
+          ],
+          correctIndex: 3,
+          difficulty: "Medium",
+          explanation: "A French knot forms a small raised knot on the fabric surface, making it suitable for flower centres and decorative dots.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. Why is a slip stitch commonly used around the collar of a crocheted baby sweater?",
+          options: [
+            "To build a very tall decorative lace collar",
+            "To produce a clean, secure edge border",
+            "To create giant open holes for drawstrings",
+            "To unravel old rows of loose acrylic thread",
+          ],
+          correctIndex: 1,
+          difficulty: "Medium",
+          explanation: "Slip stitches create a low, neat edging that secures and finishes the collar without adding much height.",
+        ),
+        IndependentPracticeQuestion(
+          question: "5. What is the first step in setting up a classroom exhibition for finished craft articles?",
+          options: [
+            "Discarding items that have small flaws",
+            "Grouping products into neat categories",
+            "Selling all products to visitors immediately",
+            "Boiling fabrics in hot water for ten minutes",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "Grouping finished articles into clear categories makes the exhibition orderly and helps visitors compare and appreciate the products.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel
+careerJhs3S5Ss4Lesson1IndependentQuizData = IndependentPracticeModel(
+  audioPath: "assets/audio/career/JHS3_s5_ss4_L1/8. INDEPENDENT PRACTICE.mp3",
+  questions: [
+    IndependentPracticeQuestion(
+      question: "1. Which of the following dishes is traditionally prepared using the baking method?",
+      options: [
+        "Boiled groundnut soup",
+        "Steamed banku ball",
+        "Fresh aboloo bread",
+        "Light pepper soup",
+      ],
+      correctIndex: 2,
+      difficulty: "Easy",
+      explanation: "Baking uses dry oven heat to cook a bread mixture, whereas boiling and steaming rely on water or steam.",
+    ),
+    IndependentPracticeQuestion(
+      question:
+          "2. What is the primary reason for preheating an oven before baking?",
+      options: [
+        "To clean grease off the inner oven walls",
+        "To reach the exact temperature needed to bake",
+        "To burn excess cooking gas inside the box",
+        "To cool the metal shelves down uniformly",
+      ],
+      correctIndex: 1,
+      difficulty: "Easy",
+      explanation: "Preheating brings the oven to the required baking temperature before the mixture is placed inside, supporting an even rise and consistent cooking.",
+    ),
+    IndependentPracticeQuestion(
+      question: "3. Why must you wait until charcoal burns down to grey ash before grilling?",
+      options: [
+        "To allow active flame flare-ups to scorch fish",
+        "To ensure raw wood fumes coat the fish skin",
+        "To cool down the metal grill bars completely",
+        "To produce steady radiant heat without open flames",
+      ],
+      correctIndex: 3,
+      difficulty: "Medium",
+      explanation: "Charcoal covered with grey ash provides steady radiant heat with fewer open flames, helping food cook evenly without scorching.",
+    ),
+    IndependentPracticeQuestion(
+      question: "4. Which tool is most suitable for turning fish safely on an open grill?",
+      options: [
+        "Long steel tongs",
+        "Wooden spatula",
+        "Plastic scraper",
+        "Sharp fork prong",
+      ],
+      correctIndex: 0,
+      difficulty: "Easy",
+      explanation: "Long steel tongs grip fish securely while keeping hands away from the heat and avoiding punctures that release juices.",
+    ),
+    IndependentPracticeQuestion(
+      question: "5. When evaluating a finished cake, what does a fine, spongy crumb indicate?",
+      options: [
+        "The oven was kept too cold during baking",
+        "The ingredients were properly creamed and baked",
+        "Too much baking powder was added to batter",
+        "The cake tin was forgotten inside the heat",
+      ],
+      correctIndex: 1,
+      difficulty: "Medium",
+      explanation: "Proper creaming incorporates air, and suitable baking sets the structure, producing a fine, light, spongy crumb.",
+    ),
+  ],
+);
+
+final IndependentPracticeModel careerJhs3S5Ss3Lesson4IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS3_s5_ss3_L4/7. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. Which technical document provides a full tabular list of required component quantities, part names, dimensions, and materials?",
+          options: [
+            "Design brief outline",
+            "Workshop incident report",
+            "Timber cutting list",
+            "Visual mood board",
+          ],
+          correctIndex: 2,
+          difficulty: "Easy",
+          explanation: "A timber cutting list records each required component, its quantity, dimensions, and material to guide purchasing and cutting.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. What standard unit of measurement is universally adopted on Career Technology working drawings and cutting lists?",
+          options: ["Centimetres", "Millimetres", "Metres", "Inches"],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "Working drawings and cutting lists use millimetres to communicate precise component dimensions consistently.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. Why must long hair, neckties, and loose jewellery be secured before operating workshop machinery?",
+          options: [
+            "They can snag in rotating machine parts",
+            "They dull the sharp teeth of cutting saws",
+            "They block the workshop ventilation ducts",
+            "They reduce the electrical power supply",
+          ],
+          correctIndex: 0,
+          difficulty: "Medium",
+          explanation: "Loose hair, neckties, and jewellery can become caught in rotating machine parts, pulling the operator toward the machinery and causing serious injury.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. What is the primary role of an orthographic projection drawing during artefact planning?",
+          options: [
+            "To illustrate how wood looks after chemical staining",
+            "To calculate the hourly wage of timber craftsmen",
+            "To display an artefact from standardized flat 2D views",
+            "To record client feedback during commercial marketing",
+          ],
+          correctIndex: 2,
+          difficulty: "Medium",
+          explanation: "Orthographic projection presents standard front, side, and top views so the shape and dimensions of an artefact can be understood accurately.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel careerJhs3S5Ss3Lesson3IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS3_s5_ss3_L3/7. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. What mineral compound gives Ghanaian laterite soil its distinctive reddish-orange appearance?",
+          options: [
+            "Calcium carbonate",
+            "Hydrated lime powder",
+            "Oxidised iron minerals",
+            "Volcanic sulphur ash",
+          ],
+          correctIndex: 2,
+          difficulty: "Easy",
+          explanation: "Iron oxides in laterite give the soil its characteristic reddish-orange colour.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. Which brick shaping process forces stiff clay through a rectangular die and cuts it with steel wires?",
+          options: [
+            "Extrusion method",
+            "Hand moulding process",
+            "Dry pressing technique",
+            "Atmospheric clamp firing",
+          ],
+          correctIndex: 0,
+          difficulty: "Medium",
+          explanation: "Extrusion forces prepared clay through a shaped die to form a continuous column, which steel wires cut into individual bricks.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. What temperature range is normally maintained inside a kiln to fire and fuse structural clay bricks?",
+          options: [
+            "150°C to 250°C",
+            "350°C to 500°C",
+            "800°C to 1100°C",
+            "1500°C to 1800°C",
+          ],
+          correctIndex: 2,
+          difficulty: "Medium",
+          explanation: "Structural clay bricks are commonly fired at temperatures within 800°C to 1100°C to harden and bond the clay into durable units.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. Why must topsoil containing plant roots be cleared away before extracting subsoil for brick production?",
+          options: [
+            "Roots cause bricks to dry out far too quickly",
+            "Rotting organic material creates weak internal voids",
+            "Plant fibres melt into toxic gas during drying",
+            "Topsoil makes the clay column far too stiff to cut",
+          ],
+          correctIndex: 1,
+          difficulty: "Medium",
+          explanation: "Roots and other organic matter can decompose or burn away, leaving voids that weaken the finished bricks.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel careerJhs3S5Ss3Lesson2IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS3_s5_ss3_L2/7. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. What distinguishes an à la carte menu from a table d'hôte menu in a catering establishment?",
+          options: [
+            "Every individual dish is priced separately",
+            "It offers only one fixed set course for all",
+            "Food items are cooked solely using boiling",
+            "Customers pay a single fixed fee for meals",
+          ],
+          correctIndex: 0,
+          difficulty: "Easy",
+          explanation: "An à la carte menu prices each dish individually, whereas a table d'hôte menu offers set courses together at one fixed price.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. Why is local crop seasonality a vital consideration when designing a commercial food menu?",
+          options: [
+            "Out-of-season foods have superior quality",
+            "It ensures low food cost and steady supply",
+            "Dry season vegetables are free in markets",
+            "It forces chefs to buy imported food items",
+          ],
+          correctIndex: 1,
+          difficulty: "Medium",
+          explanation: "Planning around crops in season helps caterers obtain a reliable supply of fresh ingredients at lower prices.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. Which factor is primarily addressed when a caterer selects simple recipes suited to junior kitchen assistants?",
+          options: [
+            "Equipment capacity",
+            "Seasonal availability",
+            "Personnel skill level",
+            "Customer purchasing power",
+          ],
+          correctIndex: 2,
+          difficulty: "Medium",
+          explanation: "Selecting recipes that match the training and experience of kitchen assistants addresses personnel skill level and supports consistent preparation.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. What is the primary function of displaying clear prices beside dishes on a customer menu?",
+          options: [
+            "It guarantees that cooks work faster",
+            "It allows diners to budget their choices",
+            "It replaces all daily kitchen receipts",
+            "It prevents seasonal supply shortages",
+          ],
+          correctIndex: 1,
+          difficulty: "Easy",
+          explanation: "Clear menu prices help diners compare options and select dishes that fit their available budget.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel careerJhs3S5Ss3Lesson1IndependentQuizData =
+    IndependentPracticeModel(
+      audioPath:
+          "assets/audio/career/JHS3_s5_ss3_L1/7. INDEPENDENT PRACTICE.mp3",
+      questions: [
+        IndependentPracticeQuestion(
+          question: "1. Which temperature range is most commonly used for standard oven baking procedures?",
+          options: [
+            "60°C to 90°C",
+            "100°C to 120°C",
+            "150°C to 190°C",
+            "250°C to 300°C",
+          ],
+          correctIndex: 2,
+          difficulty: "Easy",
+          explanation: "Standard oven baking commonly uses moderate temperatures of 150°C to 190°C to cook products evenly and develop their texture.",
+        ),
+        IndependentPracticeQuestion(
+          question: "2. What makes grilling an advantageous cooking method for individuals managing high cholesterol?",
+          options: [
+            "It traps added water inside the muscle fibres",
+            "It allows liquid fat to melt and drain away cleanly",
+            "It slows down overall food preparation duration",
+            "It eliminates all natural minerals from the meat",
+          ],
+          correctIndex: 1,
+          difficulty: "Medium",
+          explanation: "Grilling on an elevated rack allows rendered fat to drip away from the food, reducing the fat retained in the cooked portion.",
+        ),
+        IndependentPracticeQuestion(
+          question: "3. What happens when a baker opens an oven door repeatedly while baking a delicate sponge cake?",
+          options: [
+            "The pastry caramelises much faster on its base",
+            "Cool air enters and causes the cake to collapse",
+            "The internal chamber temperature rises rapidly",
+            "Steam builds up and hardens the exterior crust",
+          ],
+          correctIndex: 1,
+          difficulty: "Medium",
+          explanation: "Repeatedly opening the oven door allows heat to escape and cool air to enter, which can cause a delicate cake to collapse before its structure sets.",
+        ),
+        IndependentPracticeQuestion(
+          question: "4. Where should seasoned meat skewers be stored while allowing marinades to absorb prior to grilling?",
+          options: [
+            "On a sunny window ledge near the kitchen garden",
+            "Inside an unshaded outdoor tray next to charcoal",
+            "In a covered cool refrigerator or chilled container",
+            "On an open counter directly beside a heated stove",
+          ],
+          correctIndex: 2,
+          difficulty: "Easy",
+          explanation: "Keeping raw seasoned meat covered and chilled limits bacterial growth and protects it from contamination while it marinates.",
+        ),
+      ],
+    );
+
+final IndependentPracticeModel
+careerJhs3S5Ss2Lesson4IndependentQuizData = IndependentPracticeModel(
+  audioPath: "assets/audio/career/JHS3_s5_ss2_L4/7. INDEPENDENT PRACTICE.mp3",
+  questions: [
+    IndependentPracticeQuestion(
+      question: "1. A student tests a newly constructed cassava grater and notices the wooden frame vibrates excessively during use. What design step should immediately follow?",
+      options: [
+        "Discarding the design brief and starting research again",
+        "Mass-producing twenty identical units for the community",
+        "Modifying the frame with cross-bracing to increase rigidity",
+        "Applying an expensive layer of decorative oil-based paint",
+      ],
+      correctIndex: 2,
+      difficulty: "Medium",
+      explanation: "Cross-bracing strengthens the frame and reduces excessive vibration, addressing the weakness identified during prototype testing.",
+    ),
+    IndependentPracticeQuestion(
+      question: "2. Which of the following details is an essential component of a final production resource list?",
+      options: [
+        "The personal telephone numbers of local retail shopkeepers",
+        "A complete schedule of required materials, tools, and equipment",
+        "A collection of tourist photographs from coastal fishing ports",
+        "The historical origin of traditional Ghanaian wood carvings",
+      ],
+      correctIndex: 1,
+      difficulty: "Easy",
+      explanation: "A production resource list identifies the materials, tools, and equipment needed so they can be prepared before manufacture begins.",
+    ),
+    IndependentPracticeQuestion(
+      question: "3. What is the fundamental difference between an early conceptual sketch and a final working drawing?",
+      options: [
+        "Conceptual sketches are always drawn using full CAD software",
+        "Working drawings omit all physical measurements and scales",
+        "Conceptual sketches cannot be modified once drawn on paper",
+        "Working drawings provide precise scaled views with exact dimensions",
+      ],
+      correctIndex: 3,
+      difficulty: "Medium",
+      explanation: "Conceptual sketches explore initial ideas, while working drawings communicate accurate scaled views and dimensions for construction.",
+    ),
+    IndependentPracticeQuestion(
+      question: "4. Why should a designer invite family members and end users to test a prototype?",
+      options: [
+        "To receive honest, real-world feedback on comfort and usability",
+        "To charge respondents a testing fee to offset project costs",
+        "To eliminate the need for drafting technical working drawings",
+        "To convince users to purchase defective workshop prototypes",
+      ],
+      correctIndex: 0,
+      difficulty: "Easy",
+      explanation: "Feedback from people testing the prototype reveals comfort and usability issues that can guide improvements before production.",
+    ),
+  ],
+);
+
+final IndependentPracticeModel
+careerJhs3S5Ss2Lesson3IndependentQuizData = IndependentPracticeModel(
+  audioPath: "assets/audio/career/JHS3_s5_ss2_L3/7. INDEPENDENT PRACTICE.mp3",
+  questions: [
+    IndependentPracticeQuestion(
+      question: "1. A student produces three quick pencil drawings showing different mechanical ways to lift heavy water barrels. What design stage is being executed?",
+      options: [
+        "Formulating the design brief statement",
+        "Preparing final workshop cut-lists",
+        "Generating freehand design ideas",
+        "Conducting community user interviews",
+      ],
+      correctIndex: 2,
+      difficulty: "Easy",
+      explanation: "Quick sketches of alternative mechanisms are freehand design ideas produced during idea generation.",
+    ),
+    IndependentPracticeQuestion(
+      question: "2. What makes three generated design ideas truly distinct from one another?",
+      options: [
+        "Painting each proposal with a different bright surface finish",
+        "Employing different operating mechanisms or structural forms",
+        "Changing only the thickness of the border lines on the paper",
+        "Drawing each identical object from three different viewing distances",
+      ],
+      correctIndex: 1,
+      difficulty: "Medium",
+      explanation: "Distinct ideas use different mechanisms or structural forms to solve the problem; changes in colour or drawing style do not create new concepts.",
+    ),
+    IndependentPracticeQuestion(
+      question: "3. Why should a designer build a low-fidelity mock-up out of cardboard or wire before manufacturing?",
+      options: [
+        "To test physical scale, hand grips, and basic proportions quickly",
+        "To sell the cardboard model to customers in the local market",
+        "To bypass the need for any written design specifications",
+        "To satisfy legal trademark documentation with municipal authorities",
+      ],
+      correctIndex: 0,
+      difficulty: "Medium",
+      explanation: "A simple cardboard or wire mock-up allows the designer to check size, grip comfort, and proportions quickly before committing to manufacture.",
+    ),
+    IndependentPracticeQuestion(
+      question: "4. Which criterion must always serve as the foundation when comparing generated ideas?",
+      options: [
+        "The personal colour preference of the workshop technician",
+        "The total number of pages used in the student's notebook",
+        "The brand name of the drawing pencils used during sketching",
+        "The measurable targets listed in the design specifications",
+      ],
+      correctIndex: 3,
+      difficulty: "Medium",
+      explanation: "Measurable design specifications provide objective criteria for comparing how well each idea meets the user requirements and constraints.",
+    ),
+  ],
+);
+
 final IndependentPracticeModel careerJhs3S5Ss2Lesson2IndependentQuizData =
     IndependentPracticeModel(
       audioPath:

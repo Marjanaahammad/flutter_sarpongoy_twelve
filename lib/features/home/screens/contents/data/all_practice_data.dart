@@ -1,5 +1,314 @@
 import '../model/practice_model.dart';
 
+final PracticeModel careerJhs3S6Ss2Lesson2PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS3_s6_ss2_L2/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Explain how poor delegation can harm the growth of an expanding small enterprise.",
+      answer: "When an owner refuses to delegate, they become overwhelmed by minor daily chores, which creates production bottlenecks, exhausts the entrepreneur, and prevents them from focusing on long-term strategy and growth.",
+      explanation: "Delegating allows capable staff to shoulder daily operational tasks. Without it, the owner's personal time limits how much the enterprise can produce, while employees fail to develop their own skills and confidence.",
+    ),
+    PracticeQuestion(
+      scenario: "2. State two reasons why an entrepreneur must conduct market research before choosing a business location.",
+      answer: "Market research verifies whether nearby consumers have an actual demand for the product, and confirms that the location provides sufficient foot traffic, customer safety, and easy transport access.",
+      explanation: "Setting up a shop without market research risks placing goods in an area where customers cannot afford them, do not want them, or find the physical premises too difficult or unsafe to visit.",
+    ),
+    PracticeQuestion(
+      scenario: "3. Describe the management process of controlling and give one practical example of its use in a catering venture.",
+      answer: "Controlling is the process of checking actual business performance against targets and budgets to prevent errors and financial loss. In catering, this includes weighing portion sizes and auditing daily food ingredient purchases against planned budgets to prevent waste.",
+      explanation: "Controlling maintains operational standards and protects financial health. In food preparation, tracking ingredient usage and portion sizes ensures expenses do not exceed customer billings.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs3S6Ss2Lesson1PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS3_s6_ss2_L1/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. State two main differences between a sole proprietorship and a registered general partnership under Ghanaian commercial practices.",
+      answer: "A sole proprietorship is owned and funded by a single individual who makes all final decisions and bears total personal liability alone. In contrast, a partnership consists of two to twenty individuals who pool capital and share decision-making, profits, and joint liability based on their partnership agreement.",
+      explanation: "Sole proprietorships center on an individual actor who bears all risks and retains all proceeds. Partnerships bring together multiple owners (between two and twenty) who combine diverse skills or financial assets, but both structures share unlimited liability.",
+    ),
+    PracticeQuestion(
+      scenario: "2. Explain why an entrepreneur who holds a Business Registration Certificate from the Registrar General’s Department must still acquire a Business Operating Permit before trading.",
+      answer: "The Business Registration Certificate provides national legal incorporation, whereas the Business Operating Permit grants specific local authorization from the Municipal or District Assembly to conduct business within that local geographical area.",
+      explanation: "The Registrar General establishes your venture as a valid national commercial entity. The local municipal assembly controls geographic zoning, public sanitation, and local safety rules, requiring an on-site inspection before granting permission to trade.",
+    ),
+    PracticeQuestion(
+      scenario: "3. Describe one advantage and one disadvantage of starting an enterprise by purchasing an established business rather than creating a new one.",
+      answer: "An advantage is inheriting an established customer base, physical assets, and existing market reputation, which reduces early failure risk. A disadvantage is the requirement for substantial initial purchase capital and the potential burden of inheriting outdated operational practices or hidden problems.",
+      explanation: "Acquiring an ongoing enterprise skips the slow phase of building brand awareness. However, the upfront acquisition cost is far higher than starting small, and the buyer may struggle to correct ingrained operational problems left behind by the prior owner.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs3S6Ss1Lesson3PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS3_s6_ss1_L3/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Explain two reasons why it is dangerous for a JHS student to transition into senior high school without an effective career plan.",
+      answer: "First, the student might select an academic programme that does not align with their actual skills or long-term career goals, leading to poor academic performance and wasted years. Second, without a career plan, the student may overlook necessary prerequisites or practical skills needed for employment, increasing the likelihood of unemployment after leaving school.",
+      explanation: "A career plan directs educational choices toward realistic career requirements, preventing wasted time, unsuitable course selections, and poor job readiness.",
+    ),
+    PracticeQuestion(
+      scenario: "2. Outline the key activities a student must undertake during Step 1 (Identify career options) and Step 2 (Prioritise) of the career planning process.",
+      answer: "In Step 1, the student conducts a self-audit of interests and abilities, and collects a broad list of occupations by consulting parents, teachers, counsellors, and job adverts. In Step 2, the student evaluates that broad list and ranks the top ten choices in order of personal preference, researching entry qualifications and available job openings.",
+      explanation: "Step 1 opens up possibilities through self-assessment and broad research, while Step 2 organizes and ranks those possibilities based on preference and feasibility.",
+    ),
+    PracticeQuestion(
+      scenario: "3. Describe how interviewing a working artisan or professional helps a student during Step 4 (Consider other factors) of career planning.",
+      answer: "Interviewing a practising professional allows the student to uncover the daily realities of the job, including real working hours, physical strain, workplace conditions, and actual income patterns. This firsthand information helps the student decide whether they are truly suited for that specific work environment.",
+      explanation: "Speaking directly with practitioners provides practical insights into daily working environments, helping students confirm whether a career fits their personal temperament.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs3S6Ss1Lesson2PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS3_s6_ss1_L2/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Explain two ways that engaging in regular productive work protects a school leaver from harmful social habits.",
+      answer: "First, regular work structures the individual's daily routine, eliminating idle hours that often expose young people to negative peer pressure, alcoholism, or crime. Second, earning an honest income provides the money needed to meet personal expenses, removing the temptation to engage in illegal or unethical activities for survival.",
+      explanation: "Work provides structured time management, personal purpose, and financial stability, keeping individuals focused and steering them away from harmful social vices.",
+    ),
+    PracticeQuestion(
+      scenario: "2. Outline two distinct contributions that agricultural farm workers make to the general wellbeing of Ghanaian society.",
+      answer: "First, agricultural workers produce the food supplies, such as plantain, maize, and yams, that feed families and urban populations across the country. Second, they cultivate cash crops like cocoa and oil palm, which generate foreign exchange earnings through exports to fund national social services and public infrastructure.",
+      explanation: "Agricultural labour supplies essential sustenance for domestic survival and generates vital export revenue for national economic growth.",
+    ),
+    PracticeQuestion(
+      scenario: "3. Identify one significant advantage and one major disadvantage of operating as a self-employed auto mechanic compared to working as a mechanic on a fixed company payroll.",
+      answer: "An advantage is that the self-employed mechanic has complete autonomy to set repair fees, decide working hours, and retain all profits from jobs. A disadvantage is that the self-employed mechanic carries the entire financial risk alone, meaning that if customers are few or illness strikes, income stops completely and personal funds must cover workshop rent and tool costs.",
+      explanation: "Self-employment delivers operational freedom and profit ownership, but exposes the individual to fluctuating earnings and total financial liability.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs3S6Ss1Lesson1PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS3_s6_ss1_L1/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Explain two distinct ways that introducing automated machines into a Ghanaian bakery improves business efficiency compared to manual baking.",
+      answer: "First, automated dough mixers and mechanical ovens process large batches of flour continuously without human fatigue, speeding up output. Second, automated temperature controls and portioning machines eliminate human measurement errors, ensuring every loaf of bread has uniform quality and size while cutting down ingredient waste.",
+      explanation: "Automation speeds up repetitive processes and removes human errors, which reduces operational costs and produces standardized goods.",
+    ),
+    PracticeQuestion(
+      scenario: "2. Describe how a civil engineering firm working on roads in the Ashanti Region can use commercial drones to improve both worker safety and project speed.",
+      answer: "The firm can fly commercial drones equipped with cameras over steep hills, deep drainage trenches, and dense bush to capture aerial survey data. This eliminates the need for surveyors to climb hazardous terrain on foot, protecting them from falls and injuries while mapping large areas in hours instead of days.",
+      explanation: "Drones perform aerial surveys of large areas quickly and prevent workers from being exposed to dangerous physical terrain and working at height.",
+    ),
+    PracticeQuestion(
+      scenario: "3. Discuss why a local shoemaking enterprise in Kumasi must pay attention to global competition, and state one technological upgrade they can adopt to stay competitive.",
+      answer: "The shoemaking enterprise must monitor global competition because local consumers can easily purchase imported footwear that may be cheaper or produced faster. To stay competitive, the enterprise can adopt computerised leather cutting machines or automated sole stitching machines to lower production costs and match the speed and finish of imported shoes.",
+      explanation: "Global trade exposes local markets to foreign goods; adopting automated machinery allows local artisans to produce goods at high volumes, low costs, and consistent quality.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs3S5Ss4Lesson3PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS3_s5_ss4_L3/7. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Explain the relationship between a working drawing and a cutting list in the production of an artefact.",
+      answer: "The working drawing provides the visual design, assembly layout, and dimensional data, from which the maker extracts the exact component names, quantities, materials, and sizes to compile the cutting list.",
+      explanation: "A working drawing visualises how parts fit together, while a cutting list translates those dimensions into an itemised schedule used to mark and cut raw materials without errors.",
+    ),
+    PracticeQuestion(
+      scenario: "2. Why is heavy fusible interfacing applied to outer fabric panels during tote bag construction?",
+      answer: "Fusible interfacing stiffens the flexible fabric, giving it structural body, shape retention, and increased durability.",
+      explanation: "Compliant materials like cotton canvas are naturally pliable. Ironing heat-activated interfacing to the wrong side reinforces the panel so the finished container holds its upright shape under load.",
+    ),
+    PracticeQuestion(
+      scenario: "3. Describe the procedure and purpose of boxing the bottom corners of a fabric container.",
+      answer: "Corners are notched into equal squares, seams are flattened together to form a triangle or flat line, and stitched across to create depth and a flat bottom base.",
+      explanation: "Stitching flat rectangles creates a flat pouch. Boxing creates perpendicular base panels, allowing the bag to sit upright and carry three-dimensional objects.",
+    ),
+    PracticeQuestion(
+      scenario: "4. Why must a maker compile a checklist and state suggested modifications after testing an artefact?",
+      answer: "A checklist systematically identifies structural or aesthetic defects, allowing the maker to formulate practical modifications to enhance performance and quality in future builds.",
+      explanation: "Quality appraisal checks an artefact against original specifications. Documenting suggested modifications ensures continuous improvement in manufacturing efficiency, durability, and user safety.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs3S5Ss4Lesson2PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS3_s5_ss4_L2/7. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Explain the primary structural difference between how crocheted fabric is created and how embroidered fabric is produced.",
+      answer: "Crocheted fabric is created from scratch by looping yarn together with a single hooked needle, whereas embroidered fabric is made by decorating an existing woven cloth with decorative needle stitches.",
+      explanation: "Crocheting builds the actual three-dimensional textile material using interlocked loops of yarn. Embroidery does not create the cloth; it applies decorative threads to a pre-existing fabric surface to create patterns or monograms.",
+    ),
+    PracticeQuestion(
+      scenario: "2. Why is the double crochet stitch generally preferred over the treble crochet stitch when making school bags or shoes?",
+      answer: "Double crochet creates a much tighter, firmer, and denser fabric that provides structural strength and prevents small items from slipping through.",
+      explanation: "Treble crochet stitches are taller and leave visible gaps or open spaces between rows. Double crochet produces a solid, compact weave that maintains shape and withstands friction and weight.",
+    ),
+    PracticeQuestion(
+      scenario: "3. Describe the technique of pulling a thread from fabric before cutting, and state why it is done.",
+      answer: "A single yarn thread is picked out from the edge and drawn completely through the weave to reveal a straight cutting line along the natural fabric grain.",
+      explanation: "Woven cloth fibres run in straight parallel grains. Drawing out one thread leaves a clear visual track, ensuring the user cuts straight without producing crooked edges or uneven borders.",
+    ),
+    PracticeQuestion(
+      scenario: "4. State two criteria a panel would check when appraising a student’s finished crocheted purse during an exhibition.",
+      answer: "The panel checks for even stitch tension throughout the purse and the strength and security of the attached handle straps.",
+      explanation: "Appraisal examines structural integrity, function, and neatness. Even tension ensures the shape is uniform without holes, and secure joins ensure the purse safely carries personal belongings.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs3S5Ss4Lesson1PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS3_s5_ss4_L1/7. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Explain the primary difference in how heat is transferred to food during baking compared to grilling.",
+      answer: "Baking cooks food by surrounding it with circulating hot air inside an enclosed oven, whereas grilling cooks food by placing it directly over or under open radiant heat sources like glowing coals.",
+      explanation: "In baking, the heat source warms the air in a sealed compartment to cook food evenly from all sides. In grilling, the intense radiant heat acts directly on the food surface resting on a metal grid.",
+    ),
+    PracticeQuestion(
+      scenario: "2. Why must you avoid opening the oven door during the first twenty minutes of baking a cake?",
+      answer: "Opening the door allows cold air to enter the oven, lowering the temperature and causing the expanding batter to collapse in the centre.",
+      explanation: "In the early stage of baking, the gas bubbles produced by leavening agents expand while the flour proteins and egg proteins have not yet set firmly. A sudden drop in air temperature deflates these delicate cells.",
+    ),
+    PracticeQuestion(
+      scenario: "3. State two practical reasons why grilled fish should be basted regularly with seasoned oil during cooking.",
+      answer: "Basting prevents the fish from drying out and infuses continuous moisture and flavour into the flesh.",
+      explanation: "Radiant heat rapidly evaporates surface moisture from food. Brushing with seasoned oil coats the surface, locks in internal juices, and keeps the skin supple while depositing spices.",
+    ),
+    PracticeQuestion(
+      scenario: "4. List three sensory criteria a food inspector uses to evaluate a freshly baked loaf of bread or cake.",
+      answer: "The inspector evaluates visual appearance or colour, crumb texture or lightness, and aroma or taste.",
+      explanation: "Standard sensory food evaluation relies on inspecting how the product looks (even browning), how it feels (soft and springy crumb), and how it smells and tastes to the palate.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs3S5Ss3Lesson4PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS3_s5_ss3_L4/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Explain why a craftsperson should refer to an exploded diagram rather than only a single two-dimensional elevation when assembling a multi-jointed wooden cabinet.",
+      answer: "An exploded diagram displays the exact spatial orientation and assembly sequence of all internal components and joints, preventing assembly errors.",
+      explanation: "While a 2D elevation shows the outside dimensions, it conceals internal dowels, tenons, and fasteners. An exploded view pulls parts apart to show precisely how each joint aligns and locks into place.",
+    ),
+    PracticeQuestion(
+      scenario: "2. Identify two hazards created when wood shavings, sawdust, and offcuts are left scattered across a workshop floor during a production session.",
+      answer: "Accumulated shavings create severe slipping or tripping risks and pose a serious fire hazard near electrical machines and heat sources.",
+      explanation: "Messy floors compromise foot stability near cutting tools, leading to falls. Additionally, dry sawdust is highly flammable and easily ignites from electrical sparks or open heat.",
+    ),
+    PracticeQuestion(
+      scenario: "3. Why should a student practice making a complex wood joint on scrap timber before cutting into the final dressed odum board?",
+      answer: "Pre-testing on scrap builds practical confidence and confirms tool sharpness, preventing expensive mistakes and wasted project timber.",
+      explanation: "Testing on offcuts allows the learner to fine-tune chisel angles and verify fit without ruining the valuable, pre-dimensioned stock listed on the cutting schedule.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs3S5Ss3Lesson3PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS3_s5_ss3_L3/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Explain why raw green clay bricks must undergo a gradual drying stage before they are stacked inside a high-temperature kiln for firing.",
+      answer: "Gradual drying removes internal moisture slowly, preventing rapid steam expansion that causes bricks to crack, warp, or explode inside a hot kiln.",
+      explanation: "If damp bricks encounter kiln temperatures between 800°C and 1100°C, trapped water converts violently into high-pressure steam, shattering the block structure.",
+    ),
+    PracticeQuestion(
+      scenario: "2. Identify two environmental advantages of using cured laterite blocks rather than kiln-fired clay bricks for community classroom construction.",
+      answer: "Laterite blocks cure naturally in the air without burning scarce firewood, eliminating smoke emissions and saving timber resources.",
+      explanation: "Because laterite hardens naturally upon atmospheric exposure, it eliminates the heavy fuel consumption and atmospheric pollution associated with firing brick kilns.",
+    ),
+    PracticeQuestion(
+      scenario: "3. Describe how a wire cutter functions during the extrusion method of brick manufacturing.",
+      answer: "Taut steel wires slice across a continuous extruded clay column to divide it into individual, uniformly sized bricks.",
+      explanation: "The pugmill pushes out a solid rectangular column of clay paste, which passes through a wire-strung cutter frame that chops the column into exact brick units.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs3S5Ss3Lesson2PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS3_s5_ss3_L2/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Explain why a restaurant manager in Koforidua should avoid listing watermelon juice on the daily menu during a prolonged drought when melons are out of season.",
+      answer: "Purchasing out-of-season produce is expensive and unreliable, which increases production costs and leads to customer disappointment if ingredients run out.",
+      explanation: "When agricultural products are out of season, market supplies drop, quality declines, and purchase prices surge. Sourcing scarce fruit forces a caterer to raise prices or cancel customer orders when the kitchen runs out of stock.",
+    ),
+    PracticeQuestion(
+      scenario: "2. Describe how a table d'hôte menu helps an event caterer serve four hundred wedding guests efficiently within a short timeframe.",
+      answer: "A set menu offers limited predetermined courses, enabling the kitchen team to prepare uniform food portions in advance for rapid simultaneous service.",
+      explanation: "Because every diner receives the same set courses, cooks do not wait for individual custom orders. Food can be portioned, arranged on warming trays, and delivered quickly to hundreds of seated guests simultaneously.",
+    ),
+    PracticeQuestion(
+      scenario: "3. Why must a head caterer evaluate the electrical equipment available in a newly rented kitchen before finalizing an à la carte menu?",
+      answer: "Listing dishes that require specific appliances like blenders, ovens, or freezers will cause operational failure if the kitchen lacks those tools.",
+      explanation: "Menu items depend directly on operational equipment. If a recipe requires high-heat baking or deep freezing, an under-equipped kitchen cannot execute the order safely or on time.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs3S5Ss3Lesson1PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS3_s5_ss3_L1/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Explain why a student preparing beef kebabs should never allow open fire flames to lick the meat directly during the grilling process.",
+      answer: "Direct contact with flames chars the meat exterior before the interior cooks through and deposits bitter, unhealthy chemical soot.",
+      explanation: "Grilling relies on steady radiant heat from glowing embers, not raw open flames. Direct flame exposure burns the outside surface rapidly, leaves the core undercooked, and produces hazardous burnt residue.",
+    ),
+    PracticeQuestion(
+      scenario: "2. Identify two practical reasons why an instructional baker must preheat an oven prior to loading trays of meat pies.",
+      answer: "Preheating ensures immediate, even heat circulation and prevents pastry fat from melting out before the crust sets firmly.",
+      explanation: "Placing delicate pastry dough into a cold oven causes fat layers to soften and separate prematurely, resulting in a soggy, flat crust rather than a light, flaky pastry structure.",
+    ),
+    PracticeQuestion(
+      scenario: "3. Describe how the basting technique protects whole seasoned tilapia while it cooks over a hot charcoal grill rack.",
+      answer: "Brushing seasoned oil or marinade over the fish coats the skin, locking in moisture and preventing surface dehydration.",
+      explanation: "Direct radiant grill heat pulls water from surface tissues rapidly. Applying a thin liquid fat barrier preserves juiciness, enhances seasoning penetration, and prevents the delicate skin from tearing or sticking to the metal bars.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs3S5Ss2Lesson4PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS3_s5_ss2_L4/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Why must a designer state clear technical reasons when selecting a final design idea for development?",
+      answer: "Stating technical reasons justifies that the chosen design best satisfies the user requirements, safety standards, production cost, durability, and material availability rather than being chosen through personal guesswork or bias.",
+      explanation: "A technical justification provides evidence to clients, instructors, and builders that the selected design will function effectively, safely, and economically in real-world use.",
+    ),
+    PracticeQuestion(
+      scenario: "2. What is the primary purpose of building and testing a working prototype before starting mass workshop production?",
+      answer: "To observe how the design performs under actual operational conditions, discover mechanical flaws or weaknesses, and gather user feedback to modify the design before investing time and expensive materials.",
+      explanation: "Prototyping reveals unforeseen issues like poor balance, jamming parts, or awkward grips that drawings alone cannot show, allowing the designer to fix defects early.",
+    ),
+    PracticeQuestion(
+      scenario: "3. What critical information must be included in a final set of working drawings for a manufactured product?",
+      answer: "Accurate orthographic projections (front, plan, and end views) drawn to scale, exact dimensions in millimetres, clear symbols for hidden details, material specifications, and joint constructions.",
+      explanation: "Working drawings serve as the technical blueprint for the workshop artisan, providing every measurement and detail needed to construct the artefact accurately without guesswork.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs3S5Ss2Lesson3PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS3_s5_ss2_L3/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Why is freehand sketching preferred over measured technical drawing during the early idea generation stage?",
+      answer: "Freehand sketching allows the designer to record multiple creative concepts quickly and spontaneously without being slowed down by precise measuring instruments or technical drawing tools.",
+      explanation: "In the early stage, speed and mental flexibility are essential to capture a wide range of alternative concepts before deciding on a final direction.",
+    ),
+    PracticeQuestion(
+      scenario: "2. What is the purpose of adding short written notes and leader lines to a design sketch?",
+      answer: "Notes explain critical details that drawings alone cannot fully convey, such as specific material types, operating mechanisms, assembly methods, and safety considerations.",
+      explanation: "Annotations ensure that anyone viewing the sketch understands how the product operates, why materials were chosen, and how the parts fit together safely.",
+    ),
+    PracticeQuestion(
+      scenario: "3. How does an evaluation matrix help a designer choose the best concept from several generated ideas?",
+      answer: "It provides an objective comparison by rating each proposed concept directly against the established design specifications, ensuring the selection is based on functional requirements rather than personal bias.",
+      explanation: "Evaluating concepts against specifications guarantees that the chosen design satisfies user requirements, cost targets, safety standards, and practical material constraints.",
+    ),
+  ],
+);
+
 final PracticeModel careerJhs3S5Ss2Lesson2PracticeData = PracticeModel(
   audioPath: "assets/audio/career/JHS3_s5_ss2_L2/6. GUIDED PRACTICE.mp3",
   questions: [

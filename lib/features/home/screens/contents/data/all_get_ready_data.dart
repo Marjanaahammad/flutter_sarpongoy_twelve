@@ -1,5 +1,117 @@
 import '../model/get_ready_model.dart';
 
+final GetReadyModel careerJhs3S6Ss2Lesson2GetReadyData = GetReadyModel(
+  overviewImagePath: "assets/images/Career/JHS3_s6_ss2_L2/CO.jpg",
+  overviewAudioPath:
+      "assets/audio/career/JHS3_s6_ss2_L2/1. CHAPTER OVERVIEW.mp3",
+  hookImagePath: "assets/images/Career/JHS3_s6_ss2_L2/HOOK.jpg",
+  hookAudioPath: "assets/audio/career/JHS3_s6_ss2_L2/2. HOOK.mp3",
+);
+
+final GetReadyModel careerJhs3S6Ss2Lesson1GetReadyData = GetReadyModel(
+  overviewImagePath: "assets/images/Career/JHS3_s6_ss2_L1/CO.jpg",
+  overviewAudioPath:
+      "assets/audio/career/JHS3_s6_ss2_L1/1. CHAPTER OVERVIEW.mp3",
+  hookImagePath: "assets/images/Career/JHS3_s6_ss2_L1/HOOK.jpg",
+  hookAudioPath: "assets/audio/career/JHS3_s6_ss2_L1/2. HOOK.mp3",
+);
+
+final GetReadyModel careerJhs3S6Ss1Lesson3GetReadyData = GetReadyModel(
+  overviewImagePath: "assets/images/Career/JHS3_s6_ss1_L3/CO.jpg",
+  overviewAudioPath:
+      "assets/audio/career/JHS3_s6_ss1_L3/1. CHAPTER OVERVIEW.mp3",
+  hookImagePath: "assets/images/Career/JHS3_s6_ss1_L3/HOOK.jpg",
+  hookAudioPath: "assets/audio/career/JHS3_s6_ss1_L3/2. HOOK.mp3",
+);
+
+final GetReadyModel careerJhs3S6Ss1Lesson2GetReadyData = GetReadyModel(
+  overviewImagePath: "assets/images/Career/JHS3_s6_ss1_L2/CO.jpg",
+  overviewAudioPath:
+      "assets/audio/career/JHS3_s6_ss1_L2/1. CHAPTER OVERVIEW.mp3",
+  hookImagePath: "assets/images/Career/JHS3_s6_ss1_L2/HOOK.jpg",
+  hookAudioPath: "assets/audio/career/JHS3_s6_ss1_L2/2. HOOK.mp3",
+);
+
+final GetReadyModel careerJhs3S6Ss1Lesson1GetReadyData = GetReadyModel(
+  overviewImagePath: "assets/images/Career/JHS3_s6_ss1_L1/CO.jpg",
+  overviewAudioPath:
+      "assets/audio/career/JHS3_s6_ss1_L1/1. CHAPTER OVERVIEW.mp3",
+  hookImagePath: "assets/images/Career/JHS3_s6_ss1_L1/HOOK.jpg",
+  hookAudioPath: "assets/audio/career/JHS3_s6_ss1_L1/2. HOOK.mp3",
+);
+
+final GetReadyModel careerJhs3S5Ss4Lesson3GetReadyData = GetReadyModel(
+  overviewImagePath: "assets/images/Career/JHS3_s5_ss4_L3/CO.jpg",
+  overviewAudioPath:
+      "assets/audio/career/JHS3_s5_ss4_L3/1. CHAPTER OVERVIEW.mp3",
+  hookImagePath: "assets/images/Career/JHS3_s5_ss4_L3/HOOK.jpg",
+  hookAudioPath: "assets/audio/career/JHS3_s5_ss4_L3/2. HOOK.mp3",
+);
+
+final GetReadyModel careerJhs3S5Ss4Lesson2GetReadyData = GetReadyModel(
+  overviewImagePath: "assets/images/Career/JHS3_s5_ss4_L2/CO.jpg",
+  overviewAudioPath:
+      "assets/audio/career/JHS3_s5_ss4_L2/1. CHAPTER OVERVIEW.mp3",
+  hookImagePath: "assets/images/Career/JHS3_s5_ss4_L2/HOOK.jpg",
+  hookAudioPath: "assets/audio/career/JHS3_s5_ss4_L2/2. HOOK.mp3",
+);
+
+final GetReadyModel careerJhs3S5Ss4Lesson1GetReadyData = GetReadyModel(
+  overviewImagePath: "assets/images/Career/JHS3_s5_ss4_L1/CO.jpg",
+  overviewAudioPath:
+      "assets/audio/career/JHS3_s5_ss4_L1/1. CHAPTER OVERVIEW.mp3",
+  hookImagePath: "assets/images/Career/JHS3_s5_ss4_L1/HOOK.jpg",
+  hookAudioPath: "assets/audio/career/JHS3_s5_ss4_L1/2. HOOK.mp3",
+);
+
+final GetReadyModel careerJhs3S5Ss3Lesson4GetReadyData = GetReadyModel(
+  overviewImagePath: "assets/images/Career/JHS3_s5_ss3_L4/CO.jpg",
+  overviewAudioPath:
+      "assets/audio/career/JHS3_s5_ss3_L4/1. CHAPTER OVERVIEW.mp3",
+  hookImagePath: "assets/images/Career/JHS3_s5_ss3_L4/HOOK.jpg",
+  hookAudioPath: "assets/audio/career/JHS3_s5_ss3_L4/2. HOOK.mp3",
+);
+
+final GetReadyModel careerJhs3S5Ss3Lesson3GetReadyData = GetReadyModel(
+  overviewImagePath: "assets/images/Career/JHS3_s5_ss3_L3/CO.jpg",
+  overviewAudioPath:
+      "assets/audio/career/JHS3_s5_ss3_L3/1. CHAPTER OVERVIEW.mp3",
+  hookImagePath: "assets/images/Career/JHS3_s5_ss3_L3/HOOK.jpg",
+  hookAudioPath: "assets/audio/career/JHS3_s5_ss3_L3/2. HOOK.mp3",
+);
+
+final GetReadyModel careerJhs3S5Ss3Lesson2GetReadyData = GetReadyModel(
+  overviewImagePath: "assets/images/Career/JHS3_s5_ss3_L2/CO.jpg",
+  overviewAudioPath:
+      "assets/audio/career/JHS3_s5_ss3_L2/1. CHAPTER OVERVIEW.mp3",
+  hookImagePath: "assets/images/Career/JHS3_s5_ss3_L2/HOOK.jpg",
+  hookAudioPath: "assets/audio/career/JHS3_s5_ss3_L2/2. HOOK.mp3",
+);
+
+final GetReadyModel careerJhs3S5Ss3Lesson1GetReadyData = GetReadyModel(
+  overviewImagePath: "assets/images/Career/JHS3_s5_ss3_L1/CO.jpg",
+  overviewAudioPath:
+      "assets/audio/career/JHS3_s5_ss3_L1/1. CHAPTER OVERVIEW.mp3",
+  hookImagePath: "assets/images/Career/JHS3_s5_ss3_L1/HOOK.jpg",
+  hookAudioPath: "assets/audio/career/JHS3_s5_ss3_L1/2. HOOK.mp3",
+);
+
+final GetReadyModel careerJhs3S5Ss2Lesson4GetReadyData = GetReadyModel(
+  overviewImagePath: "assets/images/Career/JHS3_s5_ss2_L4/CO.jpg",
+  overviewAudioPath:
+      "assets/audio/career/JHS3_s5_ss2_L4/1. CHAPTER OVERVIEW.mp3",
+  hookImagePath: "assets/images/Career/JHS3_s5_ss2_L4/HOOK.jpg",
+  hookAudioPath: "assets/audio/career/JHS3_s5_ss2_L4/2. HOOK.mp3",
+);
+
+final GetReadyModel careerJhs3S5Ss2Lesson3GetReadyData = GetReadyModel(
+  overviewImagePath: "assets/images/Career/JHS3_s5_ss2_L3/CO.jpg",
+  overviewAudioPath:
+      "assets/audio/career/JHS3_s5_ss2_L3/1. CHAPTER OVERVIEW.mp3",
+  hookImagePath: "assets/images/Career/JHS3_s5_ss2_L3/HOOK.jpg",
+  hookAudioPath: "assets/audio/career/JHS3_s5_ss2_L3/2. HOOK.mp3",
+);
+
 final GetReadyModel careerJhs3S5Ss2Lesson2GetReadyData = GetReadyModel(
   overviewImagePath: "assets/images/Career/JHS3_s5_ss2_L2/CO.jpg",
   overviewAudioPath:
