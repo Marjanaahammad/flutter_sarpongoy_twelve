@@ -30847,7 +30847,7 @@ final QuizModel computingJhs1S1Ss1Lesson6QuizData = QuizModel(
 );
 
 final QuizModel computingJhs1S1Ss2Lesson1QuizData = QuizModel(
-  audioPath: 'assets/audio/computing/JHS1_s1_ss2_L1/8. Quiz.mp3',
+  audioPath: 'assets/audio/computing/JHS1_s1_ss2_L1/8. QuizU.mp3',
   questions: [
     QuizQuestion(
       question:
@@ -35368,7 +35368,7 @@ final QuizModel computingJhs1S2Ss3Lesson8QuizData = QuizModel(
 );
 
 final QuizModel computingJhs1S3Ss1Lesson1QuizData = QuizModel(
-  audioPath: 'assets/audio/computing/JHS1_s3_ss1_L1/8. QUIZ.mp3',
+  audioPath: 'assets/audio/computing/JHS1_s3_ss1_L1/8. QUIZu.mp3',
   questions: [
     QuizQuestion(
       question:
@@ -35660,7 +35660,7 @@ final QuizModel computingJhs1S3Ss1Lesson2QuizData = QuizModel(
 );
 
 final QuizModel computingJhs1S3Ss1Lesson3QuizData = QuizModel(
-  audioPath: 'assets/audio/computing/JHS1_s3_ss1_L3/8. QUIZ.mp3',
+  audioPath: 'assets/audio/computing/JHS1_s3_ss1_L3/8. QUIZu.mp3',
   questions: [
     QuizQuestion(
       question:

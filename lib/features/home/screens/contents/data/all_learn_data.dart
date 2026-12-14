@@ -3966,11 +3966,11 @@ final LearnModel computingJhs3S4Ss2Lesson2LearnData = LearnModel(parts: [
 
 final LearnModel computingJhs3S4Ss2Lesson1LearnData = LearnModel(parts: [
   LearnPart(
-    imagePath: 'assets/images/Computing/JHS3_s4_ss2_L1/P A.jpg',
+    imagePath: 'assets/images/Computing/JHS3_s4_ss2_L1/Computing JHS3 S4 SS2 L1 PA.jpg',
     audioPath: 'assets/audio/computing/JHS3_s4_ss2_L1/3. Teach Part A.mp3',
   ),
   LearnPart(
-    imagePath: 'assets/images/Computing/JHS3_s4_ss2_L1/P B.jpg',
+    imagePath: 'assets/images/Computing/JHS3_s4_ss2_L1/Computing JHS3 S4 SS2 L1 PB.jpg',
     audioPath: 'assets/audio/computing/JHS3_s4_ss2_L1/4. Teach Part B.mp3',
   ),
   LearnPart(
@@ -3981,7 +3981,7 @@ final LearnModel computingJhs3S4Ss2Lesson1LearnData = LearnModel(parts: [
 
 final LearnModel computingJhs3S4Ss1Lesson3LearnData = LearnModel(parts: [
   LearnPart(
-    imagePath: 'assets/images/Computing/JHS3_s4_ss1_L3/P A.jpg',
+    imagePath: 'assets/images/Computing/JHS3_s4_ss1_L3/Computing JHS3 S4 SS1 L3 PA.jpg',
     audioPath: 'assets/audio/computing/JHS3_s4_ss1_L3/3. Teach Part A.mp3',
   ),
   LearnPart(
@@ -4020,7 +4020,7 @@ final LearnModel computingJhs3S4Ss1Lesson1LearnData = LearnModel(parts: [
   ),
   LearnPart(
     imagePath: 'assets/images/Computing/JHS3_s4_ss1_L1/P C.jpg',
-    audioPath: 'assets/audio/computing/JHS3_s4_ss1_L1/5. Teach Part C.mp3',
+    audioPath: 'assets/audio/computing/JHS3_s4_ss1_L1/5. Teach Part Cu.mp3',
   ),
 ]);
 
@@ -4030,7 +4030,7 @@ final LearnModel computingJhs3S3Ss4Lesson3LearnData = LearnModel(parts: [
     audioPath: 'assets/audio/computing/JHS3_s3_ss4_L3/3. Teach Part A.mp3',
   ),
   LearnPart(
-    imagePath: 'assets/images/Computing/JHS3_s3_ss4_L3/JHS3 S3 SS4 L3 P2.jpg',
+    imagePath: 'assets/images/Computing/JHS3_s3_ss4_L3/Computing JHS3 S3 SS4 L3 PB.jpg',
     audioPath: 'assets/audio/computing/JHS3_s3_ss4_L3/4. Teach Part B.mp3',
   ),
   LearnPart(
@@ -4117,7 +4117,7 @@ final LearnModel computingJhs3S3Ss2Lesson1LearnData = LearnModel(parts: [
 
 final LearnModel computingJhs3S3Ss1Lesson2LearnData = LearnModel(parts: [
   LearnPart(
-    imagePath: 'assets/images/Computing/JHS3_s3_ss1_L2/P A.jpg',
+    imagePath: 'assets/images/Computing/JHS3_s3_ss1_L2/Computing JHS3 S3 SS1 L2 PA.jpg',
     audioPath: 'assets/audio/computing/JHS3_s3_ss1_L2/3. Teach Part A.mp3',
   ),
   LearnPart(
@@ -4151,7 +4151,7 @@ final LearnModel computingJhs3S2Ss4Lesson3LearnData = LearnModel(parts: [
     audioPath: 'assets/audio/computing/JHS3_s2_ss4_L3/3. Teach Part A.mp3',
   ),
   LearnPart(
-    imagePath: 'assets/images/Computing/JHS3_s2_ss4_l3/P B.jpg',
+    imagePath: 'assets/images/Computing/JHS3_s2_ss4_l3/Computing JHS3 S2 SS4 L3 PB.jpg',
     audioPath: 'assets/audio/computing/JHS3_s2_ss4_L3/4. Teach Part B.mp3',
   ),
   LearnPart(
@@ -4214,7 +4214,7 @@ final LearnModel computingJhs3S2Ss3Lesson2LearnData = LearnModel(parts: [
     audioPath: 'assets/audio/computing/JHS3_s2_ss3_L2/3. Teach Part A.mp3',
   ),
   LearnPart(
-    imagePath: 'assets/images/Computing/JHS3_s2_ss3_l2/P B.jpg',
+    imagePath: 'assets/images/Computing/JHS3_s2_ss3_l2/Computing JHS3 S2 SS3 L2 PB.jpg',
     audioPath: 'assets/audio/computing/JHS3_s2_ss3_L2/4. Teach Part B.mp3',
   ),
   LearnPart(
@@ -4256,7 +4256,7 @@ final LearnModel computingJhs3S2Ss2Lesson3LearnData = LearnModel(parts: [
 
 final LearnModel computingJhs3S2Ss2Lesson2LearnData = LearnModel(parts: [
   LearnPart(
-    imagePath: 'assets/images/Computing/JHS3_s2_ss2_l2/P A.jpg',
+    imagePath: 'assets/images/Computing/JHS3_s2_ss2_l2/Computing JHS3 S2 SS2 L2 PA.jpg',
     audioPath: 'assets/audio/computing/JHS3_s2_ss2_L2/3. Teach Part A.mp3',
   ),
   LearnPart(
@@ -4325,7 +4325,7 @@ final LearnModel computingJhs3S2Ss1Lesson1LearnData = LearnModel(parts: [
   ),
   LearnPart(
     imagePath: 'assets/images/Computing/JHS3_s2_ss1_L1/P C.jpg',
-    audioPath: 'assets/audio/computing/JHS3_s2_ss1_L1/5. Teach Part C.mp3',
+    audioPath: 'assets/audio/computing/JHS3_s2_ss1_L1/5. Teach Part Cu.mp3',
   ),
 ]);
 
@@ -4350,7 +4350,7 @@ final LearnModel computingJhs3S1Ss3Lesson1LearnData = LearnModel(parts: [
     audioPath: 'assets/audio/computing/JHS3_s1_ss3_L1/3. Teach Part A.mp3',
   ),
   LearnPart(
-    imagePath: 'assets/images/Computing/JHS3_s1_ss3_L1/JHS3 S1 SS3 L1 P2.jpg',
+    imagePath: 'assets/images/Computing/JHS3_s1_ss3_L1/Computing JHS3 S1 SS3 L1 PB.jpg',
     audioPath: 'assets/audio/computing/JHS3_s1_ss3_L1/4. Teach Part B.mp3',
   ),
   LearnPart(
@@ -4421,7 +4421,7 @@ final LearnModel computingJhs3S1Ss1Lesson6LearnData = LearnModel(parts: [
 
 final LearnModel computingJhs3S1Ss1Lesson5LearnData = LearnModel(parts: [
   LearnPart(
-    imagePath: 'assets/images/Computing/JHS3_s1_ss1_L5/P A.jpg',
+    imagePath: 'assets/images/Computing/JHS3_s1_ss1_L5/Computing JHS3 S1 SS1 L5 PA.jpg',
     audioPath: 'assets/audio/computing/JHS3_s1_ss1_L5/3. Teach Part A.mp3',
   ),
   LearnPart(
@@ -4440,7 +4440,7 @@ final LearnModel computingJhs3S1Ss1Lesson4LearnData = LearnModel(parts: [
     audioPath: 'assets/audio/computing/JHS3_s1_ss1_L4/3. Teach Part A.mp3',
   ),
   LearnPart(
-    imagePath: 'assets/images/Computing/JHS3_s1_ss1_L4/P B.jpg',
+    imagePath: 'assets/images/Computing/JHS3_s1_ss1_L4/Computing JHS3 S1 SS1 L4 PB.jpg',
     audioPath: 'assets/audio/computing/JHS3_s1_ss1_L4/4. Teach Part B.mp3',
   ),
   LearnPart(
@@ -4489,7 +4489,7 @@ final LearnModel computingJhs3S1Ss1Lesson1LearnData = LearnModel(parts: [
     audioPath: 'assets/audio/computing/JHS3_s1_ss1_L1/4. Teach Part B.mp3',
   ),
   LearnPart(
-    imagePath: 'assets/images/Computing/JHS3_s1_ss1_l1/P C.jpg',
+    imagePath: 'assets/images/Computing/JHS3_s1_ss1_l1/Computing JHS3 S1 SS1 L1 PC.jpg',
     audioPath: 'assets/audio/computing/JHS3_s1_ss1_L1/5. Teach Part C.mp3',
   ),
 ]);
@@ -4548,7 +4548,7 @@ final LearnModel computingJhs2S4Ss4Lesson2LearnData = LearnModel(parts: [
 
 final LearnModel computingJhs2S4Ss4Lesson1LearnData = LearnModel(parts: [
   LearnPart(
-    imagePath: 'assets/images/Computing/JHS2_s4_ss4_L1/P A.jpg',
+    imagePath: 'assets/images/Computing/JHS2_s4_ss4_L1/Computing JHS2 S4 SS4 L1 PA.jpg',
     audioPath: 'assets/audio/computing/JHS2_s4_ss4_L1/3. Teach Part A.mp3',
   ),
   LearnPart(
@@ -4589,11 +4589,11 @@ final LearnModel computingJhs2S4Ss3Lesson3LearnData = LearnModel(parts: [
 
 final LearnModel computingJhs2S4Ss3Lesson2LearnData = LearnModel(parts: [
   LearnPart(
-    imagePath: 'assets/images/Computing/JHS2_s4_ss3_L2/P A.jpg',
+    imagePath: 'assets/images/Computing/JHS2_s4_ss3_L2/Computing JHS2 S4 SS3 L2 PA.jpg',
     audioPath: 'assets/audio/computing/JHS2_s4_ss3_L2/3. Teach Part A.mp3',
   ),
   LearnPart(
-    imagePath: 'assets/images/Computing/JHS2_s4_ss3_L2/P B.jpg',
+    imagePath: 'assets/images/Computing/JHS2_s4_ss3_L2/Computing JHS2 S4 SS3 L2 PB.jpg',
     audioPath: 'assets/audio/computing/JHS2_s4_ss3_L2/4. Teach Part B.mp3',
   ),
   LearnPart(
@@ -4776,7 +4776,7 @@ final LearnModel computingJhs2S3Ss4Lesson2LearnData = LearnModel(parts: [
 
 final LearnModel computingJhs2S3Ss4Lesson1LearnData = LearnModel(parts: [
   LearnPart(
-    imagePath: 'assets/images/Computing/JHS2_s3_ss4_L1/P A.jpg',
+    imagePath: 'assets/images/Computing/JHS2_s3_ss4_L1/Computing JHS2 S3 SS4 L1 PA.jpg',
     audioPath:
         'assets/audio/computing/JHS2_s3_ss4_L1/3. Teach Part A update.mp3',
   ),
@@ -4832,8 +4832,8 @@ final LearnModel computingJhs2S3Ss3Lesson1LearnData = LearnModel(parts: [
 
 final LearnModel computingJhs2S3Ss2Lesson3LearnData = LearnModel(parts: [
   LearnPart(
-    imagePath: 'assets/images/Computing/JHS2_s3_ss2_L3/P A.jpg',
-    audioPath: 'assets/audio/computing/JHS2_s3_ss2_L3/3. Teach Part A.mp3',
+    imagePath: 'assets/images/Computing/JHS2_s3_ss2_L3/Computing JHS2 S3 SS2 L3 PA.jpg',
+    audioPath: 'assets/audio/computing/JHS2_s3_ss2_L3/3. Teach Part Au.mp3',
   ),
   LearnPart(
     imagePath: 'assets/images/Computing/JHS2_s3_ss2_L3/P B.jpg',
@@ -4893,7 +4893,7 @@ final LearnModel computingJhs2S3Ss1Lesson1LearnData = LearnModel(parts: [
     audioPath: 'assets/audio/computing/JHS2_s3_ss1_L1/3. Teach Part A.mp3',
   ),
   LearnPart(
-    imagePath: 'assets/images/Computing/JHS2_s3_ss1_L1/P B.jpg',
+    imagePath: 'assets/images/Computing/JHS2_s3_ss1_L1/Computing JHS2 S3 SS1 L1 PB.jpg',
     audioPath: 'assets/audio/computing/JHS2_s3_ss1_L1/4. Teach Part B.mp3',
   ),
   LearnPart(
@@ -4909,7 +4909,7 @@ final LearnModel computingJhs2S2Ss4Lesson3LearnData = LearnModel(parts: [
         'assets/audio/computing/JHS2_s2_ss4_L3/3. Teach Part A update.mp3',
   ),
   LearnPart(
-    imagePath: 'assets/images/Computing/JHS2_s2_ss4_L3/P B.jpg',
+    imagePath: 'assets/images/Computing/JHS2_s2_ss4_L3/Computing JHS2 S2 SS4 L3 PB.jpg',
     audioPath:
         'assets/audio/computing/JHS2_s2_ss4_L3/4. Teach Part B update.mp3',
   ),
@@ -4965,7 +4965,7 @@ final LearnModel computingJhs2S2Ss3Lesson6LearnData = LearnModel(parts: [
     audioPath: 'assets/audio/computing/JHS2_s2_ss3_L6/3. Teach Part A.mp3',
   ),
   LearnPart(
-    imagePath: 'assets/images/Computing/JHS2_s2_ss3_L6/P B.jpg',
+    imagePath: 'assets/images/Computing/JHS2_s2_ss3_L6/Computing JHS2 S2 SS3 L6 PB.jpg',
     audioPath: 'assets/audio/computing/JHS2_s2_ss3_L6/4. Teach Part B.mp3',
   ),
   LearnPart(
@@ -4976,7 +4976,7 @@ final LearnModel computingJhs2S2Ss3Lesson6LearnData = LearnModel(parts: [
 
 final LearnModel computingJhs2S2Ss3Lesson5LearnData = LearnModel(parts: [
   LearnPart(
-    imagePath: 'assets/images/Computing/JHS2_s2_ss3_L5/P A.jpg',
+    imagePath: 'assets/images/Computing/JHS2_s2_ss3_L5/Computing JHS2 S2 SS3 L5 PA.jpg',
     audioPath: 'assets/audio/computing/JHS2_s2_ss3_L5/3. Teach Part A.mp3',
   ),
   LearnPart(
@@ -4992,11 +4992,11 @@ final LearnModel computingJhs2S2Ss3Lesson5LearnData = LearnModel(parts: [
 
 final LearnModel computingJhs2S2Ss3Lesson4LearnData = LearnModel(parts: [
   LearnPart(
-    imagePath: 'assets/images/Computing/JHS2_s2_ss3_L4/P A.jpg',
+    imagePath: 'assets/images/Computing/JHS2_s2_ss3_L4/Computing JHS2 S2 SS3 L4 PA.jpg',
     audioPath: 'assets/audio/computing/JHS2_s2_ss3_L4/3. Teach Part A.mp3',
   ),
   LearnPart(
-    imagePath: 'assets/images/Computing/JHS2_s2_ss3_L4/P B.jpg',
+    imagePath: 'assets/images/Computing/JHS2_s2_ss3_L4/Computing JHS2 S2 SS3 L4 PB.jpg',
     audioPath: 'assets/audio/computing/JHS2_s2_ss3_L4/4. Teach Part B.mp3',
   ),
   LearnPart(
@@ -5024,7 +5024,7 @@ final LearnModel computingJhs2S2Ss3Lesson3LearnData = LearnModel(parts: [
 final LearnModel computingJhs2S2Ss3Lesson2LearnData = LearnModel(parts: [
   LearnPart(
     imagePath: 'assets/images/Computing/JHS2_s2_ss3_L2/P A.jpg',
-    audioPath: 'assets/audio/computing/JHS2_s2_ss3_L2/3. Teach Part A.mp3',
+    audioPath: 'assets/audio/computing/JHS2_s2_ss3_L2/3. Teach Part Au.mp3',
   ),
   LearnPart(
     imagePath: 'assets/images/Computing/JHS2_s2_ss3_L2/P B.jpg',
@@ -5038,11 +5038,11 @@ final LearnModel computingJhs2S2Ss3Lesson2LearnData = LearnModel(parts: [
 
 final LearnModel computingJhs2S2Ss3Lesson1LearnData = LearnModel(parts: [
   LearnPart(
-    imagePath: 'assets/images/Computing/JHS2_s2_ss3_L1/P A.jpg',
+    imagePath: 'assets/images/Computing/JHS2_s2_ss3_L1/Computing JHS2 S2 SS3 L1 PA.jpg',
     audioPath: 'assets/audio/computing/JHS2_s2_ss3_L1/3. Teach Part A.mp3',
   ),
   LearnPart(
-    imagePath: 'assets/images/Computing/JHS2_s2_ss3_L1/P B.jpg',
+    imagePath: 'assets/images/Computing/JHS2_s2_ss3_L1/Computing JHS2 S2 SS3 L1 PB.jpg',
     audioPath: 'assets/audio/computing/JHS2_s2_ss3_L1/4. Teach Part B.mp3',
   ),
   LearnPart(
@@ -5106,7 +5106,7 @@ final LearnModel computingJhs2S2Ss1Lesson3LearnData = LearnModel(parts: [
     audioPath: 'assets/audio/computing/JHS2_s2_ss1_L3/4. Teach Part B.mp3',
   ),
   LearnPart(
-    imagePath: 'assets/images/Computing/JHS2_s2_ss1_L3/P C.jpg',
+    imagePath: 'assets/images/Computing/JHS2_s2_ss1_L3/Computing JHS2 S2 SS1 L3 PC.jpg',
     audioPath: 'assets/audio/computing/JHS2_s2_ss1_L3/5. Teach Part C.mp3',
   ),
 ]);
@@ -5121,7 +5121,7 @@ final LearnModel computingJhs2S2Ss1Lesson2LearnData = LearnModel(parts: [
     audioPath: 'assets/audio/computing/JHS2_s2_ss1_L2/4. Teach Part B.mp3',
   ),
   LearnPart(
-    imagePath: 'assets/images/Computing/JHS2_s2_ss1_L2/P C.jpg',
+    imagePath: 'assets/images/Computing/JHS2_s2_ss1_L2/Computing JHS2 S2 SS1 L2 PC.jpg',
     audioPath: 'assets/audio/computing/JHS2_s2_ss1_L2/5. Teach Part C.mp3',
   ),
 ]);
@@ -5137,7 +5137,7 @@ final LearnModel computingJhs2S2Ss1Lesson1LearnData = LearnModel(parts: [
   ),
   LearnPart(
     imagePath: 'assets/images/Computing/JHS2_s2_ss1_L1/P C.jpg',
-    audioPath: 'assets/audio/computing/JHS2_s2_ss1_L1/5. Teach Part C.mp3',
+    audioPath: 'assets/audio/computing/JHS2_s2_ss1_L1/5. Teach Part Cu.mp3',
   ),
 ]);
 
@@ -5147,7 +5147,7 @@ final LearnModel computingJhs2S1Ss3Lesson2LearnData = LearnModel(parts: [
     audioPath: 'assets/audio/computing/JHS2_s1_ss3_L2/3. Teach Part A.mp3',
   ),
   LearnPart(
-    imagePath: 'assets/images/Computing/JHS2_s1_ss3_L2/P B.jpg',
+    imagePath: 'assets/images/Computing/JHS2_s1_ss3_L2/Computing JHS2 S1 SS3 L2 PB.jpg',
     audioPath: 'assets/audio/computing/JHS2_s1_ss3_L2/4. Teach Part B.mp3',
   ),
   LearnPart(
@@ -5158,7 +5158,7 @@ final LearnModel computingJhs2S1Ss3Lesson2LearnData = LearnModel(parts: [
 
 final LearnModel computingJhs2S1Ss3Lesson1LearnData = LearnModel(parts: [
   LearnPart(
-    imagePath: 'assets/images/Computing/JHS2_s1_ss3_L1/P A.jpg',
+    imagePath: 'assets/images/Computing/JHS2_s1_ss3_L1/Computing JHS2 S1 SS3 L1 PA.jpg',
     audioPath: 'assets/audio/computing/JHS2_s1_ss3_L1/3. Teach Part A.mp3',
   ),
   LearnPart(
@@ -5267,7 +5267,7 @@ final LearnModel computingJhs2S1Ss1Lesson3LearnData = LearnModel(parts: [
     audioPath: 'assets/audio/computing/JHS2_s1_ss1_L3/3. Teach Part A.mp3',
   ),
   LearnPart(
-    imagePath: 'assets/images/Computing/JHS2_s1_ss1_L3/P B.jpg',
+    imagePath: 'assets/images/Computing/JHS2_s1_ss1_L3/Computing JHS2 S1 SS1 L3 PB.jpg',
     audioPath: 'assets/audio/computing/JHS2_s1_ss1_L3/4. Teach Part B.mp3',
   ),
   LearnPart(
@@ -5297,7 +5297,7 @@ final LearnModel computingJhs2S1Ss1Lesson1LearnData = LearnModel(parts: [
     audioPath: 'assets/audio/computing/JHS2_s1_ss1_L1/3. Teach Part A.mp3',
   ),
   LearnPart(
-    imagePath: 'assets/images/Computing/JHS2_s1_ss1_L1/P B.jpg',
+    imagePath: 'assets/images/Computing/JHS2_s1_ss1_L1/Computing JHS2 S1 SS1 L1 PB.jpg',
     audioPath: 'assets/audio/computing/JHS2_s1_ss1_L1/4. Teach Part B.mp3',
   ),
   LearnPart(
@@ -5380,7 +5380,7 @@ final LearnModel computingJhs1S4Ss1Lesson3LearnData = LearnModel(parts: [
     audioPath: 'assets/audio/computing/JHS1_s4_ss1_L3/4. Teach Part B.mp3',
   ),
   LearnPart(
-    imagePath: 'assets/images/Computing/JHS1_s4_ss1_L3/P C.jpg',
+    imagePath: 'assets/images/Computing/JHS1_s4_ss1_L3/Computing JHS1 S4 SS1 L3 PC.jpg',
     audioPath: 'assets/audio/computing/JHS1_s4_ss1_L3/5. Teach Part C.mp3',
   ),
 ]);
@@ -5407,7 +5407,7 @@ final LearnModel computingJhs1S4Ss1Lesson1LearnData = LearnModel(parts: [
   ),
   LearnPart(
     imagePath: 'assets/images/Computing/JHS1_s4_ss1_L1/P B.jpg',
-    audioPath: 'assets/audio/computing/JHS1_s4_ss1_L1/4. Teach Part B.mp3',
+    audioPath: 'assets/audio/computing/JHS1_s4_ss1_L1/4. Teach Part Bu.mp3',
   ),
   LearnPart(
     imagePath: 'assets/images/Computing/JHS1_s4_ss1_L1/P C.jpg',
@@ -5458,16 +5458,16 @@ final LearnModel computingJhs1S3Ss4Lesson1LearnData = LearnModel(parts: [
 
 final LearnModel computingJhs1S3Ss3Lesson3LearnData = LearnModel(parts: [
   LearnPart(
-    imagePath: 'assets/images/Computing/JHS1_s3_ss3_L3/P A.jpg',
+    imagePath: 'assets/images/Computing/JHS1_s3_ss3_L3/Computing JHS1 S3 SS3 L3 PA.jpg',
     audioPath: 'assets/audio/computing/JHS1_s3_ss3_L3/3. Teach Part A.mp3',
   ),
   LearnPart(
-    imagePath: 'assets/images/Computing/JHS1_s3_ss3_L3/P B.jpg',
+    imagePath: 'assets/images/Computing/JHS1_s3_ss3_L3/Computing JHS1 S3 SS3 L3 PB.jpg',
     audioPath: 'assets/audio/computing/JHS1_s3_ss3_L3/4. Teach Part B.mp3',
   ),
   LearnPart(
     imagePath: 'assets/images/Computing/JHS1_s3_ss3_L3/P C.jpg',
-    audioPath: 'assets/audio/computing/JHS1_s3_ss3_L3/5. Teach Part C.mp3',
+    audioPath: 'assets/audio/computing/JHS1_s3_ss3_L3/5. Teach Part Cu.mp3',
   ),
   LearnPart(
     imagePath: 'assets/images/Computing/JHS1_s3_ss3_L3/P D.jpg',
@@ -5477,7 +5477,7 @@ final LearnModel computingJhs1S3Ss3Lesson3LearnData = LearnModel(parts: [
 
 final LearnModel computingJhs1S3Ss3Lesson2LearnData = LearnModel(parts: [
   LearnPart(
-    imagePath: 'assets/images/Computing/JHS1_s3_ss3_L2/P A.jpg',
+    imagePath: 'assets/images/Computing/JHS1_s3_ss3_L2/Computing JHS1 S3 SS3 L2 PA.jpg',
     audioPath: 'assets/audio/computing/JHS1_s3_ss3_L2/3. Teach Part A.mp3',
   ),
   LearnPart(
@@ -5490,7 +5490,7 @@ final LearnModel computingJhs1S3Ss3Lesson2LearnData = LearnModel(parts: [
   ),
   LearnPart(
     imagePath: 'assets/images/Computing/JHS1_s3_ss3_L2/P D.jpg',
-    audioPath: 'assets/audio/computing/JHS1_s3_ss3_L2/6. Teach Part D.mp3',
+    audioPath: 'assets/audio/computing/JHS1_s3_ss3_L2/6. Teach Part Du.mp3',
   ),
 ]);
 
@@ -5545,11 +5545,11 @@ final LearnModel computingJhs1S3Ss2Lesson1LearnData = LearnModel(parts: [
 
 final LearnModel computingJhs1S3Ss1Lesson3LearnData = LearnModel(parts: [
   LearnPart(
-    imagePath: 'assets/images/Computing/JHS1_s3_ss1_L3/P A.jpg',
+    imagePath: 'assets/images/Computing/JHS1_s3_ss1_L3/Computing JHS1 S3 SS1 L3 PA.jpg',
     audioPath: 'assets/audio/computing/JHS1_s3_ss1_L3/3. Teach Part A.mp3',
   ),
   LearnPart(
-    imagePath: 'assets/images/Computing/JHS1_s3_ss1_L3/P B.jpg',
+    imagePath: 'assets/images/Computing/JHS1_s3_ss1_L3/Computing JHS1 S3 SS1 L3 PB.jpg',
     audioPath: 'assets/audio/computing/JHS1_s3_ss1_L3/4. Teach Part B.mp3',
   ),
   LearnPart(
@@ -5591,7 +5591,7 @@ final LearnModel computingJhs1S3Ss1Lesson1LearnData = LearnModel(parts: [
 final LearnModel computingJhs1S2Ss3Lesson8LearnData = LearnModel(parts: [
   LearnPart(
     imagePath: 'assets/images/Computing/JHS1_s2_ss3_L8/P A.jpg',
-    audioPath: 'assets/audio/computing/JHS1_s2_ss3_L8/3. Teach Part A.mp3',
+    audioPath: 'assets/audio/computing/JHS1_s2_ss3_L8/3. Teach Part Au.mp3',
   ),
   LearnPart(
     imagePath: 'assets/images/Computing/JHS1_s2_ss3_L8/P B.jpg',
@@ -5635,7 +5635,7 @@ final LearnModel computingJhs1S2Ss3Lesson6LearnData = LearnModel(parts: [
 
 final LearnModel computingJhs1S2Ss3Lesson5LearnData = LearnModel(parts: [
   LearnPart(
-    imagePath: 'assets/images/Computing/JHS1_s2_ss3_L5/P A.jpg',
+    imagePath: 'assets/images/Computing/JHS1_s2_ss3_L5/Computing JHS1 S2 SS3 L5 PA.jpg',
     audioPath: 'assets/audio/computing/JHS1_s2_ss3_L5/3. Teach Part A.mp3',
   ),
   LearnPart(
@@ -5805,7 +5805,7 @@ final LearnModel computingJhs1S2Ss1Lesson7LearnData = LearnModel(parts: [
     audioPath: 'assets/audio/computing/JHS1_s2_ss1_L7/3. Teach Part - A.mp3',
   ),
   LearnPart(
-    imagePath: 'assets/images/Computing/JHS1_s2_ss1_L7/P B.jpg',
+    imagePath: 'assets/images/Computing/JHS1_s2_ss1_L7/Computing JHS1 S2 SS1 L7 PB.jpg',
     audioPath:
         'assets/audio/computing/JHS1_s2_ss1_L7/4. Teach Part - B update.mp3',
   ),
@@ -5904,8 +5904,8 @@ final LearnModel computingJhs1S2Ss1Lesson2LearnData = LearnModel(parts: [
 
 final LearnModel computingJhs1S1Ss1Lesson1LearnData = LearnModel(parts: [
   LearnPart(
-    imagePath: 'assets/images/Computing/JHS1_s1_ss1_L1/P A.jpg',
-    audioPath: 'assets/audio/computing/JHS1_s1_ss1_L1/3. Teach Part - A.mp3',
+    imagePath: 'assets/images/Computing/JHS1_s1_ss1_L1/Computing JHS1 S1 SS1 L1 PA.jpg',
+    audioPath: 'assets/audio/computing/JHS1_s1_ss1_L1/3. Teach Part - AU.mp3',
   ),
   LearnPart(
     imagePath: 'assets/images/Computing/JHS1_s1_ss1_L1/P B.jpg',
@@ -5942,14 +5942,14 @@ final LearnModel computingJhs1S1Ss1Lesson3LearnData = LearnModel(parts: [
     audioPath: 'assets/audio/computing/JHS1_s1_ss1_L3/4. Teach Part - B.mp3',
   ),
   LearnPart(
-    imagePath: 'assets/images/Computing/JHS1_s1_ss1_L3/P C.jpg',
+    imagePath: 'assets/images/Computing/JHS1_s1_ss1_L3/Computing JHS1 S1 SS1 L3 PC.jpg',
     audioPath: 'assets/audio/computing/JHS1_s1_ss1_L3/5. Teach Part - C.mp3',
   ),
 ]);
 
 final LearnModel computingJhs1S1Ss1Lesson4LearnData = LearnModel(parts: [
   LearnPart(
-    imagePath: 'assets/images/Computing/JHS1_s1_ss1_L4/P A.jpg',
+    imagePath: 'assets/images/Computing/JHS1_s1_ss1_L4/Computing JHS1 S1 SS1 L4 PA.jpg',
     audioPath: 'assets/audio/computing/JHS1_s1_ss1_L4/3. Teach Part - A.mp3',
   ),
   LearnPart(
@@ -5957,7 +5957,7 @@ final LearnModel computingJhs1S1Ss1Lesson4LearnData = LearnModel(parts: [
     audioPath: 'assets/audio/computing/JHS1_s1_ss1_L4/4. Teach Part - B.mp3',
   ),
   LearnPart(
-    imagePath: 'assets/images/Computing/JHS1_s1_ss1_L4/P C.jpg',
+    imagePath: 'assets/images/Computing/JHS1_s1_ss1_L4/Computing JHS1 S1 SS1 L4 PC.jpg',
     audioPath: 'assets/audio/computing/JHS1_s1_ss1_L4/5. Teach Part - C.mp3',
   ),
 ]);
@@ -5999,7 +5999,7 @@ final LearnModel computingJhs1S1Ss2Lesson1LearnData = LearnModel(parts: [
   ),
   LearnPart(
     imagePath: 'assets/images/Computing/JHS1_s1_ss2_L1/P B.jpg',
-    audioPath: 'assets/audio/computing/JHS1_s1_ss2_L1/4. Teach Part - B.mp3',
+    audioPath: 'assets/audio/computing/JHS1_s1_ss2_L1/4. Teach Part - BU.mp3',
   ),
   LearnPart(
     imagePath: 'assets/images/Computing/JHS1_s1_ss2_L1/P C.jpg',
@@ -6040,7 +6040,7 @@ final LearnModel computingJhs1S1Ss2Lesson3LearnData = LearnModel(parts: [
 final LearnModel computingJhs1S1Ss2Lesson4LearnData = LearnModel(parts: [
   LearnPart(
     imagePath: 'assets/images/Computing/JHS1_s1_ss2_L4/P A.jpg',
-    audioPath: 'assets/audio/computing/JHS1_s1_ss2_L4/3. Teach Part - A.mp3',
+    audioPath: 'assets/audio/computing/JHS1_s1_ss2_L4/3. Teach Part - AU.mp3',
   ),
   LearnPart(
     imagePath: 'assets/images/Computing/JHS1_s1_ss2_L4/JHS1 S1 SS2 L4 P2.jpg',
@@ -6048,13 +6048,13 @@ final LearnModel computingJhs1S1Ss2Lesson4LearnData = LearnModel(parts: [
   ),
   LearnPart(
     imagePath: 'assets/images/Computing/JHS1_s1_ss2_L4/JHS1 S1 SS2 L4 P3.jpg',
-    audioPath: 'assets/audio/computing/JHS1_s1_ss2_L4/5. Teach Part - C.mp3',
+    audioPath: 'assets/audio/computing/JHS1_s1_ss2_L4/5. Teach Part - CU.mp3',
   ),
 ]);
 
 final LearnModel computingJhs1S1Ss2Lesson5LearnData = LearnModel(parts: [
   LearnPart(
-    imagePath: 'assets/images/Computing/JHS1_s1_ss2_L5/P A.jpg',
+    imagePath: 'assets/images/Computing/JHS1_s1_ss2_L5/Computing JHS1 S1 SS2 L5 PA.jpg',
     audioPath: 'assets/audio/computing/JHS1_s1_ss2_L5/3. Teach Part - A.mp3',
   ),
   LearnPart(
@@ -6119,7 +6119,7 @@ final LearnModel computingJhs1S1Ss3Lesson3LearnData = LearnModel(parts: [
     audioPath: 'assets/audio/computing/JHS1_s1_ss3_L3/3. Teach Part - A.mp3',
   ),
   LearnPart(
-    imagePath: 'assets/images/Computing/JHS1_s1_ss3_L3/JHS1 S1 SS3 L3 P2.jpg',
+    imagePath: 'assets/images/Computing/JHS1_s1_ss3_L3/Computing JHS1 S1 SS3 L3 PB.jpg',
     audioPath: 'assets/audio/computing/JHS1_s1_ss3_L3/4. Teach Part - B.mp3',
   ),
   LearnPart(
@@ -6134,7 +6134,7 @@ final LearnModel computingJhs1S1Ss3Lesson4LearnData = LearnModel(parts: [
     audioPath: 'assets/audio/computing/JHS1_s1_ss3_L4/3. Teach Part - A.mp3',
   ),
   LearnPart(
-    imagePath: 'assets/images/Computing/JHS1_s1_ss3_L4/JHS1 S1 SS3 L4 P2.jpg',
+    imagePath: 'assets/images/Computing/JHS1_s1_ss3_L4/Computing JHS1 S1 SS3 L4 PB.jpg',
     audioPath:
         'assets/audio/computing/JHS1_s1_ss3_L4/4. Teach Part - B update.mp3',
   ),

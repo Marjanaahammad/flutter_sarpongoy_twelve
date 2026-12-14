@@ -1917,7 +1917,7 @@ final GetReadyModel computingJhs3S4Ss2Lesson2GetReadyData = GetReadyModel(
 );
 
 final GetReadyModel computingJhs3S4Ss2Lesson1GetReadyData = GetReadyModel(
-  overviewImagePath: 'assets/images/Computing/JHS3_s4_ss2_L1/CO.jpg',
+  overviewImagePath: 'assets/images/Computing/JHS3_s4_ss2_L1/Computing JHS3 S4 SS2 L1 CO.jpg',
   overviewAudioPath:
       'assets/audio/computing/JHS3_s4_ss2_L1/1. CHAPTER OVERVIEW.mp3',
   hookImagePath: 'assets/images/Computing/JHS3_s4_ss2_L1/HOOK.jpg',
@@ -1934,7 +1934,7 @@ final GetReadyModel computingJhs3S4Ss1Lesson3GetReadyData = GetReadyModel(
 
 final GetReadyModel computingJhs3S4Ss1Lesson2GetReadyData = GetReadyModel(
   overviewImagePath:
-      'assets/images/Computing/JHS3_s4_ss1_l2/JHS3 S4 SS1 L2 CO.jpg',
+      'assets/images/Computing/JHS3_s4_ss1_l2/Computing JHS3 S4 SS1 L2 CO.jpg',
   overviewAudioPath:
       'assets/audio/computing/JHS3_s4_ss1_L2/1. CHAPTER OVERVIEW.mp3',
   hookImagePath: 'assets/images/Computing/JHS3_s4_ss1_l2/HOOK.jpg',
@@ -1987,7 +1987,7 @@ final GetReadyModel computingJhs3S3Ss3Lesson2GetReadyData = GetReadyModel(
 
 final GetReadyModel computingJhs3S3Ss3Lesson1GetReadyData = GetReadyModel(
   overviewImagePath:
-      'assets/images/Computing/JHS3_s3_ss3_L1/JHS3 S3 SS3 L1 CO.jpg',
+      'assets/images/Computing/JHS3_s3_ss3_L1/Computing JHS3 S3 SS3 L1 CO.jpg',
   overviewAudioPath:
       'assets/audio/computing/JHS3_s3_ss3_L1/1. CHAPTER OVERVIEW.mp3',
   hookImagePath:
@@ -1996,7 +1996,7 @@ final GetReadyModel computingJhs3S3Ss3Lesson1GetReadyData = GetReadyModel(
 );
 
 final GetReadyModel computingJhs3S3Ss2Lesson1GetReadyData = GetReadyModel(
-  overviewImagePath: 'assets/images/Computing/JHS3_s3_ss2_l1/CO.jpg',
+  overviewImagePath: 'assets/images/Computing/JHS3_s3_ss2_l1/Computing JHS3 S3 SS2 L1 CO.jpg',
   overviewAudioPath:
       'assets/audio/computing/JHS3_s3_ss2_L1/1. CHAPTER OVERVIEW.mp3',
   hookImagePath: 'assets/images/Computing/JHS3_s3_ss2_l1/HOOK.jpg',
@@ -2004,7 +2004,7 @@ final GetReadyModel computingJhs3S3Ss2Lesson1GetReadyData = GetReadyModel(
 );
 
 final GetReadyModel computingJhs3S3Ss1Lesson2GetReadyData = GetReadyModel(
-  overviewImagePath: 'assets/images/Computing/JHS3_s3_ss1_L2/CO.jpg',
+  overviewImagePath: 'assets/images/Computing/JHS3_s3_ss1_L2/Computing JHS3 S3 SS1 L2 CO.jpg',
   overviewAudioPath:
       'assets/audio/computing/JHS3_s3_ss1_L2/1. CHAPTER OVERVIEW.mp3',
   hookImagePath: 'assets/images/Computing/JHS3_s3_ss1_L2/HOOK.jpg',
@@ -2024,7 +2024,7 @@ final GetReadyModel computingJhs3S2Ss4Lesson3GetReadyData = GetReadyModel(
   overviewImagePath: 'assets/images/Computing/JHS3_s2_ss4_l3/CO.jpg',
   overviewAudioPath:
       'assets/audio/computing/JHS3_s2_ss4_L3/1. CHAPTER OVERVIEW.mp3',
-  hookImagePath: 'assets/images/Computing/JHS3_s2_ss4_l3/HOOK.jpg',
+  hookImagePath: 'assets/images/Computing/JHS3_s2_ss4_l3/Computing JHS3 S2 SS4 L3 HOOK.jpg',
   hookAudioPath: 'assets/audio/computing/JHS3_s2_ss4_L3/2. HOOK.mp3',
 );
 
@@ -2232,7 +2232,7 @@ final GetReadyModel computingJhs2S4Ss4Lesson4GetReadyData = GetReadyModel(
 
 final GetReadyModel computingJhs2S4Ss4Lesson3GetReadyData = GetReadyModel(
   overviewImagePath:
-      'assets/images/Computing/JHS2_s4_ss4_L3/JHS2 S4 SS4 L3 CO.jpg',
+      'assets/images/Computing/JHS2_s4_ss4_L3/Computing JHS2 S4 SS4 L3 CO.jpg',
   overviewAudioPath:
       'assets/audio/computing/JHS2_s4_ss4_L3/1. CHAPTER OVERVIEW.mp3',
   hookImagePath:
@@ -2260,7 +2260,7 @@ final GetReadyModel computingJhs2S4Ss4Lesson1GetReadyData = GetReadyModel(
 
 final GetReadyModel computingJhs2S4Ss3Lesson4GetReadyData = GetReadyModel(
   overviewImagePath:
-      'assets/images/Computing/JHS2_s4_ss3_L4/JHS2 S4 SS3 L4 CO.jpgassets/images/Computing/JHS2_s4_ss3_L4/CO.jpg',
+      'assets/images/Computing/JHS2_s4_ss3_L4/Computing JHS2 S4 SS3 L4 CO.jpg',
   overviewAudioPath:
       'assets/audio/computing/JHS2_s4_ss3_L4/1. CHAPTER OVERVIEW.mp3',
   hookImagePath: 'assets/images/Computing/JHS2_s4_ss3_L4/HOOK.jpg',
@@ -2271,7 +2271,7 @@ final GetReadyModel computingJhs2S4Ss3Lesson3GetReadyData = GetReadyModel(
   overviewImagePath: 'assets/images/Computing/JHS2_s4_ss3_L3/CO.jpg',
   overviewAudioPath:
       'assets/audio/computing/JHS2_s4_ss3_L3/1. CHAPTER OVERVIEW.mp3',
-  hookImagePath: 'assets/images/Computing/JHS2_s4_ss3_L3/HOOK.jpg',
+  hookImagePath: 'assets/images/Computing/JHS2_s4_ss3_L3/Computing JHS2 S4 SS3 L3 HOOK.jpg',
   hookAudioPath: 'assets/audio/computing/JHS2_s4_ss3_L3/2. HOOK.mp3',
 );
 
@@ -2364,7 +2364,7 @@ final GetReadyModel computingJhs2S4Ss1Lesson2GetReadyData = GetReadyModel(
   overviewAudioPath:
       'assets/audio/computing/JHS2_s4_ss1_L2/1. CHAPTER OVERVIEW.mp3',
   hookImagePath:
-      'assets/images/Computing/JHS2_s4_ss1_L2/JHS2 S4 SS1 L2 HOOK.jpg',
+      'assets/images/Computing/JHS2_s4_ss1_L2/Computing JHS2 S4 SS1 L2 HOOK.jpg',
   hookAudioPath: 'assets/audio/computing/JHS2_s4_ss1_L2/2. HOOK.mp3',
 );
 
@@ -2380,7 +2380,7 @@ final GetReadyModel computingJhs2S3Ss4Lesson2GetReadyData = GetReadyModel(
   overviewImagePath: 'assets/images/Computing/JHS2_s3_ss4_L2/CO.jpg',
   overviewAudioPath:
       'assets/audio/computing/JHS2_s3_ss4_L2/1. CHAPTER OVERVIEW.mp3',
-  hookImagePath: 'assets/images/Computing/JHS2_s3_ss4_L2/HOOK.jpg',
+  hookImagePath: 'assets/images/Computing/JHS2_s3_ss4_L2/Computing JHS2 S3 SS4 L2 HOOK.jpg',
   hookAudioPath: 'assets/audio/computing/JHS2_s3_ss4_L2/2. HOOK.mp3',
 );
 
@@ -2455,14 +2455,14 @@ final GetReadyModel computingJhs2S2Ss4Lesson3GetReadyData = GetReadyModel(
   overviewAudioPath:
       'assets/audio/computing/JHS2_s2_ss4_L3/1. CHAPTER OVERVIEW.mp3',
   hookImagePath: 'assets/images/Computing/JHS2_s2_ss4_L3/HOOK.jpg',
-  hookAudioPath: 'assets/audio/computing/JHS2_s2_ss4_L3/2. HOOK.mp3',
+  hookAudioPath: 'assets/audio/computing/JHS2_s2_ss4_L3/2. HOOKu.mp3',
 );
 
 final GetReadyModel computingJhs2S2Ss4Lesson2GetReadyData = GetReadyModel(
-  overviewImagePath: 'assets/images/Computing/JHS2_s2_ss4_L2/CO.jpg',
+  overviewImagePath: 'assets/images/Computing/JHS2_s2_ss4_L2/Computing JHS2 S2 SS4 L2 CO.jpg',
   overviewAudioPath:
       'assets/audio/computing/JHS2_s2_ss4_L2/1. CHAPTER OVERVIEW.mp3',
-  hookImagePath: 'assets/images/Computing/JHS2_s2_ss4_L2/HOOK.jpg',
+  hookImagePath: 'assets/images/Computing/JHS2_s2_ss4_L2/Computing JHS2 S2 SS4 L2 HOOK.jpg',
   hookAudioPath: 'assets/audio/computing/JHS2_s2_ss4_L2/2. HOOK.mp3',
 );
 
@@ -2470,7 +2470,7 @@ final GetReadyModel computingJhs2S2Ss4Lesson1GetReadyData = GetReadyModel(
   overviewImagePath: 'assets/images/Computing/JHS2_s2_ss4_L1/CO.jpg',
   overviewAudioPath:
       'assets/audio/computing/JHS2_s2_ss4_L1/1. CHAPTER OVERVIEW.mp3',
-  hookImagePath: 'assets/images/Computing/JHS2_s2_ss4_L1/HOOK.jpg',
+  hookImagePath: 'assets/images/Computing/JHS2_s2_ss4_L1/Computing JHS2 S2 SS4 L1 HOOK.jpg',
   hookAudioPath: 'assets/audio/computing/JHS2_s2_ss4_L1/2. HOOK.mp3',
 );
 
@@ -2547,7 +2547,7 @@ final GetReadyModel computingJhs2S2Ss2Lesson2GetReadyData = GetReadyModel(
 );
 
 final GetReadyModel computingJhs2S2Ss2Lesson1GetReadyData = GetReadyModel(
-  overviewImagePath: 'assets/images/Computing/JHS2_s2_ss2_L1/CO.jpg',
+  overviewImagePath: 'assets/images/Computing/JHS2_s2_ss2_L1/Computing JHS2 S2 SS2 L1 CO.jpg',
   overviewAudioPath:
       'assets/audio/computing/JHS2_s2_ss2_L1/1. CHAPTER OVERVIEW.mp3',
   hookImagePath: 'assets/images/Computing/JHS2_s2_ss2_L1/HOOK.jpg',
@@ -2583,13 +2583,13 @@ final GetReadyModel computingJhs2S1Ss3Lesson2GetReadyData = GetReadyModel(
       'assets/images/Computing/JHS2_s1_ss3_L2/JHS2 S1 SS3 L2 CO.jpg',
   overviewAudioPath:
       'assets/audio/computing/JHS2_s1_ss3_L2/1. CHAPTER OVERVIEW.mp3',
-  hookImagePath: 'assets/images/Computing/JHS2_s1_ss3_L2/HOOK.jpg',
+  hookImagePath: 'assets/images/Computing/JHS2_s1_ss3_L2/Computing JHS2 S1 SS3 L2 HOOK.jpg',
   hookAudioPath: 'assets/audio/computing/JHS2_s1_ss3_L2/2. HOOK.mp3',
 );
 
 final GetReadyModel computingJhs2S1Ss3Lesson1GetReadyData = GetReadyModel(
   overviewImagePath:
-      'assets/images/Computing/JHS2_s1_ss3_L1/JHS2 S1 SS3 L1 CO.jpg',
+      'assets/images/Computing/JHS2_s1_ss3_L1/Computing JHS2 S1 SS3 L1 CO.jpg',
   overviewAudioPath:
       'assets/audio/computing/JHS2_s1_ss3_L1/1. CHAPTER OVERVIEW.mp3',
   hookImagePath: 'assets/images/Computing/JHS2_s1_ss3_L1/HOOK.jpg',
@@ -2600,8 +2600,8 @@ final GetReadyModel computingJhs2S1Ss2Lesson3GetReadyData = GetReadyModel(
   overviewImagePath: 'assets/images/Computing/JHS2_s1_ss2_L3/CO.jpg',
   overviewAudioPath:
       'assets/audio/computing/JHS2_s1_ss2_L3/1. CHAPTER OVERVIEW.mp3',
-  hookImagePath: 'assets/images/Computing/JHS2_s1_ss2_L3/HOOK.jpg',
-  hookAudioPath: 'assets/audio/computing/JHS2_s1_ss2_L3/2. HOOK.mp3',
+  hookImagePath: 'assets/images/Computing/JHS2_s1_ss2_L3/Computing JHS2 S1 SS2 L3 HOOK.jpg',
+  hookAudioPath: 'assets/audio/computing/JHS2_s1_ss2_L3/2. HOOKu.mp3',
 );
 
 final GetReadyModel computingJhs2S1Ss2Lesson2GetReadyData = GetReadyModel(
@@ -2642,7 +2642,7 @@ final GetReadyModel computingJhs2S1Ss1Lesson4GetReadyData = GetReadyModel(
   overviewImagePath: 'assets/images/Computing/JHS2_s1_ss1_L4/CO.jpg',
   overviewAudioPath:
       'assets/audio/computing/JHS2_s1_ss1_L4/1. CHAPTER OVERVIEW.mp3',
-  hookImagePath: 'assets/images/Computing/JHS2_s1_ss1_L4/HOOK.jpg',
+  hookImagePath: 'assets/images/Computing/JHS2_s1_ss1_L4/Computing JHS2 S1 SS1 L4 HOOK.jpg',
   hookAudioPath: 'assets/audio/computing/JHS2_s1_ss1_L4/2. HOOK.mp3',
 );
 
@@ -2655,7 +2655,7 @@ final GetReadyModel computingJhs2S1Ss1Lesson3GetReadyData = GetReadyModel(
 );
 
 final GetReadyModel computingJhs2S1Ss1Lesson2GetReadyData = GetReadyModel(
-  overviewImagePath: 'assets/images/Computing/JHS2_s1_ss1_L2/CO.jpg',
+  overviewImagePath: 'assets/images/Computing/JHS2_s1_ss1_L2/Computign JHS2 S1 SS1 L2 CO.jpg',
   overviewAudioPath:
       'assets/audio/computing/JHS2_s1_ss1_L2/1. CHAPTER OVERVIEW.mp3',
   hookImagePath:
@@ -2667,12 +2667,12 @@ final GetReadyModel computingJhs2S1Ss1Lesson1GetReadyData = GetReadyModel(
   overviewImagePath: 'assets/images/Computing/JHS2_s1_ss1_L1/CO.jpg',
   overviewAudioPath:
       'assets/audio/computing/JHS2_s1_ss1_L1/1. CHAPTER OVERVIEW.mp3',
-  hookImagePath: 'assets/images/Computing/JHS2_s1_ss1_L1/HOOK.jpg',
+  hookImagePath: 'assets/images/Computing/JHS2_s1_ss1_L1/Computing JHS2 S1 SS1 L1 HOOK.jpg',
   hookAudioPath: 'assets/audio/computing/JHS2_s1_ss1_L1/2. HOOK.mp3',
 );
 
 final GetReadyModel computingJhs1S4Ss4Lesson1GetReadyData = GetReadyModel(
-  overviewImagePath: 'assets/images/Computing/JHS1_s4_ss4_L1/CO.jpg',
+  overviewImagePath: 'assets/images/Computing/JHS1_s4_ss4_L1/Computing JHS1 S4 SS4 L1 CO.jpg',
   overviewAudioPath:
       'assets/audio/computing/JHS1_s4_ss4_L1/1. CHAPTER OVERVIEW.mp3',
   hookImagePath: 'assets/images/Computing/JHS1_s4_ss4_L1/HOOK.jpg',
@@ -2693,7 +2693,7 @@ final GetReadyModel computingJhs1S4Ss2Lesson2GetReadyData = GetReadyModel(
   overviewAudioPath:
       'assets/audio/computing/JHS1_s4_ss2_L2/1. CHAPTER OVERVIEW.mp3',
   hookImagePath: 'assets/images/Computing/JHS1_s4_ss2_L2/HOOK.jpg',
-  hookAudioPath: 'assets/audio/computing/JHS1_s4_ss2_L2/2. HOOK.mp3',
+  hookAudioPath: 'assets/audio/computing/JHS1_s4_ss2_L2/2. HOOKu.mp3',
 );
 
 final GetReadyModel computingJhs1S4Ss2Lesson1GetReadyData = GetReadyModel(
@@ -2773,7 +2773,7 @@ final GetReadyModel computingJhs1S3Ss3Lesson2GetReadyData = GetReadyModel(
 );
 
 final GetReadyModel computingJhs1S3Ss3Lesson1GetReadyData = GetReadyModel(
-  overviewImagePath: 'assets/images/Computing/JHS1_s3_ss3_L1/CO.jpg',
+  overviewImagePath: 'assets/images/Computing/JHS1_s3_ss3_L1/Computing JHS1 S3 SS3 L1 CO.jpg',
   overviewAudioPath:
       'assets/audio/computing/JHS1_s3_ss3_L1/1. CHAPTER OVERVIEW.mp3',
   hookImagePath: 'assets/images/Computing/JHS1_s3_ss3_L1/HOOK.jpg',
@@ -2835,8 +2835,8 @@ final GetReadyModel computingJhs1S2Ss3Lesson7GetReadyData = GetReadyModel(
   overviewAudioPath:
       'assets/audio/computing/JHS1_s2_ss3_L7/1. CHAPTER OVERVIEW.mp3',
   hookImagePath:
-      'assets/images/Computing/JHS1_s2_ss3_L7/JHS1 S2 SS3 L7 HOOK.jpg',
-  hookAudioPath: 'assets/audio/computing/JHS1_s2_ss3_L7/2. HOOK.mp3',
+      'assets/images/Computing/JHS1_s2_ss3_L7/Computing JHS1 S2 SS3 L7 HOOK.jpg',
+  hookAudioPath: 'assets/audio/computing/JHS1_s2_ss3_L7/2. HOOKu.mp3',
 );
 
 final GetReadyModel computingJhs1S2Ss3Lesson6GetReadyData = GetReadyModel(
@@ -2900,7 +2900,7 @@ final GetReadyModel computingJhs1S2Ss2Lesson5GetReadyData = GetReadyModel(
   overviewAudioPath:
       'assets/audio/computing/JHS1_s2_ss2_L5/1. CHAPTER OVERVIEW.mp3',
   hookImagePath: 'assets/images/Computing/JHS1_s2_ss2_L5/HOOK.jpg',
-  hookAudioPath: 'assets/audio/computing/JHS1_s2_ss2_L5/2. HOOK.mp3',
+  hookAudioPath: 'assets/audio/computing/JHS1_s2_ss2_L5/2. HOOKu.mp3',
 );
 
 final GetReadyModel computingJhs1S2Ss2Lesson4GetReadyData = GetReadyModel(
@@ -2923,8 +2923,8 @@ final GetReadyModel computingJhs1S2Ss2Lesson2GetReadyData = GetReadyModel(
   overviewImagePath: 'assets/images/Computing/JHS1_s2_ss2_L2/CO.jpg',
   overviewAudioPath:
       'assets/audio/computing/JHS1_s2_ss2_L2/1. CHAPTER OVERVIEW.mp3',
-  hookImagePath: 'assets/images/Computing/JHS1_s2_ss2_L2/HOOK.jpg',
-  hookAudioPath: 'assets/audio/computing/JHS1_s2_ss2_L2/2. HOOK.mp3',
+  hookImagePath: 'assets/images/Computing/JHS1_s2_ss2_L2/Computing JHS1 S2 SS2 L2 HOOK.jpg',
+  hookAudioPath: 'assets/audio/computing/JHS1_s2_ss2_L2/2. HOOKu.mp3',
 );
 
 final GetReadyModel computingJhs1S2Ss2Lesson1GetReadyData = GetReadyModel(
@@ -2937,7 +2937,7 @@ final GetReadyModel computingJhs1S2Ss2Lesson1GetReadyData = GetReadyModel(
 );
 
 final GetReadyModel computingJhs1S2Ss1Lesson7GetReadyData = GetReadyModel(
-  overviewImagePath: 'assets/images/Computing/JHS1_s2_ss1_L7/CO.jpg',
+  overviewImagePath: 'assets/images/Computing/JHS1_s2_ss1_L7/Computing JHS1 S2 SS1 L7 CO.jpg',
   overviewAudioPath:
       'assets/audio/computing/JHS1_s2_ss1_L7/1. CHAPTER OVERVIEW.mp3',
   hookImagePath: 'assets/images/Computing/JHS1_s2_ss1_L7/HOOK.jpg',
@@ -2965,7 +2965,7 @@ final GetReadyModel computingJhs1S2Ss1Lesson4GetReadyData = GetReadyModel(
   overviewAudioPath:
       'assets/audio/computing/JHS1_s2_ss1_L4/1. CHAPTER OVERVIEW.mp3',
   hookImagePath: 'assets/images/Computing/JHS1_s2_ss1_L4/HOOK.jpg',
-  hookAudioPath: 'assets/audio/computing/JHS1_s2_ss1_L4/2. HOOK.mp3',
+  hookAudioPath: 'assets/audio/computing/JHS1_s2_ss1_L4/2. HOOKu.mp3',
 );
 
 final GetReadyModel computingJhs1S2Ss1Lesson3GetReadyData = GetReadyModel(
@@ -2994,11 +2994,11 @@ final GetReadyModel computingJhs1S2Ss1Lesson2GetReadyData = GetReadyModel(
 
 //English
 final GetReadyModel computingJhs1S1Ss1Lesson1GetReadyData = GetReadyModel(
-  overviewImagePath: 'assets/images/Computing/JHS1_s1_ss1_L1/CO.jpg',
+  overviewImagePath: 'assets/images/Computing/JHS1_s1_ss1_L1/Computing JHS1 S1 SS1 L1 CO.jpg',
   overviewAudioPath:
       'assets/audio/computing/JHS1_s1_ss1_L1/1. CHAPTER OVERVIEW.mp3',
   hookImagePath:
-      'assets/images/Computing/JHS1_s1_ss1_L1/JHS1 S1 SS1 L1 HOOK.jpg',
+      'assets/images/Computing/JHS1_s1_ss1_L1/Computing JHS1 S1 SS1 L1 HOOK.jpg',
   hookAudioPath: 'assets/audio/computing/JHS1_s1_ss1_L1/2. HOOK.mp3',
 );
 
@@ -3014,7 +3014,7 @@ final GetReadyModel computingJhs1S1Ss1Lesson3GetReadyData = GetReadyModel(
   overviewImagePath: 'assets/images/Computing/JHS1_s1_ss1_L3/CO.jpg',
   overviewAudioPath:
       'assets/audio/computing/JHS1_s1_ss1_L3/1. CHAPTER OVERVIEW.mp3',
-  hookImagePath: 'assets/images/Computing/JHS1_s1_ss1_L3/HOOK.jpg',
+  hookImagePath: 'assets/images/Computing/JHS1_s1_ss1_L3/Computing JHS1 S1 SS1 L3 HOOK.jpg',
   hookAudioPath: 'assets/audio/computing/JHS1_s1_ss1_L3/2. HOOK.mp3',
 );
 
@@ -3079,7 +3079,7 @@ final GetReadyModel computingJhs1S1Ss2Lesson4GetReadyData = GetReadyModel(
 );
 
 final GetReadyModel computingJhs1S1Ss2Lesson5GetReadyData = GetReadyModel(
-  overviewImagePath: 'assets/images/Computing/JHS1_s1_ss2_L5/CO.jpg',
+  overviewImagePath: 'assets/images/Computing/JHS1_s1_ss2_L5/Computing JHS1 S1 SS2 L5 CO.jpg',
   overviewAudioPath:
       'assets/audio/computing/JHS1_s1_ss2_L5/1. CHAPTER OVERVIEW.mp3',
   hookImagePath: 'assets/images/Computing/JHS1_s1_ss2_L5/HOOK.jpg',
@@ -3091,7 +3091,7 @@ final GetReadyModel computingJhs1S1Ss2Lesson6GetReadyData = GetReadyModel(
   overviewAudioPath:
       'assets/audio/computing/JHS1_s1_ss2_L6/1. CHAPTER OVERVIEW.mp3',
   hookImagePath: 'assets/images/Computing/JHS1_s1_ss2_L6/HOOK.jpg',
-  hookAudioPath: 'assets/audio/computing/JHS1_s1_ss2_L6/2. HOOK update.mp3',
+  hookAudioPath: 'assets/audio/computing/JHS1_s1_ss2_L6/2. HOOKU.mp3',
 );
 
 final GetReadyModel computingJhs1S1Ss3Lesson1GetReadyData = GetReadyModel(
@@ -3108,12 +3108,12 @@ final GetReadyModel computingJhs1S1Ss3Lesson2GetReadyData = GetReadyModel(
   overviewAudioPath:
       'assets/audio/computing/JHS1_s1_ss3_L2/1. CHAPTER OVERVIEW.mp3',
   hookImagePath: 'assets/images/Computing/JHS1_s1_ss3_L2/HOOK.jpg',
-  hookAudioPath: 'assets/audio/computing/JHS1_s1_ss3_L2/2. HOOK.mp3',
+  hookAudioPath: 'assets/audio/computing/JHS1_s1_ss3_L2/2. HOOKu.mp3',
 );
 
 final GetReadyModel computingJhs1S1Ss3Lesson3GetReadyData = GetReadyModel(
   overviewImagePath:
-      'assets/images/Computing/JHS1_s1_ss3_L3/JHS1 S1 SS3 L3 CO.jpg',
+      'assets/images/Computing/JHS1_s1_ss3_L3/Computing JHS1 S1 SS3 L3 CO.jpg',
   overviewAudioPath:
       'assets/audio/computing/JHS1_s1_ss3_L3/1. CHAPTER OVERVIEW.mp3',
   hookImagePath: 'assets/images/Computing/JHS1_s1_ss3_L3/HOOK.jpg',

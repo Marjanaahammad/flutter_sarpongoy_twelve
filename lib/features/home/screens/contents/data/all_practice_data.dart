@@ -7073,7 +7073,7 @@ final PracticeModel computingJhs1S3Ss4Lesson3PracticeData = PracticeModel(
 );
 
 final PracticeModel computingJhs1S4Ss1Lesson1PracticeData = PracticeModel(
-  audioPath: 'assets/audio/computing/JHS1_s4_ss1_L1/6. GUIDED PRACTICE.mp3',
+  audioPath: 'assets/audio/computing/JHS1_s4_ss1_L1/6. GUIDED PRACTICEu.mp3',
   questions: [
     PracticeQuestion(
       scenario:
