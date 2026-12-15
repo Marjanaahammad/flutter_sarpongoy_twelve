@@ -1582,136 +1582,113 @@ careerJhs3S3Ss3Lesson1IndependentQuizData = IndependentPracticeModel(
   ],
 );
 
-final IndependentPracticeModel careerJhs3S3Ss2Lesson2IndependentQuizData =
-    IndependentPracticeModel(
-      audioPath:
-          "assets/audio/career/JHS3_s3_ss2_L2/7. INDEPENDENT PRACTICE.mp3",
-      questions: [
-        IndependentPracticeQuestion(
-          question: "1. In which direction must the teeth of a hacksaw blade point when correctly installed in its frame?",
-          options: [
-            "Toward the handle",
-            "Toward the operator",
-            "Away from the handle",
-            "Vertically upward",
-          ],
-          correctIndex: 2,
-          difficulty: "Easy",
-          explanation: "The teeth point away from the handle so the hacksaw cuts on the forward push stroke.",
-        ),
-        IndependentPracticeQuestion(
-          question: "2. What is the main reason a wooden mallet is used instead of a steel claw hammer to strike wood carving chisels?",
-          options: [
-            "It generates much greater cutting heat",
-            "It prevents split or damaged handles",
-            "It makes the cutting edge harder",
-            "It reduces the overall timber density",
-          ],
-          correctIndex: 1,
-          difficulty: "Easy",
-          explanation: "A wooden mallet delivers a controlled blow while reducing damage to the wooden handles of carving chisels.",
-        ),
-        IndependentPracticeQuestion(
-          question: "3. Where should a worker's hands always be positioned when cutting timber with a sharp-edged bench chisel?",
-          options: [
-            "One hand holding the timber front edge",
-            "Both hands resting on the timber grain",
-            "Both hands positioned behind the cutting edge",
-            "One hand directly beneath the cut line",
-          ],
-          correctIndex: 2,
-          difficulty: "Easy",
-          explanation: "Keeping both hands behind the cutting edge and securing the timber in a vice or clamp keeps hands out of the chisel's path if it slips.",
-        ),
-        IndependentPracticeQuestion(
-          question: "4. What is the safest way to store a hand plane on a workbench during a practical woodworking session?",
-          options: [
-            "Balanced upside down on its rear handle",
-            "Hung loosely over the edge of the bench",
-            "Resting flat on its side on the bench top",
-            "Resting sole-down directly on the bench",
-          ],
-          correctIndex: 2,
-          difficulty: "Easy",
-          explanation: "Resting the plane on its side on a stable bench keeps its projecting cutting edge from contacting the bench surface.",
-        ),
-        IndependentPracticeQuestion(
-          question: "5. Why must a metal workpiece be clamped securely in an engineer's vice before drilling?",
-          options: [
-            "To prevent it spinning and causing injuries",
-            "To raise the electrical conductivity of metal",
-            "To increase the flexibility of the drill bit",
-            "To soften the workpiece before cutting starts",
-          ],
-          correctIndex: 0,
-          difficulty: "Medium",
-          explanation: "A drill bit can catch the metal and make an unsecured workpiece spin. Clamping it securely prevents this dangerous movement.",
-        ),
+final IndependentPracticeModel careerJhs3S3Ss2Lesson2IndependentQuizData = IndependentPracticeModel(
+  audioPath: "assets/audio/career/JHS3_s3_ss2_L2/7. INDEPENDENT PRACTICE.mp3",
+  questions: [
+    IndependentPracticeQuestion(
+      question: "1. What is the proper angle at which a carpenter should hold a hand saw when cutting across a timber board?",
+      options: [
+        "Ninety degrees to the timber",
+        "Forty-five degrees to the timber",
+        "Ten degrees flat to the timber",
+        "One hundred and twenty degrees",
       ],
-    );
+      correctIndex: 1,
+      difficulty: "Medium",
+      explanation: "Holding a hand saw at about forty-five degrees to the timber gives controlled crosscutting with an effective length of blade in contact with the wood.",
+    ),
+    IndependentPracticeQuestion(
+      question: "2. Which substance should be applied to an oilstone before honing a dull plane iron or wood chisel?",
+      options: [
+        "Clean water mixed with sand",
+        "Thick floor polish paste",
+        "Light machine oil or paraffin",
+        "Concentrated white vinegar",
+      ],
+      correctIndex: 2,
+      difficulty: "Easy",
+      explanation: "Light machine oil or paraffin lubricates an oilstone and helps carry away metal particles during honing.",
+    ),
+    IndependentPracticeQuestion(
+      question: "3. How should a chef hold the non-cutting hand while slicing vegetables with a sharp cook knife?",
+      options: [
+        "Palm completely flat over the cutting board",
+        "Fingers curled inward in a firm claw shape",
+        "Thumb extended forward along the knife side",
+        "Grasping the blade tip with two index fingers",
+      ],
+      correctIndex: 1,
+      difficulty: "Easy",
+      explanation: "A claw grip keeps fingertips curled away from the cutting edge while the knuckles guide the side of the knife.",
+    ),
+    IndependentPracticeQuestion(
+      question: "4. What tool should a metalworker use to push out trapped metal chips from the teeth of a hand file?",
+      options: [
+        "Triangular steel chisel",
+        "Sharp wooden scriber pin",
+        "High-pressure water jet",
+        "Wire-bristled file card",
+      ],
+      correctIndex: 3,
+      difficulty: "Easy",
+      explanation: "A wire-bristled file card clears trapped metal chips from file teeth, helping prevent scratches caused by pinning.",
+    ),
+  ],
+);
 
-final IndependentPracticeModel careerJhs3S3Ss2Lesson1IndependentQuizData =
-    IndependentPracticeModel(
-      audioPath:
-          "assets/audio/career/JHS3_s3_ss2_L1/7. INDEPENDENT PRACTICE.mp3",
-      questions: [
-        IndependentPracticeQuestion(
-          question: "1. Which material property defines the ability of a substance to be drawn out into long, thin wires without fracturing?",
-          options: ["Malleability", "Brittleness", "Ductility", "Plasticity"],
-          correctIndex: 2,
-          difficulty: "Easy",
-          explanation: "Ductility is the ability of a material to be drawn into thin wires without breaking.",
-        ),
-        IndependentPracticeQuestion(
-          question: "2. Why is copper chosen over glass or wood for household electrical cabling?",
-          options: [
-            "It has superior resistance to bending forces",
-            "It conducts electrical current with low resistance",
-            "It is completely immune to high surface friction",
-            "It has a much lower density than timber stock",
-          ],
-          correctIndex: 1,
-          difficulty: "Easy",
-          explanation: "Copper is a good electrical conductor, allowing current to flow with low resistance, whereas glass and wood are insulators.",
-        ),
-        IndependentPracticeQuestion(
-          question: "3. A local artisan wants to produce a line of lightweight kitchen serving trays. Which material choice best matches this purpose?",
-          options: [
-            "High-density cast iron plates",
-            "Solid lead metal sheets",
-            "Low-density seasoned cedar wood",
-            "Unhardened high-carbon steel bars",
-          ],
-          correctIndex: 2,
-          difficulty: "Medium",
-          explanation: "Seasoned cedar has low density, making it suitable for trays that need to be light enough to carry easily.",
-        ),
-        IndependentPracticeQuestion(
-          question: "4. What is the primary purpose of marking out before cutting a resistant material?",
-          options: [
-            "To inspect the internal density of the material",
-            "To test whether the hand saw teeth are sharp",
-            "To guide precise cuts and reduce material wastage",
-            "To increase the overall hardness of the edges",
-          ],
-          correctIndex: 2,
-          difficulty: "Easy",
-          explanation: "Marking out provides clear cutting guides so components match the intended dimensions and less material is wasted.",
-        ),
-        IndependentPracticeQuestion(
-          question: "5. Which sequence correctly lists the four production processes in their proper workshop order?",
-          options: [
-            "Measuring, marking out, cutting, shaping",
-            "Shaping, cutting, measuring, marking out",
-            "Cutting, marking out, shaping, measuring",
-            "Marking out, cutting, measuring, shaping",
-          ],
-          correctIndex: 0,
-          difficulty: "Easy",
-          explanation: "Measuring establishes dimensions, marking out transfers them to the material, cutting separates the pieces, and shaping refines their final form.",
-        ),
+final IndependentPracticeModel careerJhs3S3Ss2Lesson1IndependentQuizData = IndependentPracticeModel(
+  audioPath: "assets/audio/career/JHS3_s3_ss2_L1/7. INDEPENDENT PRACTICE.mp3",
+  questions: [
+    IndependentPracticeQuestion(
+      question: "1. Which tool should a carpenter use to remove waste wood from a deep mortise joint?",
+      options: [
+        "Jack plane",
+        "Mortise chisel",
+        "Junior hacksaw",
+        "Wooden try square",
       ],
-    );
+      correctIndex: 1,
+      difficulty: "Medium",
+      explanation: "A mortise chisel has a thick, strong blade designed to cut and remove waste wood from deep mortise joints.",
+    ),
+    IndependentPracticeQuestion(
+      question: "2. What is the primary function of a brick hammer on a residential building site?",
+      options: [
+        "Driving six-inch steel spikes into rafters",
+        "Smoothing freshly poured concrete slabs",
+        "Splitting cured sandcrete blocks to size",
+        "Scraping dry paint off external wooden doors",
+      ],
+      correctIndex: 2,
+      difficulty: "Easy",
+      explanation: "A brick hammer is used to chip and split bricks or cured sandcrete blocks to the required size.",
+    ),
+    IndependentPracticeQuestion(
+      question: "3. When using a standard hacksaw to cut a mild steel bar, on which stroke does cutting occur?",
+      options: [
+        "The forward push stroke",
+        "The backward pull stroke",
+        "Both forward and backward",
+        "The circular twist stroke",
+      ],
+      correctIndex: 0,
+      difficulty: "Medium",
+      explanation: "A standard hacksaw blade is fitted with its teeth pointing away from the handle, so it cuts on the forward push stroke.",
+    ),
+    IndependentPracticeQuestion(
+      question: "4. Which kitchen tool is best suited for cutting thin strips of fresh carrots for a salad?",
+      options: [
+        "Carving fork",
+        "Wooden mallet",
+        "Meat cleaver",
+        "Box grater",
+      ],
+      correctIndex: 3,
+      difficulty: "Easy",
+      explanation: "The coarse grating face of a box grater cuts carrots into thin shreds suitable for salads.",
+    ),
+  ],
+);
 
 final IndependentPracticeModel
 careerJhs3S3Ss1Lesson2IndependentQuizData = IndependentPracticeModel(

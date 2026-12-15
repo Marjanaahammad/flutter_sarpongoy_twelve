@@ -1167,7 +1167,7 @@ class SidebarController extends GetxController {
               "topics": [
                 "Practising Good Grooming",
                 "Observing Appropriate Food Hygiene Practices",
-                "Food Hygiene Practices",
+                
               ],
             },
             {
@@ -1237,7 +1237,7 @@ class SidebarController extends GetxController {
               "topics": [
                 "TOOLS AND EQUIPMENT FOR CUTTING AND SHAPING",
                 "DEMONSTRATING THE USE, CARE, AND MAINTENANCE OF CUTTING AND SHAPING TOOLS",
-                "Care and Maintenance of Cutting and Shaping Tools",
+                
               ],
             },
             {
@@ -1245,7 +1245,7 @@ class SidebarController extends GetxController {
               "topics": [
                 "Identifying and Classifying Joining and Assembling Materials, Tools, and Equipment",
                 "Practical Skills and Maintenance in Joining and Assembling Artefacts",
-                "Care and Maintenance of Joining and Assembling Tools",
+                
               ],
             },
             {
@@ -1258,8 +1258,8 @@ class SidebarController extends GetxController {
             {
               "subtitle": "FINISHES AND FINISHING",
               "topics": [
-                "MIXING VARIOUS FINISHES",
-                "Finishing Fabric Edges and Garnishing Food",
+                "Finishing Edges of Articles in Sewing"
+               
               ],
             },
           ],
@@ -1315,7 +1315,7 @@ class SidebarController extends GetxController {
                 "Preparing Food Using Dry Methods of Cooking",
                 "Creating Advanced Articles Using Crocheting and Embroidery Stitches",
                 "Gathering Materials, Tools, and Equipment for Making Artefacts",
-                "CLARIFYING USER REQUIREMENTS AND WORKSHOP PLANNING",
+                
               ],
             },
           ],
@@ -5266,6 +5266,15 @@ class SidebarController extends GetxController {
               if (grade == "JHS 3" &&
                   courseTitle == "CAREER" &&
                   sIndex == 0 &&
+                  ssIndex == 1 &&
+                  lIndex == 0) {
+                getReadyData = careerJhs3S1Ss2Lesson1GetReadyData;
+                learnData = careerJhs3S1Ss2Lesson1LearnData;
+              }
+
+              if (grade == "JHS 3" &&
+                  courseTitle == "CAREER" &&
+                  sIndex == 0 &&
                   ssIndex == 0 &&
                   lIndex == 1) {
                 getReadyData = careerJhs3S1Ss1Lesson2GetReadyData;
@@ -5736,6 +5745,7 @@ class SidebarController extends GetxController {
                   sIndex == 1 &&
                   ssIndex == 3 &&
                   lIndex == 0) {
+                getReadyData = careerJhs2S2Ss4Lesson1GetReadyData;
                 learnData = careerJhs2S2Ss4Lesson1LearnData;
                 practiceData = careerJhs2S2Ss4Lesson1PracticeData;
                 independentPracticeData =
@@ -6209,6 +6219,17 @@ class SidebarController extends GetxController {
                 independentPracticeData =
                     careerJhs1S3Ss2Lesson1IndependentQuizData;
                 quizData = careerJhs1S3Ss2Lesson1QuizData;
+              }
+
+              if (grade == "JHS 1" &&
+                  courseTitle == "CAREER" &&
+                  sIndex == 2 &&
+                  ssIndex == 0 &&
+                  lIndex == 0) {
+                getReadyData = careerJhs1S3Ss1Lesson1GetReadyData;
+                learnData = careerJhs1S3Ss1Lesson1LearnData;
+                practiceData = careerJhs1S3Ss1Lesson1PracticeData;
+                quizData = careerJhs1S3Ss1Lesson1QuizData;
               }
 
               if (grade == "JHS 1" &&
@@ -9702,6 +9723,7 @@ class SidebarController extends GetxController {
                 practiceData = computingJhs3S4Ss3Lesson1PracticeData;
                 independentPracticeData =
                     computingJhs3S4Ss3Lesson1IndependentQuizData;
+                quizData = computingJhs3S4Ss3Lesson1QuizData;
               }
 
               if (grade == "JHS 3" &&

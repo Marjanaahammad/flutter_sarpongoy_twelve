@@ -607,19 +607,19 @@ final PracticeModel careerJhs3S3Ss2Lesson2PracticeData = PracticeModel(
   audioPath: "assets/audio/career/JHS3_s3_ss2_L2/6. GUIDED PRACTICE.mp3",
   questions: [
     PracticeQuestion(
-      scenario: "1. Why must a hacksaw blade always be installed with its teeth pointing forward, away from the handle?",
-      answer: "The hacksaw is designed to cut on the forward pushing stroke, where the user can apply controlled body weight and arm force along the frame. If the teeth face backward, the blade will catch violently on the pulling stroke, buckle, strip teeth, or snap under pressure.",
-      explanation: "Proper blade orientation ensures cutting force aligns with the mechanical design of the frame, clearing chips cleanly and preserving the blade.",
+      scenario: "1. Explain why a carpenter must always lay a jack plane down on its side rather than on its flat wooden or metal sole when resting it on a workbench.",
+      answer: "Laying a jack plane on its side prevents the sharp cutting iron from hitting nails, grit, or hard bench surfaces, which would nick or blunt the cutting edge.",
+      explanation: "The plane iron protrudes slightly below the sole plate to take shavings. If placed flat down on a workbench covered with dust, steel fasteners, or debris, the cutting edge will become dull or chipped, requiring regrinding on an oilstone.",
     ),
     PracticeQuestion(
-      scenario: "2. Explain the safety hazard created when a craftsperson holds a wooden workpiece in one hand while using a firmer chisel with the other hand.",
-      answer: "If the chisel slips, catches on an uneven grain line, or breaks through the timber suddenly, the sharp cutting edge will travel straight into the holding hand, causing deep cuts or severe nerve damage. The workpiece must always be secured in a vice so both hands remain behind the cutting tool.",
-      explanation: "Workpieces must always be restrained mechanically with vices or clamps so the user's hands remain safely behind the direction of force.",
+      scenario: "2. Describe what happens when wet sandcrete mortar is left inside a wooden mould box overnight, and state how to prevent this issue.",
+      answer: "The mortar sets and binds to the wood, ruining the inner dimensions; this is prevented by washing the mould with water immediately after use and coating it with oil.",
+      explanation: "Cement paste adheres tightly to untreated timber as it cures. Chipping out dried concrete damages the mould walls, so the box must be washed clean with water before the mortar sets and lightly oiled before storage.",
     ),
     PracticeQuestion(
-      scenario: "3. What precautions must be taken regarding the plane iron before beginning to plane a piece of timber, and why?",
-      answer: "The plane iron must be inspected to ensure it is sharp, free from nicks, and adjusted to project evenly and only a hair's breadth through the mouth of the sole. A blunt or over-projecting iron will tear the wood grain, cause the plane to jam or kick back, and strain the user's wrists.",
-      explanation: "Checking blade sharpness and projection guarantees smooth wood removal, protects timber from gouges, and prevents repetitive strain injuries.",
+      scenario: "3. Why should an artisan never use a hand file whose grooves are clogged with metal shavings, and which maintenance tool solves this problem?",
+      answer: "Clogged teeth cause pinning, which scratches deep furrows into the workpiece; a wire file card must be used to brush out trapped shavings.",
+      explanation: "When soft metal particles pack into file teeth, the tool slips and gouges uneven grooves across the metal surface instead of cutting cleanly. Running a file card along the teeth clears the grooves and restores smooth cutting action.",
     ),
   ],
 );
@@ -628,19 +628,19 @@ final PracticeModel careerJhs3S3Ss2Lesson1PracticeData = PracticeModel(
   audioPath: "assets/audio/career/JHS3_s3_ss2_L1/6. GUIDED PRACTICE.mp3",
   questions: [
     PracticeQuestion(
-      scenario: "1. Explain why a workshop technician should never use a woodworking tenon saw to cut through a 10 mm mild steel reinforcement rod, citing both tool safety and material properties.",
-      answer: "A tenon saw is designed specifically for soft to medium density timber, with large, relatively soft steel teeth set to clear wood sawdust. Mild steel has much higher density, hardness, and tensile strength than timber. Forcing a tenon saw into steel will instantly dull or snap the teeth, jam the blade, and potentially slip, causing severe lacerations to the worker's hands. A high-speed steel hacksaw must be used instead.",
-      explanation: "Cutting tools must possess significantly higher hardness than the workpiece they are cutting. Mismatched tools ruin cutting edges and create immediate physical hazards in the workshop.",
+      scenario: "1. Kwesi needs to cut a five-centimetre diameter PVC plastic drainage pipe in a sanitary installation. Which saw should he choose, and what blade positioning is required?",
+      answer: "Kwesi should use a hacksaw or junior hacksaw fitted with a fine-toothed blade pointing forward away from the handle.",
+      explanation: "A standard wood saw has coarse teeth that will snag and crack brittle PVC plastic. A hacksaw blade possesses fine, hardened teeth that slice cleanly through plastic walls without tearing the material on the forward push stroke.",
     ),
     PracticeQuestion(
-      scenario: "2. A furniture maker in Sunyani is asked to build outdoor garden benches for a public park. State two distinct reasons why seasoned Teak or Mahogany is preferred over untreated pine or manufactured plywood for this specific product.",
-      answer: "First, dense hardwoods like Teak and Mahogany contain natural oils and dense grain structures that offer superior resistance to moisture, fungal decay, and insect attack when exposed to outdoor weather. Second, manufactured plywood and untreated softwoods delaminate, warp, and rot quickly when exposed to tropical rain and sunlight, leading to structural failure under heavy user loads.",
-      explanation: "Outdoor furniture must satisfy the purpose and function factor by resisting weather elements and humidity variations over long operational lifespans.",
+      scenario: "2. Explain why a mason uses a mould box and a tamping rod rather than simply packing wet mortar into an open hole in the ground when producing building blocks.",
+      answer: "The mould box provides standard rectangular dimensions, while the tamping rod packs the aggregate densely to remove air pockets and maximize block strength.",
+      explanation: "Without a rigid mould box, blocks will lack uniform size and flat faces, making stable wall construction impossible. Tamping compacts the sand and cement particles tightly together, which prevents crumbling once the block cures.",
     ),
     PracticeQuestion(
-      scenario: "3. Describe the difference between marking out lines on a planed piece of Odum timber versus marking out lines on a sheet of polished brass, naming the specific hand tool required for each material.",
-      answer: "On planed Odum timber, a craftsperson uses a joiner's marking knife or sharp pencil alongside a try square to score or draw visible lines without splitting wood fibres. On polished brass sheet, a pencil line will not adhere or provide sufficient contrast; therefore, a hardened steel scriber is used with an engineer's square to scratch a sharp, permanent line directly into the metal surface.",
-      explanation: "Marking tools must be chosen based on surface texture, hardness, and optical visibility so layout lines remain precise during subsequent cutting and shaping.",
+      scenario: "3. During garment construction, why is it poor practice to use paper-cutting scissors to cut cotton fabrics?",
+      answer: "Paper contains mineral fillers that quickly dull the cutting edges of scissors, causing them to chew and fray fabric rather than making clean cuts.",
+      explanation: "Fabric shears are ground with precise, razor-sharp angles meant exclusively for textile fibres. Cutting paper rolls or cardboard blunts these edges, leading to uneven pattern cuts and damaged dress panels.",
     ),
   ],
 );
@@ -2590,6 +2590,27 @@ final PracticeModel careerJhs1S3Ss2Lesson1PracticeData = PracticeModel(
       scenario: "3. Identify the masonry cutting tool used with a hammer to split sandcrete blocks cleanly, and state why its blade is wide.",
       answer: "The tool is a bolster chisel, and its blade is wide so it can score and split across the full width of a brick or block in one strike.",
       explanation: "A bolster chisel features an expanded, flat cutting edge. Placing this broad blade across a marked cut line distributes the hammer blow evenly, snapping the block cleanly rather than shattering it.",
+    ),
+  ],
+);
+
+final PracticeModel careerJhs1S3Ss1Lesson1PracticeData = PracticeModel(
+  audioPath: "assets/audio/career/JHS1_s3_ss1_l1/6. GUIDED PRACTICE.mp3",
+  questions: [
+    PracticeQuestion(
+      scenario: "1. Explain why a tailor prefers a flexible tape measure over a rigid wooden metre rule when taking a client's body measurements.",
+      answer: "The human body has rounded, curved surfaces that require a flexible measuring tool to wrap snugly without distortion, whereas a rigid metre rule cannot bend around body contours.",
+      explanation: "Flexible tape measures are made of woven fibreglass or coated fabric that curves easily around the chest, waist, and hips, providing true circumference readings without bending or damaging the tool.",
+    ),
+    PracticeQuestion(
+      scenario: "2. State the main functional difference between a try square and a marking gauge in a woodwork shop.",
+      answer: "A try square marks lines at right angles (ninety degrees) across the timber face or edge, while a marking gauge scribes lines parallel to an edge along the grain.",
+      explanation: "A try square checks squareness and directs lines perpendicular to edges using its fixed blade, whereas a marking gauge uses an adjustable sliding fence and a spur to score parallel offsets along the wood's length.",
+    ),
+    PracticeQuestion(
+      scenario: "3. Why is a scriber used instead of a standard graphite pencil when marking lines on sheet metal?",
+      answer: "A scriber has a hardened steel point that cuts a fine, visible scratch into metal, whereas graphite pencil marks smudge easily and lack precision on hard surfaces.",
+      explanation: "Metal surfaces are non-porous and slippery, causing pencil lead to dull quickly and rub off during handling. The sharp point of a scriber creates a durable, narrow groove that remains visible during cutting operations.",
     ),
   ],
 );
