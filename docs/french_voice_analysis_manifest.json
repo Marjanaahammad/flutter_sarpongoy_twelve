@@ -1,0 +1,891 @@
+{
+  "review_date": "2026-12-26",
+  "document_url": "https://docs.google.com/document/d/1NbapNB7bYS8NhcJKi9RfqL5bVF_pV6kk/edit",
+  "sample_chat_url": "https://gemini.google.com/share/111b2bccaf70",
+  "sample_scope": {
+    "grade": 1,
+    "strand": 1,
+    "substrand": 1,
+    "lessons_reviewed": 4
+  },
+  "document_chat_index": [
+    {
+      "grade": 1,
+      "strand": 1,
+      "substrand": 1,
+      "url": "https://share.gemini.google/FUugmwyCtG2u"
+    },
+    {
+      "grade": 1,
+      "strand": 1,
+      "substrand": 2,
+      "url": "https://share.gemini.google/Ge1uPNKkrmZ7"
+    },
+    {
+      "grade": 1,
+      "strand": 1,
+      "substrand": 3,
+      "url": "https://share.gemini.google/T9lji5k0I56b"
+    },
+    {
+      "grade": 1,
+      "strand": 1,
+      "substrand": 4,
+      "url": "https://share.gemini.google/04T5bqqnoNMW"
+    },
+    {
+      "grade": 1,
+      "strand": 1,
+      "substrand": 5,
+      "url": "https://share.gemini.google/63dKxeXq14wF"
+    },
+    {
+      "grade": 1,
+      "strand": 2,
+      "substrand": 1,
+      "url": "https://share.gemini.google/9bKYLrvSIgZ6"
+    },
+    {
+      "grade": 1,
+      "strand": 2,
+      "substrand": 2,
+      "url": "https://share.gemini.google/652pxLO7F3MT"
+    },
+    {
+      "grade": 1,
+      "strand": 3,
+      "substrand": 1,
+      "url": "https://share.gemini.google/A6YksDBY0HrZ"
+    },
+    {
+      "grade": 1,
+      "strand": 3,
+      "substrand": 2,
+      "url": "https://share.gemini.google/NAZtOhC7Ahmj"
+    },
+    {
+      "grade": 1,
+      "strand": 4,
+      "substrand": 1,
+      "url": "https://share.gemini.google/eUNOh3AWaMit"
+    },
+    {
+      "grade": 1,
+      "strand": 4,
+      "substrand": 2,
+      "url": "https://share.gemini.google/KUkIunS9w8DW"
+    },
+    {
+      "grade": 1,
+      "strand": 4,
+      "substrand": 3,
+      "url": "https://share.gemini.google/gYbPhTSivI0h"
+    },
+    {
+      "grade": 1,
+      "strand": 4,
+      "substrand": 4,
+      "url": "https://share.gemini.google/j84DIL5EQuQS"
+    },
+    {
+      "grade": 1,
+      "strand": 5,
+      "substrand": 1,
+      "url": "https://share.gemini.google/fsaflmysMscz"
+    },
+    {
+      "grade": 1,
+      "strand": 6,
+      "substrand": 1,
+      "url": "https://share.gemini.google/oV1H31kXQI0H"
+    },
+    {
+      "grade": 1,
+      "strand": 6,
+      "substrand": 2,
+      "url": "https://share.gemini.google/e29yTNngIlhd"
+    },
+    {
+      "grade": 2,
+      "strand": 1,
+      "substrand": 1,
+      "url": "https://share.gemini.google/pETg4ELbzYLg"
+    },
+    {
+      "grade": 2,
+      "strand": 1,
+      "substrand": 2,
+      "url": "https://share.gemini.google/CuMjuFOcuULO"
+    },
+    {
+      "grade": 2,
+      "strand": 1,
+      "substrand": 3,
+      "url": "https://share.gemini.google/2siqU15r8nUM"
+    },
+    {
+      "grade": 2,
+      "strand": 2,
+      "substrand": 1,
+      "url": "https://share.gemini.google/qWsvn2wy1TUZ"
+    },
+    {
+      "grade": 2,
+      "strand": 2,
+      "substrand": 2,
+      "url": "https://share.gemini.google/0EjQOyXlEDBM"
+    },
+    {
+      "grade": 2,
+      "strand": 2,
+      "substrand": 3,
+      "url": "https://share.gemini.google/YEtihXzie9VY"
+    },
+    {
+      "grade": 2,
+      "strand": 3,
+      "substrand": 1,
+      "url": "https://share.gemini.google/ybOK5R7CiYvO"
+    },
+    {
+      "grade": 2,
+      "strand": 4,
+      "substrand": 1,
+      "url": "https://share.gemini.google/COUHdOzwAl8O"
+    },
+    {
+      "grade": 2,
+      "strand": 4,
+      "substrand": 2,
+      "url": "https://share.gemini.google/Tu8i2r5qZeNc"
+    },
+    {
+      "grade": 2,
+      "strand": 4,
+      "substrand": 3,
+      "url": "https://share.gemini.google/rPVHkxuaUDaM"
+    },
+    {
+      "grade": 2,
+      "strand": 5,
+      "substrand": 1,
+      "url": "https://share.gemini.google/afftfruXhqVA"
+    },
+    {
+      "grade": 2,
+      "strand": 5,
+      "substrand": 2,
+      "url": "https://share.gemini.google/ZwHnJOwN0uPx"
+    },
+    {
+      "grade": 2,
+      "strand": 5,
+      "substrand": 3,
+      "url": "https://share.gemini.google/OcSvr3dks7s8"
+    },
+    {
+      "grade": 2,
+      "strand": 6,
+      "substrand": 1,
+      "url": "https://share.gemini.google/9yUROQfSNu7K"
+    },
+    {
+      "grade": 3,
+      "strand": 1,
+      "substrand": 1,
+      "url": "https://share.gemini.google/CuTVYqaTKjgP"
+    },
+    {
+      "grade": 3,
+      "strand": 2,
+      "substrand": 1,
+      "url": "https://share.gemini.google/4jOABTPN8bO5"
+    },
+    {
+      "grade": 3,
+      "strand": 3,
+      "substrand": 1,
+      "url": "https://share.gemini.google/PNiQSugrqXpk"
+    },
+    {
+      "grade": 3,
+      "strand": 4,
+      "substrand": 1,
+      "url": "https://share.gemini.google/ZnpaOPe8r5Yu"
+    },
+    {
+      "grade": 3,
+      "strand": 4,
+      "substrand": 2,
+      "url": "https://share.gemini.google/adovi64g5Ds5"
+    },
+    {
+      "grade": 3,
+      "strand": 4,
+      "substrand": 3,
+      "url": "https://share.gemini.google/CSOwatED44s7"
+    },
+    {
+      "grade": 3,
+      "strand": 5,
+      "substrand": 1,
+      "url": "https://share.gemini.google/ov0E6suRnMkQ"
+    },
+    {
+      "grade": 3,
+      "strand": 6,
+      "substrand": 1,
+      "url": "https://share.gemini.google/JMvvjp5pOINZ"
+    },
+    {
+      "grade": 3,
+      "strand": 6,
+      "substrand": 2,
+      "url": "https://share.gemini.google/9dd8ASy2zAdN"
+    },
+    {
+      "grade": 3,
+      "strand": 6,
+      "substrand": 3,
+      "url": "https://share.gemini.google/fu5RQsjRO0fR"
+    },
+    {
+      "grade": 3,
+      "strand": 7,
+      "substrand": 1,
+      "url": "https://share.gemini.google/lPoWUYkqdIoz"
+    },
+    {
+      "grade": 3,
+      "strand": 7,
+      "substrand": 2,
+      "url": "https://share.gemini.google/QoXOSzUrwwYF"
+    }
+  ],
+  "lessons": [
+    {
+      "lesson": 1,
+      "title": "LISTENING TO GREETINGS AND FAREWELLS",
+      "tagged_worked_examples": [
+        {
+          "part": "A",
+          "language_tags": 8,
+          "text": "1. Kwame greets his teacher at 7:30 a.m.:\n   * Kwame: [FRENCH] Bonjour, Madame Addo. [ENGLISH] (\"Good morning, Madame Addo.\")\n   * Madame Addo: [FRENCH] Bonjour, Kwame. [ENGLISH] (\"Good morning, Kwame.\")\n2. Kwame greets Kofi by the lockers:\n   * Kwame: [FRENCH] Salut, Kofi ! [ENGLISH] (\"Hi, Kofi!\")\n   * Kofi: [FRENCH] Coucou, Kwame ! [ENGLISH] (\"Hey, Kwame!\")",
+          "status": "excluded by client clarification, even when language-tagged"
+        },
+        {
+          "part": "B",
+          "language_tags": 10,
+          "text": "1. A pupil speaks with headmaster Mr Mensah:\n   * Mr Mensah: [FRENCH] Bonjour, Ama. Comment vas-tu ? [ENGLISH] (\"Good morning, Ama. How are you?\")\n   * Ama: [FRENCH] Bonjour, Monsieur Mensah. Je vais bien, merci. Et vous, comment allez-vous ? [ENGLISH] (\"Good morning, Mr Mensah. I am doing well, thank you. And you, how are you?\")\n   * Mr Mensah: [FRENCH] Je me porte bien, merci. [ENGLISH] (\"I am keeping well, thank you.\")\n2. Two classmates meet before class:\n   * Esi: [FRENCH] Salut, Kojo ! Ça va ? [ENGLISH] (\"Hi, Kojo! How is it going?\")\n   * Kojo: [FRENCH] Ça va comme ci, comme ça. Je ne me sens pas bien. [ENGLISH] (\"So-so. I don't feel well.\")",
+          "status": "excluded by client clarification, even when language-tagged"
+        },
+        {
+          "part": "C",
+          "language_tags": 8,
+          "text": "1. End of class dismissal with teacher:\n   * Students: [FRENCH] Au revoir, Madame, à demain ! [ENGLISH] (\"Goodbye, Madam, see you tomorrow!\")\n   * Teacher: [FRENCH] Au revoir, les élèves, à demain ! [ENGLISH] (\"Goodbye, pupils, see you tomorrow!\")\n2. Friends parting at the bus stop in Tema:\n   * Yaw: [FRENCH] Ciao, Abena, à bientôt ! [ENGLISH] (\"Bye, Abena, see you soon!\")\n   * Abena: [FRENCH] À plus, Yaw ! [ENGLISH] (\"Catch you later, Yaw!\")",
+          "status": "excluded by client clarification, even when language-tagged"
+        }
+      ],
+      "remediation_narration_excluded": true,
+      "source_response_sha256": "741c82f45b99d3eb4604a7985e906a4ad9f057ae773d838ece0757aee8193e06",
+      "confirmed_narration_scripts": [
+        {
+          "role": "overview",
+          "source_heading": "CHAPTER OVERVIEW",
+          "characters": 479,
+          "words": 83,
+          "language_tags": 1,
+          "sha256": "b18f5d8fdd51fe9331a2ad0c3a16a4adf7f411a7e849b0f98154ada1fe91dd6b"
+        },
+        {
+          "role": "hook",
+          "source_heading": "HOOK",
+          "characters": 564,
+          "words": 97,
+          "language_tags": 1,
+          "sha256": "ed4f77ee51816e50f0f63fd1752b4f857677c18ebe2dd6c50cfc0a802fdb855a"
+        },
+        {
+          "role": "teach_a",
+          "characters": 1277,
+          "words": 204,
+          "language_tags": 25,
+          "sha256": "3da5d4e85a75428b9ac843064d2c5f0135ac5cf67a7a56064c21a9c5f3eadbc9"
+        },
+        {
+          "role": "teach_b",
+          "characters": 1579,
+          "words": 279,
+          "language_tags": 40,
+          "sha256": "b4a4e3bbf99b769e4dd7d2d2fc04c2e26293b47727197c978288f2a0d6998a64"
+        },
+        {
+          "role": "teach_c",
+          "characters": 1300,
+          "words": 215,
+          "language_tags": 25,
+          "sha256": "0d55f6d018e0ae34776184f20da5e24e4fb0ba08b624c19713d3a19f0cbacf2c"
+        }
+      ],
+      "excluded_feedback_candidates": [
+        {
+          "role": "feedback_0_4",
+          "characters": 203,
+          "words": 28,
+          "sha256": "75849b2ddd6aa0ddf6527129e7487381cf836960a3eca5d8982d94bd4dcad2fb",
+          "language_tags": 0,
+          "status": "excluded by client clarification"
+        },
+        {
+          "role": "feedback_5_7",
+          "characters": 202,
+          "words": 35,
+          "sha256": "fa766e0566f5856ca00754bc9c0ba83315a8032eda4491753de2c4768d817db0",
+          "language_tags": 0,
+          "status": "excluded by client clarification"
+        },
+        {
+          "role": "feedback_8_10",
+          "characters": 149,
+          "words": 21,
+          "sha256": "3a393c7afc719c1bf1c1c957704e24408b02155e4d231e461ee03dc281777aa7",
+          "language_tags": 0,
+          "status": "excluded by client clarification"
+        }
+      ],
+      "intro_candidates": [
+        {
+          "role": "guided_practice_intro",
+          "source_instruction": "Read each Ghanaian dialogue scenario and write the missing French greeting, response, or farewell.",
+          "status": "source intro candidate; not separately labelled Audio Narration Script; no expansion permitted"
+        },
+        {
+          "role": "independent_practice_intro",
+          "source_instruction": "Choose the correct French option for each situation.",
+          "status": "source intro candidate; not separately labelled Audio Narration Script; no expansion permitted"
+        },
+        {
+          "role": "quiz_intro",
+          "source_instruction": "Choose the best answer for each question based on the situation described.",
+          "status": "source intro candidate; not separately labelled Audio Narration Script; no expansion permitted"
+        }
+      ],
+      "target_files_if_intro_candidates_are_used": 8
+    },
+    {
+      "lesson": 2,
+      "title": "SPEAKING AND INTERACTING WITH GREETINGS AND FAREWELLS",
+      "tagged_worked_examples": [
+        {
+          "part": "A",
+          "language_tags": 8,
+          "text": "1. Speaking to an elder in the compound at 8:00 a.m.:\n   * You say: [FRENCH] Bonjour, Monsieur Mensah. [ENGLISH] (\"Good morning, Mr Mensah.\")[cite: 2]\n   * Response: [FRENCH] Bonjour, mon enfant. [ENGLISH] (\"Good morning, my child.\")\n2. Speaking to a friend on the school bus at 4:30 p.m.:\n   * You say: [FRENCH] Salut, Kofi, comment tu vas ? [ENGLISH] (\"Hi, Kofi, how are you doing?\")[cite: 2]\n   * Kofi says: [FRENCH] Coucou, ça va bien ! [ENGLISH] (\"Hey, I'm doing well!\")[cite: 2]",
+          "status": "excluded by client clarification, even when language-tagged"
+        },
+        {
+          "part": "B",
+          "language_tags": 12,
+          "text": "1. Speaking with the school nurse (formal exchange):\n   * Nurse: [FRENCH] Bonjour, comment vous vous portez ce matin ? [ENGLISH] (\"Good morning, how are you keeping this morning?\")[cite: 2]\n   * Student: [FRENCH] Bonjour, Madame. Je me porte bien, merci. Et vous ? [ENGLISH] (\"Good morning, Madam. I am keeping well, thank you. And you?\")[cite: 2]\n   * Nurse: [FRENCH] Je vais très bien, merci. [ENGLISH] (\"I am doing very well, thank you.\")[cite: 2]\n2. Speaking with a classmate outside the canteen (informal exchange):\n   * Esi: [FRENCH] Salut, Kwame ! Comment vas-tu ? [ENGLISH] (\"Hi, Kwame! How are you doing?\")[cite: 2]\n   * Kwame: [FRENCH] Ça va bien, merci ! Et toi, tu vas bien ? [ENGLISH] (\"I'm doing well, thanks! And you, are you doing well?\")[cite: 2]\n   * Esi: [FRENCH] Oui, tout va bien ! [ENGLISH] (\"Yes, everything is fine!\")[cite: 2]",
+          "status": "excluded by client clarification, even when language-tagged"
+        },
+        {
+          "part": "C",
+          "language_tags": 8,
+          "text": "1. Leaving the staff room after speaking with a teacher:\n   * Student: [FRENCH] Merci, Monsieur. Au revoir et à demain ! [ENGLISH] (\"Thank you, Sir. Goodbye and see you tomorrow!\")[cite: 2]\n   * Teacher: [FRENCH] Au revoir, à demain. [ENGLISH] (\"Goodbye, see you tomorrow.\")[cite: 2]\n2. Parting from classmates after football practice:\n   * Yaw: [FRENCH] Je rentre à la maison. Ciao tout le monde ! [ENGLISH] (\"I am heading home. Bye everyone!\")[cite: 2]\n   * Classmates: [FRENCH] À plus, Yaw ! À bientôt ! [ENGLISH] (\"Later, Yaw! See you soon!\")[cite: 2]",
+          "status": "excluded by client clarification, even when language-tagged"
+        }
+      ],
+      "remediation_narration_excluded": true,
+      "source_response_sha256": "57fe596bf4d9408b26298614bb4faa76068ed04dc3f58bd8adf9932f0659f903",
+      "confirmed_narration_scripts": [
+        {
+          "role": "overview",
+          "source_heading": "CHAPTER OVERVIEW",
+          "characters": 490,
+          "words": 84,
+          "language_tags": 1,
+          "sha256": "592c6528f937f8d8645750b9c521216566aabfd81b92358bf14be99823707bfd"
+        },
+        {
+          "role": "hook",
+          "source_heading": "HOOK",
+          "characters": 512,
+          "words": 85,
+          "language_tags": 1,
+          "sha256": "0b00e24970853f38a8074d5fdb0b9efae17420ec9632a66f356139caa752dba1"
+        },
+        {
+          "role": "teach_a",
+          "characters": 1362,
+          "words": 213,
+          "language_tags": 29,
+          "sha256": "a12731eb2fcc6532e4e477df798642fe4be49fb7d4fcc263531b7f6841b703c6"
+        },
+        {
+          "role": "teach_b",
+          "characters": 1611,
+          "words": 264,
+          "language_tags": 39,
+          "sha256": "c8cc2d0e79c4d186805b38fce461c6642ad458e5ed5e6b3fc0d186263b1ff246"
+        },
+        {
+          "role": "teach_c",
+          "characters": 1385,
+          "words": 232,
+          "language_tags": 27,
+          "sha256": "f694dd28a651ff05b509ee3a57eca8a98de75d9a0a700d8fef9a92a1641d7dfb"
+        }
+      ],
+      "excluded_feedback_candidates": [
+        {
+          "role": "feedback_0_4",
+          "characters": 290,
+          "words": 47,
+          "sha256": "2ed3fa6fed8c3c28402b1ed69afec68abaf4b92e01cff31b3ecbcfddaee99085",
+          "language_tags": 0,
+          "status": "excluded by client clarification"
+        },
+        {
+          "role": "feedback_5_7",
+          "characters": 257,
+          "words": 45,
+          "sha256": "d2eea2c42efecd2353bae2debd9a05a5ea2125a869d8d561d081feb5c822efd0",
+          "language_tags": 0,
+          "status": "excluded by client clarification"
+        },
+        {
+          "role": "feedback_8_10",
+          "characters": 139,
+          "words": 20,
+          "sha256": "3337578d2ef54f251d2085c111534b55252fbf375cd78f4db1a3065e9773febf",
+          "language_tags": 0,
+          "status": "excluded by client clarification"
+        }
+      ],
+      "intro_candidates": [
+        {
+          "role": "guided_practice_intro",
+          "source_instruction": "Complete each spoken dialogue prompt with the appropriate spoken French phrase.",
+          "status": "source intro candidate; not separately labelled Audio Narration Script; no expansion permitted"
+        },
+        {
+          "role": "independent_practice_intro",
+          "source_instruction": "Choose the correct French option for each spoken situation.",
+          "status": "source intro candidate; not separately labelled Audio Narration Script; no expansion permitted"
+        },
+        {
+          "role": "quiz_intro",
+          "source_instruction": "Choose the best answer for each question based on the situation described.",
+          "status": "source intro candidate; not separately labelled Audio Narration Script; no expansion permitted"
+        }
+      ],
+      "target_files_if_intro_candidates_are_used": 8
+    },
+    {
+      "lesson": 3,
+      "title": "READING AND COMPREHENDING GREETINGS AND FAREWELLS",
+      "tagged_worked_examples": [],
+      "remediation_narration_excluded": true,
+      "source_response_sha256": "3238c6a5d1433f61daa8b6c16c74e2d14468e46712812a525bf0422ebcc94f9d",
+      "confirmed_narration_scripts": [
+        {
+          "role": "overview",
+          "source_heading": "CHAPTER OVERVIEW",
+          "characters": 453,
+          "words": 78,
+          "language_tags": 1,
+          "sha256": "55e1a002a7ebfc3a63963b1e9c1da4c95ceda4dadd5e4c23c75cfbc66da76478"
+        },
+        {
+          "role": "hook",
+          "source_heading": "HOOK",
+          "characters": 554,
+          "words": 98,
+          "language_tags": 1,
+          "sha256": "bce2347a71e26695d523869e292cc74b25d5455f6cab107f9f514c51cf23f33f"
+        },
+        {
+          "role": "teach_a",
+          "characters": 1126,
+          "words": 196,
+          "language_tags": 14,
+          "sha256": "bcaefe954d341855ebddd73c73f2483eb3b7d5f57269652dee16b5e1f5ba7477"
+        },
+        {
+          "role": "teach_b",
+          "characters": 1185,
+          "words": 200,
+          "language_tags": 25,
+          "sha256": "08b6847255a38d02e54a65917e1075b1066d4442e63e32531c0e6ee21442e717"
+        },
+        {
+          "role": "teach_c",
+          "characters": 1112,
+          "words": 192,
+          "language_tags": 12,
+          "sha256": "9b9a615fd5776c863dded22091f5d7f4f58b42eccd8046e697f5e31d0026c284"
+        }
+      ],
+      "excluded_feedback_candidates": [
+        {
+          "role": "feedback_0_4",
+          "characters": 275,
+          "words": 48,
+          "sha256": "1db4ac9acf2cb060acb5fa7df09428869e9a1ee47932f8c6ae36edf34563ef71",
+          "language_tags": 0,
+          "status": "excluded by client clarification"
+        },
+        {
+          "role": "feedback_5_7",
+          "characters": 296,
+          "words": 50,
+          "sha256": "11160b3248fbd3a400d4e4e5a2bcbf3c8ef763a17a9a4173c9af0afe2eb716da",
+          "language_tags": 0,
+          "status": "excluded by client clarification"
+        },
+        {
+          "role": "feedback_8_10",
+          "characters": 172,
+          "words": 23,
+          "sha256": "7a860d7d4cbb5efa0bbc17bb2722ebb87ba32a4e8aaa96fb534f51c6c8328c05",
+          "language_tags": 0,
+          "status": "excluded by client clarification"
+        }
+      ],
+      "intro_candidates": [
+        {
+          "role": "guided_practice_intro",
+          "source_instruction": "Read each short written text and complete the missing French word or answer the comprehension task.",
+          "status": "source intro candidate; not separately labelled Audio Narration Script; no expansion permitted"
+        },
+        {
+          "role": "independent_practice_intro",
+          "source_instruction": "Read the short written texts and choose the correct French option.",
+          "status": "source intro candidate; not separately labelled Audio Narration Script; no expansion permitted"
+        },
+        {
+          "role": "quiz_intro",
+          "source_instruction": "Read each short French text carefully and answer the question that follows.",
+          "status": "source intro candidate; not separately labelled Audio Narration Script; no expansion permitted"
+        }
+      ],
+      "target_files_if_intro_candidates_are_used": 8
+    },
+    {
+      "lesson": 4,
+      "title": "WRITING AND EXCHANGING GREETINGS AND FAREWELLS",
+      "tagged_worked_examples": [],
+      "remediation_narration_excluded": true,
+      "source_response_sha256": "1bc0e57d44620ff7a7e54e4f5850f7091890a8a32397dabd6f9f1e729ec553f8",
+      "confirmed_narration_scripts": [
+        {
+          "role": "overview",
+          "source_heading": "CHAPTER OVERVIEW",
+          "characters": 471,
+          "words": 80,
+          "language_tags": 1,
+          "sha256": "713faf8092cbeffbb496c8fd3680ef9016dc522dc4b805229ff490297f12f790"
+        },
+        {
+          "role": "hook",
+          "source_heading": "HOOK",
+          "characters": 472,
+          "words": 81,
+          "language_tags": 1,
+          "sha256": "1d63d0b29a1b901cda0e92ec7bbb1c7fa481dfdcf4cc3ce0e7e5fbee268b7902"
+        },
+        {
+          "role": "teach_a",
+          "characters": 1103,
+          "words": 171,
+          "language_tags": 14,
+          "sha256": "5b884f8b2464c48a39f49075f7f16d77e2e92e64ac97fc264eb647a1e7a6f6b2"
+        },
+        {
+          "role": "teach_b",
+          "characters": 1316,
+          "words": 217,
+          "language_tags": 20,
+          "sha256": "2f767880a632494dc8f985f58340959f862c1153554f1955dbc56a7a364c47db"
+        },
+        {
+          "role": "teach_c",
+          "characters": 1268,
+          "words": 196,
+          "language_tags": 18,
+          "sha256": "c7d682e0c17672f89beda1ac6d613fbb05be0288689e945d45b031f9043e5792"
+        }
+      ],
+      "excluded_feedback_candidates": [
+        {
+          "role": "feedback_0_4",
+          "characters": 244,
+          "words": 37,
+          "sha256": "1308be44cf63e30e5b4e328dcdba305dcaca5b2e7ee818b76754c32e759d58be",
+          "language_tags": 0,
+          "status": "excluded by client clarification"
+        },
+        {
+          "role": "feedback_5_7",
+          "characters": 191,
+          "words": 29,
+          "sha256": "8ff5184f736757983bd4a5e9c159aafe708c8fefccf1dc4a118986ef24386055",
+          "language_tags": 0,
+          "status": "excluded by client clarification"
+        },
+        {
+          "role": "feedback_8_10",
+          "characters": 153,
+          "words": 21,
+          "sha256": "b252a4ace0d4b8ae5ef8e08869a5b67cc0fdee4d4471e827dadb1cb8a3266ad6",
+          "language_tags": 0,
+          "status": "excluded by client clarification"
+        }
+      ],
+      "intro_candidates": [
+        {
+          "role": "guided_practice_intro",
+          "source_instruction": "Complete each written message task according to the instructions provided.",
+          "status": "source intro candidate; not separately labelled Audio Narration Script; no expansion permitted"
+        },
+        {
+          "role": "independent_practice_intro",
+          "source_instruction": "Choose the correct French option for each written communicative scenario.",
+          "status": "source intro candidate; not separately labelled Audio Narration Script; no expansion permitted"
+        },
+        {
+          "role": "quiz_intro",
+          "source_instruction": "Read each writing scenario carefully and select the best answer.",
+          "status": "source intro candidate; not separately labelled Audio Narration Script; no expansion permitted"
+        }
+      ],
+      "target_files_if_intro_candidates_are_used": 8
+    }
+  ],
+  "notes": [
+    "No audio generated and no application or asset files changed.",
+    "Client excludes all worked examples, all feedback and remediation, even when language-tagged.",
+    "Per reviewed lesson: five explicit narration scripts and three assessment-intro candidates. Total reviewed sample: twenty explicit narration scripts plus twelve intro candidates.",
+    "Narration heading and section eligibility take precedence over language tags."
+  ],
+  "existing_subject_audio_inventory": [
+    {
+      "subject": "english",
+      "audio_files": 1517,
+      "audio_leaf_folders": 153,
+      "sample_path": "assets/audio/english/ENGLISH JHS3 S4 SS3 L5/ENGLISH JHS3 S4 SS3 L5 ( 1. CHAPTER).m4a",
+      "sample_audio_metadata": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "24000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "32.043000"
+        }
+      }
+    },
+    {
+      "subject": "science",
+      "audio_files": 2083,
+      "audio_leaf_folders": 182,
+      "sample_path": "assets/audio/science/JHS2 S5 SS5 L3/1. Chapter 1.m4a",
+      "sample_audio_metadata": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "24000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "47.744000"
+        }
+      }
+    },
+    {
+      "subject": "social_studies",
+      "audio_files": 659,
+      "audio_leaf_folders": 55,
+      "sample_path": "assets/audio/social_studies/4. SOCIAL STUDIES JHS3 S4 SS3 L1/1. Chapter 1.m4a",
+      "sample_audio_metadata": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "24000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "31.360000"
+        }
+      }
+    },
+    {
+      "subject": "math",
+      "audio_files": 316,
+      "audio_leaf_folders": 36,
+      "sample_path": "assets/audio/math/3. JHS2 S1 SS3/1. Chapter 1.m4a",
+      "sample_audio_metadata": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "24000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "56.960000"
+        }
+      }
+    },
+    {
+      "subject": "RME",
+      "audio_files": 802,
+      "audio_leaf_folders": 69,
+      "sample_path": "assets/audio/RME/s3_ss1_l2/1. Chapter 1.m4a",
+      "sample_audio_metadata": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "aac",
+            "sample_rate": "24000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "22.613000"
+        }
+      }
+    },
+    {
+      "subject": "career",
+      "audio_files": 1628,
+      "audio_leaf_folders": 138,
+      "sample_path": "assets/audio/career/JHS2_s5_ss2_L5/1. CHAPTER OVERVIEW.mp3",
+      "sample_audio_metadata": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "sample_rate": "24000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "57.000000"
+        }
+      }
+    },
+    {
+      "subject": "computing",
+      "audio_files": 1738,
+      "audio_leaf_folders": 148,
+      "sample_path": "assets/audio/computing/JHS2_s2_ss4_L2/1. CHAPTER OVERVIEW.mp3",
+      "sample_audio_metadata": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "sample_rate": "24000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "41.664000"
+        }
+      }
+    },
+    {
+      "subject": "CreativeArts",
+      "audio_files": 1138,
+      "audio_leaf_folders": 101,
+      "sample_path": "assets/audio/CreativeArts/JHS2_s1_ss1_L1/1. CHAPTER OVERVIEW.mp3",
+      "sample_audio_metadata": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "sample_rate": "24000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "45.408000"
+        }
+      }
+    }
+  ],
+  "existing_french_curriculum_counts": [
+    {
+      "grade": 1,
+      "strands": 6,
+      "substrands": 16,
+      "lessons": 64,
+      "first_topics": [
+        "LISTENING TO GREETINGS AND FAREWELLS",
+        "SPEAKING AND INTERACTING WITH GREETINGS AND FAREWELLS",
+        "READING AND COMPREHENDING GREETINGS AND FAREWELLS",
+        "WRITING AND EXCHANGING GREETINGS AND FAREWELLS"
+      ]
+    },
+    {
+      "grade": 2,
+      "strands": 6,
+      "substrands": 14,
+      "lessons": 54,
+      "first_topics": [
+        "COMPRENDRE ET PARLER DES PROFESSIONS ET DES MÉTIERS (RÉCEPTION ET INTERACTION ORALE)",
+        "LIRE ET COMPRENDRE DES TEXTES SIMPLES SUR LES PROFESSIONS ET LES MÉTIERS (RÉCEPTION ÉCRITE)",
+        "ÉCRIRE POUR PARLER DES PROFESSIONS ET DES MÉTIERS (PRODUCTION ÉCRITE)"
+      ]
+    },
+    {
+      "grade": 3,
+      "strands": 7,
+      "substrands": 12,
+      "lessons": 49,
+      "first_topics": [
+        "ÉCOUTER ET RÉAGIR POUR PROTÉGER NOTRE ENVIRONNEMENT",
+        "S'EXPRIMER POUR PROTÉGER NOTRE ENVIRONNEMENT",
+        "LIRE ET RÉAGIR À DES TEXTES SUR LA PROTECTION DE L'ENVIRONNEMENT",
+        "ÉCRIRE POUR PROTÉGER NOTRE ENVIRONNEMENT",
+        ""
+      ]
+    }
+  ],
+  "client_clarification": {
+    "priority": "Supersedes the initial analysis and conflicting source instructions.",
+    "record": [
+      "Chapter Overview Audio Narration Script",
+      "Hook Audio Narration Script",
+      "Each Teach Part Detailed Audio Narration Script",
+      "Guided Practice intro only",
+      "Independent Practice intro only",
+      "Quiz intro only"
+    ],
+    "exclude": [
+      "Worked Examples, including language-tagged examples",
+      "Practice and quiz questions, options, answers and explanations",
+      "All Feedback Text and feedback narration",
+      "Remediation narration",
+      "QA, citations and continuation messages"
+    ],
+    "language_tags": "Language cues within eligible scripts only; tags do not make excluded sections eligible.",
+    "intro_handling": "The sample has one source instruction line per assessment section, but no separately labelled Audio Narration Script. Keep these exact lines as intro candidates; do not invent or expand scripts or narrate assessment content."
+  }
+}

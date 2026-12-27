@@ -1,0 +1,845 @@
+{
+  "description": "Exact heading text transcribed from the original client BECE documents. Display case is retained from the existing UI.",
+  "titles": [
+    {
+      "course": "CAREER TECHNOLOGY",
+      "grade": 1,
+      "strand": 1,
+      "strandTitle": "Health and Safety",
+      "subStrand": 1,
+      "subStrandTitle": "Personal Hygiene and Food Hygiene"
+    },
+    {
+      "course": "CAREER TECHNOLOGY",
+      "grade": 1,
+      "strand": 1,
+      "strandTitle": "Health and Safety",
+      "subStrand": 2,
+      "subStrandTitle": "Personal, Workshop and Food Laboratory Safety"
+    },
+    {
+      "course": "CAREER TECHNOLOGY",
+      "grade": 1,
+      "strand": 1,
+      "strandTitle": "Health and Safety",
+      "subStrand": 3,
+      "subStrandTitle": "Environmental Health"
+    },
+    {
+      "course": "CAREER TECHNOLOGY",
+      "grade": 1,
+      "strand": 2,
+      "strandTitle": "Materials for Production",
+      "subStrand": 1,
+      "subStrandTitle": "Compliant Materials"
+    },
+    {
+      "course": "CAREER TECHNOLOGY",
+      "grade": 1,
+      "strand": 2,
+      "strandTitle": "Materials for Production",
+      "subStrand": 3,
+      "subStrandTitle": "Smart and Modern Materials"
+    },
+    {
+      "course": "CAREER TECHNOLOGY",
+      "grade": 1,
+      "strand": 2,
+      "strandTitle": "Materials for Production",
+      "subStrand": 4,
+      "subStrandTitle": "Food Commodities (Animal and Plant Sources)"
+    },
+    {
+      "course": "CAREER TECHNOLOGY",
+      "grade": 1,
+      "strand": 3,
+      "strandTitle": "Tools, Equipment and Processes",
+      "subStrand": 1,
+      "subStrandTitle": "Measuring and Marking Out"
+    },
+    {
+      "course": "CAREER TECHNOLOGY",
+      "grade": 1,
+      "strand": 3,
+      "strandTitle": "Tools, Equipment and Processes",
+      "subStrand": 2,
+      "subStrandTitle": "Cutting/Shaping"
+    },
+    {
+      "course": "CAREER TECHNOLOGY",
+      "grade": 1,
+      "strand": 3,
+      "strandTitle": "Tools, Equipment and Processes",
+      "subStrand": 3,
+      "subStrandTitle": "Joining and Assembling"
+    },
+    {
+      "course": "CAREER TECHNOLOGY",
+      "grade": 1,
+      "strand": 3,
+      "strandTitle": "Tools, Equipment and Processes",
+      "subStrand": 5,
+      "subStrandTitle": "Finishes and Finishing"
+    },
+    {
+      "course": "CAREER TECHNOLOGY",
+      "grade": 1,
+      "strand": 4,
+      "strandTitle": "Technology",
+      "subStrand": 1,
+      "subStrandTitle": "Simple Structures and Mechanisms, Electric and Electronic Systems"
+    },
+    {
+      "course": "CAREER TECHNOLOGY",
+      "grade": 1,
+      "strand": 5,
+      "strandTitle": "Designing and Making of Artefacts/Products",
+      "subStrand": 1,
+      "subStrandTitle": "Communicating Designs"
+    },
+    {
+      "course": "CAREER TECHNOLOGY",
+      "grade": 1,
+      "strand": 5,
+      "strandTitle": "Designing and Making of Artefacts/Products",
+      "subStrand": 3,
+      "subStrandTitle": "Planning for Making Artefacts/Products"
+    },
+    {
+      "course": "CAREER TECHNOLOGY",
+      "grade": 1,
+      "strand": 5,
+      "strandTitle": "Designing and Making of Artefacts/Products",
+      "subStrand": 4,
+      "subStrandTitle": "Making Artefacts from Compliant, Resistant Materials and Food Ingredients"
+    },
+    {
+      "course": "CAREER TECHNOLOGY",
+      "grade": 1,
+      "strand": 6,
+      "strandTitle": "Entrepreneurial Skills",
+      "subStrand": 1,
+      "subStrandTitle": "Career Pathways and Career Opportunities"
+    },
+    {
+      "course": "CAREER TECHNOLOGY",
+      "grade": 1,
+      "strand": 6,
+      "strandTitle": "Entrepreneurial Skills",
+      "subStrand": 2,
+      "subStrandTitle": "Establishing and Managing a Small Business Enterprise"
+    },
+    {
+      "course": "CAREER TECHNOLOGY",
+      "grade": 2,
+      "strand": 1,
+      "strandTitle": "Health and Safety",
+      "subStrand": 1,
+      "subStrandTitle": "Personal Hygiene and Food Hygiene"
+    },
+    {
+      "course": "CAREER TECHNOLOGY",
+      "grade": 2,
+      "strand": 2,
+      "strandTitle": "Materials for Production",
+      "subStrand": 1,
+      "subStrandTitle": "Compliant Materials"
+    },
+    {
+      "course": "CAREER TECHNOLOGY",
+      "grade": 2,
+      "strand": 2,
+      "strandTitle": "Materials for Production",
+      "subStrand": 2,
+      "subStrandTitle": "Resistant Materials"
+    },
+    {
+      "course": "CAREER TECHNOLOGY",
+      "grade": 2,
+      "strand": 2,
+      "strandTitle": "Materials for Production",
+      "subStrand": 3,
+      "subStrandTitle": "Smart and Modern Materials"
+    },
+    {
+      "course": "CAREER TECHNOLOGY",
+      "grade": 2,
+      "strand": 2,
+      "strandTitle": "Materials for Production",
+      "subStrand": 4,
+      "subStrandTitle": "Food Commodities (Animal and Plant Sources)"
+    },
+    {
+      "course": "CAREER TECHNOLOGY",
+      "grade": 2,
+      "strand": 3,
+      "strandTitle": "Tools, Equipment and Processes",
+      "subStrand": 1,
+      "subStrandTitle": "Measuring and Marking Out"
+    },
+    {
+      "course": "CAREER TECHNOLOGY",
+      "grade": 2,
+      "strand": 3,
+      "strandTitle": "Tools, Equipment and Processes",
+      "subStrand": 2,
+      "subStrandTitle": "Cutting/Shaping"
+    },
+    {
+      "course": "CAREER TECHNOLOGY",
+      "grade": 2,
+      "strand": 3,
+      "strandTitle": "Tools, Equipment and Processes",
+      "subStrand": 3,
+      "subStrandTitle": "Joining and Assembling"
+    },
+    {
+      "course": "CAREER TECHNOLOGY",
+      "grade": 2,
+      "strand": 3,
+      "strandTitle": "Tools, Equipment and Processes",
+      "subStrand": 4,
+      "subStrandTitle": "Kitchen Essentials"
+    },
+    {
+      "course": "CAREER TECHNOLOGY",
+      "grade": 2,
+      "strand": 3,
+      "strandTitle": "Tools, Equipment and Processes",
+      "subStrand": 5,
+      "subStrandTitle": "Finishes and Finishing"
+    },
+    {
+      "course": "CAREER TECHNOLOGY",
+      "grade": 2,
+      "strand": 4,
+      "strandTitle": "Technology",
+      "subStrand": 1,
+      "subStrandTitle": "Simple Structures and Mechanisms, Electric and Electronic Systems"
+    },
+    {
+      "course": "CAREER TECHNOLOGY",
+      "grade": 2,
+      "strand": 5,
+      "strandTitle": "Designing and Making of Artefacts/Products",
+      "subStrand": 1,
+      "subStrandTitle": "Communicating Designs"
+    },
+    {
+      "course": "CAREER TECHNOLOGY",
+      "grade": 2,
+      "strand": 5,
+      "strandTitle": "Designing and Making of Artefacts/Products",
+      "subStrand": 2,
+      "subStrandTitle": "Designing"
+    },
+    {
+      "course": "CAREER TECHNOLOGY",
+      "grade": 2,
+      "strand": 5,
+      "strandTitle": "Designing and Making of Artefacts/Products",
+      "subStrand": 3,
+      "subStrandTitle": "Planning for Making Artefacts/Products"
+    },
+    {
+      "course": "CAREER TECHNOLOGY",
+      "grade": 2,
+      "strand": 5,
+      "strandTitle": "Designing and Making of Artefacts/Products",
+      "subStrand": 4,
+      "subStrandTitle": "Making Artefacts from Compliant, Resistant Materials and Food Ingredients"
+    },
+    {
+      "course": "CAREER TECHNOLOGY",
+      "grade": 2,
+      "strand": 6,
+      "strandTitle": "Entrepreneurial Skills",
+      "subStrand": 2,
+      "subStrandTitle": "Establishing and Managing a Small Business Enterprise"
+    },
+    {
+      "course": "CAREER TECHNOLOGY",
+      "grade": 3,
+      "strand": 1,
+      "strandTitle": "Health and Safety",
+      "subStrand": 2,
+      "subStrandTitle": "Personal, Workshop and Food Laboratory Safety"
+    },
+    {
+      "course": "CAREER TECHNOLOGY",
+      "grade": 3,
+      "strand": 1,
+      "strandTitle": "Health and Safety",
+      "subStrand": 3,
+      "subStrandTitle": "Environmental Health"
+    },
+    {
+      "course": "CAREER TECHNOLOGY",
+      "grade": 3,
+      "strand": 2,
+      "strandTitle": "Materials for Production",
+      "subStrand": 1,
+      "subStrandTitle": "Compliant Materials"
+    },
+    {
+      "course": "CAREER TECHNOLOGY",
+      "grade": 3,
+      "strand": 2,
+      "strandTitle": "Materials for Production",
+      "subStrand": 2,
+      "subStrandTitle": "Resistant Materials"
+    },
+    {
+      "course": "CAREER TECHNOLOGY",
+      "grade": 3,
+      "strand": 2,
+      "strandTitle": "Materials for Production",
+      "subStrand": 4,
+      "subStrandTitle": "Food Commodities (Animal and Plant Sources)"
+    },
+    {
+      "course": "CAREER TECHNOLOGY",
+      "grade": 3,
+      "strand": 3,
+      "strandTitle": "Tools, Equipment and Processes",
+      "subStrand": 1,
+      "subStrandTitle": "Measuring and Marking Out"
+    },
+    {
+      "course": "CAREER TECHNOLOGY",
+      "grade": 3,
+      "strand": 3,
+      "strandTitle": "Tools, Equipment and Processes",
+      "subStrand": 2,
+      "subStrandTitle": "Cutting/Shaping"
+    },
+    {
+      "course": "CAREER TECHNOLOGY",
+      "grade": 3,
+      "strand": 3,
+      "strandTitle": "Tools, Equipment and Processes",
+      "subStrand": 3,
+      "subStrandTitle": "Joining and Assembling"
+    },
+    {
+      "course": "CAREER TECHNOLOGY",
+      "grade": 3,
+      "strand": 3,
+      "strandTitle": "Tools, Equipment and Processes",
+      "subStrand": 4,
+      "subStrandTitle": "Kitchen Essentials"
+    },
+    {
+      "course": "CAREER TECHNOLOGY",
+      "grade": 3,
+      "strand": 3,
+      "strandTitle": "Tools, Equipment and Processes",
+      "subStrand": 5,
+      "subStrandTitle": "Finishes and Finishing"
+    },
+    {
+      "course": "CAREER TECHNOLOGY",
+      "grade": 3,
+      "strand": 4,
+      "strandTitle": "Technology",
+      "subStrand": 1,
+      "subStrandTitle": "Simple Structures and Mechanisms, Electric and Electronic Systems"
+    },
+    {
+      "course": "CAREER TECHNOLOGY",
+      "grade": 3,
+      "strand": 5,
+      "strandTitle": "Designing and Making of Artefacts/Products",
+      "subStrand": 1,
+      "subStrandTitle": "Communicating Designs"
+    },
+    {
+      "course": "CAREER TECHNOLOGY",
+      "grade": 3,
+      "strand": 5,
+      "strandTitle": "Designing and Making of Artefacts/Products",
+      "subStrand": 2,
+      "subStrandTitle": "Designing"
+    },
+    {
+      "course": "CAREER TECHNOLOGY",
+      "grade": 3,
+      "strand": 5,
+      "strandTitle": "Designing and Making of Artefacts/Products",
+      "subStrand": 3,
+      "subStrandTitle": "Planning for Making Artefacts/Products"
+    },
+    {
+      "course": "CAREER TECHNOLOGY",
+      "grade": 3,
+      "strand": 5,
+      "strandTitle": "Designing and Making of Artefacts/Products",
+      "subStrand": 4,
+      "subStrandTitle": "Making Artefacts from Compliant, Resistant Materials and Food Ingredients"
+    },
+    {
+      "course": "CAREER TECHNOLOGY",
+      "grade": 3,
+      "strand": 6,
+      "strandTitle": "Entrepreneurial Skills",
+      "subStrand": 1,
+      "subStrandTitle": "Career Pathways and Career Opportunities"
+    },
+    {
+      "course": "CAREER TECHNOLOGY",
+      "grade": 3,
+      "strand": 6,
+      "strandTitle": "Entrepreneurial Skills",
+      "subStrand": 2,
+      "subStrandTitle": "Establishing and Managing a Small Business Enterprise"
+    },
+    {
+      "course": "CREATIVE ARTS",
+      "grade": 1,
+      "strand": 1,
+      "strandTitle": "Design",
+      "subStrand": 1,
+      "subStrandTitle": "Design in Nature and the Manmade Environment"
+    },
+    {
+      "course": "CREATIVE ARTS",
+      "grade": 1,
+      "strand": 1,
+      "strandTitle": "Design",
+      "subStrand": 2,
+      "subStrandTitle": "Drawing, Shading, Colouring and Modelling for Design"
+    },
+    {
+      "course": "CREATIVE ARTS",
+      "grade": 1,
+      "strand": 1,
+      "strandTitle": "Design",
+      "subStrand": 3,
+      "subStrandTitle": "Creativity, Innovation and the Design Process"
+    },
+    {
+      "course": "CREATIVE ARTS",
+      "grade": 1,
+      "strand": 2,
+      "strandTitle": "Creative Arts",
+      "subStrand": 1,
+      "subStrandTitle": "Media and Techniques"
+    },
+    {
+      "course": "CREATIVE ARTS",
+      "grade": 1,
+      "strand": 2,
+      "strandTitle": "Creative Arts",
+      "subStrand": 2,
+      "subStrandTitle": "Creative and Aesthetic Expression"
+    },
+    {
+      "course": "CREATIVE ARTS",
+      "grade": 1,
+      "strand": 2,
+      "strandTitle": "Creative Arts",
+      "subStrand": 3,
+      "subStrandTitle": "Connections in Local and Global Cultures"
+    },
+    {
+      "course": "CREATIVE ARTS",
+      "grade": 2,
+      "strand": 1,
+      "strandTitle": "Design",
+      "subStrand": 1,
+      "subStrandTitle": "Design in Nature and the Manmade Environment"
+    },
+    {
+      "course": "CREATIVE ARTS",
+      "grade": 2,
+      "strand": 1,
+      "strandTitle": "Design",
+      "subStrand": 2,
+      "subStrandTitle": "Drawing, Shading, Colouring and Modelling for Design"
+    },
+    {
+      "course": "CREATIVE ARTS",
+      "grade": 2,
+      "strand": 2,
+      "strandTitle": "Creative Arts",
+      "subStrand": 1,
+      "subStrandTitle": "Media and Techniques"
+    },
+    {
+      "course": "CREATIVE ARTS",
+      "grade": 2,
+      "strand": 2,
+      "strandTitle": "Creative Arts",
+      "subStrand": 2,
+      "subStrandTitle": "Creative and Aesthetic Expression"
+    },
+    {
+      "course": "CREATIVE ARTS",
+      "grade": 2,
+      "strand": 2,
+      "strandTitle": "Creative Arts",
+      "subStrand": 3,
+      "subStrandTitle": "Connections in Local and Global Cultures"
+    },
+    {
+      "course": "CREATIVE ARTS",
+      "grade": 3,
+      "strand": 1,
+      "strandTitle": "Design",
+      "subStrand": 2,
+      "subStrandTitle": "Drawing, Shading, Colouring and Modelling for Design"
+    },
+    {
+      "course": "CREATIVE ARTS",
+      "grade": 3,
+      "strand": 2,
+      "strandTitle": "Creative Arts",
+      "subStrand": 1,
+      "subStrandTitle": "Media and Techniques"
+    },
+    {
+      "course": "CREATIVE ARTS",
+      "grade": 3,
+      "strand": 2,
+      "strandTitle": "Creative Arts",
+      "subStrand": 2,
+      "subStrandTitle": "Creative and Aesthetic Expression"
+    },
+    {
+      "course": "COMPUTING",
+      "grade": 1,
+      "strand": 1,
+      "strandTitle": "Introduction to Computing",
+      "subStrand": 1,
+      "subStrandTitle": "Components of Computers and Computer Systems"
+    },
+    {
+      "course": "COMPUTING",
+      "grade": 1,
+      "strand": 1,
+      "strandTitle": "Introduction to Computing",
+      "subStrand": 2,
+      "subStrandTitle": "Technology in the Community"
+    },
+    {
+      "course": "COMPUTING",
+      "grade": 1,
+      "strand": 1,
+      "strandTitle": "Introduction to Computing",
+      "subStrand": 3,
+      "subStrandTitle": "Health and Safety in the Use of ICT Tools"
+    },
+    {
+      "course": "COMPUTING",
+      "grade": 1,
+      "strand": 2,
+      "strandTitle": "Productivity Software",
+      "subStrand": 1,
+      "subStrandTitle": "Introduction to Word Processing"
+    },
+    {
+      "course": "COMPUTING",
+      "grade": 1,
+      "strand": 2,
+      "strandTitle": "Productivity Software",
+      "subStrand": 2,
+      "subStrandTitle": "Introduction to Presentation Software"
+    },
+    {
+      "course": "COMPUTING",
+      "grade": 1,
+      "strand": 2,
+      "strandTitle": "Productivity Software",
+      "subStrand": 3,
+      "subStrandTitle": "Introduction to Electronic Spreadsheet"
+    },
+    {
+      "course": "COMPUTING",
+      "grade": 1,
+      "strand": 3,
+      "strandTitle": "Communication Networks",
+      "subStrand": 1,
+      "subStrandTitle": "Computer Networks"
+    },
+    {
+      "course": "COMPUTING",
+      "grade": 1,
+      "strand": 3,
+      "strandTitle": "Communication Networks",
+      "subStrand": 2,
+      "subStrandTitle": "Internet and Social Media"
+    },
+    {
+      "course": "COMPUTING",
+      "grade": 1,
+      "strand": 3,
+      "strandTitle": "Communication Networks",
+      "subStrand": 3,
+      "subStrandTitle": "Information Security"
+    },
+    {
+      "course": "COMPUTING",
+      "grade": 1,
+      "strand": 3,
+      "strandTitle": "Communication Networks",
+      "subStrand": 4,
+      "subStrandTitle": "Web Technologies"
+    },
+    {
+      "course": "COMPUTING",
+      "grade": 1,
+      "strand": 4,
+      "strandTitle": "Computational Thinking",
+      "subStrand": 1,
+      "subStrandTitle": "Introduction to Programming"
+    },
+    {
+      "course": "COMPUTING",
+      "grade": 1,
+      "strand": 4,
+      "strandTitle": "Computational Thinking",
+      "subStrand": 2,
+      "subStrandTitle": "Algorithm"
+    },
+    {
+      "course": "COMPUTING",
+      "grade": 1,
+      "strand": 4,
+      "strandTitle": "Computational Thinking",
+      "subStrand": 3,
+      "subStrandTitle": "Robotics"
+    },
+    {
+      "course": "COMPUTING",
+      "grade": 1,
+      "strand": 4,
+      "strandTitle": "Computational Thinking",
+      "subStrand": 4,
+      "subStrandTitle": "Artificial Intelligence"
+    },
+    {
+      "course": "COMPUTING",
+      "grade": 2,
+      "strand": 1,
+      "strandTitle": "Introduction to Computing",
+      "subStrand": 1,
+      "subStrandTitle": "Components of Computers and Computer Systems"
+    },
+    {
+      "course": "COMPUTING",
+      "grade": 2,
+      "strand": 1,
+      "strandTitle": "Introduction to Computing",
+      "subStrand": 3,
+      "subStrandTitle": "Health and Safety in the Use of ICT Tools"
+    },
+    {
+      "course": "COMPUTING",
+      "grade": 2,
+      "strand": 2,
+      "strandTitle": "Productivity Software",
+      "subStrand": 1,
+      "subStrandTitle": "Introduction to Word Processing"
+    },
+    {
+      "course": "COMPUTING",
+      "grade": 2,
+      "strand": 2,
+      "strandTitle": "Productivity Software",
+      "subStrand": 2,
+      "subStrandTitle": "Introduction to Presentation"
+    },
+    {
+      "course": "COMPUTING",
+      "grade": 2,
+      "strand": 2,
+      "strandTitle": "Productivity Software",
+      "subStrand": 3,
+      "subStrandTitle": "Introduction to Desktop Publishing"
+    },
+    {
+      "course": "COMPUTING",
+      "grade": 2,
+      "strand": 2,
+      "strandTitle": "Productivity Software",
+      "subStrand": 4,
+      "subStrandTitle": "Introduction to Electronic Spreadsheet"
+    },
+    {
+      "course": "COMPUTING",
+      "grade": 2,
+      "strand": 3,
+      "strandTitle": "Communication Networks",
+      "subStrand": 1,
+      "subStrandTitle": "Computer Networks"
+    },
+    {
+      "course": "COMPUTING",
+      "grade": 2,
+      "strand": 3,
+      "strandTitle": "Communication Networks",
+      "subStrand": 2,
+      "subStrandTitle": "Internet and Social Media"
+    },
+    {
+      "course": "COMPUTING",
+      "grade": 2,
+      "strand": 3,
+      "strandTitle": "Communication Networks",
+      "subStrand": 3,
+      "subStrandTitle": "Information Security"
+    },
+    {
+      "course": "COMPUTING",
+      "grade": 2,
+      "strand": 3,
+      "strandTitle": "Communication Networks",
+      "subStrand": 4,
+      "subStrandTitle": "Web Technologies"
+    },
+    {
+      "course": "COMPUTING",
+      "grade": 2,
+      "strand": 4,
+      "strandTitle": "Computational Thinking",
+      "subStrand": 1,
+      "subStrandTitle": "Introduction to Programming"
+    },
+    {
+      "course": "COMPUTING",
+      "grade": 2,
+      "strand": 4,
+      "strandTitle": "Computational Thinking",
+      "subStrand": 2,
+      "subStrandTitle": "Algorithm"
+    },
+    {
+      "course": "COMPUTING",
+      "grade": 2,
+      "strand": 4,
+      "strandTitle": "Computational Thinking",
+      "subStrand": 3,
+      "subStrandTitle": "Robotics"
+    },
+    {
+      "course": "COMPUTING",
+      "grade": 2,
+      "strand": 4,
+      "strandTitle": "Computational Thinking",
+      "subStrand": 4,
+      "subStrandTitle": "Artificial Intelligence"
+    },
+    {
+      "course": "COMPUTING",
+      "grade": 3,
+      "strand": 1,
+      "strandTitle": "Introduction to Computing",
+      "subStrand": 1,
+      "subStrandTitle": "Components of Computers and Computer Systems"
+    },
+    {
+      "course": "COMPUTING",
+      "grade": 3,
+      "strand": 1,
+      "strandTitle": "Introduction to Computing",
+      "subStrand": 3,
+      "subStrandTitle": "Health and Safety in the Use of ICT Tools"
+    },
+    {
+      "course": "COMPUTING",
+      "grade": 3,
+      "strand": 2,
+      "strandTitle": "Productivity Software",
+      "subStrand": 1,
+      "subStrandTitle": "Introduction to Word Processing"
+    },
+    {
+      "course": "COMPUTING",
+      "grade": 3,
+      "strand": 2,
+      "strandTitle": "Productivity Software",
+      "subStrand": 2,
+      "subStrandTitle": "Introduction to Presentation"
+    },
+    {
+      "course": "COMPUTING",
+      "grade": 3,
+      "strand": 2,
+      "strandTitle": "Productivity Software",
+      "subStrand": 3,
+      "subStrandTitle": "Introduction to Desktop Publishing"
+    },
+    {
+      "course": "COMPUTING",
+      "grade": 3,
+      "strand": 2,
+      "strandTitle": "Productivity Software",
+      "subStrand": 4,
+      "subStrandTitle": "Introduction to Electronic Spreadsheet"
+    },
+    {
+      "course": "COMPUTING",
+      "grade": 3,
+      "strand": 3,
+      "strandTitle": "Communication Networks",
+      "subStrand": 1,
+      "subStrandTitle": "Computer Networks"
+    },
+    {
+      "course": "COMPUTING",
+      "grade": 3,
+      "strand": 3,
+      "strandTitle": "Communication Networks",
+      "subStrand": 2,
+      "subStrandTitle": "Internet and Social Media"
+    },
+    {
+      "course": "COMPUTING",
+      "grade": 3,
+      "strand": 3,
+      "strandTitle": "Communication Networks",
+      "subStrand": 3,
+      "subStrandTitle": "Information Security"
+    },
+    {
+      "course": "COMPUTING",
+      "grade": 3,
+      "strand": 3,
+      "strandTitle": "Communication Networks",
+      "subStrand": 4,
+      "subStrandTitle": "Web Technologies"
+    },
+    {
+      "course": "COMPUTING",
+      "grade": 3,
+      "strand": 4,
+      "strandTitle": "Computational Thinking",
+      "subStrand": 1,
+      "subStrandTitle": "Introduction to Programming"
+    },
+    {
+      "course": "COMPUTING",
+      "grade": 3,
+      "strand": 4,
+      "strandTitle": "Computational Thinking",
+      "subStrand": 2,
+      "subStrandTitle": "Algorithm"
+    },
+    {
+      "course": "COMPUTING",
+      "grade": 3,
+      "strand": 4,
+      "strandTitle": "Computational Thinking",
+      "subStrand": 3,
+      "subStrandTitle": "Robotics"
+    },
+    {
+      "course": "COMPUTING",
+      "grade": 3,
+      "strand": 4,
+      "strandTitle": "Computational Thinking",
+      "subStrand": 4,
+      "subStrandTitle": "Artificial Intelligence"
+    }
+  ]
+}

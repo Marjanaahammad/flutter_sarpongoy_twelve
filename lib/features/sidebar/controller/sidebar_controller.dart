@@ -27,7 +27,7 @@ class SidebarController extends GetxController {
     "JHS 1": {
       "CAREER": [
         {
-          "subtitle": "PERSONAL HYGIENE AND FOOD HYGIENE",
+          "subtitle": "HEALTH AND SAFETY",
           "subStrands": [
             {
               "subtitle": "PERSONAL HYGIENE AND FOOD HYGIENE",
@@ -86,7 +86,7 @@ class SidebarController extends GetxController {
           ],
         },
         {
-          "subtitle": "TOOLS, EQUIPMENTS AND PROCESSES",
+          "subtitle": "TOOLS, EQUIPMENT AND PROCESSES",
           "subStrands": [
             {
               "subtitle": "MEASURING AND MARKING OUT",
@@ -1279,7 +1279,7 @@ class SidebarController extends GetxController {
           ],
         },
         {
-          "subtitle": "Designing and Making of Artefacts and Products",
+          "subtitle": "Designing and Making of Artefacts/Products",
           "subStrands": [
             {
               "subtitle": "COMMUNICATING DESIGNS",
@@ -2090,7 +2090,6 @@ class SidebarController extends GetxController {
         strands: _generateDummyStrands(
           "CAREER TECHNOLOGY",
           selectedGrade.value,
-          includeBece: false,
         ),
       ),
       Course(
@@ -2101,7 +2100,6 @@ class SidebarController extends GetxController {
         strands: _generateDummyStrands(
           "COMPUTING",
           selectedGrade.value,
-          includeBece: false,
         ),
       ),
       Course(
@@ -2112,7 +2110,6 @@ class SidebarController extends GetxController {
         strands: _generateDummyStrands(
           "CREATIVE ARTS",
           selectedGrade.value,
-          includeBece: false,
         ),
       ),
       Course(

@@ -89250,4 +89250,3977 @@ explanation:
           "Idleness is closely associated with laziness and lack of productive activity."),
     ],
   ),
+
+  // ─── COMPUTING: BECE 2024–2025 (JHS 1–3) ─────────────────────────────
+  // Source: https://docs.google.com/document/d/1LEVeBhlaISSoUvo47-YHXfi-gD30ui6UMJ3AkmMiwwY/
+  // Original wording, answer keys, NaCCA references and source notes retained.
+  "Computing JHS1 s1 ss1 - Components of Computers and Computer Systems":
+      QuizModel(
+        audioPath: '',
+        questions: [
+          QuizQuestion(
+            question:
+                "1.Settings and permissions that are specific to a user and determine the activities the user can "
+                "perform in the Windows environment on the computer are known as\n\nBECE 2024, Paper 1, Q2  |  NaCCA "
+                "indicator B7.1.1.2.2",
+            options: ["log.", "account.", "configuration.", "customization."],
+            correctIndex: 1,
+            difficulty: "Easy",
+            explanation: "",
+          ),
+          QuizQuestion(
+            question:
+                "2.A quiz master asked participants to complete the statement: whilst Internet Explorer is used to "
+                "access information from the Internet, Windows File Explorer is used to\n\nBECE 2024, Paper 1, Q8  |  "
+                "NaCCA indicator B7.1.1.2.2",
+            options: [
+              "manage and organise files and folders.",
+              "edit files in the explorer window.",
+              "manage and organise music and videos.",
+              "browse the Internet using explorer.",
+            ],
+            correctIndex: 0,
+            difficulty: "Easy",
+            explanation: "",
+          ),
+          QuizQuestion(
+            question:
+                "3.Computer manufacturing went through a series of developmental stages, with each stage "
+                "characterised by a unique technological advancement. The use of integrated circuits is a "
+                "characteristic of the\n\nBECE 2024, Paper 1, Q11  |  NaCCA indicator B7.1.1.1.1",
+            options: [
+              "fourth generation.",
+              "third generation.",
+              "second generation.",
+              "first generation.",
+            ],
+            correctIndex: 1,
+            difficulty: "Easy",
+            explanation: "",
+          ),
+          QuizQuestion(
+            question:
+                "4.A customer gave a new laptop to a technician to set up accounts on Windows that is required to "
+                "make changes to all system settings. The best account type that you will advise the technician to "
+                "consider is\n\nBECE 2025, Paper 1, Q3  |  NaCCA indicator B7.1.1.2.2",
+            options: ["Guest.", "Remote.", "Standard.", "Administrator."],
+            correctIndex: 3,
+            difficulty: "Easy",
+            explanation: "",
+          ),
+          QuizQuestion(
+            question:
+                "5.Computers have become smaller, faster and more reliable due to the use of microprocessor in "
+                "the\n\nBECE 2025, Paper 1, Q4  |  NaCCA indicator B7.1.1.1.1",
+            options: [
+              "second generation.",
+              "third generation.",
+              "fourth generation.",
+              "fifth generation.",
+            ],
+            correctIndex: 2,
+            difficulty: "Easy",
+            explanation: "",
+          ),
+          QuizQuestion(
+            question:
+                "6.The purpose of a storage device in a computer system is for\n\nBECE 2025, Paper 1, Q6  |  NaCCA "
+                "indicator B7.1.1.1.4",
+            options: [
+              "keeping and retrieving data.",
+              "displaying graphic elements.",
+              "executing computer programs.",
+              "connecting devices to the Internet.",
+            ],
+            correctIndex: 0,
+            difficulty: "Easy",
+            explanation: "",
+          ),
+          QuizQuestion(
+            question:
+                "7.To make teaching and learning of computing more interactive, the teacher intends to demonstrate "
+                "an activity by showing diagrams, images and videos on a large screen in the classroom. The most "
+                "appropriate device to achieve this objective by the teacher is a\n\nBECE 2025, Paper 1, Q18  |  NaCCA "
+                "indicator B7.1.1.1.3",
+            options: ["printer.", "plotter.", "monitor.", "projector."],
+            correctIndex: 3,
+            difficulty: "Easy",
+            explanation: "",
+          ),
+          QuizQuestion(
+            question:
+                "8.A quiz master asked participants to complete the statement: while the download folder is the "
+                "default location for downloaded files, my recent folder is the default location for documents\n\nBECE "
+                "2025, Paper 1, Q28  |  NaCCA indicator B7.1.1.2.2",
+            options: [
+              "just printed.",
+              "to be saved.",
+              "just worked on.",
+              "to be worked on.",
+            ],
+            correctIndex: 2,
+            difficulty: "Easy",
+            explanation: "",
+          ),
+        ],
+      ),
+  "Computing JHS1 s1 ss2 - Technology in the Community": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.The practice of the use of computers and related electronic resources in an environmentally "
+            "responsible manner is termed\n\nBECE 2024, Paper 1, Q25  |  NaCCA indicator B7.1.2.1.5",
+        options: [
+          "green computing.",
+          "environmental friendliness.",
+          "safety precautions.",
+          "ergonomics.",
+        ],
+        correctIndex: 0,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+      QuizQuestion(
+        question:
+            "2.JHS students were given a project by their computing teacher to create a virtual museum for the "
+            "storage of electronic artefacts. The possible tool for this assignment is\n\nBECE 2025, Paper 1, Q7  "
+            "|  NaCCA indicator B7.1.2.1.1",
+        options: [
+          "cloud computing.",
+          "social networking.",
+          "augmented reality.",
+          "artificial intelligence.",
+        ],
+        correctIndex: 2,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS1 s2 ss1 - Introduction to Word Processing": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.A student in the computer laboratory wants to change the style, size and colour of a typeface in "
+            "Microsoft Word application. The appropriate tool to be used is\n\nBECE 2024, Paper 1, Q33  |  NaCCA "
+            "indicator B7.2.1.1.4",
+        options: ["font.", "paragraph.", "styles.", "clipboard."],
+        correctIndex: 0,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+      QuizQuestion(
+        question:
+            "2.Text formatting options in word processing applications include\n\nBECE 2025, Paper 1, Q5  |  NaCCA "
+            "indicator B7.2.1.1.4",
+        options: ["subscript.", "underline.", "superscript.", "strikethrough."],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation:
+            "Note on Question 2: All four options are text formatting features in Microsoft Word. The source key "
+            "gives B (underline), the most basic of the four. Teachers may use this item to discuss all four "
+            "features.",
+      ),
+    ],
+  ),
+  "Computing JHS1 s2 ss2 - Introduction to Presentation Software": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.A user is to apply predefined formatting styles to texts in Microsoft PowerPoint application. The "
+            "best feature to use is\n\nBECE 2024, Paper 1, Q29  |  NaCCA indicator B7.2.2.2.1",
+        options: ["WordArt.", "Font Colour.", "Text Effects.", "Quick Styles."],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS1 s2 ss3 - Introduction to Electronic Spreadsheet": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.The Merge & Center button in a spreadsheet application is used to\n\nBECE 2024, Paper 1, Q22  |  "
+            "NaCCA indicator B7.2.3.1.4",
+        options: [
+          "create a new worksheet and center the content.",
+          "combine and center the content of selected cells.",
+          "combine and center the content of the worksheet.",
+          "select multiple cells and center the content.",
+        ],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS1 s3 ss1 - Computer Networks": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.The central device that communicates with other network devices and manages resources is a\n\nBECE "
+            "2024, Paper 1, Q9  |  NaCCA indicator B7.3.1.1.1",
+        options: ["client.", "server.", "switch.", "hub."],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+      QuizQuestion(
+        question:
+            "2.Which of the following services best describes an entrepreneurial opportunity in computer "
+            "networking?\n\nBECE 2024, Paper 1, Q24  |  NaCCA indicator B7.3.1.1.3",
+        options: [
+          "Developing game applications for schools",
+          "Setting up Wi-Fi networks for cafes and schools",
+          "Designing websites for businesses and schools",
+          "Teaching desktop publishing in schools",
+        ],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+      QuizQuestion(
+        question:
+            "3.The computing teacher during computing class advised the students that studying computer "
+            "networking provides entrepreneurial opportunities. Which of the following statements in your "
+            "opinion justifies the advice given to the students?\n\nBECE 2025, Paper 1, Q10  |  NaCCA indicator "
+            "B7.3.1.1.3",
+        options: [
+          "Offering consulting services",
+          "Developing video games online",
+          "Creating social media platforms",
+          "Designing smartphone Apps for schools",
+        ],
+        correctIndex: 0,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+      QuizQuestion(
+        question:
+            "4.At the Internet cafe, Kofi connected his laptop to the Internet without using cable and Akua also "
+            "connected her laptop to the Internet using cable. An example of Akua's connection type is\n\nBECE "
+            "2025, Paper 1, Q12  |  NaCCA indicator B7.3.1.1.1",
+        options: [
+          "Infrared.",
+          "Bluetooth.",
+          "Wi-Fi adaptor.",
+          "Ethernet adaptor.",
+        ],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+      QuizQuestion(
+        question:
+            "5.Which of the following terminologies is associated with computer network?\n\nBECE 2025, Paper 1, "
+            "Q16  |  NaCCA indicator B7.3.1.1.1",
+        options: ["Junk", "Trojan", "Firewall", "Defragmenter"],
+        correctIndex: 2,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS1 s3 ss2 - Internet and Social Media": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.The social media platform that allows members to post questions, start a discussion or contribute "
+            "to various discussions is\n\nBECE 2024, Paper 1, Q21  |  NaCCA indicator B7.3.2.1.1",
+        options: ["WhatsApp.", "Messenger.", "Facebook.", "Forums."],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+      QuizQuestion(
+        question:
+            "2.After replacing his old smartphone with a new one, Muba cannot access most of his saved contacts. "
+            "His friend advised that he should have saved the contacts in an e-mail environment. The feature "
+            "that would have allowed Muba to save and organise the contacts in the e-mail environment is "
+            "referred to as\n\nBECE 2025, Paper 1, Q20  |  NaCCA indicator B7.3.2.1.2",
+        options: ["draft.", "folders.", "attach files.", "address book."],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS1 s3 ss4 - Web Technologies": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.Cindy was trying to access information from the WAEC website but whenever she enters the URL, it "
+            "takes her to a different website. Her friend advised that she must ensure the URL entered is "
+            "correct because it identifies\n\nBECE 2024, Paper 1, Q15  |  NaCCA indicator B7.3.4.1.3",
+        options: [
+          "the address of the web resource.",
+          "graphics used in the web resource.",
+          "ads in the web resource.",
+          "the texts of the web resource.",
+        ],
+        correctIndex: 0,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS1 s4 ss1 - Introduction to Programming": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.In computer programming, debugging is a technique used to\n\nBECE 2024, Paper 1, Q5  |  NaCCA "
+            "indicator B7.4.1.1.1",
+        options: [
+          "test the code.",
+          "create bugs intentionally.",
+          "write code to play games.",
+          "fix errors in the code.",
+        ],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+      QuizQuestion(
+        question:
+            "2.In the concept of programming, a comment in a program code is used to\n\nBECE 2025, Paper 1, Q9  |  "
+            "NaCCA indicator B7.4.1.1.1",
+        options: [
+          "explain portions of the code.",
+          "make the program run faster.",
+          "change the output of the program.",
+          "temporarily remove a line of code.",
+        ],
+        correctIndex: 0,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS1 s4 ss2 - Algorithm": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.A programmer uses a good algorithm to write a software. The algorithm being used is characterised "
+            "by the following except\n\nBECE 2025, Paper 1, Q14  |  NaCCA indicator B7.4.2.1.1",
+        options: ["efficiency.", "simplicity.", "correctness.", "complexity."],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS1 s4 ss3 - Robotics": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.Collaborative robot is a category of robots that\n\nBECE 2024, Paper 1, Q26  |  NaCCA indicator "
+            "B7.4.3.1.1",
+        options: [
+          "makes both fast and slow movements.",
+          "paints pictures for commercial sale.",
+          "dances to audience for entertainment.",
+          "works alongside humans.",
+        ],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+      QuizQuestion(
+        question:
+            "2.Robots are used in many areas of the society. An example of the application of robots in the "
+            "society includes\n\nBECE 2025, Paper 1, Q27  |  NaCCA indicator B7.4.3.1.1",
+        options: [
+          "virtual reality.",
+          "machine learning.",
+          "artificial intelligence.",
+          "autonomous vehicles.",
+        ],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS1 s4 ss4 - Artificial Intelligence": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.The introduction of Artificial Intelligence has come with its related ethical concerns such "
+            "as\n\nBECE 2024, Paper 1, Q14  |  NaCCA indicator B7.4.4.1.1",
+        options: [
+          "improved healthcare.",
+          "increased productivity.",
+          "job creation.",
+          "bias in algorithm.",
+        ],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+      QuizQuestion(
+        question:
+            "2.The concept of Artificial Intelligence's ability to suggest related information to a user who "
+            "regularly surfs the Internet is referred to as\n\nBECE 2024, Paper 1, Q23  |  NaCCA indicator "
+            "B7.4.4.1.1",
+        options: [
+          "deep learning.",
+          "computer vision.",
+          "neural network.",
+          "logical reasoning.",
+        ],
+        correctIndex: 0,
+        difficulty: "Easy",
+        explanation:
+            "Note on Question 2: The source book's key gives D (logical reasoning). Suggesting related content "
+            "based on browsing habits is a recommendation task driven by machine learning, so A (deep learning) "
+            "is the most accurate option. Teachers may wish to confirm against the official WAEC marking scheme.",
+      ),
+    ],
+  ),
+  "Computing JHS2 s1 ss1 - Components of Computers and Computer Systems":
+      QuizModel(
+        audioPath: '',
+        questions: [
+          QuizQuestion(
+            question:
+                "1.The peripheral device shown in Figure 1 is used to capture\n\n[Figure 1 in the exam shows a small "
+                "fingerprint (biometric) scanner.]\n\nBECE 2024, Paper 1, Q13  |  NaCCA indicator B8.1.1.1.2",
+            options: [
+              "video data.",
+              "image data.",
+              "textual data.",
+              "audio data.",
+            ],
+            correctIndex: 1,
+            difficulty: "Easy",
+            explanation: "",
+          ),
+          QuizQuestion(
+            question:
+                "2.A student is watching video from a pen drive using a computer. The process the computer uses to "
+                "access the video from the pen drive is known as\n\nBECE 2024, Paper 1, Q28  |  NaCCA indicator "
+                "B8.1.1.1.4",
+            options: ["caching.", "burning.", "reading.", "writing."],
+            correctIndex: 2,
+            difficulty: "Easy",
+            explanation: "",
+          ),
+          QuizQuestion(
+            question:
+                "3.In a computer shop, the attendant advised a customer to buy the fifth-generation computer due to "
+                "its feature that uses\n\nBECE 2024, Paper 1, Q38  |  NaCCA indicator B8.1.1.1.1",
+            options: [
+              "microprocessors.",
+              "transistors.",
+              "artificial intelligence.",
+              "vacuum tubes.",
+            ],
+            correctIndex: 2,
+            difficulty: "Easy",
+            explanation: "",
+          ),
+          QuizQuestion(
+            question:
+                "4.In a printing industry, the device that uses the mechanism of laying down a transparent dye and "
+                "melting dots of wax-based ink to produce an output is a\n\nBECE 2024, Paper 1, Q40  |  NaCCA "
+                "indicator B8.1.1.1.3",
+            options: [
+              "thermal heater.",
+              "thermal printer.",
+              "wax heater.",
+              "wax printer.",
+            ],
+            correctIndex: 1,
+            difficulty: "Easy",
+            explanation: "",
+          ),
+          QuizQuestion(
+            question:
+                "5.The graphic tablet is a kind of device used to capture\n\nBECE 2025, Paper 1, Q35  |  NaCCA "
+                "indicator B8.1.1.1.2",
+            options: [
+              "RFID signals.",
+              "QR code scans.",
+              "magnetic card data.",
+              "handwritings, drawings and inputs.",
+            ],
+            correctIndex: 3,
+            difficulty: "Easy",
+            explanation: "",
+          ),
+          QuizQuestion(
+            question:
+                "6.The most powerful technological innovation made during the development of the fifth-generation "
+                "computers was the use of\n\nBECE 2025, Paper 1, Q37  |  NaCCA indicator B8.1.1.1.1",
+            options: [
+              "vacuum tubes.",
+              "integrated circuits.",
+              "VLSI microprocessors.",
+              "ULSI microprocessors.",
+            ],
+            correctIndex: 3,
+            difficulty: "Easy",
+            explanation: "",
+          ),
+        ],
+      ),
+  "Computing JHS2 s1 ss3 - Health and Safety in the Use of ICT Tools":
+      QuizModel(
+        audioPath: '',
+        questions: [
+          QuizQuestion(
+            question:
+                "1.Good health practice suggests that we take intermittent breaks while working. The importance of "
+                "taking breaks during prolonged computer use is to\n\nBECE 2024, Paper 1, Q12  |  NaCCA indicator "
+                "B8.1.3.1.1",
+            options: [
+              "conserve energy in the computer.",
+              "avoid eye strain and muscle fatigue.",
+              "increase productivity in users.",
+              "increase screen time when working.",
+            ],
+            correctIndex: 1,
+            difficulty: "Easy",
+            explanation: "",
+          ),
+        ],
+      ),
+  "Computing JHS2 s2 ss1 - Introduction to Word Processing": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.A user who selected 4x3 in the insert table grid in a Word document will insert\n\nBECE 2024, Paper "
+            "1, Q20  |  NaCCA indicator B8.2.1.1.1",
+        options: [
+          "a table of 4 rows and 3 columns.",
+          "12 tables.",
+          "4 tables.",
+          "a table of 4 columns and 3 rows.",
+        ],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS2 s2 ss2 - Introduction to Presentation": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.A student inserted a picture into a Microsoft PowerPoint presentation and needed to work on the "
+            "picture to adjust the brightness and contrast to make it clearer. The best tool to help the student "
+            "achieve the task is\n\nBECE 2024, Paper 1, Q19  |  NaCCA indicator B8.2.2.1.1",
+        options: [
+          "Picture Effects.",
+          "Format Picture.",
+          "Picture Layout.",
+          "Picture Size.",
+        ],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+      QuizQuestion(
+        question:
+            "2.The Screenshot feature under the Insert Tab of a Microsoft PowerPoint application allows a user "
+            "to insert a screenshot of\n\nBECE 2024, Paper 1, Q31  |  NaCCA indicator B8.2.2.1.1",
+        options: [
+          "downloaded applications.",
+          "opened applications.",
+          "foreground applications.",
+          "active applications.",
+        ],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+      QuizQuestion(
+        question:
+            "3.A user intends to create and customise diagrams in Microsoft PowerPoint application for a "
+            "presentation. The best feature to help the user achieve the task is\n\nBECE 2025, Paper 1, Q11  |  "
+            "NaCCA indicator B8.2.2.1.2",
+        options: ["Charts.", "Shapes.", "WordArt.", "SmartArt."],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS2 s2 ss3 - Introduction to Desktop Publishing": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.In Desktop Publishing, a user can create a new document through the following ways except "
+            "for\n\nBECE 2024, Paper 1, Q6  |  NaCCA indicator B8.2.3.1.2",
+        options: [
+          "blank publication.",
+          "print publication.",
+          "built-in template.",
+          "featured template.",
+        ],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+      QuizQuestion(
+        question:
+            "2.The Desktop Publishing feature that best helps a user to align objects, texts and elements in a "
+            "publication is called\n\nBECE 2024, Paper 1, Q39  |  NaCCA indicator B8.2.3.1.3",
+        options: ["margins.", "layout.", "guides.", "ruler."],
+        correctIndex: 2,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+      QuizQuestion(
+        question:
+            "3.A designer consistently reminds his staff to use template in Desktop Publishing because it helps "
+            "to\n\nBECE 2025, Paper 1, Q30  |  NaCCA indicator B8.2.3.1.2",
+        options: [
+          "create documents in unique ways.",
+          "provide a starting point for document design.",
+          "decorate the document for distribution to others.",
+          "provide an opportunity for users to print their work.",
+        ],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS2 s2 ss4 - Introduction to Electronic Spreadsheet": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.Four students in a class wrote the following functions in Microsoft Excel. Which of the functions "
+            "written by the students will return an output?\n\nBECE 2024, Paper 1, Q4  |  NaCCA indicator "
+            "B8.2.4.1.1",
+        options: [
+          "=SUM(A10:A17)",
+          "=SUM(A10:17A)",
+          "=SUM(10A:A17)",
+          "=SUM(10A:17A)",
+        ],
+        correctIndex: 0,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+      QuizQuestion(
+        question:
+            "2.A teacher tasked her students to create a date with year, month and day format. The most "
+            "appropriate Microsoft Excel function to achieve the date format is\n\nBECE 2024, Paper 1, Q30  |  "
+            "NaCCA indicator B8.2.4.1.1",
+        options: ["DATEVALUE().", "DATE().", "CURDATE().", "DATEDIF()."],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+      QuizQuestion(
+        question:
+            "3.The examination scores in Computing of a class were entered into a Microsoft Excel worksheet. The "
+            "appropriate function for finding the largest score in the class is\n\nBECE 2024, Paper 1, Q36  |  "
+            "NaCCA indicator B8.2.4.1.1",
+        options: ["MAX.", "MIN.", "SUM.", "AVG."],
+        correctIndex: 0,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+      QuizQuestion(
+        question:
+            "4.What does the formula =IF(A1>10, \"Pass\", \"Fail\") do in a spreadsheet application?\n\nBECE 2024, "
+            "Paper 1, Q37  |  NaCCA indicator B8.2.4.1.2",
+        options: [
+          "Checks if the value in cell A1 is greater than 10 and returns Pass",
+          "Checks if the value in cell A1 is less than 10 and returns Pass",
+          "Checks if the value in cell A1 is equal to 10 and returns Fail",
+          "Checks if the value in cell A1 is greater than 10 and returns Fail",
+        ],
+        correctIndex: 0,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+      QuizQuestion(
+        question:
+            "5.The purpose of the IF function in Microsoft Excel application is to\n\nBECE 2025, Paper 1, Q8  |  "
+            "NaCCA indicator B8.2.4.1.1",
+        options: [
+          "calculate the average of a range of cells.",
+          "manipulate text from multiple cells into one cell.",
+          "perform a logical test and return a value for a condition.",
+          "return the value from a specified row and column intersection.",
+        ],
+        correctIndex: 2,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+      QuizQuestion(
+        question:
+            "6.What value will the Microsoft Excel function =COUNT(A1:A10) return?\n\nBECE 2025, Paper 1, Q23  |  "
+            "NaCCA indicator B8.2.4.1.1",
+        options: ["1", "9", "10", "11"],
+        correctIndex: 2,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+      QuizQuestion(
+        question:
+            "7.After the computing class, a colleague approached you to further explain to him how to reference "
+            "a worksheet cell in Microsoft Excel. In the explanation, you mentioned that, to reference a cell, "
+            "one needs to use the cell\n\nBECE 2025, Paper 1, Q25  |  NaCCA indicator B8.2.4.1.3",
+        options: ["value.", "address.", "content.", "function."],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+      QuizQuestion(
+        question:
+            "8.The correct syntax of the IF() function in Microsoft Excel application is\n\nBECE 2025, Paper 1, "
+            "Q29  |  NaCCA indicator B8.2.4.1.1",
+        options: [
+          "=IF(logical_test : [value_if_true], [value_if_false])",
+          "=IF(logical_test, [value_if_true], [value_if_false])",
+          "=IF(logical_test, {[value_if_true]}, {[value_if_false]})",
+          "=IF(logical_test, TRUE ([value_if_true]), FALSE ([value_if_false]))",
+        ],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS2 s3 ss1 - Computer Networks": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.A teacher sends class assignment to his students using an e-mail. The protocol used by the e-mail "
+            "to send the assignment over the Internet is\n\nBECE 2024, Paper 1, Q27  |  NaCCA indicator B8.3.1.1.1",
+        options: ["TCP.", "HTTP.", "FTP.", "SMTP."],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS2 s3 ss2 - Internet and Social Media": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.Most JHS students can send pictures to their friends through various social media platforms but "
+            "find it difficult to send it through an electronic mail. The most appropriate feature in an "
+            "electronic mail to accomplish this task is\n\nBECE 2025, Paper 1, Q33  |  NaCCA indicator B8.3.2.1.1",
+        options: [
+          "compose.",
+          "categorize.",
+          "attach files.",
+          "draft messages.",
+        ],
+        correctIndex: 2,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS2 s3 ss3 - Information Security": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.Cybercriminals can obstruct data in transmission to and from a device or a network using a data "
+            "threat attack technique called\n\nBECE 2024, Paper 1, Q18  |  NaCCA indicator B8.3.3.1.1",
+        options: [
+          "interruption.",
+          "fabrication.",
+          "modification.",
+          "interception.",
+        ],
+        correctIndex: 0,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS2 s3 ss4 - Web Technologies": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.Surfing the Internet requires the use of search engines which was designed to help users "
+            "find\n\nBECE 2025, Paper 1, Q38  |  NaCCA indicator B8.3.4.1.1",
+        options: [
+          "information on the Internet.",
+          "information from e-mail messages.",
+          "information from the computer hard disk drive.",
+          "information from files and folders on the computer.",
+        ],
+        correctIndex: 0,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS2 s4 ss1 - Introduction to Programming": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.A programmer has indented the codes in the program being written. The purpose of the indentation "
+            "is to\n\nBECE 2025, Paper 1, Q17  |  NaCCA indicator B8.4.1.1.1",
+        options: [
+          "make the code difficult to read by users.",
+          "hide the code from others when writing it.",
+          "create bugs in the program to disturb the codes.",
+          "show the start and end of a conditional statement.",
+        ],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS2 s4 ss2 - Algorithm": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.A teacher tasked students to demonstrate an activity using a flowchart diagram. The appropriate "
+            "symbol to be used at the processing stage of the activity is\n\nBECE 2024, Paper 1, Q16  |  NaCCA "
+            "indicator B8.4.2.1.2",
+        options: ["parallelogram.", "rhombus.", "oval.", "rectangle."],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS2 s4 ss3 - Robotics": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.The robotic club of a school is to construct a robot to be able to detect objects around it. The "
+            "most appropriate sensor to be used is\n\nBECE 2024, Paper 1, Q32  |  NaCCA indicator B8.4.3.1.1",
+        options: [
+          "torque sensor.",
+          "tactile sensor.",
+          "light sensor.",
+          "proximity sensor.",
+        ],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+      QuizQuestion(
+        question:
+            "2.Robotic systems have components that relate to the functioning of the human organs. The component "
+            "of the robot that acts like the human brain is the\n\nBECE 2025, Paper 1, Q32  |  NaCCA indicator "
+            "B8.4.3.1.1",
+        options: ["motors.", "sensors.", "batteries.", "controllers."],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS2 s4 ss4 - Artificial Intelligence": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.The role of neural networks in Artificial Intelligence in modern technology is to\n\nBECE 2025, "
+            "Paper 1, Q2  |  NaCCA indicator B8.4.4.1.1",
+        options: [
+          "control robots within their environment for work and safety.",
+          "enhance Internet speed for fast movements of the robots.",
+          "create computer virus for robots to find solutions to them.",
+          "simulate human brain function for learning and problem-solving.",
+        ],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS3 s1 ss3 - Health and Safety in the Use of ICT Tools":
+      QuizModel(
+        audioPath: '',
+        questions: [
+          QuizQuestion(
+            question:
+                "1.The Secretary to the Parliament of Ghana sits on an ergonomic chair to work in the office because "
+                "it\n\nBECE 2025, Paper 1, Q31  |  NaCCA indicator B9.1.3.1.1",
+            options: [
+              "ensures proper sitting arrangements.",
+              "makes the workplace looks attractive.",
+              "aligns the chairs properly with the workstation.",
+              "promotes proper body alignment and support.",
+            ],
+            correctIndex: 3,
+            difficulty: "Easy",
+            explanation: "",
+          ),
+        ],
+      ),
+  "Computing JHS3 s2 ss1 - Introduction to Word Processing": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.The term multimedia is widely used in several areas in the computing environment. What will you "
+            "tell the computing teacher about the function of a multimedia feature in a Word processing "
+            "application?\n\nBECE 2025, Paper 1, Q13  |  NaCCA indicator B9.2.1.1.3",
+        options: [
+          "It converts texts into audio formats.",
+          "It translates texts into different languages.",
+          "It removes images from word document.",
+          "It adds interactive elements like buttons and links.",
+        ],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS3 s2 ss2 - Introduction to Presentation": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.In a group presentation, a group was to demonstrate how to insert an online video into a slide "
+            "they have created. The first step to be considered by the group is to click on the\n\nBECE 2025, "
+            "Paper 1, Q22  |  NaCCA indicator B9.2.2.1.3",
+        options: [
+          "Insert tab.",
+          "Design tab.",
+          "Online video.",
+          "Download video.",
+        ],
+        correctIndex: 0,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+      QuizQuestion(
+        question:
+            "2.A school prefect approached the computing club to guide him design a presentation using Microsoft "
+            "PowerPoint. The prefect intends to practise the presentation and record the time spent for each "
+            "slide to make his presentation run smooth. The best feature the computing club will suggest to the "
+            "prefect is\n\nBECE 2025, Paper 1, Q24  |  NaCCA indicator B9.2.2.1.2",
+        options: [
+          "presenter notes.",
+          "presenter feature.",
+          "rehearse feature.",
+          "rehearse timings.",
+        ],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS3 s2 ss3 - Introduction to Desktop Publishing": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.In a Desktop Publishing project work, a student's work contained more text than it can display. "
+            "This situation is best described as\n\nBECE 2025, Paper 1, Q26  |  NaCCA indicator B9.2.3.1.1",
+        options: ["layout.", "template.", "overflow.", "alignment."],
+        correctIndex: 2,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS3 s2 ss4 - Introduction to Electronic Spreadsheet": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.To demonstrate to a class the steps to be taken to create a PivotTable from a set of data in a "
+            "Microsoft Excel worksheet, click on\n\nBECE 2024, Paper 1, Q1  |  NaCCA indicator B9.2.4.1.3",
+        options: [
+          "Insert Tab, then PivotTable.",
+          "Home Tab, then PivotTable.",
+          "Data Tab, then PivotTable.",
+          "View Tab, then PivotTable.",
+        ],
+        correctIndex: 0,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+      QuizQuestion(
+        question:
+            "2.Bello formatted Microsoft Excel worksheet cells with different colours based on specific "
+            "conditions and it was very beautiful. Which of the given features can a student use to achieve the "
+            "same results as Bello?\n\nBECE 2025, Paper 1, Q1  |  NaCCA indicator B9.2.4.1.2",
+        options: [
+          "Conditional sorting",
+          "Conditional filtering",
+          "Conditional validation",
+          "Conditional formatting",
+        ],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+      QuizQuestion(
+        question:
+            "3.A man shared his property to his children and wife in a particular ratio. The most appropriate "
+            "chart type that can be used to represent the sharing of the property is\n\nBECE 2025, Paper 1, Q34  | "
+            " NaCCA indicator B9.2.4.1.3",
+        options: ["pie chart.", "bar chart.", "line chart.", "scatter chart."],
+        correctIndex: 0,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS3 s3 ss2 - Internet and Social Media": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.Social media users can regulate the type of information they share on their pages. Privacy "
+            "setting, which is one of such activities they can regulate, is used to\n\nBECE 2024, Paper 1, Q3  |  "
+            "NaCCA indicator B9.3.2.1.1",
+        options: [
+          "make posts visible to everyone.",
+          "control who can see one's posts and information.",
+          "automatically share posts with everyone.",
+          "prevent one from using the platform.",
+        ],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+      QuizQuestion(
+        question:
+            "2.Zalia is very good at posting her pictures and location of wherever she goes on her social media "
+            "platforms for her friends to see. The potential risk associated with Zalia's activities online "
+            "is\n\nBECE 2025, Paper 1, Q21  |  NaCCA indicator B9.3.2.1.1",
+        options: [
+          "identity theft.",
+          "learning difficulties.",
+          "strengthening friendships.",
+          "building a professional network.",
+        ],
+        correctIndex: 0,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS3 s3 ss3 - Information Security": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.One of your classmates continuously sends threat messages through social media platforms to you. "
+            "This act is known as\n\nBECE 2024, Paper 1, Q10  |  NaCCA indicator B9.3.3.1.1",
+        options: [
+          "cyberstalking.",
+          "cyberattack.",
+          "cyberbullying.",
+          "cybersecurity.",
+        ],
+        correctIndex: 2,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+      QuizQuestion(
+        question:
+            "2.In a computing class, a video of a user who gained unauthorised access into an organisation's "
+            "computer system was shown and discussed. The user's act in the video is termed\n\nBECE 2025, Paper 1, "
+            "Q36  |  NaCCA indicator B9.3.3.1.2",
+        options: ["hacking.", "encryption.", "cyberbully.", "authentication."],
+        correctIndex: 0,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS3 s3 ss4 - Web Technologies": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.A computing project work requires students to design a blog for a school. The best item to be "
+            "used for customising the blog is the school's\n\nBECE 2024, Paper 1, Q34  |  NaCCA indicator "
+            "B9.3.4.1.2",
+        options: ["flag.", "uniform.", "logo.", "crest."],
+        correctIndex: 2,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+      QuizQuestion(
+        question:
+            "2.A blog has many sections. The purpose of the comment section is to\n\nBECE 2024, Paper 1, Q35  |  "
+            "NaCCA indicator B9.3.4.1.3",
+        options: [
+          "share personal information with readers.",
+          "engage with readers and encourage discussion.",
+          "promote other blogs on the same platform.",
+          "sell products and services to readers and friends.",
+        ],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+      QuizQuestion(
+        question:
+            "3.A weekend assignment requires students to create a blog for the school. The best activity needed "
+            "for the assignment is to\n\nBECE 2025, Paper 1, Q19  |  NaCCA indicator B9.3.4.1.2",
+        options: [
+          "pick the blog name and niche.",
+          "display advertisement of the blog.",
+          "provide consulting services to the bloggers.",
+          "determine the product to sell on the blog.",
+        ],
+        correctIndex: 0,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+      QuizQuestion(
+        question:
+            "4.An entry on a blog that contains texts, images or multimedia content is called\n\nBECE 2025, Paper "
+            "1, Q40  |  NaCCA indicator B9.3.4.1.2",
+        options: ["post.", "name.", "status.", "account."],
+        correctIndex: 0,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS3 s4 ss1 - Introduction to Programming": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.Arku entered 20 into a computer as the quantity of pencils bought. How will the figure be "
+            "represented in the computer for processing?\n\nBECE 2024, Paper 1, Q7  |  NaCCA indicator B9.4.1.1.1",
+        options: ["11001", "10010", "10100", "10011"],
+        correctIndex: 2,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+      QuizQuestion(
+        question:
+            "2.A student is very good at converting any integer to binary but finds it difficult to convert from "
+            "hexadecimal to binary. Help the student to convert the hexadecimal number A2₁₆ to binary.\n\nBECE "
+            "2025, Paper 1, Q15  |  NaCCA indicator B9.4.1.1.1",
+        options: ["10000110₂", "10100010₂", "10010001₂", "10001010₂"],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS3 s4 ss2 - Algorithm": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question: "1.In pseudocode, the keyword FOR indicates\n\nBECE 2024, Paper 1, Q17  |  NaCCA indicator B9.4.2.1.1",
+        options: [
+          "variables or constants in the code.",
+          "input or output structure in the code.",
+          "decision control structure in the code.",
+          "loop with fixed number of iterations in the code.",
+        ],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+      QuizQuestion(
+        question:
+            "2.Miss Fatima, the computing teacher, taught the class basic programming terms. Explain to your "
+            "friend what Miss Fatima said pseudocode is.\n\nBECE 2025, Paper 1, Q39  |  NaCCA indicator B9.4.2.1.2",
+        options: [
+          "compiled programming codes.",
+          "structured programming codes.",
+          "flowchart decisions using symbols.",
+          "step-by-step outline of a program using informal language.",
+        ],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: "",
+      ),
+    ],
+  ),
+  // ─── CREATIVE ARTS: BECE PAST QUESTIONS ─────────────────────────────────
+  // Source: https://docs.google.com/document/d/1Nt6CdHAwUldVhdLt1cEuFeec7DFnD0g56Ls1EWhRlAc/
+  // Subject, grade and numbered sub-strand follow the original curriculum.
+  // Curriculum focus: B7 1.1.1: Elements of design (dots, lines, shapes) and principles of design (balance, rhythm, repetition) in nature and the manmade environment.
+  // Source sub-strand 1.1 → Sub-strand 1.
+  "Creative Arts JHS1 s1 ss1 - Design in Nature and the Manmade Environment":
+      QuizModel(
+        audioPath: '',
+        questions: [
+          QuizQuestion(
+            question:
+                "The Creative Arts teacher of Bright Hills International School took the class to the school park "
+                "for sightseeing. After discussing the natural and manmade things around the school, the teacher "
+                "tasked learners to associate the things observed with elements of design. Select the natural things "
+                "that the learners can associate with the element dot. [2024 Q12]",
+            options: [
+              "Sand particles, stones and seeds",
+              "Sand particles, vehicle tyres and balls",
+              "Seeds, balls and vehicle tyres",
+              "Seeds, balls and beads",
+            ],
+            correctIndex: 0,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+          QuizQuestion(
+            question:
+                "In designing a poster for a musical festival, which of the following lines would an artist use to "
+                "depict energy and movement? [2024 Q27]",
+            options: ["Vertical", "Horizontal", "Diagonal", "Curved"],
+            correctIndex: 2,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+          QuizQuestion(
+            question:
+                "In a composition, objects of the same kind and weight placed on either side of a central line form "
+                "[2025 Q20]",
+            options: [
+              "a formal balance.",
+              "an informal balance.",
+              "an irregular balance.",
+              "a radial balance.",
+            ],
+            correctIndex: 0,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+          QuizQuestion(
+            question: "Design can be described as a [2025 Q35]",
+            options: [
+              "basic shape of an artwork.",
+              "form of colourful artwork.",
+              "plan within a work of art.",
+              "skill to produce tools.",
+            ],
+            correctIndex: 2,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+          QuizQuestion(
+            question: "The area occupied by the objects in a composition is described as the [2025 Q36]",
+            options: [
+              "background.",
+              "foreground.",
+              "negative space.",
+              "positive space.",
+            ],
+            correctIndex: 3,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+        ],
+      ),
+  // Curriculum focus: B7 1.2.1: Outline drawing, shading, colouring and modelling, using manual and digital tools.
+  // Source sub-strand 1.2 → Sub-strand 2.
+  "Creative Arts JHS1 s1 ss2 - Drawing, Shading, Colouring and Modelling for Design":
+      QuizModel(
+        audioPath: '',
+        questions: [
+          QuizQuestion(
+            question: "Select the benefit of using digital tools for freehand drawing. [2024 Q1]",
+            options: [
+              "Always make drawings smaller",
+              "Always make drawings bigger",
+              "They have endless colour options",
+              "They have limited undo options",
+            ],
+            correctIndex: 2,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+          QuizQuestion(
+            question:
+                "Mr. Adamu is an artist who wants to design a poster for one of his customers. Select the digital "
+                "tools that he could use for the work. [2025 Q6]",
+            options: [
+              "A-4 sheets, scanner and a computer.",
+              "Computer, A-4 sheets and Adobe Photoshop.",
+              "Photoshop, scanner and A-4 sheets.",
+              "Scanner, Adobe Photoshop and a computer.",
+            ],
+            correctIndex: 3,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+        ],
+      ),
+  // Curriculum focus: B7 1.3.1: The design process and its use in solving problems in the local community.
+  // Source sub-strand 1.3 → Sub-strand 3.
+  "Creative Arts JHS1 s1 ss3 - Creativity, Innovation and the Design Process":
+      QuizModel(
+        audioPath: '',
+        questions: [
+          QuizQuestion(
+            question: "At what point should a designer share a prototype with a client for feedback? [2024 Q20]",
+            options: [
+              "Define stage",
+              "Incubate stage",
+              "Ideate stage",
+              "Test stage",
+            ],
+            correctIndex: 3,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+          QuizQuestion(
+            question: "In designing a school bag, the role of a working drawing is to [2024 Q31]",
+            options: [
+              "make a sketch model.",
+              "evaluate the final product.",
+              "help in identifying problems.",
+              "serve as a guide for production.",
+            ],
+            correctIndex: 3,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+          QuizQuestion(
+            question: "In the design process, investigating a problem includes determining the [2025 Q4]",
+            options: [
+              "size and forms of the article to produce.",
+              "cost of materials to use.",
+              "colour, symbols and features of the products.",
+              "production tools to use.",
+            ],
+            correctIndex: 0,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+        ],
+      ),
+  // Curriculum focus: B7 2.1.1 Visual Arts (still-life drawing, shading, pattern making, modelling); B7 2.1.2 Music (scale, note values, simple time); B7 2.1.3 Dance and Drama (media, voice, body movement, the performance space).
+  // Source sub-strand 2.1 → Sub-strand 1.
+  "Creative Arts JHS1 s2 ss1 - Media and Techniques": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "Maame intends to make 1,000 yards of batik for one of her customers. Select the most suitable "
+            "resist material she would use for the work. [2024 Q2]",
+        options: ["Starch", "Twine", "Raffia", "Wax"],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "Amadu, in an attempt to make his still-life drawing look real, used parallel lines to depict the "
+            "tones. This suggests that his shading is based on [2024 Q5]",
+        options: [
+          "criss-crossing.",
+          "hatching.",
+          "mass shading.",
+          "stippling.",
+        ],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "Identify the number of quavers that make a semibreve. [2024 Q11]",
+        options: ["6", "8", "10", "12"],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "Which of the following notes is the fourth degree of a piece of music being performed in the key of "
+            "A flat major? [2024 Q15]",
+        options: ["C flat", "D flat", "D natural", "E natural"],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation:
+            "* Question 4: Corrected. The source book key gives D (E natural). The A flat major scale is A flat, "
+            "B flat, C, D flat, so the fourth degree is D flat.",
+      ),
+      QuizQuestion(
+        question:
+            "Which of the following statements are true about Dance and Drama? [2024 Q21]\n\nI. They educate and "
+            "entertain audience\n\nII. Both have elements\n\nIII. They have no characters\n\nIV. Both are taught in "
+            "schools",
+        options: [
+          "I and IV only",
+          "I and II only",
+          "I, II and III only",
+          "I, II and IV only",
+        ],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question: "Which of the following is a technique for creating drama? [2024 Q29]",
+        options: ["Diction", "Dynamics", "Interpolation", "Pitch"],
+        correctIndex: 0,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question: "A quarter note is placed on the 4th line of the staff. Its stem will be drawn [2024 Q37]",
+        options: [
+          "upward and on the right of the note.",
+          "upward and on the left of the note.",
+          "downward and on the left of the note.",
+          "downward and on the right of the note.",
+        ],
+        correctIndex: 2,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question: "Select the most appropriate binder used in papier mâché. [2025 Q3]",
+        options: ["Formica glue", "Resin", "Starch", "White glue"],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "Your school anthem is in 3/4 time. Which of the following conducting patterns would the conductor "
+            "use? [2025 Q7]",
+        options: [
+          "A square-shaped pattern",
+          "A triangular pattern",
+          "A straight-line pattern",
+          "A circular pattern",
+        ],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question: "How long should you hold a half note (minim) in 4/4 time? [2025 Q9]",
+        options: [
+          "1 beat/count",
+          "2 beats/counts",
+          "3 beats/counts",
+          "4 beats/counts",
+        ],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question: "What does the circular movement in Ghanaian traditional dance represent? [2025 Q11]",
+        options: [
+          "Individual strength",
+          "Togetherness and community",
+          "Fighting and war",
+          "A straight path to success",
+        ],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question: "If a dancer kneels or squats in a traditional dance, what message might she be conveying? [2025 Q13]",
+        options: [
+          "She is tired and needs rest.",
+          "She is showing respect or submission.",
+          "She is preparing to jump.",
+          "She is pleading.",
+        ],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question: "Select the technique that involves shaping materials into three-dimensional forms. [2025 Q14]",
+        options: ["Knitting", "Modelling", "Printing", "Appliquéing"],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "An artist wants to mix oil paints for quick painting. Select the most appropriate solvent to mix "
+            "the paints. [2025 Q16]",
+        options: ["Kerosine", "Lacquer", "Alcohol", "Turpentine"],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation:
+            "* Question 14: The printed question lists the solvents as B to E after an \"A. paints\" line that "
+            "belongs to the stem; options are re-lettered A to D here, so Turpentine is D.",
+      ),
+      QuizQuestion(
+        question:
+            "Agatey wishes to present a gift to his friend in a self-made paper wrapper. Which of the following "
+            "would enable him to achieve his wish? [2025 Q18]",
+        options: [
+          "Atomizer, charcoal and spray diffuser",
+          "Charcoal, poster colour and spray diffuser",
+          "Stiff brush, paper and charcoal",
+          "Spray diffuser, paper and poster colour",
+        ],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question: "To prevent injury when working in the art studio, one has to [2025 Q30]",
+        options: [
+          "clean the tools after use.",
+          "leave the tools by the window.",
+          "pack tools in the toolbox after use.",
+          "pocket sharp and pointed tools.",
+        ],
+        correctIndex: 2,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "A school's drama club is preparing for a play. Which of the following performance spaces should the "
+            "actors wait in and get ready before stepping onto the stage? [2025 Q37]",
+        options: ["Audience area", "Backstage", "Sound booth", "Lighting grid"],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "If tempera, acrylic and Indian ink are classified as wet media, then dry media would include [2025 "
+            "Q38]",
+        options: [
+          "charcoal, crayon and poster colour.",
+          "crayon, pastel and charcoal.",
+          "poster colour, conté and pastel.",
+          "pastel, poster colour and crayon.",
+        ],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "During a performance, an actor needs to enter the stage without being seen before their scene "
+            "begins. Which part of the performance space should he use? [2025 Q39]",
+        options: ["Sound booth", "Wings", "Audience area", "Lighting grid"],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+    ],
+  ),
+  // Curriculum focus: B7 2.2: Producing, displaying and appraising own and others' artworks.
+  // Source sub-strand 2.2 → Sub-strand 2.
+  "Creative Arts JHS1 s2 ss2 - Creative and Aesthetic Expression": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "The Creative Arts teacher mounted different artworks in the classroom for the learners to "
+            "appreciate them. What activity are the learners expected to do? [2024 Q33]",
+        options: [
+          "Call their parents to come and buy the artworks",
+          "Only look and criticise the artworks displayed",
+          "Only look at the artworks and draw them in their sketchbooks",
+          "Talk about the good qualities in the artworks displayed",
+        ],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "In creating a piece of artwork that reflects Ghanaian traditions, which of the following would be "
+            "essential to include? [2025 Q24]",
+        options: [
+          "Modern architectural structures",
+          "Portraits of political leaders",
+          "Scenes of urban life",
+          "Symbols of ancestral heritage",
+        ],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question: "Art appreciation helps one to become aware of [2025 Q25]",
+        options: [
+          "all the various designs in nature.",
+          "all the good qualities of an art.",
+          "the size of work.",
+          "the title of work.",
+        ],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+    ],
+  ),
+  // Curriculum focus: B7 2.3: Indigenous instruments, music and dance groups, and the history and culture of the community.
+  // Source sub-strand 2.3 → Sub-strand 3.
+  "Creative Arts JHS1 s2 ss3 - Connections in Local and Global Cultures":
+      QuizModel(
+        audioPath: '',
+        questions: [
+          QuizQuestion(
+            question: "Select the set of musical instruments that are mostly used for traditional ensembles. [2024 Q32]",
+            options: [
+              "Piano and Donno",
+              "Rattle and Donno",
+              "Guitar and Donno",
+              "Organ and Donno",
+            ],
+            correctIndex: 1,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+          QuizQuestion(
+            question:
+                "The school choir of Sunrise Valley D/A JHS performed the \"Hallelujah Chorus\" at the end-of-year "
+                "graduation ceremony. Which category of music can this rendition be associated with? [2024 Q34]",
+            options: [
+              "Western pop music",
+              "Western folk music",
+              "Western art music",
+              "Western church music",
+            ],
+            correctIndex: 2,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+          QuizQuestion(
+            question: "Which of the following traditional instruments belongs to the membranophone family? [2025 Q28]",
+            options: ["Gankogui", "Gyile", "Atumpan", "Axatse"],
+            correctIndex: 2,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+        ],
+      ),
+  // Curriculum focus: B8 1.1.1: Elements of design (texture, colour) and principles of design (unity, variety).
+  // Source sub-strand 1.1 → Sub-strand 1.
+  "Creative Arts JHS2 s1 ss1 - Design in Nature and the Manmade Environment":
+      QuizModel(
+        audioPath: '',
+        questions: [
+          QuizQuestion(
+            question: "The fur on a dog can be associated with which of these elements? [2024 Q7]",
+            options: ["Line", "Shape", "Space", "Texture"],
+            correctIndex: 3,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+          QuizQuestion(
+            question:
+                "Adjoa is inspired by nature to draw trees in her sketchbook. How would she effectively depict the "
+                "texture of the tree bark? [2024 Q10]",
+            options: [
+              "Use of zigzag lines",
+              "Use of cool colours",
+              "Use of random lines",
+              "Use of bright colours",
+            ],
+            correctIndex: 2,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+          QuizQuestion(
+            question:
+                "Red, yellow, green and black are colours used in the flag of Ghana. The colour yellow symbolises "
+                "[2024 Q18]",
+            options: [
+              "agricultural prosperity.",
+              "artistic heritage of the country.",
+              "mineral wealth of the country.",
+              "sun and its energy.",
+            ],
+            correctIndex: 2,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+          QuizQuestion(
+            question:
+                "Tim decides to design a pattern for his school's Friday wear. Identify the set of principles of "
+                "design he would use. [2024 Q25]",
+            options: [
+              "Variety, unity and balance",
+              "Balance, unity and colour",
+              "Contrast, balance and lines",
+              "Rhythm, variety and form",
+            ],
+            correctIndex: 0,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+          QuizQuestion(
+            question:
+                "In Ghana, most people wear black or red cloth during funerals to show they are mourning. However, "
+                "these same colours worn by demonstrators signify their [2025 Q10]",
+            options: [
+              "displeasure about poor working conditions.",
+              "full support towards developmental projects.",
+              "happiness about working conditions.",
+              "readiness to work for the country.",
+            ],
+            correctIndex: 0,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+          QuizQuestion(
+            question:
+                "An artist mixes one tablespoon of a red colour with another tablespoon of a blue colour. What "
+                "colour will the artist achieve? [2025 Q23]",
+            options: ["Green", "Orange", "Yellow", "Violet"],
+            correctIndex: 3,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+          QuizQuestion(
+            question:
+                "Juuba intends to paint a poster with cool colours. Identify the set of cool colours Juuba could "
+                "use. [2025 Q27]",
+            options: [
+              "Blue, yellow and violet",
+              "Green, violet and blue",
+              "Orange, blue and red",
+              "Red, yellow and orange",
+            ],
+            correctIndex: 1,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+          QuizQuestion(
+            question: "The red colour in the national flag of Ghana symbolises [2025 Q33]",
+            options: [
+              "unity of the people.",
+              "rich natural resources.",
+              "struggle for independence.",
+              "vegetation of the land.",
+            ],
+            correctIndex: 2,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+        ],
+      ),
+  // Curriculum focus: B8 2.1.1 Visual Arts (drawing from observation, memory and imagination; printmaking; weaving); B8 2.1.2 Music (tempo, dynamics, simple forms); B8 2.1.3 Dance and Drama (Ghanaian dance forms, rhythm and dynamics in dance).
+  // Source sub-strand 2.1 → Sub-strand 1.
+  "Creative Arts JHS2 s2 ss1 - Media and Techniques": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "The Fante people of Ghana are noted for displaying a variety of dances during occasions. Among such "
+            "dances include [2024 Q13]",
+        options: [
+          "Adowa and Gome",
+          "Apatampa and Adowa",
+          "Bamaya and Bobonba",
+          "Gome and Libbeabo",
+        ],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "Borborbor is a traditional dance performed by the Ewe people of Ghana. Select the primary "
+            "importance of this dance. [2024 Q17]",
+        options: [
+          "For celebration of events",
+          "Expressing emotions",
+          "Preserving cultural heritage",
+          "For showcasing of wealth",
+        ],
+        correctIndex: 2,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question: "The Atsiagbekor dance of the Ewe people of Ghana is said to be a [2024 Q19]",
+        options: [
+          "recreational dance.",
+          "religious dance.",
+          "spontaneous dance.",
+          "war dance.",
+        ],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "Read the scenario: \"The Progress Torch political party has 800,000 delegates. The party intends to "
+            "print clothes for their upcoming rally. Yellow, blue and black are the colours for the political "
+            "party.\" Identify the appropriate printing method to be used in printing the clothes for the "
+            "delegates. [2024 Q22]",
+        options: [
+          "Block printing",
+          "Stencil printing",
+          "Frottage printing",
+          "Serigraphy printing",
+        ],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question: "(Same scenario.) Select the number of screens to be developed in printing the clothes. [2024 Q23]",
+        options: ["One", "Two", "Three", "Four"],
+        correctIndex: 2,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "(Same scenario.) Which of the following colours of the political party would be printed first? "
+            "[2024 Q24]",
+        options: ["Blue", "Black", "Green", "Yellow"],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "Amry wants his music to have three sections, with the last section sounding the same as the first "
+            "section. Select the form of music he would choose. [2024 Q28]",
+        options: ["CAC", "ABC", "ABA", "BCA"],
+        correctIndex: 2,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "In weaving a stole for graduation, Johnny uses warp and weft yarns. For every new weft yarn he "
+            "inserts into the shed, he beats to the [2024 Q30]",
+        options: [
+          "fell of the stole.",
+          "middle of the stole.",
+          "side of the stole.",
+          "selvedge of the stole.",
+        ],
+        correctIndex: 0,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "Abiwa is printing on a fabric. She aims at ensuring even distribution of paste on the surface of "
+            "the fabric. Identify the tool that she would use. [2025 Q1]",
+        options: ["Brayer", "Ink pad", "Palette knife", "Block"],
+        correctIndex: 0,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question: "Which of the following Northern traditional dances is a war dance? [2025 Q19]",
+        options: ["Bamaaya", "Nagla", "Takai", "Damba"],
+        correctIndex: 2,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "Your music teacher wants a song to start loudly and then gradually become softer. Which of the "
+            "following dynamic marks would you suggest? [2025 Q21]",
+        options: ["Crescendo", "Diminuendo", "Forte", "Piano"],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation:
+            "* Question 11: Corrected. The source book key gives A (Crescendo), but crescendo means gradually "
+            "louder. Gradually softer is Diminuendo.",
+      ),
+      QuizQuestion(
+        question:
+            "Sally was tasked to weave a mat. Select the best measure that she would take to ensure that the mat "
+            "lies flat. [2025 Q22]",
+        options: [
+          "Use thicker thread",
+          "Double the thread",
+          "Beat the thread tighter",
+          "Use fine threads",
+        ],
+        correctIndex: 2,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "Your class is creating its own rhythm for a clapping exercise. If your teacher wants the class to "
+            "clap softly, which dynamic mark should the class use? [2025 Q26]",
+        options: ["Forte", "Andante", "Piano", "Allegro"],
+        correctIndex: 2,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "A composer is writing a song for the school choir. Which tempo marking should be used to mark "
+            "portions to be performed at a lively and fast pace? [2025 Q29]",
+        options: ["Largo", "Moderato", "Andante", "Allegro"],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question: "Johnny created a drawing from a scene in a dream he had. Johnny is into [2025 Q40]",
+        options: [
+          "figure drawing.",
+          "imaginative drawing.",
+          "silhouette drawing.",
+          "still life drawing.",
+        ],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+    ],
+  ),
+  // Curriculum focus: B8 2.2.3: Producing own dance and drama pieces.
+  // Source sub-strand 2.2 → Sub-strand 2.
+  "Creative Arts JHS2 s2 ss2 - Creative and Aesthetic Expression": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "A school employed a professional dancer to train its learners on new dance movements for an "
+            "upcoming dance competition. The technical name for the professional dancer is [2024 Q6]",
+        options: ["composer.", "choreographer.", "instructor.", "producer."],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+    ],
+  ),
+  // Curriculum focus: B8 2.3: Ghanaian visual artists, Ghanaian art composers and musicians, and Ghanaian dance and drama artistes.
+  // Source sub-strand 2.3 → Sub-strand 3.
+  "Creative Arts JHS2 s2 ss3 - Connections in Local and Global Cultures":
+      QuizModel(
+        audioPath: '',
+        questions: [
+          QuizQuestion(
+            question:
+                "Select the moral lesson from the lyrics \"Mani mmere wo mpaboa no ho\" in the song \"Kwaku Ananse\" by "
+                "Amerado. [2024 Q26]",
+            options: [
+              "Do not be envious",
+              "Hard work always pays",
+              "Be determined",
+              "Be assertive",
+            ],
+            correctIndex: 0,
+            difficulty: "Easy",
+            explanation:
+                "* Question 1: Corrected. The source book key gives B. The Twi line means \"I do not envy (covet) "
+                "your shoes\", so the lesson is \"Do not be envious\". Please confirm with a Twi-speaking teacher.",
+          ),
+          QuizQuestion(
+            question:
+                "The famous Ablade Glover wants to paint a scene from a Ghanaian market. Which of the following "
+                "techniques is he likely to use? [2024 Q38]",
+            options: [
+              "Fine detailed brushwork",
+              "Fine detailed dabbing",
+              "Bold strokes with a palette knife",
+              "Splattering with a brush",
+            ],
+            correctIndex: 2,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+          QuizQuestion(
+            question:
+                "An artist creates a series of paintings that tell a story. The artist's style of painting is "
+                "associated with [2024 Q39]",
+            options: [
+              "abstract art.",
+              "decorative art.",
+              "narrative art.",
+              "representational art.",
+            ],
+            correctIndex: 2,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+          QuizQuestion(
+            question: "Which of these artists makes paintings of marine animals and their environment? [2024 Q40]",
+            options: [
+              "Ablade Glover",
+              "Ben Agbee",
+              "Betty Acquah",
+              "Kobina Nyarko",
+            ],
+            correctIndex: 3,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+          QuizQuestion(
+            question:
+                "Which of the following artists is known for painting with a palette knife instead of a brush? [2025 "
+                "Q12]",
+            options: [
+              "Ablade Glover",
+              "Francis Boateng",
+              "Kofi Antobam",
+              "Theodosia Okoh",
+            ],
+            correctIndex: 0,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+          QuizQuestion(
+            question: "A well-known playwright in Ghana is [2025 Q15]",
+            options: [
+              "Majeed Michel.",
+              "Ebo Whyte.",
+              "Yvonne Nelson.",
+              "Jacqueline Appiah.",
+            ],
+            correctIndex: 1,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+          QuizQuestion(
+            question:
+                "Two modern Ghanaian dancers who promoted Ghanaian culture on the Britain's Got Talent (BGT) "
+                "platform are [2025 Q17]",
+            options: [
+              "Afronita and Mzbel.",
+              "Afronita and Efya.",
+              "Afronita and Abigail.",
+              "Afronita and Eboni.",
+            ],
+            correctIndex: 2,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+          QuizQuestion(
+            question: "Martin Owusu is known for his contribution to the development of Ghanaian [2025 Q32]",
+            options: ["music.", "dance.", "poetry.", "drama."],
+            correctIndex: 3,
+            difficulty: "Easy",
+            explanation:
+                "* Question 8: Corrected. The source book key gives A (music). Martin Owusu is a playwright and "
+                "drama lecturer, so the answer is drama.",
+          ),
+          QuizQuestion(
+            question: "Francis Nii Yartey is known for his contribution to the development of [2025 Q34]",
+            options: ["music.", "dance.", "poetry.", "drama."],
+            correctIndex: 1,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+        ],
+      ),
+  // Curriculum focus: B9 1.2.1: 3-D drawing, shading and colouring for creative expression of design ideas.
+  // Source sub-strand 1.2 → Sub-strand 2.
+  "Creative Arts JHS3 s1 ss2 - Drawing, Shading, Colouring and Modelling for Design":
+      QuizModel(
+        audioPath: '',
+        questions: [
+          QuizQuestion(
+            question:
+                "Akosua wants to use the mass shading technique to render a two-dimensional drawing solid. Identify "
+                "the most appropriate type of pencil for the task. [2024 Q16]",
+            options: ["H", "2H", "B", "2B"],
+            correctIndex: 3,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+          QuizQuestion(
+            question: "A three-dimensional form of a square is the [2025 Q5]",
+            options: ["cone.", "cube.", "cuboid.", "cylinder."],
+            correctIndex: 1,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+        ],
+      ),
+  // Curriculum focus: B9 2.1.1 Visual Arts (casting, assemblage/construction, folding); B9 2.1.2 Music (triads, chord progression, harmony); B9 2.1.3 Dance and Drama (dance drama).
+  // Source sub-strand 2.1 → Sub-strand 1.
+  "Creative Arts JHS3 s2 ss1 - Media and Techniques": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "Read the scenario and answer questions 3 and 4: An artist wants to decorate a plain T-shirt for a "
+            "friend. The artist made a cut-out motif from a fabric and stitched it onto the plain T-shirt to "
+            "create a stylised design. Which of the following techniques is employed by the artist in decorating "
+            "the T-shirt? [2024 Q3]",
+        options: ["Appliqué", "Attachment", "Crocheting", "Hemming"],
+        correctIndex: 0,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question: "(Same scenario.) Select the statement that explains the reason for decorating the T-shirt. [2024 Q4]",
+        options: [
+          "To enhance the visual appeal",
+          "To create the initial concept",
+          "For easy identification of the T-shirt",
+          "For easy maintenance of the tools used",
+        ],
+        correctIndex: 0,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question: "Select the statement that describes a plot. [2024 Q8]",
+        options: [
+          "An orderly arrangement of events of a play",
+          "A cue of a piece of drama",
+          "Systematic collection of stories and events",
+          "Summation of a story of a play",
+        ],
+        correctIndex: 0,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "In composing a piece of music, Emma decides to use chord I due to the soh in it. Select another "
+            "chord that she can use apart from chord I. [2024 Q9]",
+        options: ["Chord II", "Chord III", "Chord VI", "Chord VII"],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation:
+            "* Question 4: Corrected. The source book key gives C (Chord VI). Chord VI is lah, doh, me and has "
+            "no soh. Chord III (me, soh, te) contains soh.",
+      ),
+      QuizQuestion(
+        question:
+            "The learners of Bright Hills International School visited a gallery to be educated on techniques "
+            "used by artists in producing artworks. Assemblage is among the techniques adopted in producing the "
+            "artworks displayed. As one of the learners, identify the main characteristic of the assemblage "
+            "works displayed. [2024 Q14]",
+        options: [
+          "Combines found objects into sculpture",
+          "Has two-dimensional art forms",
+          "Involves only natural materials",
+          "Involves only man-made objects",
+        ],
+        correctIndex: 0,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "In making an artwork, Ama gathers and joins different discarded materials to create a new whole. "
+            "Select the technique Ama used. [2025 Q2]",
+        options: ["Carving", "Assemblage", "Etching", "Engraving"],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question: "In producing sculpture, the artist uses which of the following sets of materials? [2025 Q31]",
+        options: [
+          "Fabric, acrylic and clay.",
+          "Metal, wood and clay.",
+          "Metal, fabric and charcoal.",
+          "Wood, conté and clay.",
+        ],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+    ],
+  ),
+  // Curriculum focus: B9 2.2: Exhibiting artworks and producing dance drama on topical issues.
+  // Source sub-strand 2.2 → Sub-strand 2.
+  "Creative Arts JHS3 s2 ss2 - Creative and Aesthetic Expression": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question: "Identify the statement that best describes an art exhibition. [2024 Q35]",
+        options: [
+          "It is a display of artworks for artists to compete among themselves",
+          "A permanent display of artworks to educate the public",
+          "A temporary display of artworks for sales and public viewing",
+          "It is a display of artworks to tell the history of the artists",
+        ],
+        correctIndex: 2,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "A group called \"Young Stars\" of Sunrise Valley D/A JHS wants to create a skit to educate learners "
+            "about the importance of proper handwashing. Identify the most effective way to convey their message "
+            "to learners. [2024 Q36]",
+        options: [
+          "Use complex scientific terms",
+          "Use humour and relatable characters",
+          "Show graphic images of germs and diseases",
+          "Give a talk on the importance of handwashing",
+        ],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "Many songs address topical issues in the Ghanaian community. Which of the following is a step in "
+            "transcribing such songs? [2025 Q8]",
+        options: [
+          "Choosing a song",
+          "Listening carefully",
+          "Writing down the lyrics",
+          "Composing a new melody",
+        ],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+    ],
+  ),
+
+  // ─── CAREER TECHNOLOGY: BECE PAST QUESTIONS ─────────────────────────────────
+  // Source: https://docs.google.com/document/d/1bmTaIi8DhF0k6m3pBYbdUB33SXMEc844ZcLi_Mf37CQ/
+  // Subject, grade and numbered sub-strand follow the original curriculum.
+  "Career JHS1 s1 ss1 - Personal Hygiene and Food Hygiene": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question: "1.  The main reason why it is advisable for people to frequently take in water is to [BECE 2024]",
+        options: [
+          "enhance perspiration.",
+          "hydrate the body.",
+          "gain weight.",
+          "make one satisfied.",
+        ],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "2.  Amina eats well, has enough sleep, has good posture and takes care of her body. She is said to "
+            "be practising [BECE 2024]",
+        options: [
+          "personal hygiene.",
+          "good manners.",
+          "healthy lifestyle.",
+          "good grooming.",
+        ],
+        correctIndex: 2,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "3.  To ensure that her children are safe from illnesses, a mother should encourage them to [BECE "
+            "2025]",
+        options: [
+          "maintain good personal hygiene practices.",
+          "avoid eating outside the home.",
+          "maintain good food hygiene practices.",
+          "avoid eating with friends.",
+        ],
+        correctIndex: 0,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "4.  Which of the following conditions is favourable for the growth of micro-organisms in food? "
+            "[BECE 2025]",
+        options: [
+          "Food, moisture and warmth",
+          "Moisture, temperature and warmth",
+          "Warmth and air",
+          "Food and temperature",
+        ],
+        correctIndex: 0,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS1 s1 ss2 - Personal, Workshop and Food Laboratory Safety":
+      QuizModel(
+        audioPath: '',
+        questions: [
+          QuizQuestion(
+            question:
+                "1.  The proper arrangement of tools and equipment in the food laboratory enables Borketey to [BECE "
+                "2024]",
+            options: [
+              "stay healthy.",
+              "work sequentially.",
+              "save energy and time.",
+              "keep the laboratory clean.",
+            ],
+            correctIndex: 2,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+          QuizQuestion(
+            question: "2.  An important safety rule to observe in the food laboratory is to [BECE 2025]",
+            options: [
+              "avoid carrying tiny objects and tools in the pocket.",
+              "ensure efficient lighting and ventilation.",
+              "avoid long sleeve dresses when cooking.",
+              "cut away from the body when using cutting tools.",
+            ],
+            correctIndex: 3,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+          QuizQuestion(
+            question: "3.  To prevent scalds in the kitchen, it is advisable to [BECE 2026]",
+            options: [
+              "open lids of saucepans on fire towards the cook.",
+              "turn handles of pans on fire towards the cook.",
+              "drop wet foods quickly into hot oil.",
+              "use potholders when removing food on fire.",
+            ],
+            correctIndex: 3,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+        ],
+      ),
+  "Career JHS1 s1 ss3 - Environmental Health": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question: "1.  A major cause of cholera in most of the communities is due to [BECE 2025]",
+        options: [
+          "indiscriminate disposal of household refuse.",
+          "improper disposal of pollutants.",
+          "drinking water contaminated with pollutants.",
+          "indiscriminate open defecation.",
+        ],
+        correctIndex: 2,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "2.  The harmful and excessive quantities of substances introduced in the atmosphere are caused by "
+            "[BECE 2026]",
+        options: [
+          "poisonous gases from factories.",
+          "spills from oil by industries.",
+          "rupture of underground storage tanks.",
+          "solid waste seepage.",
+        ],
+        correctIndex: 0,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS1 s2 ss1 - Compliant Materials": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.  A student is to produce an artefact using materials with consistent and predictable properties. "
+            "Which type of material would be the best choice? [BECE 2024]",
+        options: ["Compliant", "Modern", "Resistant", "Smart"],
+        correctIndex: 0,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question: "2.  A fabric made from cotton fibre can be classified as [BECE 2026]",
+        options: [
+          "animal originated fibres.",
+          "synthetic fibres.",
+          "regenerated fibres.",
+          "plant originated fibres.",
+        ],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS1 s2 ss3 - Smart and Modern Materials": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.  A football team was advised to purchase new sportswear made with modern materials because these "
+            "materials [BECE 2024]",
+        options: [
+          "are intelligent.",
+          "are responsive.",
+          "can absorb heat easily.",
+          "have improved properties.",
+        ],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "2.  Smart materials respond to changes in temperature by altering their properties. Thermochromic "
+            "materials change colour when exposed to [BECE 2025]",
+        options: ["dust.", "heat.", "light.", "moisture."],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "3.  A manufacturing company intends to produce artefacts from materials with improved properties. "
+            "The most appropriate materials to choose are [BECE 2026]",
+        options: [
+          "compliant materials.",
+          "modern materials.",
+          "resistant materials.",
+          "smart materials.",
+        ],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation:
+            "Note on Question 3: The textbook answer grid gives D, but the NaCCA curriculum (B7.2.3.1.1) defines "
+            "modern materials as materials developed to have improved properties, so B is used here.",
+      ),
+    ],
+  ),
+  "Career JHS1 s2 ss4 - Food Commodities (Animal and Plant Sources)": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question: "1.  Uncooked ingredients needed to prepare a variety of dishes are generally termed [BECE 2025]",
+        options: [
+          "perishable foods.",
+          "convenient foods.",
+          "non-perishable foods.",
+          "food commodities.",
+        ],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS1 s3 ss1 - Measuring and Marking Out": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.  A metal worker intends to create a circular pattern on a metal sheet. The most appropriate tool "
+            "for marking out the circular shape is [BECE 2024]",
+        options: [
+          "a pair of compasses.",
+          "a pair of dividers.",
+          "a marking gauge.",
+          "an inside calliper.",
+        ],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "2.  A Career Technology student needs to construct a chair for use. It is important to take "
+            "accurate measurements of the various parts before cutting to sizes in order to [BECE 2024]",
+        options: [
+          "avoid wastage of material.",
+          "improve the beauty of the chair.",
+          "make the chair strong.",
+          "obtain a unique design.",
+        ],
+        correctIndex: 0,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "3.  To avoid wastage of materials when constructing a piece of furniture, a woodworker measures "
+            "every workpiece using a [BECE 2026]",
+        options: [
+          "folding rule.",
+          "steel rule.",
+          "surveyor's tape.",
+          "vernier caliper.",
+        ],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS1 s3 ss2 - Cutting/Shaping": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.  The best kitchen knife for peeling oranges is the [BECE 2024]",
+        options: [
+          "butcher's knife.",
+          "cook's knife.",
+          "paring knife.",
+          "serrated knife.",
+        ],
+        correctIndex: 2,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "2.  The best tool Kofi can use to unpick unwanted stitches on a pair of shorts he bought from the "
+            "supermarket is [BECE 2025]",
+        options: [
+          "a safety pin.",
+          "a dressmaker's pin.",
+          "a seam ripper.",
+          "a stiletto.",
+        ],
+        correctIndex: 2,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS1 s3 ss5 - Finishes and Finishing": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question: "1.  Small colourful bits of food that make cooked food appealing are [BECE 2024]",
+        options: ["decorators.", "garnishes.", "preserves.", "enhancers."],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS1 s4 ss1 - Simple Structures and Mechanisms, Electric and Electronic Systems":
+      QuizModel(
+        audioPath: '',
+        questions: [
+          QuizQuestion(
+            question: "1.  The main reason why children's furniture often becomes weak is due to [BECE 2025]",
+            options: [
+              "broken tongue.",
+              "chairs not painted.",
+              "chairs not polished.",
+              "shrinkage of timber used.",
+            ],
+            correctIndex: 3,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+          QuizQuestion(
+            question:
+                "2.  [Figure 1 shows a framed gate made of horizontal and vertical members with a diagonal brace "
+                "labelled P.] The structure helps to [BECE 2025]",
+            options: [
+              "reduce weight.",
+              "increase stability.",
+              "make the unit attractive.",
+              "make handling easier.",
+            ],
+            correctIndex: 1,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+          QuizQuestion(
+            question:
+                "3.  [Refer to the same Figure 1: a framed gate with a diagonal brace labelled P.] The member "
+                "labelled P helps to create [BECE 2025]",
+            options: ["linkage.", "strut.", "tie.", "triangulation."],
+            correctIndex: 3,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+        ],
+      ),
+  "Career JHS1 s5 ss1 - Communicating Designs": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.  An architect is working on a building plan. In drawing an inclined line, the most suitable "
+            "instruments to be used are [BECE 2024]",
+        options: [
+          "a pair of compasses and rule.",
+          "protractor and set square.",
+          "rule and tee-square.",
+          "tee-square and set-square.",
+        ],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS1 s5 ss3 - Planning for Making Artefacts/Products": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question: "1.  One important factor to consider in meal planning is foods in season because [BECE 2024]",
+        options: [
+          "their cooking time is reduced.",
+          "they cut down on cost.",
+          "the meal is readily available.",
+          "they can easily be preserved.",
+        ],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "2.  When steaming yakayake, a tight-fitting lid is used to cover the saucepan in order to [BECE "
+            "2024]",
+        options: [
+          "enhance the flavour of the food.",
+          "increase the temperature of the water.",
+          "prevent the food from breaking.",
+          "maintain the temperature of the water.",
+        ],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "3.  The best cooking method that can easily be handled by a beginner in food preparation is [BECE "
+            "2025]",
+        options: ["steaming.", "roasting.", "boiling.", "grilling."],
+        correctIndex: 2,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question: "4.  A dish that can be served both as a snack and a dessert is [BECE 2025]",
+        options: ["jam rolls.", "pancake.", "ice cream.", "chocolate."],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "5.  A dish that can be cooked using the type of boiling in which the liquid is absorbed by the food "
+            "is [BECE 2026]",
+        options: ["yam.", "plantain.", "rice.", "cassava."],
+        correctIndex: 2,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS1 s6 ss1 - Career Pathways and Career Opportunities": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.  During an interview, one of the panelists asked Fuseina whether, as a woman, she can handle the "
+            "physical demands of the job. This type of bias is referred to as [BECE 2025]",
+        options: [
+          "cultural bias.",
+          "gender bias in recruitment.",
+          "stereotyping in recruitment.",
+          "unequal opportunities.",
+        ],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "2.  In some communities, females are not to offer courses such as Building Construction, Mechanical "
+            "Engineering, Carpentry and Plumbing. This practice is an example of [BECE 2026]",
+        options: ["bias.", "culture.", "gender.", "religion."],
+        correctIndex: 0,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS1 s6 ss2 - Establishing and Managing a Small Business Enterprise":
+      QuizModel(
+        audioPath: '',
+        questions: [
+          QuizQuestion(
+            question:
+                "1.  A young entrepreneur is always researching into how to improve product and skills to bring "
+                "about change in an establishment. This young entrepreneur is described as being [BECE 2024]",
+            options: ["confident.", "dedicated.", "determined.", "innovative."],
+            correctIndex: 3,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+          QuizQuestion(
+            question:
+                "2.  In a career day programme organised to highlight the attributes of an entrepreneur, students "
+                "learnt that entrepreneurs are [BECE 2025]",
+            options: ["introverts.", "outgoing.", "outspoken.", "risk takers."],
+            correctIndex: 3,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+          QuizQuestion(
+            question:
+                "3.  An entrepreneur continuously learns, questions and thinks outside of prescribed formulas to "
+                "develop new products. This ability describes [BECE 2026]",
+            options: [
+              "motivation.",
+              "dedication.",
+              "resourcefulness.",
+              "creativity.",
+            ],
+            correctIndex: 3,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+        ],
+      ),
+  "Career JHS2 s1 ss1 - Personal Hygiene and Food Hygiene": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question: "1.  An example of kitchen hygiene practice is [BECE 2024]",
+        options: [
+          "cleaning food items before use.",
+          "washing utensils before use.",
+          "washing hands before handling food.",
+          "wearing clean clothes.",
+        ],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "2.  The main reason why it is advisable to do proper cleaning and washing up of utensils in the "
+            "food laboratory after the day's work is to [BECE 2025]",
+        options: [
+          "keep the family healthy.",
+          "increase the lifespan of equipment.",
+          "rid the food laboratory of pests.",
+          "prevent accidents in the food laboratory.",
+        ],
+        correctIndex: 0,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "3.  Kofi sweats profusely after performing an activity that requires a lot of energy. He can "
+            "control it by [BECE 2026]",
+        options: [
+          "wearing clean clothes.",
+          "bathing twice daily.",
+          "using lime in his armpit.",
+          "keeping pubic hair short.",
+        ],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS2 s2 ss1 - Compliant Materials": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.  The reason why cotton is the most attractive fabric suitable for all occasions is its ability "
+            "to [BECE 2025]",
+        options: [
+          "resist creases and bleaches.",
+          "absorb different dyes easily.",
+          "withstand high temperatures.",
+          "be made into different textures.",
+        ],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question: "2.  One property of cardboard that makes it suitable for making greeting cards is its [BECE 2025]",
+        options: ["elasticity.", "flexibility.", "softness.", "stiffness."],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question: "3.  The ability of fabric that makes it resistant to tear and good for apparel is its [BECE 2026]",
+        options: ["durability.", "porosity.", "flexibility.", "elasticity."],
+        correctIndex: 0,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS2 s2 ss2 - Resistant Materials": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.  In designing a frying pan, the handle should be made of a material that ensures safety and ease "
+            "of use. Wood would be a good choice of material for the handle because it is a [BECE 2024]",
+        options: [
+          "good conductor of electricity.",
+          "good conductor of heat.",
+          "poor conductor of electricity.",
+          "poor conductor of heat.",
+        ],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "2.  Craftsmen working with plumbing fittings have been advised to use materials made of non-ferrous "
+            "alloys because such materials have been developed to [BECE 2025]",
+        options: [
+          "break under instant force.",
+          "bend well with little pressure.",
+          "have good resistance to corrosion.",
+          "melt at very low heat.",
+        ],
+        correctIndex: 2,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "3.  A mason is preparing a concrete mix to lay the foundation for a new building. The aggregate "
+            "that will be added to the concrete mix to reduce shrinkage is [BECE 2026]",
+        options: ["cement.", "sand.", "stones.", "water."],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS2 s2 ss3 - Smart and Modern Materials": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question: "1.  Some food manufacturers add smart food materials to [BECE 2026]",
+        options: [
+          "increase food quantity.",
+          "reduce the price of the product.",
+          "extend product life.",
+          "reduce food content.",
+        ],
+        correctIndex: 2,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS2 s2 ss4 - Food Commodities (Animal and Plant Sources)": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.  The doctor diagnosed Kofi of iron deficiency after examining the laboratory results. Deficiency "
+            "symptoms of iron include [BECE 2025]",
+        options: [
+          "improper functioning of nerves.",
+          "inability of blood to clot.",
+          "fatigue and loss of appetite.",
+          "loss of weight and muscle cramps.",
+        ],
+        correctIndex: 2,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "2.  Food nutrients needed for healthy body development but required in very minute quantity are "
+            "[BECE 2025]",
+        options: [
+          "vitamins.",
+          "protein.",
+          "mineral elements.",
+          "fats and oils.",
+        ],
+        correctIndex: 0,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "3.  Whilst cereals, fats and oils provide energy to the body, fruits and vegetables provide [BECE "
+            "2025]",
+        options: ["growth.", "satiety.", "repair.", "protection."],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "4.  Zenabu's child has been confirmed to have iodine deficiency. Symptoms the child is likely to "
+            "experience include [BECE 2026]",
+        options: [
+          "tooth decay.",
+          "night blindness.",
+          "swollen neck.",
+          "hair loss.",
+        ],
+        correctIndex: 2,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS2 s3 ss1 - Measuring and Marking Out": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.  To obtain the correct texture during the production of rock buns for sale, it is appropriate to "
+            "[BECE 2024]",
+        options: [
+          "increase the sugar content.",
+          "decrease the fat content.",
+          "measure ingredients correctly.",
+          "add more diluted milk.",
+        ],
+        correctIndex: 2,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question: "2.  A dressmaker is required to take body measurements to ensure that the [BECE 2024]",
+        options: [
+          "garment drapes well.",
+          "garment fits well.",
+          "sewing is made easy.",
+          "patterns match properly.",
+        ],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "3.  The basic ingredients used for the preparation of pouring batter to be used for fish fillet "
+            "include [BECE 2024]",
+        options: [
+          "diluted milk, sugar and flour.",
+          "flour, egg and diluted milk.",
+          "oil, egg and flour.",
+          "sugar, flour and milk.",
+        ],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question: "4.  When sewing a shirt for Sam, in order to obtain his shoulder length, measure [BECE 2025]",
+        options: [
+          "from base of neck to top of arm.",
+          "across the shoulder between sleeve seams.",
+          "across back and divide by two.",
+          "around the neck and divide by three.",
+        ],
+        correctIndex: 0,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "5.  The appropriate measuring tool Asare can use to measure the armhole and neckline of his "
+            "client's shirt is a [BECE 2026]",
+        options: [
+          "curve marker.",
+          "yard ruler.",
+          "sewing gauge.",
+          "transparent ruler.",
+        ],
+        correctIndex: 2,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS2 s3 ss2 - Cutting/Shaping": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.  A woodworker is to construct a table in the workshop. The correct steps to follow in cutting a "
+            "piece of wood into two is [BECE 2024]",
+        options: [
+          "gauge along the marked position and remove waste wood with rip saw.",
+          "mark-out position to be cut, pare off sloping grooves and cut with cross-cut saw.",
+          "measure and mark-out, gauge along the grain and saw with rip saw.",
+          "measure and mark-out position to be cut, square line round and saw with cross-cut saw.",
+        ],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "2.  A furniture designer is cutting along the grain of a mahogany board to make a door. The method "
+            "of sawing used is [BECE 2025]",
+        options: [
+          "cross-cutting.",
+          "felling.",
+          "ripping.",
+          "straight-cutting.",
+        ],
+        correctIndex: 2,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "3.  During walling, the appropriate striking tool to use in conjunction with the bolster for "
+            "cutting bricks is [BECE 2026]",
+        options: [
+          "brick hammer.",
+          "claw hammer.",
+          "club hammer.",
+          "warrington hammer.",
+        ],
+        correctIndex: 2,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS2 s3 ss3 - Joining and Assembling": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question: "1.  A major equipment used to assemble parts of a garment is the [BECE 2024]",
+        options: [
+          "neatening machine.",
+          "embroidery machine.",
+          "sewing machine.",
+          "quilting machine.",
+        ],
+        correctIndex: 2,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "2.  A major factor to consider when selecting a sewing machine for a cousin who is an apprentice "
+            "dressmaker is the [BECE 2025]",
+        options: [
+          "facilities available.",
+          "skills of the user.",
+          "maintenance facilities available.",
+          "type of sewing work to be done.",
+        ],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question: "3.  To prevent the needle from breaking when sewing, it is important to [BECE 2026]",
+        options: [
+          "use thick seams.",
+          "tighten the needle screw.",
+          "loosen the presser foot.",
+          "pull the fabric while stitching.",
+        ],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "4.  In order to obtain the right thickness of soup when using gelatin, it is important to [BECE "
+            "2026]",
+        options: [
+          "use a specific brand.",
+          "correctly measure before use.",
+          "add directly into the soup.",
+          "add salt to the gelatin mixture.",
+        ],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS2 s3 ss4 - Kitchen Essentials": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.  Mrs. Obeng uses different types of knives in her kitchen every day. The best way she can "
+            "maintain the efficiency of the knives is to [BECE 2024]",
+        options: [
+          "store them in a drawer after use.",
+          "wash them frequently.",
+          "wash and wipe them before storage.",
+          "sharpen them regularly.",
+        ],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "2.  After the family's meal, Ama washed up and dried the crockery with a kitchen cloth. The "
+            "suitable cloth for drying crockery is [BECE 2025]",
+        options: [
+          "tea towel.",
+          "dish cloth.",
+          "muslin cloth.",
+          "cotton napkin.",
+        ],
+        correctIndex: 0,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question: "3.  To maintain the efficiency of a kitchen knife set, it is important to [BECE 2026]",
+        options: [
+          "store them appropriately after use.",
+          "clean them regularly.",
+          "sterilise them after use.",
+          "sharpen them regularly.",
+        ],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS2 s3 ss5 - Finishes and Finishing": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question: "1.  A suitable cutting tool used for neatening an open seam on a denim skirt is [BECE 2024]",
+        options: [
+          "pinking shears.",
+          "cutting shears.",
+          "trimming scissors.",
+          "embroidery scissors.",
+        ],
+        correctIndex: 0,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "2.  The specification for the construction of nursery school furniture demands that the furniture "
+            "should be finished with oil paint. Which solvent is most appropriate for mixing the oil paint for "
+            "application? [BECE 2025]",
+        options: ["Kerosene", "Thinner", "Turpentine", "Water"],
+        correctIndex: 2,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "3.  A suitable stitch for neatening a plain seam is [BECE 2026]",
+        options: [
+          "cross stitches.",
+          "hemming stitches.",
+          "back stitches.",
+          "overcasting stitches.",
+        ],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS2 s4 ss1 - Simple Structures and Mechanisms, Electric and Electronic Systems":
+      QuizModel(
+        audioPath: '',
+        questions: [
+          QuizQuestion(
+            question: "1.  Pillars are required during the construction of a building in order to resist [BECE 2024]",
+            options: [
+              "compression force.",
+              "tension force.",
+              "torsion force.",
+              "twisting force.",
+            ],
+            correctIndex: 0,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+          QuizQuestion(
+            question: "2.  The type of force that tends to pull a structure apart is [BECE 2026]",
+            options: [
+              "compression force.",
+              "tension force.",
+              "torsion force.",
+              "shear force.",
+            ],
+            correctIndex: 1,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+          QuizQuestion(
+            question:
+                "3.  A construction company is tasked to construct a high-rise building. The reason for considering "
+                "forces in the design is to [BECE 2026]",
+            options: [
+              "enhance stability.",
+              "improve appearance.",
+              "increase weight.",
+              "reduce cost.",
+            ],
+            correctIndex: 0,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+        ],
+      ),
+  "Career JHS2 s5 ss1 - Communicating Designs": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.  Your Career Technology teacher has asked you to practise sketching objects in two-point "
+            "perspective. The first line to draw when sketching objects in two-point perspective is the [BECE "
+            "2026]",
+        options: [
+          "centre line.",
+          "horizon line.",
+          "receding line.",
+          "vanishing line.",
+        ],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS2 s5 ss2 - Designing": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.  Kofi is using the freehand cutting technique to cut an outfit to be worn to a wedding. The most "
+            "important factor to consider in his choice is [BECE 2024]",
+        options: [
+          "colour of fabric.",
+          "quantity of fabric.",
+          "texture of fabric.",
+          "motifs in fabric.",
+        ],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "2.  Issaka is considering the type of joints to use in designing a wooden bookshelf. The aspect of "
+            "the design process under consideration is [BECE 2024]",
+        options: ["construction.", "ergonomics.", "function.", "safety."],
+        correctIndex: 0,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "3.  Akweley has come up with a variety of ideas in designing a new kitchen cabinet. It is important "
+            "for her to write short notes on the ideas generated in order to [BECE 2024]",
+        options: [
+          "develop the selected idea into an acceptable shape.",
+          "indicate the reasons for accepting or rejecting an idea.",
+          "reject the first idea generated.",
+          "sketch the final idea in pictorial view.",
+        ],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "4.  A group of students designed a water-filtering device for rural communities to purify water "
+            "from nearby rivers. Before distributing the device, they need to test and evaluate its [BECE 2025]",
+        options: ["aesthetics.", "cost.", "functionality.", "size."],
+        correctIndex: 2,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "5.  Frank uses the free-hand cutting technique to cut an outfit to be worn by a birthday celebrant. "
+            "The advantage of using this technique is that [BECE 2026]",
+        options: [
+          "a lot of fabric is used.",
+          "it saves time and energy.",
+          "it is easier and safer for beginners.",
+          "patterns can be kept for future use.",
+        ],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "6.  A student has designed and constructed a coffee table which needs to be tested and evaluated. "
+            "The criteria to use at this stage is the [BECE 2026]",
+        options: [
+          "analysis.",
+          "possible solutions.",
+          "specifications.",
+          "working drawings.",
+        ],
+        correctIndex: 2,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question: "7.  In the design process, an important reason for creating folios is to [BECE 2026]",
+        options: [
+          "allow designers to experiment with different concepts.",
+          "ensure the final product aligns with the original vision.",
+          "organise and present ideas clearly.",
+          "provide visual representation of the project.",
+        ],
+        correctIndex: 2,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS2 s5 ss3 - Planning for Making Artefacts/Products": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.  Your headmistress is to organise a party for graduating students. She decided to use the buffet "
+            "service style because [BECE 2024]",
+        options: [
+          "crockery is limited.",
+          "space is limited.",
+          "time is minimal.",
+          "the number of guests is large.",
+        ],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "2.  Your Career Technology teacher has assigned you to design and make a bottle opener. The first "
+            "thing to do is to [BECE 2024]",
+        options: [
+          "cut the metal piece into the required sizes.",
+          "identify safety measures to observe.",
+          "obtain the material required.",
+          "prepare the working drawings.",
+        ],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "3.  Career Technology students working on their project work informed their class teacher that they "
+            "were preparing the sequence of operation. The exact stage of the design process the students have "
+            "reached is [BECE 2025]",
+        options: [
+          "construction.",
+          "evaluation.",
+          "investigation.",
+          "specification.",
+        ],
+        correctIndex: 0,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS2 s5 ss4 - Making Artefacts from Compliant, Resistant Materials and Food Ingredients":
+      QuizModel(
+        audioPath: '',
+        questions: [
+          QuizQuestion(
+            question:
+                "1.  Amanda wants to make an opening on a garment she is sewing in her shop. After considering all "
+                "types of openings, she decided to use the continuous wrap opening. Which of the following garments "
+                "will be most suitable for the opening she has chosen? [BECE 2025]",
+            options: [
+              "Children's clothes",
+              "Blouses for women",
+              "A pair of trousers",
+              "Children's pair of slacks",
+            ],
+            correctIndex: 0,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+          QuizQuestion(
+            question:
+                "2.  A student followed a detailed operational sequence to make a functional wooden try-square. "
+                "Which operation was performed first? [BECE 2025]",
+            options: [
+              "Cutting and folding the workpiece",
+              "Marking and dimensioning the workpiece",
+              "Sanding and finishing the workpiece",
+              "Shaping the right-angle of the tool",
+            ],
+            correctIndex: 1,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+          QuizQuestion(
+            question:
+                "3.  Ama has been assigned to work on an outfit for her landlord's daughter who has a slim figure. "
+                "The perfect outfit for such figures should have [BECE 2026]",
+            options: ["pleats.", "tucks.", "darts.", "gathers."],
+            correctIndex: 2,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+        ],
+      ),
+  "Career JHS3 s1 ss2 - Personal, Workshop and Food Laboratory Safety":
+      QuizModel(
+        audioPath: '',
+        questions: [
+          QuizQuestion(
+            question:
+                "1.  Craftsmen have been tasked to prepare an artefact for use in a household. Which of the "
+                "following practices must not be encouraged in the workshop? [BECE 2024]",
+            options: [
+              "Replacing broken parts of tools",
+              "Reporting frayed flexes",
+              "Tagging faulty equipment",
+              "Using a mushroomed head chisel",
+            ],
+            correctIndex: 3,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+          QuizQuestion(
+            question:
+                "2.  A welder is preparing to weld two pieces of metal together. The most appropriate equipment to "
+                "protect the eye is [BECE 2024]",
+            options: ["contact lens.", "face mask.", "goggles.", "spectacles."],
+            correctIndex: 2,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+          QuizQuestion(
+            question: "3.  In a construction workshop, preventing accidents is a top priority to ensure a [BECE 2025]",
+            options: [
+              "complex artefact.",
+              "portable artefact.",
+              "reliable evaluation.",
+              "safe environment.",
+            ],
+            correctIndex: 3,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+          QuizQuestion(
+            question:
+                "4.  A metal worker is filing a piece of steel to smoothen the rough edges for a custom project. "
+                "Which safety clothing should the metal worker use to protect the fingers from injury? [BECE 2026]",
+            options: ["Gloves", "Goggles", "Helmet", "Mask"],
+            correctIndex: 0,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+          QuizQuestion(
+            question: "5.  Students going to work in the workshop must wear appropriate footwear in order to [BECE 2026]",
+            options: [
+              "prevent students from slipping.",
+              "prevent objects from piercing the feet.",
+              "make students walk with confidence.",
+              "make students look smart.",
+            ],
+            correctIndex: 1,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+        ],
+      ),
+  "Career JHS3 s1 ss3 - Environmental Health": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question: "1.  Lack of proper toilet facilities has forced many people to [BECE 2026]",
+        options: [
+          "defecate into water bodies.",
+          "construct more KVIP toilets.",
+          "dump refuse into gutters.",
+          "suffer from fever.",
+        ],
+        correctIndex: 0,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS3 s2 ss1 - Compliant Materials": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.  A product designer is making flexible wristbands for fitness tracking. The suitable compliant "
+            "material to use is [BECE 2026]",
+        options: [
+          "mild steel.",
+          "polyvinyl chloride.",
+          "solid wood.",
+          "silicone rubber.",
+        ],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS3 s2 ss2 - Resistant Materials": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.  [Figure 1 shows a waste container with a hinged lid, to be used for keeping waste on the school "
+            "compound.] The most suitable material to be used for making the container to be able to withstand "
+            "the open environment is [BECE 2024]",
+        options: ["mild steel.", "Odum.", "polyvinyl chloride.", "wawa."],
+        correctIndex: 0,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS3 s2 ss4 - Food Commodities (Animal and Plant Sources)": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.  During the festive season, the Johnson's family received whole meat from friends. The best way "
+            "to soften the meat is by [BECE 2026]",
+        options: [
+          "cutting across the grain before cooking.",
+          "using enough salt when cooking.",
+          "adding ripe pawpaw leaves before cooking.",
+          "pounding it in a mortar with a pestle.",
+        ],
+        correctIndex: 2,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS3 s3 ss1 - Measuring and Marking Out": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.  Career Technology students have been tasked to measure by volume materials for mixing concrete. "
+            "The most appropriate measuring tool to use is [BECE 2025]",
+        options: ["gauge box.", "mould box.", "shovel.", "wheel barrow."],
+        correctIndex: 0,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS3 s3 ss2 - Cutting/Shaping": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.  Students have been tasked to prepare metal workpieces for the production of artefacts. To "
+            "obtain safe edges after cutting and filing, it is appropriate to [BECE 2025]",
+        options: [
+          "brush off metal chips from workpieces.",
+          "knurl the sides of workpieces.",
+          "oil all sides of workpieces.",
+          "remove burrs from workpieces.",
+        ],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "2.  A funnel is to be produced from a corrugated sheet metal. The corrugated sheet metal must first "
+            "be flattened on the [BECE 2026]",
+        options: [
+          "bending stake.",
+          "tinman's anvil.",
+          "folding bar.",
+          "funnel stake.",
+        ],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS3 s3 ss3 - Joining and Assembling": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question: "1.  The most suitable method of assembling the handle of a butcher's knife is by [BECE 2024]",
+        options: ["brazing.", "gluing.", "riveting.", "soldering."],
+        correctIndex: 2,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "2.  The use of active flux such as zinc chloride in soldering metals is very necessary. However, it "
+            "needs to be washed off immediately after joining the metals because it is [BECE 2025]",
+        options: [
+          "difficult to clean.",
+          "highly indelible.",
+          "mild on metals.",
+          "very corrosive.",
+        ],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "3.  A technician working on a water-tight container needs to join two pieces of sheet metal. The "
+            "best technique to use is [BECE 2025]",
+        options: ["bolting.", "riveting.", "screwing.", "soldering."],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "4.  [Figure 1 shows a wooden chair to be used in a Nursery 2 classroom. The joint where the leg "
+            "meets the front rail is labelled Z.] The most appropriate joint used for joining the leg and the "
+            "front rail at Z is [BECE 2026]",
+        options: [
+          "dove tail.",
+          "cross halving.",
+          "mortise and tenon.",
+          "tongue and groove.",
+        ],
+        correctIndex: 2,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "5.  [Refer to the same Figure 1: a wooden Nursery 2 chair.] The type of fasteners to use to make "
+            "the chair strong and durable are [BECE 2026]",
+        options: [
+          "bolts and nuts.",
+          "contact glue and rivets.",
+          "screws and rivets.",
+          "white glue and nails.",
+        ],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS3 s3 ss4 - Kitchen Essentials": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.  Select from the options below a mechanical kitchen appliance used to make pawpaw puree. [BECE "
+            "2025]",
+        options: ["Juicer", "Blender", "Mixer", "Toaster"],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS3 s3 ss5 - Finishes and Finishing": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.  In designing and making a wooden chair, the suitable material for preparing the surface to "
+            "receive the final finish is [BECE 2024]",
+        options: ["abrasive.", "adhesive.", "aggregate.", "paint."],
+        correctIndex: 0,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "2.  A bookshelf made from mahogany is ready for a finish. The first step to follow in applying the "
+            "finish is to [BECE 2026]",
+        options: [
+          "apply sanding sealer.",
+          "clean dust off the work.",
+          "dilute the finish.",
+          "dress the surface with a plane.",
+        ],
+        correctIndex: 1,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS3 s4 ss1 - Simple Structures and Mechanisms, Electric and Electronic Systems":
+      QuizModel(
+        audioPath: '',
+        questions: [
+          QuizQuestion(
+            question:
+                "1.  [Refer to Figure 1: a waste container with a hinged lid, to be used for keeping waste on the "
+                "school compound.] The most suitable mechanism for opening and closing the lid of the container is "
+                "[BECE 2024]",
+            options: [
+              "lever.",
+              "linkage.",
+              "rack and pinion.",
+              "screw mechanism.",
+            ],
+            correctIndex: 0,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+          QuizQuestion(
+            question:
+                "2.  A manufacturer is designing a mechanical dancing toy for children. The toy's head and arms "
+                "should move in a rhythmic pattern when in use. The most suitable mechanism to use is a [BECE 2026]",
+            options: ["cam.", "gear.", "pulley.", "screw."],
+            correctIndex: 0,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+        ],
+      ),
+  "Career JHS3 s5 ss1 - Communicating Designs": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.  An orthographic view of a kitchen stool is to be drawn such that the plan will be seen above "
+            "the front elevation. Which of the following projections would you use to achieve the task? [BECE "
+            "2024]",
+        options: [
+          "First Angle Orthographic Projection",
+          "Isometric Projection",
+          "Oblique Projection",
+          "Third Angle Orthographic Projection",
+        ],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "2.  A Career Technology teacher uses real life examples to explain three-dimensional figures. The "
+            "most suitable object to use is a [BECE 2025]",
+        options: ["football.", "map.", "paper.", "poster."],
+        correctIndex: 0,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "3.  A manufacturing company has requested for a design of an artefact to be used for transferring "
+            "fuel from a gallon into a bottle. As a Career Technology student, which solid figure will be "
+            "suitable for the design? [BECE 2026]",
+        options: ["Cone", "Cube", "Cylinder", "Prism"],
+        correctIndex: 0,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS3 s5 ss2 - Designing": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question: "1.  Descriptive notes on possible solutions are important because they give [BECE 2025]",
+        options: [
+          "clarity and explanations.",
+          "functionality and testing.",
+          "quick feedback.",
+          "visual representation.",
+        ],
+        correctIndex: 0,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS3 s5 ss3 - Planning for Making Artefacts/Products": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.  Mrs. Mensah, who is to prepare banku and grilled tilapia for her family's meal, marinated the "
+            "fresh tilapia before grilling to enhance its [BECE 2024]",
+        options: [
+          "colour and taste.",
+          "shape and colour.",
+          "taste and texture.",
+          "texture and shape.",
+        ],
+        correctIndex: 2,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+      QuizQuestion(
+        question:
+            "2.  Kofi went to a restaurant and selected a menu with individually priced dishes. The name of this "
+            "kind of menu is [BECE 2024]",
+        options: [
+          "table d'hôte.",
+          "special party menu.",
+          "ethnic menu.",
+          "à la carte.",
+        ],
+        correctIndex: 3,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS3 s5 ss4 - Making Artefacts from Compliant, Resistant Materials and Food Ingredients":
+      QuizModel(
+        audioPath: '',
+        questions: [
+          QuizQuestion(
+            question:
+                "1.  Mary is sewing a petticoat for her sister and cannot afford lace trimming. The most appropriate "
+                "decorative stitch she can use for the hem is [BECE 2025]",
+            options: [
+              "French knots.",
+              "satin stitches.",
+              "lazy daisy stitches.",
+              "chain stitches.",
+            ],
+            correctIndex: 3,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+          QuizQuestion(
+            question:
+                "2.  When preparing queen cakes, the addition of flour to the mixture, alternating it with egg bit "
+                "by bit, prevents the cake from [BECE 2026]",
+            options: [
+              "burning.",
+              "curdling.",
+              "sticking to the pan.",
+              "sinking in the middle.",
+            ],
+            correctIndex: 1,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+        ],
+      ),
+  "Career JHS3 s6 ss1 - Career Pathways and Career Opportunities": QuizModel(
+    audioPath: '',
+    questions: [
+      QuizQuestion(
+        question:
+            "1.  Elizabeth desires to be a food technologist in future. The goals she needs to set to help reach "
+            "her ultimate goals are [BECE 2026]",
+        options: [
+          "short-term goals.",
+          "long-term goals.",
+          "career goals.",
+          "personal goals.",
+        ],
+        correctIndex: 0,
+        difficulty: "Easy",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS3 s6 ss2 - Establishing and Managing a Small Business Enterprise":
+      QuizModel(
+        audioPath: '',
+        questions: [
+          QuizQuestion(
+            question: "1.  In any business enterprise, assigning specific roles to workers [BECE 2024]",
+            options: [
+              "enables them to manage resources well.",
+              "encourages them to be punctual at work.",
+              "encourages them to be regular at work.",
+              "makes them responsible always.",
+            ],
+            correctIndex: 3,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+          QuizQuestion(
+            question:
+                "2.  Two friends, Atta and Yaro, want to start a small-scale money box producing business. Which of "
+                "the following sources of capital is most appropriate for them? [BECE 2024]",
+            options: [
+              "Bank loans",
+              "Loans from potential customers",
+              "Personal savings",
+              "Savings and loans company",
+            ],
+            correctIndex: 2,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+          QuizQuestion(
+            question:
+                "3.  Elinam is considering establishing a small-scale metal fabrication business after graduating "
+                "from JHS. The first step to consider is [BECE 2024]",
+            options: [
+              "advertising the business.",
+              "carrying out market research.",
+              "hiring employees.",
+              "renting an office.",
+            ],
+            correctIndex: 1,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+          QuizQuestion(
+            question:
+                "4.  A form of business organisation in which the business is owned and controlled by those who use "
+                "its services is termed [BECE 2025]",
+            options: [
+              "sole proprietorship.",
+              "cooperative.",
+              "limited liability.",
+              "partnership.",
+            ],
+            correctIndex: 1,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+          QuizQuestion(
+            question:
+                "5.  A new company is seeking ways of attracting customers. Which of the following approaches should "
+                "the manager adopt? [BECE 2026]",
+            options: [
+              "Employ inexperienced business hands",
+              "Seek fat loans from the bank",
+              "Brand the packaged products well",
+              "Set up the business at the outskirts of the town",
+            ],
+            correctIndex: 2,
+            difficulty: "Easy",
+            explanation: '',
+          ),
+        ],
+      ),
 };

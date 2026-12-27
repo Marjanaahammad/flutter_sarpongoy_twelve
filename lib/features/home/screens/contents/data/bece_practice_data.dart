@@ -32269,4 +32269,2774 @@ final Map<String, PracticeModel> becePracticeData = {
       ),
     ],
   ),
+
+  // ─── COMPUTING: BECE 2024–2025 (JHS 1–3) ─────────────────────────────
+  // Source: https://docs.google.com/document/d/1LEVeBhlaISSoUvo47-YHXfi-gD30ui6UMJ3AkmMiwwY/
+  // Original wording, answer keys, NaCCA references and source notes retained.
+  "Computing JHS1 s1 ss1 - Components of Computers and Computer Systems":
+      PracticeModel(
+        audioPath: '',
+        questions: [
+          PracticeQuestion(
+            scenario:
+                "Question 1\n\nQuestion: Describe the processor of a computer to colleagues in your class.\n\nBECE 2024, "
+                "Paper 2, Question 2(a)  |  NaCCA indicator B7.1.1.1.1",
+            answer:
+                "1.What it is: The processor, also called the Central Processing Unit (CPU), is the main chip inside "
+                "the computer that carries out every instruction the computer receives. It is often called the "
+                "\"brain\" of the computer.\n\n2.What it is made of: It is built on a tiny silicon microchip that holds "
+                "millions (in modern computers, billions) of transistors packed together as an integrated circuit. "
+                "It sits in a special socket on the motherboard.\n\n3.How it works (the machine cycle): The processor "
+                "fetches an instruction from memory, decodes it to understand what must be done, executes it, and "
+                "then stores the result. It repeats this cycle millions of times every second.\n\n4.Arithmetic and "
+                "Logic Unit (ALU): This part does all calculations such as addition and subtraction, and all "
+                "comparisons such as checking whether one number is greater than another.\n\n5.Control Unit (CU): This "
+                "part directs the flow of data and instructions. It tells memory, the ALU and the input and output "
+                "devices what to do and when to do it.\n\n6.Registers: These are very small, very fast storage spaces "
+                "inside the processor that hold the data and instructions being worked on at that moment.\n\n7.Speed: "
+                "Processor speed is measured in gigahertz (GHz). A processor with more cores (for example, dual-core "
+                "or quad-core) can work on several tasks at the same time.",
+            explanation: "",
+          ),
+          PracticeQuestion(
+            scenario:
+                "Question 2\n\nQuestion: File extension is very important in naming a file. List three file extensions "
+                "to be presented in the next computing class.\n\nBECE 2024, Paper 2, Question 2(d)  |  NaCCA indicator "
+                "B7.1.1.2.2",
+            answer:
+                "A file extension is the short group of letters after the dot in a file name (for example, "
+                "report.docx). It tells the computer which type of file it is and which program should open it. Any "
+                "three of the following are acceptable:\n\n1..docx: A Microsoft Word document, used for letters, "
+                "reports and other typed work.\n\n2..xlsx: A Microsoft Excel workbook, used for tables of figures and "
+                "calculations.\n\n3..pptx: A Microsoft PowerPoint presentation made up of slides.\n\n4..pub: A Microsoft "
+                "Publisher file, used for flyers, cards and newsletters.\n\n5..jpg or .png: Picture (image) files, "
+                "such as photographs and drawings.\n\n6..mp3: An audio (sound) file, such as a song or a recorded "
+                "speech.\n\n7..mp4: A video file, such as a recorded lesson or a short film.\n\n8..pdf: A Portable "
+                "Document Format file that looks the same on any device and is good for sharing.\n\n9..exe: An "
+                "executable file, which is a program that runs when it is opened.",
+            explanation: "",
+          ),
+        ],
+      ),
+  "Computing JHS1 s1 ss3 - Health and Safety in the Use of ICT Tools":
+      PracticeModel(
+        audioPath: '',
+        questions: [
+          PracticeQuestion(
+            scenario:
+                "Question 1\n\nScenario: Figure 1 in the exam shows four computer users (labelled I, II, III and IV) "
+                "seated at desks in a school's computer laboratory, each in a different sitting posture. Study the "
+                "figure carefully and use it to answer the questions.\n\nQuestion: Prolonged use of the computer is "
+                "associated with health-related problems. Suggest two possible safety measures the users should "
+                "adopt to minimise workstation risks.\n\nBECE 2024, Paper 2, Question 1(b)  |  NaCCA indicator "
+                "B7.1.3.1.4",
+            answer:
+                "Any two of the following measures are acceptable:\n\n1.Take regular breaks: After about every hour of "
+                "work, stand up, stretch and walk around for a few minutes. This relaxes the muscles of the back, "
+                "neck and wrists and rests the eyes.\n\n2.Adjust the chair properly: Set the chair height so that both "
+                "feet rest flat on the floor (or on a footrest), the knees are level with the hips and the lower "
+                "back is supported by the backrest.\n\n3.Position the monitor correctly: Place the screen directly in "
+                "front of you, about an arm's length away (roughly 50 to 70 cm), with the top of the screen at or "
+                "slightly below eye level so you look slightly downwards.\n\n4.Keep the wrists straight: Place the "
+                "keyboard and mouse close to you so that the elbows bend at about a right angle and the wrists stay "
+                "straight while typing. A wrist rest or ergonomic keyboard can help.\n\n5.Reduce glare: Use a screen "
+                "filter (screen shield) or anti-glare glasses, and arrange lighting so that windows and lamps do not "
+                "reflect on the screen.\n\n6.Keep the workstation safe: Arrange cables neatly so no one trips over "
+                "them, and keep drinks and other liquids away from the computer.",
+            explanation: "",
+          ),
+          PracticeQuestion(
+            scenario:
+                "Question 2\n\nQuestion: A student complained of eye strain due to prolonged use of the computer. "
+                "State two possible ways to prevent the problem.\n\nBECE 2025, Paper 2, Question 2(d)  [4 marks]  |  "
+                "NaCCA indicator B7.1.3.1.1",
+            answer:
+                "Any two of the following are acceptable:\n\n1.Use a screen filter or screen protector: An anti-glare "
+                "filter placed over the screen reduces the bright light and reflections that tire the eyes.\n\n2.Take "
+                "regular breaks: Rest the eyes from the screen at intervals. A helpful habit is the 20-20-20 rule: "
+                "every 20 minutes, look at something about 20 feet (6 metres) away for 20 seconds.\n\n3.Blink often: "
+                "People blink less when staring at a screen, which dries the eyes. Blinking deliberately keeps the "
+                "eyes moist and comfortable.\n\n4.Use a good, flicker-free monitor: A monitor that does not flicker, "
+                "with brightness adjusted to match the room, puts less strain on the eyes.\n\n5.Look away and refocus: "
+                "From time to time, look away from the screen and focus on a distant object so the eye muscles can "
+                "relax.\n\n6.Sit at the correct distance: Keep the screen about an arm's length away and slightly "
+                "below eye level.",
+            explanation: "",
+          ),
+        ],
+      ),
+  "Computing JHS1 s2 ss1 - Introduction to Word Processing": PracticeModel(
+    audioPath: '',
+    questions: [
+      PracticeQuestion(
+        scenario:
+            "Question 1\n\nQuestion: The users were tasked to produce a ten-page document using Microsoft Word. "
+            "Outline the steps to be taken by the users to set the entire ten-page document to 2.0 line "
+            "spacing.\n\nBECE 2024, Paper 2, Question 1(c)  |  NaCCA indicator B7.2.1.1.4.6",
+        answer:
+            "Method 1: Using the Line Spacing button\n\n1.Step 1: Select the whole document: Press Ctrl + A on the "
+            "keyboard (or click Select, then Select All, in the Editing group of the Home tab). All ten pages "
+            "become highlighted.\n\n2.Step 2: Open the Home tab: Click the Home tab on the ribbon.\n\n3.Step 3: Find "
+            "the Paragraph group: Locate the Paragraph group on the Home tab.\n\n4.Step 4: Click the Line and "
+            "Paragraph Spacing button: Click the button that shows lines with up and down arrows. A drop-down "
+            "list of spacing values appears.\n\n5.Step 5: Choose 2.0: Click 2.0. Every line in the ten pages is "
+            "now double-spaced.\n\nMethod 2: Using the Paragraph dialogue box\n\n1.Step 1: Press Ctrl + A to select "
+            "the whole document.\n\n2.Step 2: Click the small arrow (dialogue box launcher) at the bottom-right "
+            "corner of the Paragraph group on the Home tab.\n\n3.Step 3: Under Spacing, open the Line spacing box "
+            "and choose Double.\n\n4.Step 4: Click OK to apply the setting.",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS1 s2 ss3 - Introduction to Electronic Spreadsheet":
+      PracticeModel(
+        audioPath: '',
+        questions: [
+          PracticeQuestion(
+            scenario:
+                "Question 1\n\nScenario: On Monday, Kofi bought 4 exercise books for GH₵ 60.00. On Tuesday, he bought "
+                "6 pens for GH₵ 40.00. The worksheet below (Figure 1) is to be used to record his expenditure at the "
+                "stationery shop.\n\nQuestion: Complete the Microsoft Excel worksheet using Kofi's two days "
+                "expenditure at the stationery shop as shown in Figure 1.\n\nBECE 2025, Paper 2, Question 1(e)(i)  [2 "
+                "marks]  |  NaCCA indicator B7.2.3.1.2",
+            answer:
+                "1.Step 1: Read the information: Monday: 4 exercise books for GH₵ 60.00. Tuesday: 6 pens for GH₵ "
+                "40.00.\n\n2.Step 2: Fill row 2 (Monday): Type Exercise books in cell B2, 4 in cell C2 and 60 in cell "
+                "D2.\n\n3.Step 3: Fill row 3 (Tuesday): Type Pens in cell B3, 6 in cell C3 and 40 in cell D3.\n\n4.Step "
+                "4: Fill the Total row: Total quantity = 4 + 6 = 10. Total amount = 60 + 40 = GH₵ 100.\n\nThe "
+                "completed worksheet:",
+            explanation: "",
+            tableHeaders: ["", "A", "B", "C", "D"],
+            tableData: [
+              ["1", "Days", "Items", "Quantity", "Amount GH₵"],
+              ["2", "Monday", "", "", ""],
+              ["3", "Tuesday", "", "", ""],
+              ["", "Total", "", "", ""],
+            ],
+            answerTableHeaders: ["", "A", "B", "C", "D"],
+            answerTableData: [
+              ["1", "Days", "Items", "Quantity", "Amount GH₵"],
+              ["2", "Monday", "Exercise books", "4", "60.00"],
+              ["3", "Tuesday", "Pens", "6", "40.00"],
+              ["", "Total", "", "10", "100.00"],
+            ],
+          ),
+          PracticeQuestion(
+            scenario:
+                "Question 2\n\nQuestion: Write a formula in Microsoft Excel to compute Kofi's total amount spent for "
+                "the two days at the stationery shop.\n\nBECE 2025, Paper 2, Question 1(e)(ii)  [2 marks]  |  NaCCA "
+                "indicator B7.2.3.3.1",
+            answer:
+                "1.Step 1: Know where the amounts are: Monday's amount is in cell D2 and Tuesday's amount is in cell "
+                "D3.\n\n2.Step 2: Start with the equals sign: Every Excel formula must begin with = so that Excel "
+                "knows it should calculate.\n\n3.Step 3: Add the two cells: Type the formula =D2+D3 in the Total cell "
+                "of column D and press Enter.\n\n4.Step 4: Check the result: Excel displays 100, which is GH₵ "
+                "100.00.\n\n5.Alternative formula: =SUM(D2:D3) gives the same answer by adding all the values in the "
+                "range D2 to D3.",
+            explanation: "",
+          ),
+        ],
+      ),
+  "Computing JHS1 s3 ss1 - Computer Networks": PracticeModel(
+    audioPath: '',
+    questions: [
+      PracticeQuestion(
+        scenario:
+            "Question 1\n\nScenario: Figure 1 in the exam shows four computer users (labelled I, II, III and IV) "
+            "seated at desks in a school's computer laboratory, each in a different sitting posture. Study the "
+            "figure carefully and use it to answer the questions.\n\nQuestion: The users have been using their "
+            "computers as standalone. State two benefits they will derive when their computers are "
+            "networked.\n\nBECE 2024, Paper 2, Question 1(e)  |  NaCCA indicator B7.3.1.1.3",
+        answer:
+            "Any two of the following benefits are acceptable:\n\n1.Sharing of files: Users can open and copy "
+            "files from one another's computers without using pen drives, which makes group work "
+            "easier.\n\n2.Sharing of hardware: One printer, scanner or storage device can serve every computer in "
+            "the laboratory, so the school does not need to buy one for each computer.\n\n3.Lower cost: Because "
+            "devices and software can be shared, the school spends less money on equipment.\n\n4.Easier "
+            "communication: Users can send messages, e-mails and files to one another quickly within the "
+            "network.\n\n5.Shared Internet connection: A single Internet connection can be shared by all the "
+            "computers on the network.\n\n6.Central storage and backup: Files can be saved on one main computer "
+            "(server), making it easier to back up data and keep it secure.",
+        explanation: "",
+      ),
+      PracticeQuestion(
+        scenario:
+            "Question 2\n\nScenario: Figure 1 in the exam shows four computer users (labelled I, II, III and IV) "
+            "seated at desks in a school's computer laboratory, each in a different sitting posture. Study the "
+            "figure carefully and use it to answer the questions.\n\nQuestion: As a networking consultant, suggest "
+            "two network topologies that could be used to network the computers for the users.\n\nBECE 2024, Paper "
+            "2, Question 1(f)  |  NaCCA indicator B7.3.1.1.1",
+        answer:
+            "A network topology is the way the computers and cables in a network are arranged. Any two of the "
+            "following are acceptable:\n\n1.Star topology: Every computer is connected by its own cable to a "
+            "central hub or switch.\n\n2.Bus topology: All the computers are connected to one main cable called "
+            "the backbone.\n\n3.Ring topology: Each computer is connected to two neighbours, forming a closed "
+            "circle, and data travels round the circle.\n\n4.Mesh topology: Every computer is connected directly "
+            "to many (or all) of the other computers.\n\n5.Hybrid topology: Two or more of the topologies above "
+            "are combined in one network.",
+        explanation: "",
+      ),
+      PracticeQuestion(
+        scenario:
+            "Question 3\n\nQuestion: Computer networks come in several topologies. State two features of the ring "
+            "topology.\n\nBECE 2024, Paper 2, Question 4(a)  |  NaCCA indicator B7.3.1.1.1",
+        answer:
+            "Any two of the following features are acceptable:\n\n1.Circular connection: Each device is connected "
+            "to exactly two other devices, one on each side, so that together they form a closed "
+            "ring.\n\n2.One-way data flow: Data moves round the ring in one direction, passing from one device to "
+            "the next until it reaches the device it is meant for.\n\n3.Each device acts as a repeater: Every "
+            "device receives the signal, strengthens (boosts) it and passes it on, so the signal stays strong "
+            "round the ring.\n\n4.No central device: There is no hub or server controlling the network; all "
+            "devices have equal access.\n\n5.Orderly transmission: Because data follows a fixed path, there are "
+            "few data collisions.\n\n6.Weakness: If one device or one link in the ring breaks, the whole network "
+            "can stop working.",
+        explanation: "",
+      ),
+      PracticeQuestion(
+        scenario:
+            "Question 4\n\nQuestion: Assume that there are four cashiers at the shop, and each of them uses a "
+            "computer which is not networked for their work. Draw a well-labelled diagram to illustrate two "
+            "network topologies that could be used to network the computers.\n\nBECE 2025, Paper 2, Question 1(d)  "
+            "[4 marks]  |  NaCCA indicator B7.3.1.1.1",
+        answer:
+            "Any two of the labelled diagrams below are acceptable. In the exam, draw the diagrams neatly with a "
+            "pencil and label every part.\n\n(i) Star topology\n\n![star "
+            "topology](assets/images/Computing/bece/star_topology.png)\n\n1.Labels to show: Central hub or switch, "
+            "cables (links), and Computers 1 to 4 (one for each cashier).\n\n2.How it works: Each cashier's "
+            "computer has its own cable to the hub or switch. If one cable fails, only that computer is "
+            "affected.\n\n(ii) Bus topology\n\n![bus "
+            "topology](assets/images/Computing/bece/bus_topology.png)\n\n1.Labels to show: The backbone (main "
+            "cable), a terminator at each end, drop cables, and Computers 1 to 4.\n\n2.How it works: All the "
+            "computers share one main cable. Data sent by one computer travels along the backbone to all the "
+            "others.\n\n(iii) Ring topology\n\n![ring "
+            "topology](assets/images/Computing/bece/ring_topology.png)\n\n1.Labels to show: Computers 1 to 4 "
+            "joined in a closed loop by cables, with an arrow showing the direction of data flow.\n\n2.How it "
+            "works: Each computer is linked to the next, forming a circle. Data passes from one computer to the "
+            "next until it reaches its destination.",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS1 s3 ss3 - Information Security": PracticeModel(
+    audioPath: '',
+    questions: [
+      PracticeQuestion(
+        scenario:
+            "Question 1\n\nQuestion: Outline two of the key principles governing information security.\n\nBECE 2025, "
+            "Paper 2, Question 4(c)  [2 marks]  |  NaCCA indicator B7.3.3.1.1",
+        answer:
+            "The three key principles (often called the CIA triad) are listed below. Any two are "
+            "acceptable:\n\n1.Confidentiality: Information should be seen only by the people who are allowed to "
+            "see it. For example, a student's examination results should be viewed only by the student, parents "
+            "and teachers. Passwords and encryption help to keep information confidential.\n\n2.Integrity: "
+            "Information must stay accurate and complete, and must not be changed by anyone who is not "
+            "authorised. For example, no one should be able to secretly change a student's score in the school "
+            "records.\n\n3.Availability: Information and systems must be ready for use whenever authorised people "
+            "need them. For example, a school's results portal should be working when parents want to check "
+            "results. Backups and good maintenance support availability.",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS1 s4 ss2 - Algorithm": PracticeModel(
+    audioPath: '',
+    questions: [
+      PracticeQuestion(
+        scenario:
+            "Question 1\n\nQuestion: How would you describe the term decomposition in programming to a friend who "
+            "was not in class when it was taught?\n\nBECE 2024, Paper 2, Question 5(b)  |  NaCCA indicator "
+            "B7.4.2.1.1",
+        answer:
+            "1.Meaning: Decomposition means breaking a large or complicated problem into smaller, simpler parts "
+            "that are easier to understand and solve.\n\n2.An everyday example: Organising a school sports day is "
+            "a big task. It becomes manageable when it is broken into smaller jobs: preparing the field, "
+            "registering athletes, arranging prizes and organising refreshments. Each smaller job can be handled "
+            "separately.\n\n3.How it is used in programming: A large program is divided into smaller sections "
+            "called modules, functions or procedures. Each section does one job, such as collecting input, doing "
+            "a calculation or displaying results.\n\n4.Benefit 1: Easier to write: Programmers can focus on one "
+            "small part at a time, and different team members can work on different parts at the same "
+            "time.\n\n5.Benefit 2: Easier to test and fix: Each part can be tested on its own, so errors are found "
+            "and corrected more quickly.\n\n6.Benefit 3: Easier to maintain and reuse: A part can be updated "
+            "without changing the whole program, and useful parts can be reused in other programs.",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS1 s4 ss3 - Robotics": PracticeModel(
+    audioPath: '',
+    questions: [
+      PracticeQuestion(
+        scenario:
+            "Question 1\n\nQuestion: In the real-world environment, outline two applications of robotics in each "
+            "of the following areas: (i) Education; (ii) Transportation.\n\nBECE 2025, Paper 2, Question 5(b)  [4 "
+            "marks]  |  NaCCA indicator B7.4.3.1.1",
+        answer:
+            "(i) Education (any two)\n\n1.Robot teaching assistants: Robots can help teach groups of learners of a "
+            "particular age, for example by reading stories, asking questions or demonstrating "
+            "lessons.\n\n2.One-on-one tutoring: A robot can give a single learner personal attention, repeating "
+            "explanations as many times as the learner needs.\n\n3.Teaching coding and STEM: Programmable robot "
+            "kits help learners understand programming, science and engineering by building and controlling real "
+            "machines.\n\n4.Assessment support: Robots can help administer quizzes and record learners' "
+            "answers.\n\n5.Dangerous demonstrations: Robots can carry out hazardous science experiments while "
+            "learners watch safely.\n\n6.Remote attendance: A telepresence robot allows a sick learner at home to "
+            "see, hear and take part in lessons in the classroom.\n\n(ii) Transportation (any two)\n\n1.Self-driving "
+            "(autonomous) vehicles: Cars and buses that use sensors and computers to drive themselves without a "
+            "human driver.\n\n2.Drones: Flying robots used to deliver parcels and medical supplies, such as "
+            "delivering blood and vaccines to remote health centres.\n\n3.Traffic control robots: Robotic traffic "
+            "wardens and smart traffic lights that direct vehicles at busy junctions.\n\n4.Automated ticketing: "
+            "Robotic machines that sell and check tickets at stations and airports.\n\n5.Delivery robots: Small "
+            "wheeled robots that carry goods along pavements to customers.\n\n6.Driverless trains: Trains on some "
+            "metro lines run automatically without a driver.",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS2 s1 ss1 - Components of Computers and Computer Systems":
+      PracticeModel(
+        audioPath: '',
+        questions: [
+          PracticeQuestion(
+            scenario:
+                "Question 1\n\n![qr code](assets/images/Computing/bece/qr_code.png)\n\nFigure 2\n\nQuestion: Study Figure "
+                "2 carefully. Write the name of the image shown in Figure 2.\n\nBECE 2024, Paper 2, Question 2(b)  |  "
+                "NaCCA indicator B8.1.1.1.2",
+            answer:
+                "1.Name: The image is a QR code, which stands for Quick Response code.\n\n2.How to recognise it: It is "
+                "a square made of small black and white blocks, with three larger squares at three of its corners. "
+                "These corner squares help a scanner find and read the code.\n\n3.What it does: It stores information "
+                "such as a website address, text, a phone number or payment details, which a device can read quickly.",
+            explanation: "",
+          ),
+          PracticeQuestion(
+            scenario:
+                "Question 2\n\nQuestion: Describe to your colleagues how the image shown in Figure 2 is accessed for "
+                "information.\n\nBECE 2024, Paper 2, Question 2(c)  |  NaCCA indicator B8.1.1.1.2",
+            answer:
+                "1.Step 1: Get a suitable device: Use a smartphone or tablet that has a camera.\n\n2.Step 2: Open a QR "
+                "code reader: Open the phone's camera app (most modern phones read QR codes automatically) or a QR "
+                "code scanner app.\n\n3.Step 3: Point the camera at the code: Hold the device steady so that the whole "
+                "QR code appears clearly inside the camera frame.\n\n4.Step 4: Let the app decode it: The app detects "
+                "the code and translates (decodes) the black and white pattern into the stored information.\n\n5.Step "
+                "5: View the information: A notification or link appears on the screen. Tap it to open the website, "
+                "read the text or carry out the action stored in the code.",
+            explanation: "",
+          ),
+          PracticeQuestion(
+            scenario:
+                "Question 3\n\nQuestion: Most companies use data entry devices that capture machine-readable data "
+                "directly into the computer system without using the keyboard. List three of such data entry "
+                "devices.\n\nBECE 2025, Paper 2, Question 2(b)  [3 marks]  |  NaCCA indicator B8.1.1.1.2",
+            answer:
+                "Any three of the following are acceptable:\n\n1.Barcode reader (scanner): Reads the black and white "
+                "stripes printed on goods, for example at supermarket checkouts.\n\n2.QR code reader: Reads square "
+                "Quick Response codes to capture links, payment details or other data.\n\n3.Optical Mark Reader (OMR): "
+                "Reads pencil marks on answer sheets, such as BECE objective answer sheets.\n\n4.Optical Character "
+                "Reader (OCR): Reads printed or typed text from paper and turns it into editable text.\n\n5.Magnetic "
+                "Ink Character Reader (MICR): Reads the special magnetic numbers printed at the bottom of bank "
+                "cheques.\n\n6.Magnetic card reader: Reads data stored on the magnetic strip of bank cards and ID "
+                "cards.\n\n7.Radio Frequency Identification (RFID) reader: Reads data from RFID tags using radio "
+                "waves, for example on access cards and toll tags.\n\n8.Biometric scanner: Captures fingerprints, "
+                "faces or eye patterns to identify people.\n\n9.Graphic tablet: Captures drawings and handwriting made "
+                "with a special pen.\n\n10.Microphone with speech recognition: Captures spoken words and changes them "
+                "into text.",
+            explanation: "",
+          ),
+          PracticeQuestion(
+            scenario:
+                "Question 4\n\nQuestion: A student is planning to compress a file on a computer so that it can be sent "
+                "to a friend through e-mail. Suggest two techniques that can be used to compress the file.\n\nBECE "
+                "2025, Paper 2, Question 2(c)  [2 marks]  |  NaCCA indicator B8.1.1.2.2",
+            answer:
+                "1.Lossless compression: The file is made smaller without losing any data. When it is opened "
+                "(decompressed), it is exactly the same as the original. This is used for documents, spreadsheets "
+                "and programs. Example: putting files into a ZIP folder (right-click the file, then choose Send to, "
+                "then Compressed (zipped) folder).\n\n2.Lossy compression: The file is made much smaller by "
+                "permanently removing some details that people hardly notice. The quality reduces slightly. This is "
+                "used for pictures, audio and video. Examples: saving a photo as a JPEG or a song as an MP3.",
+            explanation: "",
+          ),
+        ],
+      ),
+  "Computing JHS2 s1 ss3 - Health and Safety in the Use of ICT Tools":
+      PracticeModel(
+        audioPath: '',
+        questions: [
+          PracticeQuestion(
+            scenario:
+                "Question 1\n\nScenario: Figure 1 in the exam shows four computer users (labelled I, II, III and IV) "
+                "seated at desks in a school's computer laboratory, each in a different sitting posture. Study the "
+                "figure carefully and use it to answer the questions.\n\nQuestion: Which of the users has assumed the "
+                "correct sitting posture?\n\nBECE 2024, Paper 2, Question 1(a)  |  NaCCA indicator B8.1.3.1.1",
+            answer:
+                "1.Answer: User IV has assumed the correct sitting posture.\n\n2.Reason 1: Straight, supported back: "
+                "User IV sits upright with the back resting against the backrest of the chair, not slouching or "
+                "leaning forward.\n\n3.Reason 2: Head and eyes level: The head is upright and the eyes are level with "
+                "(or slightly above) the top of the screen, so the neck is not bent.\n\n4.Reason 3: Feet and arms "
+                "correctly placed: The feet rest flat on the floor, the knees are bent at about a right angle, and "
+                "the forearms are level with the keyboard.\n\n5.Why the others are wrong: The other users show poor "
+                "postures such as bending forward, leaning too far back or sitting too close to the screen. These "
+                "can cause back pain, neck pain and eye strain.",
+            explanation: "",
+          ),
+        ],
+      ),
+  "Computing JHS2 s2 ss1 - Introduction to Word Processing": PracticeModel(
+    audioPath: '',
+    questions: [
+      PracticeQuestion(
+        scenario:
+            "Question 1\n\nScenario: The head teacher of ABC JHS bought the following items for the school: 10 "
+            "footballs for GH₵ 2,000.00, 20 notebooks for GH₵ 400.00, 50 pens for GH₵ 250.00, 8 registers for "
+            "GH₵ 240.00 and 2 laptop computers for GH₵ 7,000.00.\n\nQuestion: How many columns and rows are needed "
+            "to create a table for the head teacher's items bought, including ABC JHS as heading for the table, "
+            "without the serial numbers of the items?\n\nBECE 2024, Paper 2, Question 3(a)(i)  |  NaCCA indicator "
+            "B8.2.1.1.1",
+        answer:
+            "1.Step 1: Decide the columns: Each item has three pieces of information: the item name, the "
+            "quantity and the amount. So 3 columns are needed (Item, Quantity, Amount).\n\n2.Step 2: Count the "
+            "rows: 1 row for the heading ABC JHS + 1 row for the column titles + 5 rows for the 5 items = 7 "
+            "rows.\n\n3.Answer: 3 columns and 7 rows.\n\nThe table will look like this:\n\nABC JHS",
+        explanation:
+            "4.Alternative (also accepted): If the items are arranged across the page instead, 6 columns (a "
+            "label column plus one per item) and 4 rows (heading, item names, quantities, amounts) can be used.",
+        answerTableHeaders: ["Item", "Quantity", "Amount (GH₵)"],
+        answerTableData: [
+          ["Footballs", "10", "2,000.00"],
+          ["Notebooks", "20", "400.00"],
+          ["Pens", "50", "250.00"],
+          ["Registers", "8", "240.00"],
+          ["Laptop computers", "2", "7,000.00"],
+        ],
+      ),
+      PracticeQuestion(
+        scenario:
+            "Question 2\n\nQuestion: Outline the steps to be followed to create the table mentioned in 3(a)(i) "
+            "using Microsoft Word.\n\nBECE 2024, Paper 2, Question 3(a)(ii)  |  NaCCA indicator B8.2.1.1.1",
+        answer:
+            "Method 1: Insert Table\n\n1.Step 1: Open Microsoft Word and create a new blank document.\n\n2.Step 2: "
+            "Click the Insert tab, then click the Table button in the Tables group.\n\n3.Step 3: Click Insert "
+            "Table. In the dialogue box, type 3 for the number of columns and 7 for the number of rows, then "
+            "click OK. (Alternatively, drag across the grid to highlight 3 columns by 7 rows and click.)\n\n4.Step "
+            "4: Select the three cells of the first row and click Merge Cells on the Layout tab, then type the "
+            "heading ABC JHS and centre it.\n\n5.Step 5: In the second row, type the column titles: Item, Quantity "
+            "and Amount.\n\n6.Step 6: Type each item with its quantity and amount in the remaining five "
+            "rows.\n\n7.Step 7: Save the document.\n\nMethod 2: Draw Table\n\n1.Step 1: Click the Insert tab, then the "
+            "Table button, then Draw Table.\n\n2.Step 2: Use the pencil pointer to draw the outer border of the "
+            "table.\n\n3.Step 3: Draw lines inside the border to create 3 columns and 7 rows.\n\n4.Step 4: Press Esc "
+            "to stop drawing, then type the heading and the items into the cells.",
+        explanation: "",
+      ),
+      PracticeQuestion(
+        scenario:
+            "Question 3\n\nQuestion: Outline the steps on how to make the word Computing in a Word processing "
+            "document a hyperlink to the website address www.waecgh.org.\n\nBECE 2025, Paper 2, Question 3(a)  [3 "
+            "marks]  |  NaCCA indicator B8.2.1.1.1",
+        answer:
+            "Method 1: Using the right-click menu\n\n1.Step 1: Select the word: Double-click the word Computing in "
+            "the document to highlight it.\n\n2.Step 2: Right-click: Right-click on the highlighted word.\n\n3.Step "
+            "3: Choose Link: Click Link (called Hyperlink in older versions) from the menu that appears. The "
+            "Insert Hyperlink dialogue box opens.\n\n4.Step 4: Check the display text: Make sure the word "
+            "Computing appears in the Text to display box.\n\n5.Step 5: Enter the address: Type www.waecgh.org in "
+            "the Address box.\n\n6.Step 6: Confirm: Click OK. The word Computing turns blue and underlined, "
+            "showing it is now a hyperlink.\n\nMethod 2: Using the keyboard shortcut or Insert tab\n\n1.Step 1: "
+            "Select the word Computing.\n\n2.Step 2: Press Ctrl + K (Windows) or Command + K (Mac), or click "
+            "Insert, then Link.\n\n3.Step 3: Type www.waecgh.org in the Address box.\n\n4.Step 4: Click OK.",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS2 s2 ss2 - Introduction to Presentation": PracticeModel(
+    audioPath: '',
+    questions: [
+      PracticeQuestion(
+        scenario:
+            "Question 1\n\nQuestion: In designing a presentation, shapes allow the user to create complex objects "
+            "on the slide. List two categories in which objects found under the shape tool of Microsoft "
+            "PowerPoint are grouped.\n\nBECE 2025, Paper 2, Question 3(b)  [2 marks]  |  NaCCA indicator B8.2.2.1.2",
+        answer:
+            "Click the Insert tab, then Shapes, to see the categories. Any two of the following are "
+            "acceptable:\n\n1.Lines: Straight lines, arrows, curves and freeform lines.\n\n2.Rectangles: Squares and "
+            "rectangles, including those with rounded or cut corners.\n\n3.Basic Shapes: Circles, triangles, "
+            "hearts, smiley faces and similar shapes.\n\n4.Block Arrows: Thick arrows pointing in different "
+            "directions.\n\n5.Equation Shapes: Plus, minus, multiply, divide and equal signs.\n\n6.Flowchart: "
+            "Symbols used to draw flowcharts, such as process, decision and terminator.\n\n7.Stars and Banners: "
+            "Star shapes, ribbons and scrolls.\n\n8.Callouts: Speech and thought bubbles for adding "
+            "comments.\n\n9.Action Buttons: Buttons such as Next and Back that perform an action when clicked "
+            "during a slide show.",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS2 s2 ss3 - Introduction to Desktop Publishing": PracticeModel(
+    audioPath: '',
+    questions: [
+      PracticeQuestion(
+        scenario:
+            "Question 1\n\nQuestion: State one feature of Microsoft Publisher.\n\nBECE 2024, Paper 2, Question 3(c)  "
+            "|  NaCCA indicator B8.2.3.1.1",
+        answer:
+            "Any one of the following features is acceptable:\n\n1.Ready-made templates: Publisher has many "
+            "built-in templates for flyers, brochures, cards, calendars and newsletters, so users can start "
+            "quickly.\n\n2.Professional publications: It allows users to design attractive printed materials such "
+            "as brochures, flyers, posters and newsletters.\n\n3.Inserting objects: Users can insert pictures, "
+            "text boxes, tables, shapes, charts and WordArt anywhere on the page.\n\n4.Layout guides: Margin "
+            "guides, ruler guides and grid guides help users line up text and pictures neatly.\n\n5.Master pages: "
+            "A master page lets users apply the same design (such as a logo or page number) to every page at "
+            "once.\n\n6.Columns and linked text boxes: Text can be arranged in columns and can flow from one text "
+            "box to another, as in newspapers.\n\n7.Colour schemes and fonts: Users can change page colours, font "
+            "styles and backgrounds to match a theme.",
+        explanation: "",
+      ),
+      PracticeQuestion(
+        scenario:
+            "Question 2\n\nQuestion: A Microsoft Publisher assignment requires that texts are written over an "
+            "image on a flyer. Outline the steps to accomplish the assignment.\n\nBECE 2025, Paper 2, Question "
+            "3(c)  [4 marks]  |  NaCCA indicator B8.2.3.1.6",
+        answer:
+            "Method 1: Using a text box\n\n1.Step 1: Insert the image: Click the Insert tab, then Pictures, choose "
+            "the image and place it on the flyer.\n\n2.Step 2: Insert a text box: Click Insert, then Draw Text "
+            "Box, and drag on top of the image to create the box.\n\n3.Step 3: Type the text: Click inside the "
+            "text box and type the words for the flyer.\n\n4.Step 4: Make the box see-through: Select the text "
+            "box, then on the Format (Drawing Tools) tab set Shape Fill to No Fill and Shape Outline to No "
+            "Outline, so the picture shows behind the words.\n\n5.Step 5: Format the text: Change the font, size "
+            "and colour so the text stands out clearly against the image.\n\n6.Step 6: Arrange the layers: If the "
+            "text disappears behind the picture, select the text box and click Bring Forward (or select the "
+            "picture and click Send Backward).\n\nMethod 2: Using a shape\n\n1.Step 1: Insert the image on the "
+            "flyer.\n\n2.Step 2: Click Insert, then Shapes, and draw a shape over the image.\n\n3.Step 3: "
+            "Right-click the shape, choose Add Text and type the words.\n\n4.Step 4: Format the shape (fill and "
+            "outline) and the text so it looks attractive.",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS2 s2 ss4 - Introduction to Electronic Spreadsheet":
+      PracticeModel(
+        audioPath: '',
+        questions: [
+          PracticeQuestion(
+            scenario:
+                "Question 1\n\nScenario: Study the Microsoft Excel worksheet below carefully and use it to answer the "
+                "question that follows.\n\nQuestion: Write a function in Microsoft Excel to determine the lowest "
+                "termly score for Kofi Malik.\n\nBECE 2024, Paper 2, Question 3(d)  |  NaCCA indicator B8.2.4.1.1",
+            answer:
+                "1.Step 1: Find Kofi Malik's termly scores: His scores for Term 1, Term 2 and Term 3 are in cells "
+                "B2, C2 and D2 (84, 75 and 88). Cell E2 is the total, so it must not be included.\n\n2.Step 2: Choose "
+                "the right function: The MIN function returns the smallest value in a group of cells.\n\n3.Step 3: "
+                "Write the function: Type =MIN(B2:D2) in an empty cell and press Enter.\n\n4.Alternative: =MIN(B2, C2, "
+                "D2) gives the same result by listing the cells one by one.\n\n5.Result: Excel returns 75, which is "
+                "Kofi Malik's lowest termly score (Term 2).",
+            explanation: "",
+            tableHeaders: ["", "A", "B", "C", "D", "E"],
+            tableData: [
+              ["1", "NAME OF STUDENT", "TERM 1", "TERM 2", "TERM 3", "TOTAL"],
+              ["2", "Kofi Malik", "84", "75", "88", "247"],
+              ["3", "Ama Ghana", "85", "74", "86", "245"],
+            ],
+          ),
+        ],
+      ),
+  "Computing JHS2 s3 ss1 - Computer Networks": PracticeModel(
+    audioPath: '',
+    questions: [
+      PracticeQuestion(
+        scenario:
+            "Question 1\n\nQuestion: State one of the data communication models for networks.\n\nBECE 2025, Paper 2, "
+            "Question 4(a)  [2 marks]  |  NaCCA indicator B8.3.1.1.1",
+        answer:
+            "Any one of the following is acceptable:\n\n1.OSI model (Open Systems Interconnection Reference "
+            "Model): A model that divides network communication into seven layers: Physical, Data Link, Network, "
+            "Transport, Session, Presentation and Application. It helps devices from different makers "
+            "communicate.\n\n2.TCP/IP model (Transmission Control Protocol/Internet Protocol): The model the "
+            "Internet actually uses. It has four layers: Network Access (Link), Internet, Transport and "
+            "Application.\n\n3.Basic data communication model: A simple model made up of five parts: the sender "
+            "(source), the message, the transmission medium, the receiver (destination) and the protocol (set of "
+            "rules).",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS2 s3 ss2 - Internet and Social Media": PracticeModel(
+    audioPath: '',
+    questions: [
+      PracticeQuestion(
+        scenario:
+            "Question 1\n\nQuestion: Social media sites were created for friendships, learning, entertainment and "
+            "other purposes. List two of the sites used for video-sharing.\n\nBECE 2025, Paper 2, Question 4(b)  "
+            "[2 marks]  |  NaCCA indicator B8.3.2.1.1",
+        answer:
+            "Any two of the following are acceptable:\n\n1.YouTube: The most widely used site for uploading, "
+            "watching and sharing videos.\n\n2.Facebook Live: Allows users to stream live video to their friends "
+            "and followers on Facebook.\n\n3.Vimeo: A video-sharing site often used for high-quality and "
+            "professional videos.\n\n4.TikTok: An app for creating and sharing short videos.\n\n5.Periscope: A live "
+            "video-streaming app that was linked to Twitter (now X).\n\n6.Instagram Reels: A feature of Instagram "
+            "for sharing short videos.",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS2 s3 ss4 - Web Technologies": PracticeModel(
+    audioPath: '',
+    questions: [
+      PracticeQuestion(
+        scenario:
+            "Question 1\n\nQuestion: Describe how the following search techniques are used to search for "
+            "information on the Internet: (i) AND; (ii) NOT.\n\nBECE 2025, Paper 2, Question 4(d)  [6 marks]  |  "
+            "NaCCA indicator B8.3.4.1.1",
+        answer:
+            "(i) AND\n\n1.What it does: AND tells the search engine to show only web pages that contain all the "
+            "keywords typed.\n\n2.How to use it: Type the keywords with the word AND (in capital letters) between "
+            "them.\n\n3.Example: Searching Ghana AND tourism shows only pages that mention both Ghana and "
+            "tourism.\n\n4.Effect: It narrows the search, giving fewer but more relevant results.\n\n(ii) "
+            "NOT\n\n1.What it does: NOT tells the search engine to leave out (exclude) pages that contain a "
+            "particular keyword.\n\n2.How to use it: Type the main keyword, then NOT, then the word you do not "
+            "want. In many search engines such as Google, a minus sign is used instead, for example jaguar "
+            "-car.\n\n3.Example: Searching jaguar NOT car shows pages about the jaguar animal but removes pages "
+            "about Jaguar cars.\n\n4.Effect: It removes unwanted results so the user finds the right information "
+            "faster.",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS2 s4 ss2 - Algorithm": PracticeModel(
+    audioPath: '',
+    questions: [
+      PracticeQuestion(
+        scenario:
+            "Question 1\n\nQuestion: In computer operation, expressions are evaluated using operator precedence "
+            "approach. Follow the approach and evaluate the expression: (1 + 3) * 5 + 7\n\nBECE 2024, Paper 2, "
+            "Question 5(a)  |  NaCCA indicator B8.4.2.1.1",
+        answer:
+            "1.Rule to follow (BODMAS): Work out Brackets first, then Orders (powers), then Division and "
+            "Multiplication (from left to right), and finally Addition and Subtraction (from left to "
+            "right).\n\n2.Step 1: Brackets: (1 + 3) = 4. The expression becomes 4 * 5 + 7.\n\n3.Step 2: "
+            "Multiplication: 4 * 5 = 20. The expression becomes 20 + 7.\n\n4.Step 3: Addition: 20 + 7 = 27.\n\n "
+            "Final answer: (1 + 3) * 5 + 7 = 27 ",
+        explanation: "",
+      ),
+      PracticeQuestion(
+        scenario:
+            "Question 2\n\nScenario: As a computing student, you are to program a robot to assist your colleagues "
+            "to buy stationery from a shop. The sequence of activities undertaken to buy the stationery at the "
+            "shop is as follows: Go to the stationery shop; Select the needed stationery; Check the price of the "
+            "selected stationery; Go to the cash counter; Pay money to the cashier; Take the stationery along; "
+            "Leave the shop.\n\nQuestion: Draw a flowchart using the given sequence of activities.\n\nBECE 2025, "
+            "Paper 2, Question 1(a)  [10 marks]  |  NaCCA indicator B8.4.2.1.2",
+        answer:
+            "1.Step 1: Know the symbols: Use an oval (terminator) for Start and Stop, a rectangle (process) for "
+            "actions, a diamond (decision) for a question with Yes and No answers, a parallelogram "
+            "(input/output) for paying money, and arrows (flow lines) to show the order.\n\n2.Step 2: Turn 'check "
+            "the price' into a decision: Checking the price is a question: \"Is the price acceptable?\" If No, the "
+            "arrow goes back to select other stationery. If Yes, the arrow continues to the cash "
+            "counter.\n\n3.Step 3: Draw the flowchart from top to bottom: Connect each symbol with an arrow in the "
+            "order of the activities.\n\n![stationery "
+            "flowchart](assets/images/Computing/bece/stationery_flowchart.png)",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS2 s4 ss3 - Robotics": PracticeModel(
+    audioPath: '',
+    questions: [
+      PracticeQuestion(
+        scenario:
+            "Question 1\n\nQuestion: A school's robotic club is to construct a robot to be shown during a robotic "
+            "exhibition organised by the District Education Office. List two components of the robot to be "
+            "constructed.\n\nBECE 2025, Paper 2, Question 5(c)  [2 marks]  |  NaCCA indicator B8.4.3.1.1",
+        answer:
+            "Any two of the following are acceptable:\n\n1.Controller: The \"brain\" of the robot. It is a small "
+            "computer that runs the program and tells the other parts what to do.\n\n2.Sensors: Parts that collect "
+            "information from the surroundings, such as light, distance, touch or temperature.\n\n3.Actuators: "
+            "Parts that make the robot move or act, such as grippers, pistons, wheels and gears.\n\n4.Motors: "
+            "Devices that turn electrical energy into movement to drive the wheels and arms.\n\n5.Power supply: "
+            "Batteries or another energy source that power the robot.\n\n6.Software (program): The set of "
+            "instructions that controls how the robot behaves.\n\n7.Body (frame): The structure that holds all the "
+            "other parts together.",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS2 s4 ss4 - Artificial Intelligence": PracticeModel(
+    audioPath: '',
+    questions: [
+      PracticeQuestion(
+        scenario:
+            "Question 1\n\nQuestion: Artificial Intelligence is the ability of a computer or computer-controlled "
+            "robots to perform tasks like human beings. List two abilities that make computers or "
+            "computer-controlled robots intelligent.\n\nBECE 2025, Paper 2, Question 5(d)  [2 marks]  |  NaCCA "
+            "indicator B8.4.4.1.1",
+        answer:
+            "Any two of the following are acceptable:\n\n1.Reasoning (thinking): Using known facts to work out "
+            "answers and draw conclusions.\n\n2.Learning: Improving performance by learning from data and past "
+            "experience.\n\n3.Decision-making: Choosing the best action from several possible "
+            "options.\n\n4.Problem-solving: Finding ways to solve new problems.\n\n5.Understanding meaning: Working "
+            "out the meaning of words, sentences and situations.\n\n6.Speech or voice recognition: Understanding "
+            "spoken language.\n\n7.Facial recognition: Identifying people from their faces.\n\n8.Gesture "
+            "recognition: Understanding hand and body movements.",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS3 s1 ss1 - Components of Computers and Computer Systems":
+      PracticeModel(
+        audioPath: '',
+        questions: [
+          PracticeQuestion(
+            scenario:
+                "Question 1\n\nQuestion: Explain the concept of perceptual computing to colleagues in the computing "
+                "club.\n\nBECE 2025, Paper 2, Question 2(a)  [3 marks]  |  NaCCA indicator B9.1.1.1.2",
+            answer:
+                "1.Meaning: Perceptual computing is technology that allows computers and other devices to sense, "
+                "understand and respond to people in natural ways, the way humans perceive one another, instead of "
+                "relying only on the keyboard and mouse.\n\n2.How it works: The device uses sensors and input devices "
+                "such as cameras, depth sensors and microphones to detect what the user is doing, and software "
+                "interprets that information.\n\n3.What it can recognise: It can recognise speech, hand gestures, "
+                "facial expressions, eye movement and body movement.\n\n4.Examples: Unlocking a phone with face "
+                "recognition, giving voice commands to a virtual assistant, and controlling a game by moving the "
+                "body in front of a camera.\n\n5.Benefit: It makes using computers easier and more natural, and helps "
+                "people with disabilities interact with devices.",
+            explanation: "",
+          ),
+        ],
+      ),
+  "Computing JHS3 s2 ss2 - Introduction to Presentation": PracticeModel(
+    audioPath: '',
+    questions: [
+      PracticeQuestion(
+        scenario:
+            "Question 1\n\nQuestion: The file size of a presentation created by a student is too large to be sent "
+            "through e-mail to a friend. Suggest one possible reason for the large file size.\n\nBECE 2024, Paper "
+            "2, Question 3(b)  |  NaCCA indicator B9.2.2.1.3",
+        answer:
+            "1.Main reason: The presentation contains many large media files, or media files of very high "
+            "quality (resolution).\n\n2.High-resolution images: Large, detailed photographs take up a lot of "
+            "storage space, especially if many are inserted.\n\n3.Videos: Video clips embedded in the slides are "
+            "usually the biggest contributors to file size.\n\n4.Audio: Embedded music, narration and sound "
+            "effects add to the size.\n\n5.Other graphics: Many animations, large charts and other graphics also "
+            "increase the size.\n\n6.Tip: Compressing the pictures (Picture Format, then Compress Pictures) or "
+            "linking to videos instead of embedding them makes the file smaller.",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS3 s2 ss4 - Introduction to Electronic Spreadsheet":
+      PracticeModel(
+        audioPath: '',
+        questions: [
+          PracticeQuestion(
+            scenario:
+                "Question 1\n\nScenario: Figure 1 in the exam shows four computer users (labelled I, II, III and IV) "
+                "seated at desks in a school's computer laboratory, each in a different sitting posture. Study the "
+                "figure carefully and use it to answer the questions.\n\nQuestion: The users were to type a report "
+                "using Microsoft Word to be presented in class. User I typed 10 pages within 3 hours, User II typed "
+                "8 pages within 4 hours, User III typed 5 pages within 6 hours and User IV typed 6 pages within 2 "
+                "hours. Suggest two Microsoft Excel chart types that will be most appropriate to show the "
+                "relationship between the number of pages each user typed and the time spent in typing.\n\nBECE 2024, "
+                "Paper 2, Question 1(d)  |  NaCCA indicator B9.2.4.1.3",
+            answer:
+                "Any two of the following are acceptable:\n\n1.Scatter (XY) chart: This is the best choice for showing "
+                "a relationship between two sets of numbers. Each user is plotted as a point, with hours on one axis "
+                "and pages on the other.\n\n2.Column chart (clustered column): Vertical bars placed side by side for "
+                "each user, one bar for pages and one for hours, make comparison easy.\n\n3.Bar chart: Like a column "
+                "chart, but with horizontal bars.\n\n4.Line chart: Points joined by lines show how pages and hours "
+                "change from one user to the next.",
+            explanation: "",
+          ),
+        ],
+      ),
+  "Computing JHS3 s3 ss1 - Computer Networks": PracticeModel(
+    audioPath: '',
+    questions: [
+      PracticeQuestion(
+        scenario:
+            "Question 1\n\nScenario: As a computing student, you are to program a robot to assist your colleagues "
+            "to buy stationery from a shop. The sequence of activities undertaken to buy the stationery at the "
+            "shop is as follows: Go to the stationery shop; Select the needed stationery; Check the price of the "
+            "selected stationery; Go to the cash counter; Pay money to the cashier; Take the stationery along; "
+            "Leave the shop.\n\nQuestion: Suggest three modes of payment the students could use to pay the "
+            "cashier.\n\nBECE 2025, Paper 2, Question 1(b)  [3 marks]  |  NaCCA indicator B9.3.1.1.1",
+        answer:
+            "Any three of the following are acceptable:\n\n1.Cash: Paying with physical notes and coins.\n\n2.Mobile "
+            "money (electronic transfer): Paying from a mobile phone wallet, for example MTN MoMo, Telecel Cash "
+            "or AirtelTigo Money.\n\n3.Transaction cards: Paying with a debit card, credit card or prepaid card "
+            "such as Visa or Mastercard.\n\n4.QR code payment: Scanning the shop's QR code with a phone to "
+            "pay.\n\n5.GhanaPay (GH Pay): Paying through the GhanaPay mobile money service offered by "
+            "banks.\n\n6.Bank transfer: Moving money from the buyer's bank account to the shop's "
+            "account.\n\n7.Cheque: A written order instructing a bank to pay the shop.\n\n8.Payment voucher or "
+            "coupon: A document or ticket that can be exchanged for goods.\n\n9.Cryptocurrency: Digital currency "
+            "such as Bitcoin, where it is accepted.",
+        explanation: "",
+      ),
+      PracticeQuestion(
+        scenario:
+            "Question 2\n\nQuestion: Describe one of the modes of payment suggested in 1(b).\n\nBECE 2025, Paper 2, "
+            "Question 1(c)  [3 marks]  |  NaCCA indicator B9.3.1.1.1",
+        answer:
+            "Describe any one. Sample descriptions are given below.\n\nSample 1: Mobile money\n\n1.Meaning: Mobile "
+            "money is a way of paying for goods and services using a mobile phone instead of physical "
+            "cash.\n\n2.How it works: The buyer dials a short code or opens the mobile money app, enters the "
+            "shop's merchant number and the amount, then confirms with a secret PIN. Money moves from the "
+            "buyer's mobile wallet to the shop's wallet.\n\n3.Confirmation: Both the buyer and the cashier receive "
+            "a text message confirming the payment.\n\n4.Examples: MTN MoMo, Telecel Cash and AirtelTigo "
+            "Money.\n\nSample 2: Cash\n\n1.Meaning: Cash payment is paying with physical money in the form of notes "
+            "and coins.\n\n2.How it works: The buyer hands the money to the cashier, who counts it and gives back "
+            "change if necessary.\n\n3.Feature: Payment is immediate and does not need a phone, card or network "
+            "connection.\n\nSample 3: Transaction card\n\n1.Meaning: A plastic card (debit, credit or prepaid) "
+            "linked to a bank account or credit line.\n\n2.How it works: The cashier inserts, swipes or taps the "
+            "card on a point-of-sale (POS) machine and the buyer enters a PIN. The amount is taken from the "
+            "account.",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS3 s3 ss2 - Internet and Social Media": PracticeModel(
+    audioPath: '',
+    questions: [
+      PracticeQuestion(
+        scenario:
+            "Question 1\n\nQuestion: Abu, the leader of a class, does not understand how to use the Forward all "
+            "feature in an e-mail to send a message to everyone in the class. Explain to Abu what Forward all "
+            "means.\n\nBECE 2024, Paper 2, Question 4(b)  |  NaCCA indicator B9.3.2.1.1",
+        answer:
+            "1.Meaning: Forwarding means sending an e-mail that you have received on to other people. Forward "
+            "all means sending that message, together with any attachments, to everyone in a chosen group (for "
+            "example, the whole class) at once.\n\n2.What is sent: The original message is passed on exactly as it "
+            "was received, including all its attachments. Abu can also add his own note at the top.\n\n3.How to do "
+            "it: Open the e-mail, click Forward, type all the class members' addresses (or a class group "
+            "address) in the To box, add a short note if needed, and click Send.\n\n4.Difference from Reply all: "
+            "Reply all sends a response only to the people who were already on the original e-mail. Forward "
+            "sends the message to new people who did not receive it.\n\n5.Why it is useful: It saves time because "
+            "Abu does not need to retype or copy the message for each classmate.",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS3 s3 ss4 - Web Technologies": PracticeModel(
+    audioPath: '',
+    questions: [
+      PracticeQuestion(
+        scenario:
+            "Question 1\n\nQuestion: A Computing teacher has given a class an assignment to design a personal "
+            "blog. What two design features should be used to design the blog?\n\nBECE 2024, Paper 2, Question "
+            "4(c)  |  NaCCA indicator B9.3.4.1.2",
+        answer:
+            "Any two of the following are acceptable:\n\n1.Clear navigation menu: A simple menu that helps "
+            "visitors find the main pages and posts easily.\n\n2.Attractive layout: A neat design with suitable "
+            "colours, pictures and fonts that makes the blog pleasant to read.\n\n3.Header or title: A clear blog "
+            "name at the top so visitors know whose blog it is and what it is about.\n\n4.Sidebar: A side column "
+            "showing extra information such as links to older posts, categories or a search box.\n\n5.About or "
+            "profile section: A short description of the blogger with links to their social media "
+            "accounts.\n\n6.Comment section: A space where readers can share their views on each post.",
+        explanation: "",
+      ),
+      PracticeQuestion(
+        scenario:
+            "Question 2\n\nQuestion: Write the name of one tool that can be used to design the blog.\n\nBECE 2024, "
+            "Paper 2, Question 4(c)(iii)  |  NaCCA indicator B9.3.4.1.2",
+        answer:
+            "Any one of the following blogging tools (platforms) is acceptable:\n\n1.WordPress: The most widely "
+            "used blogging and website platform.\n\n2.Blogger: A free blogging service by Google.\n\n3.Wix: A "
+            "drag-and-drop website and blog builder.\n\n4.Others: Medium, Tumblr, Joomla, Drupal or Weebly.",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS3 s4 ss1 - Introduction to Programming": PracticeModel(
+    audioPath: '',
+    questions: [
+      PracticeQuestion(
+        scenario:
+            "Question 1\n\nQuestion: Convert 10010₂ to a decimal number.\n\nBECE 2025, Paper 2, Question 5(a)  [4 "
+            "marks]  |  NaCCA indicator B9.4.1.1.1",
+        answer:
+            "1.Step 1: Write the place values: Starting from the right, the place values in base two are 2⁰ = 1, "
+            "2¹ = 2, 2² = 4, 2³ = 8 and 2⁴ = 16.\n\n2.Step 2: Multiply each digit by its place value: (1 × 2⁴) + "
+            "(0 × 2³) + (0 × 2²) + (1 × 2¹) + (0 × 2⁰)\n\n3.Step 3: Work out each product: 16 + 0 + 0 + 2 + "
+            "0\n\n4.Step 4: Add: 16 + 2 = 18\n\n Final answer: 10010₂ = 18₁₀ ",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS3 s4 ss2 - Algorithm": PracticeModel(
+    audioPath: '',
+    questions: [
+      PracticeQuestion(
+        scenario:
+            "Question 1\n\nScenario: The following activities were given to each user to type using Microsoft "
+            "Word. They were to use Microsoft Publisher to produce a flyer with the typed document to be "
+            "displayed on the notice board of each classroom. School routine activities: 7:30 a.m. Morning "
+            "assembly; 7:40 a.m. Classes hours; 9:40 a.m. Morning break; 10:00 a.m. Classes hours; 12:30 p.m. "
+            "Afternoon break; 1:00 p.m. Classes hours; 2:30 p.m. Closing.\n\nQuestion: As a programming student, "
+            "write an algorithm to demonstrate the activity.\n\nBECE 2024, Paper 2, Question 1(g)  |  NaCCA "
+            "indicator B9.4.2.1.1",
+        answer:
+            "An algorithm is a step-by-step set of instructions for solving a problem. Either method below is "
+            "acceptable.\n\nMethod 1: Simple step-by-step algorithm (sequence)\n\n1.Step 1: Start.\n\n2.Step 2: At "
+            "7:30 a.m., attend morning assembly.\n\n3.Step 3: At 7:40 a.m., begin classes.\n\n4.Step 4: At 9:40 "
+            "a.m., go on morning break.\n\n5.Step 5: At 10:00 a.m., resume classes.\n\n6.Step 6: At 12:30 p.m., go "
+            "on afternoon break.\n\n7.Step 7: At 1:00 p.m., resume classes.\n\n8.Step 8: At 2:30 p.m., close for the "
+            "day.\n\n9.Step 9: Stop.\n\nMethod 2: Pseudocode using selection and iteration\n\nBEGIN\n\n   DISPLAY "
+            "\"School Day Routine\"\n\n   SET time = 7:30 a.m.\n\n   WHILE time <= 2:30 p.m. DO\n\n      IF time = 7:30 "
+            "a.m. THEN DISPLAY \"Morning assembly\"\n\n      ELSE IF time = 7:40 a.m. THEN DISPLAY \"Classes hours\"\n\n "
+            "     ELSE IF time = 9:40 a.m. THEN DISPLAY \"Morning break\"\n\n      ELSE IF time = 10:00 a.m. THEN "
+            "DISPLAY \"Classes hours\"\n\n      ELSE IF time = 12:30 p.m. THEN DISPLAY \"Afternoon break\"\n\n      ELSE "
+            "IF time = 1:00 p.m. THEN DISPLAY \"Classes hours\"\n\n      ELSE IF time = 2:30 p.m. THEN DISPLAY "
+            "\"Closing\"\n\n      END IF\n\n      ADD 1 minute to time\n\n   END WHILE\n\n   DISPLAY \"School day has "
+            "ended\"\n\nEND\n\nExplanation of Method 2\n\n1.Start and heading: The algorithm begins (BEGIN) and shows "
+            "the title of the routine.\n\n2.Starting value: The variable time is set to 7:30 a.m., the start of "
+            "the school day.\n\n3.Iteration (loop): The WHILE loop keeps running as long as the time has not "
+            "passed 2:30 p.m., moving the clock forward one minute each time round.\n\n4.Selection (decisions): "
+            "The IF and ELSE IF statements check the current time and display the matching activity when each "
+            "scheduled time is reached.\n\n5.End: When the loop finishes after 2:30 p.m., the algorithm displays "
+            "that the school day has ended and stops (END).",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS3 s4 ss3 - Robotics": PracticeModel(
+    audioPath: '',
+    questions: [
+      PracticeQuestion(
+        scenario:
+            "Question 1\n\nQuestion: Mention three software packages that are used in the construction of robotic "
+            "artefacts.\n\nBECE 2024, Paper 2, Question 5(c)  |  NaCCA indicator B9.4.3.1.1",
+        answer:
+            "Any three of the following are acceptable:\n\n1.Scratch: A block-based programming tool used to "
+            "program simple robots and robot kits.\n\n2.Snap!: A block-based language, similar to Scratch, that "
+            "can control robots.\n\n3.mBlock (mBot software): Software used to program the mBot educational "
+            "robot.\n\n4.LEGO Mindstorms EV3 software: Used to build and program LEGO EV3 robots.\n\n5.Webots: A "
+            "robot simulator that lets users design and test robots on a computer before building "
+            "them.\n\n6.Lightbot: A mobile and web game that teaches the programming logic used to control "
+            "robots.\n\n7.SolidWorks: Computer-aided design (CAD) software for designing and testing robot "
+            "parts.\n\n8.Arduino IDE: Software for writing programs that run on Arduino-based robots.",
+        explanation: "",
+      ),
+    ],
+  ),
+  "Computing JHS3 s4 ss4 - Artificial Intelligence": PracticeModel(
+    audioPath: '',
+    questions: [
+      PracticeQuestion(
+        scenario:
+            "Question 1\n\nQuestion: Write a possible IF-THEN statement for an imaginary expert system to execute "
+            "the statement: \"You are a Monday born and a female, which means you are called Adwoa.\"\n\nBECE 2024, "
+            "Paper 2, Question 5(d)  |  NaCCA indicator B9.4.4.1.1",
+        answer:
+            "1.Step 1: Identify the conditions: There are two conditions: the person was born on Monday AND the "
+            "person is female.\n\n2.Step 2: Identify the result: If both conditions are true, the person's day "
+            "name is Adwoa.\n\n3.Step 3: Write the rule: Join the two conditions with AND, then give the result "
+            "after THEN:\n\nIF (day_of_birth = \"Monday\" AND gender = \"female\") THEN\n\n   name = \"Adwoa\"\n\nEND "
+            "IF\n\n4.In plain words: IF you were born on a Monday AND you are female THEN you are called "
+            "Adwoa.\n\n5.How the expert system uses it: The system checks both conditions. Only when both are true "
+            "does it give the name Adwoa. If either condition is false (for example, a Monday-born male), this "
+            "rule does not apply.",
+        explanation: "",
+      ),
+    ],
+  ),
+  // ─── CREATIVE ARTS: BECE PAST QUESTIONS ─────────────────────────────────
+  // Source: https://docs.google.com/document/d/1Nt6CdHAwUldVhdLt1cEuFeec7DFnD0g56Ls1EWhRlAc/
+  // Subject, grade and numbered sub-strand follow the original curriculum.
+  // Curriculum focus: B7 1.1.1: Elements of design (dots, lines, shapes) and principles of design (balance, rhythm, repetition) in nature and the manmade environment.
+  // Source sub-strand 1.1 → Sub-strand 1.
+  "Creative Arts JHS1 s1 ss1 - Design in Nature and the Manmade Environment":
+      PracticeModel(
+        audioPath: '',
+        questions: [
+          PracticeQuestion(
+            scenario:
+                "Question 1  [BECE 2024 Paper 2, Section A, Question 2(d)]\n\nA Creative Arts and Design teacher "
+                "assigned the class to produce artworks intended to educate learners on keeping the school compound "
+                "and the classrooms neat.\n\n(d) Balance is one of the key principles of design that could be used in "
+                "the production of the artworks in 2(a). Identify any two types of balance and explain only one of "
+                "them.  [5 marks]",
+            answer:
+                "Step 1: Name two types of balance (any two of these are accepted)\n\nSymmetrical (formal) balance: "
+                "the two halves of the work look alike.\n\nAsymmetrical (informal) balance: the two halves are "
+                "different but still feel equal in weight.\n\nRadial balance: parts spread out from one centre "
+                "point.\n\nStep 2: Explain one type. Model explanation of symmetrical (formal) balance:\n\nMeaning: "
+                "Symmetrical balance is achieved when equal visual weight is placed on both sides of an imaginary "
+                "centre line drawn through the work.\n\nDirection of the centre line: The centre line can run "
+                "vertically, horizontally or diagonally.\n\nMatching parts: An object on one side is matched by an "
+                "object of the same kind, size and weight on the other side, so the work looks like a mirror "
+                "image.\n\nNot always identical: The two sides do not have to be exact copies; what matters is that "
+                "each item on one side is balanced by a similar item of equal weight on the other side.\n\nExample: On "
+                "a cleanliness poster, a large picture of a dustbin placed in the centre with equal blocks of text "
+                "on the left and right gives symmetrical balance.\n\nWhy it is useful: It is the easiest balance to "
+                "create and makes a poster look calm, orderly and formal.\n\nAlternative explanation (asymmetrical "
+                "balance): The two sides use different elements, for example one large shape on the left balanced by "
+                "two or three smaller shapes on the right, yet the work still feels evenly weighted.\n\nAlternative "
+                "explanation (radial balance): Elements are arranged in a circle around a central point, as in a "
+                "bicycle wheel or a spider web, giving a sense of movement, order and harmony.",
+            explanation: '',
+          ),
+        ],
+      ),
+  // Curriculum focus: B7 1.3.1: The design process and its use in solving problems in the local community.
+  // Source sub-strand 1.3 → Sub-strand 3.
+  "Creative Arts JHS1 s1 ss3 - Creativity, Innovation and the Design Process":
+      PracticeModel(
+        audioPath: '',
+        questions: [
+          PracticeQuestion(
+            scenario:
+                "Question 1  [BECE 2024 Paper 2, Section A, Question 2(a), (b), (c) and (e)]\n\nA Creative Arts and "
+                "Design teacher assigned the class to produce artworks intended to educate learners on keeping the "
+                "school compound and the classrooms neat. As a Creative Arts and Design learner:\n\n(a) Give two "
+                "artworks that you would produce to solve the problem.\n\n(b) State the appropriate technique that you "
+                "would use to produce each artwork in 2(a) above.  [12 marks (for (a) and (b))]\n\n(c) In an orderly "
+                "manner, state the first four design processes that you would use in designing the artworks.\n\n(e) "
+                "Enumerate two precautions that should be observed during the production of the artworks in 2(a) "
+                "above.",
+            answer:
+                "Any two of the following artworks are accepted:\n\nPoster, flyer, banner or signpost: a printed or "
+                "painted message such as \"Keep Our Classroom Clean\" placed where everyone can see it.\n\nMural: a "
+                "large painting on a wall of the school showing learners sweeping, picking litter and using "
+                "bins.\n\nWall hanging: a decorated fabric piece hung in the classroom with a cleanliness "
+                "message.\n\nRefuse containers: litter bins, boxes or baskets made and decorated for collecting "
+                "rubbish.\n\n(b) State the appropriate technique that you would use to produce each artwork in 2(a) "
+                "above.  [12 marks (for (a) and (b))]\n\nAnswer:\n\nPoster: Use lettering, painting, illustration and "
+                "printing. The design can be made on a computer with graphic software such as Adobe Illustrator or "
+                "Photoshop, which gives bright, eye-catching designs that are easy to print and display.\n\nMural: Use "
+                "painting, illustration or mosaic with acrylic paint on a large wall. First sketch the design on the "
+                "wall, then fill it in with paint to make it attractive and educational.\n\nWall hanging: Use "
+                "printing, dyeing, appliqué, embossing or in-laying on fabric.\n\nRefuse containers: Use construction "
+                "and assembling (joining parts together) or weaving with cane, raffia or other fibres.\n\n(c) In an "
+                "orderly manner, state the first four design processes that you would use in designing the "
+                "artworks.\n\nAnswer:\n\nStep 1: Empathise (identify the situation and needs): Study the situation in "
+                "the school and find out why cleanliness is important and what the artwork must achieve.\n\nStep 2: "
+                "Define the problem: Write a clear statement of the problem and sketch first ideas so the concept "
+                "for the poster and mural is clear.\n\nStep 3: Ideate (investigate, research and gather information): "
+                "Look at existing artworks and other sources to find more ideas on how to present the message.\n\nStep "
+                "4: Prototype (possible solution): Begin making the actual work, for example designing the poster "
+                "with digital tools and starting to paint the mural on the chosen wall.\n\n(e) Enumerate two "
+                "precautions that should be observed during the production of the artworks in 2(a) "
+                "above.\n\nAnswer:\n\nSafety precautions (personal safety):\n\nRead labels: Read the labels on art "
+                "materials to know any dangers they carry.\n\nWear gloves: Put on gloves when handling chemicals or "
+                "materials that can irritate the skin.\n\nUse a nose mask: Wear a mask or respirator so that you do "
+                "not breathe in dust or fumes.\n\nWear goggles: Protect your eyes from splashes and flying "
+                "particles.\n\nStore materials well: Keep materials in their original containers and close them "
+                "tightly after use.\n\nHandle electrical equipment carefully: Use computers and printers for the "
+                "poster safely to prevent shocks and accidents.\n\nEnvironmental precautions (the "
+                "workspace):\n\nVentilation: Work in an airy place when using paints, solvents and glue that give off "
+                "fumes.\n\nProper disposal: Throw away harmful waste in the right way so it does not pollute the "
+                "environment.\n\nClean, tidy and well-lit workspace: Keep the place organised and bright to prevent "
+                "accidents and eye strain.\n\nNon-toxic paints: Use eco-friendly paints for the mural so the "
+                "environment is not harmed.\n\nArtwork safety:\n\nProtect the work: Keep finished work away from direct "
+                "sunlight so the colours do not fade, and handle it with clean hands or gloves.",
+            explanation: '',
+          ),
+        ],
+      ),
+  // Curriculum focus: B7 2.1.1 Visual Arts (still-life drawing, shading, pattern making, modelling); B7 2.1.2 Music (scale, note values, simple time); B7 2.1.3 Dance and Drama (media, voice, body movement, the performance space).
+  // Source sub-strand 2.1 → Sub-strand 1.
+  "Creative Arts JHS1 s2 ss1 - Media and Techniques": PracticeModel(
+    audioPath: '',
+    questions: [
+      PracticeQuestion(
+        scenario:
+            "Question 1  [BECE 2024 Paper 2, Section B, Question 4(a)]\n\n(a) On the music manuscript provided, "
+            "notate the following letters on the treble staff using minims or half notes: (i) ECG; (ii) BAD; "
+            "(iii) AGF.  [6 marks]",
+        answer:
+            "Step 1: Draw the five lines of the staff and put a treble (G) clef at the start.\n\nStep 2: Remember "
+            "the letter names. Lines from bottom to top are E, G, B, D, F (\"Every Good Boy Deserves Food\"). "
+            "Spaces from bottom to top are F, A, C, E (they spell FACE).\n\nStep 3: A minim is an open (hollow) "
+            "note head with a stem. Notes below the middle line take an upward stem on the right; notes on or "
+            "above the middle line take a downward stem on the left.\n\n(i) ECG: E on the first (bottom) line, C "
+            "in the third space, G on the second line.\n\n![ecg "
+            "minims](assets/images/CreativeArts/bece/ecg_minims.png)\n\n(ii) BAD: B on the third (middle) line, A "
+            "in the second space, D on the fourth line.\n\n![bad "
+            "minims](assets/images/CreativeArts/bece/bad_minims.png)\n\n(iii) AGF: A in the second space, G on the "
+            "second line, F in the first space.\n\n![agf "
+            "minims](assets/images/CreativeArts/bece/agf_minims.png)\n\nNote: Each letter may also be written an "
+            "octave higher or lower (for example the high E in the fourth space) and still earn the mark, as "
+            "long as it is a minim in the correct position.",
+        explanation: '',
+      ),
+      PracticeQuestion(
+        scenario:
+            "Question 2  [BECE 2024 Paper 2, Section B, Question 4(c)]\n\n(c) In a particular song, bar 1 has four "
+            "quavers, bar 2 has one minim and bar 3 has two crotchets. Identify the time signature for the song. "
+            " [2 marks]",
+        answer:
+            "Step 1: Recall the note values: A quaver = half a beat; a crotchet = 1 beat; a minim = 2 "
+            "beats.\n\nStep 2: Count each bar: Bar 1: 4 quavers x 1/2 = 2 beats. Bar 2: 1 minim = 2 beats. Bar 3: "
+            "2 crotchets x 1 = 2 beats.\n\nStep 3: Look for the pattern: Every bar has exactly 2 crotchet beats, "
+            "so the bars are equal and each can be split into two equal parts.\n\nFinal answer: The time signature "
+            "is 2/4 (two crotchet beats in a bar, simple duple time).\n\nMeaning of the numbers: The top figure "
+            "(2) shows two beats in each bar; the bottom figure (4) shows that each beat is a crotchet (quarter "
+            "note).",
+        explanation: '',
+      ),
+      PracticeQuestion(
+        scenario:
+            "Question 3  [BECE 2024 Paper 2, Section C, Question 6(b)]\n\n(b) In the performance of African music "
+            "and dance, the stage is well used by all performers so that the audience can enjoy the performance. "
+            "Describe how drummers, singers and dancers are arranged on a stage during the performance of "
+            "\"Kpanlogo\".  [3 marks]",
+        answer:
+            "Drummers: They sit or stand at the back of the stage, usually in a half-circle or a straight line, "
+            "with the master drummer in the middle. Some drummers may be placed at the sides to keep the rhythm "
+            "going.\n\nSingers: They are placed behind or beside the drummers, where they lead the songs and "
+            "respond to the audience.\n\nDancers: They dance in front of the drummers, facing the audience so "
+            "their facial expressions and movements are clearly seen. They may spread across the whole stage and "
+            "now and then interact with the singers and drummers.",
+        explanation: '',
+      ),
+      PracticeQuestion(
+        scenario:
+            "Question 4  [BECE 2024 Paper 2, Section C, Question 7(b)]\n\n(b) Describe each of the following types "
+            "of dance movements: (i) Alignment; (ii) Balance.",
+        answer:
+            "(i) Alignment\n\nMeaning: Alignment is placing the parts of the body correctly in relation to one "
+            "another in the dance space.\n\nWhat it involves: Keeping a good posture and lining up the joints and "
+            "muscles so they support each movement.\n\nWhy it matters: It gives balance and coordination, makes "
+            "the dance look beautiful and helps prevent injury.\n\n(ii) Balance\n\nMeaning: Balance is the ability "
+            "to spread and control body weight evenly so the dancer stays steady.\n\nWhat it involves: Holding a "
+            "steady position (equilibrium) while turning, jumping or holding poses.\n\nWhy it matters: It lets the "
+            "dancer move with control, grace, precision and confidence.",
+        explanation: '',
+      ),
+      PracticeQuestion(
+        scenario:
+            "Question 5  [BECE 2025 Paper 2, Section A, Question 3(a)]\n\nAku has been tasked to produce a vase "
+            "with clay for the upcoming inter-school art competition.\n\n(i) List two tests that can be done on "
+            "the clay for its suitability.  [2 marks]\n\n(ii) Describe in three steps how to prepare the clay for "
+            "the task.  [3 marks]\n\n(iii) Identify one technique that can be used to decorate the vase.  [1 mark]",
+        answer:
+            "Any two of the following:\n\nPlasticity test: roll the clay into a coil and bend it; good clay bends "
+            "without cracking.\n\nDry shrinkage test: measure how much the clay shrinks as it dries.\n\nFired "
+            "shrinkage test: measure how much the clay shrinks after firing.\n\nPorosity test: check how much "
+            "water the fired clay absorbs.\n\nElasticity test: check how well the clay can stretch and be "
+            "shaped.\n\n(ii) Describe in three steps how to prepare the clay for the task.  [3 "
+            "marks]\n\nAnswer:\n\nMethod 1 (wet preparation):\n\nStep 1: Slake (soak) the clay: Break the dry clay "
+            "into small pieces and soak it in water until it softens.\n\nStep 2: Stir and sieve: Stir it into a "
+            "smooth slip and pour it through a sieve to remove stones and dirt.\n\nStep 3: Dry, knead and wedge: "
+            "Let the extra water dry off, then knead and wedge the clay until it has the same texture throughout "
+            "and has no air bubbles.\n\nMethod 2 (dry preparation):\n\nStep 1: Pound the dry clay into powder.\n\nStep "
+            "2: Sieve the powder and add water.\n\nStep 3: Mix and knead until the clay is smooth and even.\n\n(iii) "
+            "Identify one technique that can be used to decorate the vase.  [1 mark]\n\nAnswer:\n\nAny one of these: "
+            "burnishing (polishing with a smooth stone), sgraffito (scratching through a coloured layer), "
+            "sprigging (adding moulded shapes), incising (cutting lines), glazing, embossing, painting, spraying.",
+        explanation: '',
+      ),
+      PracticeQuestion(
+        scenario:
+            "Question 6  [BECE 2025 Paper 2, Section B, Question 4(a)]\n\n(a) On the staff provided, notate the "
+            "following pitches using semibreves (whole notes): (i) F on a line using the treble clef; (ii) C on "
+            "a space using the treble clef; (iii) C on a space using the bass clef.  [6 marks]",
+        answer:
+            "Step 1: A semibreve is an open oval note head with no stem.\n\n(i) F on a line, treble clef: In the "
+            "treble clef the lines are E, G, B, D, F, so the F on a line is the top (fifth) line.\n\n![f treble "
+            "semibreve](assets/images/CreativeArts/bece/f_treble_semibreve.png)\n\n(ii) C on a space, treble clef: "
+            "The treble spaces are F, A, C, E, so C is in the third space.\n\n![c treble "
+            "semibreve](assets/images/CreativeArts/bece/c_treble_semibreve.png)\n\n(iii) C on a space, bass clef: "
+            "The bass clef spaces from bottom to top are A, C, E, G (\"All Cows Eat Grass\"), so C is in the "
+            "second space.\n\n![c bass semibreve](assets/images/CreativeArts/bece/c_bass_semibreve.png)",
+        explanation: '',
+      ),
+      PracticeQuestion(
+        scenario:
+            "Question 7  [BECE 2025 Paper 2, Section C, Question 6(b)]\n\nThe National Theatre of Ghana and the "
+            "Accra International Conference Centre are important venues where performances take place. These "
+            "venues have different sections that help make performances successful.\n\n(i) State any three parts "
+            "of the performance space.  [3 marks]\n\n(ii) Provide one function of each of the parts stated in (i) "
+            "above.  [3 marks]",
+        answer:
+            "Any three of these: stage; wings; backstage; audience area (auditorium); lighting grid or booth; "
+            "sound booth; orchestra pit; props and set area.\n\n(ii) Provide one function of each of the parts "
+            "stated in (i) above.  [3 marks]\n\nAnswer:\n\nStage: The main area where actors, musicians and dancers "
+            "perform for the audience.\n\nWings: The sides of the stage where performers wait, unseen, before they "
+            "enter; props may also be kept here before they are moved on stage.\n\nBackstage: The area behind the "
+            "stage where performers get ready, change costumes and wait.\n\nAudience area (auditorium): Where the "
+            "audience sits to watch the show.\n\nLighting grid: A frame above the stage that holds the lights, so "
+            "brightness, colour and focus can be changed to create the right mood.\n\nSound booth: Where sound "
+            "engineers control the microphones, music and sound effects.\n\nOrchestra pit: A lowered space in "
+            "front of the stage where the musicians play.\n\nProps and set area: Where stage props and scenery are "
+            "stored and managed.",
+        explanation: '',
+      ),
+      PracticeQuestion(
+        scenario:
+            "Question 8  [BECE 2025 Paper 2, Section C, Question 7(b)]\n\n(b) How do actors and dancers use their "
+            "feet, arms, hands, legs, head, neck and torso to convey emotions, tell stories and enhance their "
+            "performance? Write on any three.  [6 marks]",
+        answer:
+            "Write on any three body parts. Examples for each:\n\nFeet: Stamping to show anger or command (for "
+            "example a chief scolding someone); moving fast or slowly to show excitement or fear; beating the "
+            "ground in rhythm as in Kpanlogo; stamping to the drums in Bamaya or war dances; tiptoeing to show "
+            "someone sneaking or hiding.\n\nArms: Raising them in joy during a victory dance; opening them wide to "
+            "welcome or show surprise; crossing them to show sadness or refusal; swinging them in Adowa to show "
+            "happiness; folding them to show waiting or displeasure.\n\nHands: Pointing to accuse or direct "
+            "attention; open palms to beg for forgiveness or show peace; clapping during celebration or work "
+            "scenes; waving to greet; clenched fists to show anger or strength, like a warrior getting ready for "
+            "battle.\n\nLegs: Bending the knees to show respect, as when greeting an elder; quick steps to show "
+            "running in fear or excitement; kicking to show anger or in energetic dancing; stretching a leg "
+            "forward to show boldness; shaking the legs to show nervousness or cold.\n\nHead: Nodding to agree; "
+            "shaking it to refuse or show disbelief; tilting it to show sadness or curiosity; bowing slowly to "
+            "mourn in a funeral scene; lifting it proudly in a royal or hero role.\n\nNeck: Stretching the neck "
+            "forward to show curiosity or eagerness; turning it sharply to show surprise or alertness; dropping "
+            "it to show shame or tiredness.\n\nTorso: Bending forward or backward to show pain, surprise or "
+            "laughter; twisting to add expression; swaying gently in a calm dance; puffing out the chest to show "
+            "bravery like a soldier; curling inward to show sadness, tiredness or shame.",
+        explanation: '',
+      ),
+    ],
+  ),
+  // Curriculum focus: B7 2.2: Producing, displaying and appraising own and others' artworks.
+  // Source sub-strand 2.2 → Sub-strand 2.
+  "Creative Arts JHS1 s2 ss2 - Creative and Aesthetic Expression":
+      PracticeModel(
+        audioPath: '',
+        questions: [
+          PracticeQuestion(
+            scenario:
+                "Question 1  [BECE 2025 Paper 2, Section A, Question 3(b)]\n\n(b) The Creative Arts learners displayed "
+                "their works for appreciation. As part of the class, explain three benefits that you will derive "
+                "from this activity.  [9 marks]",
+            answer:
+                "Explain any three. Each benefit with its explanation:\n\nBuilds self-confidence: Seeing your work "
+                "praised shows that your hard work is valued, makes you feel recognised, pushes you to do even "
+                "better and reduces fear of showing your work.\n\nDevelops creativity: Looking at many works gives new "
+                "ideas, encourages you to try new methods and lets learners build on one another's ideas.\n\nMotivates "
+                "learners: It makes learners keen to take part, gives a sense of achievement and encourages good "
+                "behaviour in class.\n\nImproves communication skills: Learners learn to explain their ideas clearly, "
+                "give helpful comments to others and become comfortable sharing ideas.\n\nPromotes critical thinking: "
+                "Learners become curious, ask questions, investigate and learn to judge the strengths and weaknesses "
+                "of artworks fairly.",
+            explanation: '',
+          ),
+        ],
+      ),
+  // Curriculum focus: B7 2.3: Indigenous instruments, music and dance groups, and the history and culture of the community.
+  // Source sub-strand 2.3 → Sub-strand 3.
+  "Creative Arts JHS1 s2 ss3 - Connections in Local and Global Cultures":
+      PracticeModel(
+        audioPath: '',
+        questions: [
+          PracticeQuestion(
+            scenario:
+                "Question 1  [BECE 2024 Paper 2, Section B, Question 4(b)]\n\n(b) Place the listed instruments under "
+                "their respective classification: (i) Donno; (ii) Seperewa; (iii) Mbira; (iv) Atenteben; (v) "
+                "Mmensuon.",
+            answer:
+                "Step 1: Know the families: Chordophones produce sound from strings; idiophones from the body of the "
+                "instrument itself; membranophones from a stretched skin; aerophones from air blown into them.\n\nStep "
+                "2: Classify each instrument:",
+            explanation:
+                "Donno: membranophone (the talking drum has stretched skins).\n\nSeperewa: chordophone (a harp-lute "
+                "with strings).\n\nMbira: idiophone (metal keys plucked to vibrate).\n\nAtenteben: aerophone (a bamboo "
+                "flute).\n\nMmensuon: aerophone (a set of horns blown by the player).",
+            answerTableHeaders: [
+              "Chordophone",
+              "Idiophone",
+              "Membranophone",
+              "Aerophone",
+            ],
+            answerTableData: [
+              ["Seperewa", "Mbira", "Donno", "Atenteben, Mmensuon"],
+            ],
+          ),
+          PracticeQuestion(
+            scenario:
+                "Question 2  [BECE 2024 Paper 2, Section C, Question 7(c)]\n\nSome years ago, storytelling was a form "
+                "of entertainment for most Ghanaian traditional societies. However, in today's digital age, the "
+                "television and internet are filled with a lot of soap operas, which may not be suitable for "
+                "children.\n\n(c) State two reasons why storytelling should still be encouraged in the Ghanaian "
+                "culture.",
+            answer:
+                "State any two. Reasons with explanations:\n\nPreserves culture: Stories pass our values, beliefs and "
+                "history from one generation to the next and keep our cultural identity strong.\n\nTeaches morals: "
+                "Folk tales carry lessons about right and wrong and help children grow good values.\n\nExplains the "
+                "world: Stories help explain natural and physical happenings in a way children understand.\n\nProvides "
+                "entertainment: Storytelling sessions are enjoyable and remove boredom.\n\nPromotes unity: Families "
+                "and communities gather together to listen, which brings people closer and gives a sense of "
+                "belonging.\n\nSupports tourism: Storytelling events and festivals attract visitors who want to learn "
+                "about our culture.",
+            explanation: '',
+          ),
+          PracticeQuestion(
+            scenario:
+                "Question 3  [BECE 2025 Paper 2, Section B, Question 4(b)]\n\n(b) In the table provided, place the "
+                "following Western instruments in the group they belong: Keyboard, Cello, Clarinet, Cymbals, "
+                "Trombone.  [5 marks]",
+            answer:
+                "Step 1: Know the Western groups: Woodwinds are blown and mostly use reeds or air across a hole; "
+                "brass are metal tubes played by buzzing the lips; percussion are struck or shaken; strings are "
+                "bowed or plucked; electronic instruments produce sound with electricity.\n\nStep 2: Place each "
+                "instrument:",
+            explanation: '',
+            answerTableHeaders: [
+              "Woodwinds",
+              "Brass",
+              "Percussion",
+              "Strings",
+              "Electronic",
+            ],
+            answerTableData: [
+              ["Clarinet", "Trombone", "Cymbals", "Cello", "Keyboard"],
+            ],
+          ),
+        ],
+      ),
+  // Curriculum focus: B8 1.2.1: 2-D drawing, shading and colouring for creative expression of design ideas.
+  // Source sub-strand 1.2 → Sub-strand 2.
+  "Creative Arts JHS2 s1 ss2 - Drawing, Shading, Colouring and Modelling for Design":
+      PracticeModel(
+        audioPath: '',
+        questions: [
+          PracticeQuestion(
+            scenario:
+                "Question 1  [BECE 2025 Paper 2, Section A, Question 1]\n\n(a) In the space provided, draw the "
+                "six-point colour wheel. (i) Use the hatching technique to shade the secondary colours. (ii) Use the "
+                "stippling technique to shade the primary colours.  [12 marks]\n\n(b) List the cool colours found on "
+                "the colour wheel drawn in (a).  [3 marks]",
+            answer:
+                "Step 1: Draw a circle with a compass or a round object and divide it into six equal parts (draw "
+                "three straight lines through the centre).\n\nStep 2: Label the primary colours (red, yellow, blue) in "
+                "alternate parts.\n\nStep 3: Label the secondary colours in the parts between them: orange between red "
+                "and yellow, green between yellow and blue, violet (purple) between blue and red.\n\nStep 4 "
+                "(stippling): Fill the red, yellow and blue parts with closely placed dots.\n\nStep 5 (hatching): Fill "
+                "the orange, green and violet parts with closely placed parallel lines.\n\nStep 6: Keep the dots and "
+                "lines neat and even and do not cross the dividing lines.\n\n![colour "
+                "wheel](assets/images/CreativeArts/bece/colour_wheel.png)\n\n(b) List the cool colours found on the "
+                "colour wheel drawn in (a).  [3 marks]\n\nAnswer:\n\nBlue\n\nGreen\n\nViolet (purple)\n\nReason: These colours "
+                "remind us of water, grass and the sky, and give a calm, cool feeling.",
+            explanation: '',
+          ),
+        ],
+      ),
+  // Curriculum focus: B8 2.1.1 Visual Arts (drawing from observation, memory and imagination; printmaking; weaving); B8 2.1.2 Music (tempo, dynamics, simple forms); B8 2.1.3 Dance and Drama (Ghanaian dance forms, rhythm and dynamics in dance).
+  // Source sub-strand 2.1 → Sub-strand 1.
+  "Creative Arts JHS2 s2 ss1 - Media and Techniques": PracticeModel(
+    audioPath: '',
+    questions: [
+      PracticeQuestion(
+        scenario:
+            "Question 1  [BECE 2024 Paper 2, Section B, Question 4(d)]\n\n(d) Explain why the song \"Yɛn Ara Asaase "
+            "Ni\" is in binary form.  [2 marks]",
+        answer:
+            "Point 1: The song has two different (contrasting) sections, called A and B.\n\nPoint 2: Section A "
+            "carries the first musical idea (theme) and section B carries a second, different idea.\n\nPoint 3: "
+            "Each section is usually repeated, giving the structure AB or AABB. A piece built from two "
+            "contrasting sections like this is in binary form.",
+        explanation: '',
+      ),
+      PracticeQuestion(
+        scenario:
+            "Question 2  [BECE 2024 Paper 2, Section C, Question 6(a)]\n\n(a) Adzo and Komla are out to perform "
+            "the Borborbor dance. List three costume items they would use.  [3 marks]",
+        answer:
+            "Any three of these:\n\nTraditional cloth: such as kente or adinkra cloth wrapped or sewn into a "
+            "dress.\n\nBeads: beaded necklaces or other jewellery.\n\nHeadgear: a head tie or head wrap.\n\nScarves: "
+            "tied around the waist or neck.\n\nHandkerchiefs: waved while dancing.",
+        explanation: '',
+      ),
+      PracticeQuestion(
+        scenario:
+            "Question 3  [BECE 2024 Paper 2, Section C, Question 7(a)]\n\n(a) In the table below, group the listed "
+            "traditional dances under the following ethnic groups: Ewe, Akan, Mole-Dagbani. Dances: Apatampa, "
+            "Bamaya, Gahu, Gota, Kete, Nagla and Takai.",
+        answer: "Step 1: Recall where each dance comes from.\n\nStep 2: Group them as shown:",
+        explanation: '',
+        answerTableHeaders: ["Ewe", "Akan", "Mole-Dagbani"],
+        answerTableData: [
+          ["Gahu", "Apatampa", "Bamaya"],
+          ["Gota", "Kete", "Nagla"],
+          ["-", "-", "Takai"],
+        ],
+      ),
+      PracticeQuestion(
+        scenario:
+            "Question 4  [BECE 2025 Paper 2, Section A, Question 2]\n\n(a)(i) The Golden Palm party has 85,000 "
+            "members. The party intends to embark on a rally in December 2025. They have therefore decided to "
+            "print a new cloth for the rally. As a student artist, identify the most appropriate method to be "
+            "used for printing the cloth for the members.  [2 marks]\n\n(a)(ii) State two reasons for the choice "
+            "of printing method identified in (i) above.  [4 marks]\n\n(a)(iii) List three wet media that would be "
+            "useful for the printing of the cloth.  [3 marks]\n\n(b)(i) Your teacher tasked the class to weave a "
+            "stole to be used by the final year learners for their 10th graduation celebration. As a creative "
+            "student, enumerate the two sets of yarns that would be used for the stole.  [2 marks]\n\n(b)(ii) "
+            "Describe any one of the yarns enumerated in (i) above.  [2 marks]\n\n(b)(iii) List any two tools that "
+            "would help in weaving the stole.  [2 marks]",
+        answer:
+            "Serigraphy (screen printing).\n\n(a)(ii) State two reasons for the choice of printing method "
+            "identified in (i) above.  [4 marks]\n\nAnswer:\n\nAny two:\n\nMass production: One screen can print a "
+            "very large number of cloths, enough for 85,000 members.\n\nLow cost: The cost per cloth is low when "
+            "printing in large quantities.\n\nSpeed: Screen printing is fast.\n\nEfficiency: The same design is "
+            "repeated accurately on every cloth.\n\nQuality designs: It produces bold, sharp and detailed "
+            "designs.\n\n(a)(iii) List three wet media that would be useful for the printing of the cloth.  [3 "
+            "marks]\n\nAnswer:\n\nAny three: printing paste, printing ink, fabric paint, dye, acrylic paint, oil "
+            "paint.\n\n(b)(i) Your teacher tasked the class to weave a stole to be used by the final year learners "
+            "for their 10th graduation celebration. As a creative student, enumerate the two sets of yarns that "
+            "would be used for the stole.  [2 marks]\n\nAnswer:\n\nWarp yarns (also called ends).\n\nWeft yarns (also "
+            "called picks).\n\n(b)(ii) Describe any one of the yarns enumerated in (i) above.  [2 "
+            "marks]\n\nAnswer:\n\nWarp (ends): These are the yarns that run along the length of the loom. They are "
+            "stretched and held tight on the loom during weaving.\n\nOR Weft (picks): These are the yarns that run "
+            "across (side to side). They are passed over and under the warp yarns to form the woven "
+            "fabric.\n\n(b)(iii) List any two tools that would help in weaving the stole.  [2 marks]\n\nAnswer:\n\nAny "
+            "two: loom, shuttle, bobbin winder, bobbin or spool, beater or reed.",
+        explanation: '',
+      ),
+      PracticeQuestion(
+        scenario:
+            "Question 5  [BECE 2025 Paper 2, Section B, Question 5(b)]\n\n(b) State the meaning of the following "
+            "terms: (i) Presto; (ii) Allegretto; (iii) Andante; (iv) Mezzo; (v) A cappella.  [10 marks]",
+        answer:
+            "(i) Presto: Very fast; quicker than allegro.\n\n(ii) Allegretto: Fairly fast and cheerful; a little "
+            "slower than allegro.\n\n(iii) Andante: At a walking pace; moderate and flowing.\n\n(iv) Mezzo: \"Half\" "
+            "or \"medium\"; used to mean moderately, as in mezzo forte (moderately loud) or mezzo-soprano (a "
+            "middle-range female voice).\n\n(v) A cappella: Singing without any instruments accompanying the "
+            "voices.",
+        explanation: '',
+      ),
+      PracticeQuestion(
+        scenario:
+            "Question 6  [BECE 2025 Paper 2, Section C, Question 6(c)]\n\n(c) Modern Ghanaian dances such as "
+            "Azonto, Kupe, Pilolo, Alkayida, Shaku Shaku and Akwaaba are popular among young people. Explain two "
+            "ways these dances could be used to preserve and promote Ghanaian culture.  [6 marks]",
+        answer:
+            "Explain any two:\n\nShowing Ghanaian identity: When performed at home and abroad, these dances tell "
+            "the world who Ghanaians are.\n\nShowing cultural heritage: Many moves copy everyday Ghanaian "
+            "activities, so the dances keep traditions in view.\n\nKeeping oral traditions alive: Songs that go "
+            "with the dances often carry proverbs and stories.\n\nEncouraging creativity: Young people invent new "
+            "moves based on old ones, so the culture keeps growing.\n\nAttracting the world's attention: Videos "
+            "shared online draw tourists and fans to Ghanaian music and dance.\n\nPromoting traditional rhythms: "
+            "The dances keep Ghanaian beats and music popular.\n\nTeaching values: Some dances and their songs "
+            "pass on good morals.\n\nBuilding pride and unity: Dancing together gives the youth pride in their "
+            "culture and brings communities together.",
+        explanation: '',
+      ),
+      PracticeQuestion(
+        scenario:
+            "Question 7  [BECE 2025 Paper 2, Section C, Question 7(c)]\n\n(c) Using appropriate examples, describe "
+            "how the following elements of contemporary dance are utilised: (i) body; (ii) space; (iii) energy.  "
+            "[2 marks]",
+        answer:
+            "(i) Body\n\nMeaning: How the dancer uses different parts of the body to move and perform.\n\nUse 1: "
+            "Bending, stretching or twisting to show feelings such as sadness or joy. Example: curling the body "
+            "inward to show grief in a funeral dance.\n\nUse 2: Moving only one part (isolation) to draw attention "
+            "to it. Example: moving only the arms to show greeting or praise in a solo dance.\n\nUse 3: Shifting "
+            "or holding body weight to show control. Example: leaning sideways while standing on one leg.\n\n(ii) "
+            "Space\n\nMeaning: How dancers move within the performance area: direction, level and shape.\n\nUse 1: "
+            "Changing direction (forward, backward, sideways) for variety. Example: moving in a circle to show "
+            "unity and teamwork.\n\nUse 2: Using high, medium and low levels to add meaning. Example: bending low "
+            "to show struggle, jumping high to show freedom.\n\nUse 3: Changing group formations to tell the "
+            "story. Example: forming a triangle to show leadership or to focus on a main dancer.\n\n(iii) "
+            "Energy\n\nMeaning: The force and feeling behind each movement: soft, sharp, slow or fast.\n\nUse 1: "
+            "Sharp, strong moves show anger, strength or excitement. Example: sharp stamping and clapping in a "
+            "protest-themed dance.\n\nUse 2: Smooth, gentle moves show calm, love or sorrow. Example: flowing "
+            "across the stage in a peace-themed piece.\n\nUse 3: Changing energy builds emotion. Example: a dance "
+            "that starts slowly and grows into fast, strong steps to show rising tension.",
+        explanation: '',
+      ),
+    ],
+  ),
+  // Curriculum focus: B8 2.3: Ghanaian visual artists, Ghanaian art composers and musicians, and Ghanaian dance and drama artistes.
+  // Source sub-strand 2.3 → Sub-strand 3.
+  "Creative Arts JHS2 s2 ss3 - Connections in Local and Global Cultures":
+      PracticeModel(
+        audioPath: '',
+        questions: [
+          PracticeQuestion(
+            scenario:
+                "Question 1  [BECE 2024 Paper 2, Section B, Question 5(c)]\n\n(c) Write short notes on any one of the "
+                "following composers, focusing on his hometown, genre of work, one example of his works and "
+                "contribution made to society: (i) Ephraim Amu; (ii) Agya Koo Nimo; (iii) Black Sherif.",
+            answer:
+                "Write on any one. Notes on all three are given.\n\n(i) Ephraim Amu\n\nHometown: Peki Avetile, Volta "
+                "Region.\n\nGenre: Ghanaian art music, choral and church music, traditional Ghanaian music.\n\nExample "
+                "works: \"Yɛn Ara Asaase Ni\", \"Asɛm Yi Di Ka\", \"Bonwire Kente\", \"Adikanfo Mmo\", \"Yaanom Abibirimma\", "
+                "\"Akwaaba Dwom\".\n\nContribution 1: He started an African art music style that blends Ghanaian musical "
+                "ideas with Western classical techniques.\n\nContribution 2: He encouraged the use of African "
+                "languages, rhythms and instruments such as the atenteben in schools and composition, and helped "
+                "develop the atenteben as a classroom instrument.\n\nContribution 3: \"Yɛn Ara Asaase Ni\" is sung as a "
+                "national patriotic song and teaches love for the country.\n\nContribution 4: As a teacher at "
+                "Akropong, Achimota School and the University of Ghana, and as a researcher of traditional music, he "
+                "helped preserve Ghana's musical heritage.\n\n(ii) Agya Koo Nimo\n\nHometown: Foase, Ashanti "
+                "Region.\n\nGenre: Palm-wine highlife and traditional (folk) music.\n\nExample works: \"Aburokyire "
+                "Abrabo\", \"Naa Densua\", \"Abena\", \"Ohia Yɛ Ya\".\n\nContribution 1: He is a master of palm-wine music, "
+                "which joins African rhythms with Western instruments such as the guitar.\n\nContribution 2: His songs "
+                "tell stories that teach and preserve Akan proverbs and culture.\n\nContribution 3: He has mentored "
+                "many young musicians and promoted Ghanaian music around the world.\n\n(iii) Black Sherif\n\nHometown: "
+                "Konongo, Ashanti Region.\n\nGenre: Hip-hop, drill and trap mixed with highlife and Afrobeat.\n\nExample "
+                "works: \"First Sermon\", \"Second Sermon\", \"Kwaku the Traveller\", \"The Villain I Never Was\" "
+                "(album).\n\nContribution 1: His lyrics speak about real issues facing young people, so many youth see "
+                "him as their voice.\n\nContribution 2: He blends local language and culture into modern music, which "
+                "helps keep Ghanaian culture alive.\n\nContribution 3: His international success has drawn global "
+                "attention to Ghanaian music and inspired younger artists.",
+            explanation: '',
+          ),
+          PracticeQuestion(
+            scenario:
+                "Question 2  [BECE 2024 Paper 2, Section C, Question 6(c)]\n\n(c) Write short notes on any one of the "
+                "following performing art personalities, focusing on the profession, contribution to society and an "
+                "example of any of their works: (i) Martin Owusu; (ii) Francis Nii Yartey; (iii) Ama Ata Aidoo.",
+            answer:
+                "Write on any one. Notes on all three are given.\n\n(i) Martin Owusu\n\nProfession: Ghanaian playwright, "
+                "theatre director and drama lecturer; former Director of the School of Performing Arts, University "
+                "of Ghana, Legon.\n\nExample works: \"The Legend of Aku Sika\", \"The Sudden Return\", \"The Story Ananse "
+                "Told\", \"The Adventures of Sasa and Esi\".\n\nContribution 1: His plays deal with politics, culture and "
+                "social issues in Ghana and Africa, often using traditional storytelling.\n\nContribution 2: He "
+                "trained many leading Ghanaian actors and actresses.\n\nContribution 3: His work helped African "
+                "theatre gain recognition around the world.\n\n(ii) Francis Nii Yartey\n\nProfession: Choreographer, "
+                "dancer, artistic director and dance lecturer; Head of the Department of Dance Studies, University "
+                "of Ghana, Legon.\n\nExample works: Choreographed the opening and closing ceremonies of the 2008 "
+                "Africa Cup of Nations hosted in Ghana, and other international sporting events.\n\nContribution 1: He "
+                "led the National Dance Company (Ghana Dance Ensemble) as artistic director and helped preserve "
+                "traditional Ghanaian dances.\n\nContribution 2: His choreography won international praise and showed "
+                "Ghanaian dance on world stages.\n\nContribution 3: He trained many dancers and choreographers.\n\n(iii) "
+                "Ama Ata Aidoo\n\nProfession: Ghanaian author, playwright and lecturer in literature.\n\nExample works: "
+                "\"The Dilemma of a Ghost\", \"Anowa\", \"Our Sister Killjoy\", \"Changes: A Love Story\".\n\nContribution 1: "
+                "Her writing explores African identity, the place of women and life after colonial "
+                "rule.\n\nContribution 2: She served as Ghana's Minister of Education and championed women's rights "
+                "and education.\n\nContribution 3: She founded the Mbaasem Foundation to support African women writers.",
+            explanation: '',
+          ),
+          PracticeQuestion(
+            scenario:
+                "Question 3  [BECE 2025 Paper 2, Section B, Question 4(c)]\n\n(c) King Paluta, whose real name is "
+                "Thomas Adjei Wireko, is a Ghanaian musician known for combining traditional rhythms, storytelling "
+                "and modern hip-hop beats in his music. One of his most popular songs, \"Aseda\", carries deep "
+                "messages that address important issues in Ghanaian society. Identify two of these issues.  [4 marks]",
+            answer:
+                "Any two of these messages:\n\nGratitude: Be thankful in every situation.\n\nThanking God: Give thanks "
+                "to God for life and blessings.\n\nForgiveness: Learn to forgive others.\n\nHard work: Hard work leads "
+                "to success.\n\nPerseverance: Keep going when times are hard.\n\nPatience and tolerance: Be patient with "
+                "others and do not judge them.",
+            explanation: '',
+          ),
+          PracticeQuestion(
+            scenario:
+                "Question 4  [BECE 2025 Paper 2, Section B, Question 5(a)]\n\n(a) Classify the following musicians "
+                "under the categories of art music, popular music and traditional music: James V. Armaah, K.K. "
+                "Kabobo, Dela Botri, Newlove Annan, Okyeame Kwame.  [5 marks]",
+            answer:
+                "Step 1: Art music is written, choral or classical music; popular music is commercial music such as "
+                "highlife and hip-life; traditional music is indigenous music of an ethnic group.\n\nStep 2: Place "
+                "each musician:",
+            explanation: '',
+            answerTableHeaders: [
+              "Art Music",
+              "Popular Music",
+              "Traditional Music",
+            ],
+            answerTableData: [
+              ["Newlove Annan", "K.K. Kabobo", "Dela Botri"],
+              ["James V. Armaah", "Okyeame Kwame", "-"],
+            ],
+          ),
+          PracticeQuestion(
+            scenario:
+                "Question 5  [BECE 2025 Paper 2, Section C, Question 6(a)]\n\n(a) Grace Omaboe, popularly known as "
+                "Maame Dokono, has played an important role in developing Ghana's creative arts industry and has "
+                "made a positive impact on society. Identify three ways Maame Dokono has contributed to Ghanaian "
+                "society.  [3 marks]",
+            answer:
+                "Any three:\n\nStorytelling on television: She hosted the children's storytelling programme \"By the "
+                "Fireside\" on national TV.\n\nActing: She starred in many films and in the popular Akan drama series "
+                "\"Obra\".\n\nFilm production: She produced many movies.\n\nScript writing: She wrote scripts for the "
+                "Osofo Dadzie concert party and TV group.\n\nBroadcasting: She was among the first female radio and TV "
+                "presenters in Ghana.\n\nHumanitarian work: She ran the Peace and Love orphanage, now a school in "
+                "Accra, and spoke up for women's and children's rights.\n\nPromoting culture: She used her platform to "
+                "promote Ghanaian folksongs, storytelling and traditional music.\n\nMentoring: She has been a role "
+                "model and nurtured young talent in acting and the media.\n\nPublic service: She also took part in "
+                "politics.",
+            explanation: '',
+          ),
+        ],
+      ),
+  // Curriculum focus: B9 1.2.1: 3-D drawing, shading and colouring for creative expression of design ideas.
+  // Source sub-strand 1.2 → Sub-strand 2.
+  "Creative Arts JHS3 s1 ss2 - Drawing, Shading, Colouring and Modelling for Design":
+      PracticeModel(
+        audioPath: '',
+        questions: [
+          PracticeQuestion(
+            scenario:
+                "Question 1  [BECE 2024 Paper 2, Section A, Question 1]\n\n(a) Using crayon or colour pencil, draw a "
+                "cone in the space provided and render it solid using the mass shading technique.  [5 marks]\n\n(b) In "
+                "the spaces provided, draw any two different objects that are conical in shape. Use the stippling "
+                "technique to shade the drawn object in Box A and the hatching technique to shade the other in Box B.",
+            answer:
+                "Step 1: Draw the outline: Draw a vertical centre line lightly. Mark the tip at the top and draw a "
+                "flat ellipse (oval) at the bottom for the base.\n\nStep 2: Join the sides: Draw two straight lines "
+                "from the tip to the left and right ends of the ellipse. Rub out the back half of the ellipse and "
+                "the guide line.\n\nStep 3: Pick a light source: Decide where the light comes from, for example the "
+                "left side.\n\nStep 4: Apply mass shading: Lay the crayon or pencil on its side and shade in smooth, "
+                "even strokes with no gaps or visible lines.\n\nStep 5: Show three tones: Make the side away from the "
+                "light dark, the middle area medium, and the side facing the light light. Blend the tones gently "
+                "into one another down the cone.\n\nStep 6: Add a cast shadow: Shade a shadow on the ground on the "
+                "side opposite the light so the cone looks solid and standing.\n\n(b) In the spaces provided, draw any "
+                "two different objects that are conical in shape. Use the stippling technique to shade the drawn "
+                "object in Box A and the hatching technique to shade the other in Box B.\n\nAnswer:\n\nStep 1: Choose "
+                "two conical objects: Any two of these: ice cream cone, funnel, party hat, Christmas tree, bell, "
+                "snail shell, roof, volcano, umbrella, horn, yam mound.\n\nStep 2: Box A (stippling): Draw the first "
+                "object, for example an ice cream cone. Shade with dots: place dots close together in dark areas and "
+                "further apart in light areas.\n\nStep 3: Box B (hatching): Draw the second object, for example a "
+                "party hat. Shade with parallel lines: place lines close together in dark areas and further apart in "
+                "light areas.\n\nStep 4: Show tones: In both boxes show dark, middle and light tones so the objects "
+                "look solid.\n\nNote: Drawings shaded with three clear tones (dark, middle and light) are also "
+                "accepted.",
+            explanation: '',
+          ),
+        ],
+      ),
+  // Curriculum focus: B9 2.1.1 Visual Arts (casting, assemblage/construction, folding); B9 2.1.2 Music (triads, chord progression, harmony); B9 2.1.3 Dance and Drama (dance drama).
+  // Source sub-strand 2.1 → Sub-strand 1.
+  "Creative Arts JHS3 s2 ss1 - Media and Techniques": PracticeModel(
+    audioPath: '',
+    questions: [
+      PracticeQuestion(
+        scenario:
+            "Question 1  [BECE 2024 Paper 2, Section A, Question 3(b)]\n\n(b) Imagine yourself in a Creative Arts "
+            "and Design class, and you are to assemble pieces of materials into artworks for the exhibition. "
+            "Identify two essential tools you would use for each of the listed activities below.\n\n(i) Cutting of "
+            "wires and papers.  [2 marks]\n\n(ii) Making holes in metals and plastics.  [2 marks]\n\n(iii) Joining "
+            "of lead and copper.  [2 marks]",
+        answer:
+            "Any two: wire cutters, knife, scissors, pliers, wire strippers, trimmers, saw.\n\n(ii) Making holes "
+            "in metals and plastics.  [2 marks]\n\nAnswer:\n\nAny two: drill, hole punch, reamer, countersink, "
+            "rotary tool, nail and hammer.\n\n(iii) Joining of lead and copper.  [2 marks]\n\nAnswer:\n\nAny two: "
+            "soldering iron, soldering wire, blowtorch, wire brush (to clean the joint), pliers or grips, lead "
+            "knife or cutter, riveting tools, eyelets.",
+        explanation: '',
+      ),
+      PracticeQuestion(
+        scenario:
+            "Question 2  [BECE 2024 Paper 2, Section B, Question 5(a) and (b)]\n\n(a) Using the tonic solfa "
+            "notation, write the members of the following: (i) Chord I; (ii) Chord IV; (iii) Chord V.\n\n(b) At a "
+            "choral music concert in your school, you would enjoy the words and the harmonious voices as the "
+            "performance unfolds. Identify and describe any three voice parts that you would find delightful "
+            "during the performance.",
+        answer:
+            "Step 1: A triad (chord) is built by taking a note and adding the 3rd and 5th notes above it.\n\n(i) "
+            "Chord I: doh, me, soh (C, E, G in C major).\n\n(ii) Chord IV: fah, lah, doh (F, A, C in C "
+            "major).\n\n(iii) Chord V: soh, te, ray (G, B, D in C major).\n\n(b) At a choral music concert in your "
+            "school, you would enjoy the words and the harmonious voices as the performance unfolds. Identify "
+            "and describe any three voice parts that you would find delightful during the "
+            "performance.\n\nAnswer:\n\nDescribe any three:\n\nSoprano (treble): The highest voice part. It usually "
+            "sings the main melody and is mostly sung by women and girls.\n\nAlto: The second highest part, lower "
+            "than soprano. It supports the soprano with rich, warm harmony and is mostly sung by women, "
+            "sometimes by men.\n\nTenor: The second lowest part, sung by men with voices that are not very deep. "
+            "It harmonises with the bass and adds strength and excitement to the music.\n\nBass: The lowest voice "
+            "part, sung by men. It is the foundation of the harmony and gives rhythmic support throughout.",
+        explanation: '',
+      ),
+      PracticeQuestion(
+        scenario:
+            "Question 3  [BECE 2024 Paper 2, Section C, Question 6(d)]\n\n(d) At a festival in your hometown, you "
+            "observed colourfully dressed and energetic dancers perform various traditional dances. Reflecting "
+            "on the performances, you came to a realisation that dance drama plays a significant role in "
+            "Ghanaian culture. State three such roles that came to mind during the reflection.  [3 marks]",
+        answer:
+            "Any three:\n\nPreserving culture: Dance drama keeps our stories, customs and values alive for future "
+            "generations.\n\nAddressing social issues: It gives a platform to talk about problems in society, "
+            "teach people and shape public opinion.\n\nEntertainment: It brings communities together during "
+            "festivals and celebrations and creates unity and joy.\n\nEducation and training: It teaches the "
+            "audience through storytelling and performance.",
+        explanation: '',
+      ),
+      PracticeQuestion(
+        scenario: "Question 4  [BECE 2025 Paper 2, Section C, Question 7(a)]\n\n(a) Explain dance-drama.  [3 marks]",
+        answer:
+            "Point 1: Dance-drama is a performance that tells a story through dance, music and acting.\n\nPoint 2: "
+            "Performers use movement, gestures and facial expressions instead of much spoken dialogue to act out "
+            "scenes, often drawn from culture, history or moral lessons.\n\nPoint 3: It combines traditional music "
+            "and costumes to pass on a message, and it is common in festivals and school performances that "
+            "promote cultural education.",
+        explanation: '',
+      ),
+    ],
+  ),
+  // Curriculum focus: B9 2.2: Exhibiting artworks and producing dance drama on topical issues.
+  // Source sub-strand 2.2 → Sub-strand 2.
+  "Creative Arts JHS3 s2 ss2 - Creative and Aesthetic Expression":
+      PracticeModel(
+        audioPath: '',
+        questions: [
+          PracticeQuestion(
+            scenario:
+                "Question 1  [BECE 2024 Paper 2, Section A, Question 3(a)]\n\n(a) Your school intends to organise an "
+                "exhibition during the upcoming 20th Anniversary Celebration. As the leader of the organising team, "
+                "explain three factors that will guide a successful planning and organising of the exhibition.  [9 "
+                "marks]",
+            answer:
+                "Explain any three:\n\nTheme, concept and objectives: State clearly what the exhibition is about and "
+                "what it should achieve. This guides which works are chosen, how the space is arranged and what "
+                "message visitors take away.\n\nSelection and preparation of artworks: Choose works that show the "
+                "artists' skills and fit the theme, and get them ready (framed, labelled, mounted).\n\nVenue and "
+                "logistics: Pick a place big enough for the visitors and the works. Plan transport of the works, "
+                "setting up of walls, lighting and floors, and make sure all equipment is available.\n\nDate and "
+                "schedule: Fix a date that leaves enough time for planning, setting up and advertising.\n\nBudget and "
+                "funding: Draw up a budget, find money (sponsors, school funds) and spend it wisely.\n\nPublicity: "
+                "Advertise through posters, social media, invitations and announcements so many people "
+                "attend.\n\nInstallation and layout: Arrange the works so the display looks attractive and is easy to "
+                "move through.\n\nLighting and care of works: Provide good lighting and control heat and moisture to "
+                "protect the works.\n\nCatalogue and records: Produce a catalogue or record of the exhibition for "
+                "future reference.\n\nOpening programme: Plan an opening ceremony and activities such as an artist "
+                "talk or workshop.\n\nEvaluation and feedback: Collect comments from visitors, artists and staff to "
+                "improve future exhibitions.\n\nClosing ceremony: End with a ceremony and send thank-you letters to "
+                "those who supported the event.",
+            explanation: '',
+          ),
+        ],
+      ),
+
+  // ─── CAREER TECHNOLOGY: BECE PAST QUESTIONS ─────────────────────────────────
+  // Source: https://docs.google.com/document/d/1bmTaIi8DhF0k6m3pBYbdUB33SXMEc844ZcLi_Mf37CQ/
+  // Subject, grade and numbered sub-strand follow the original curriculum.
+  "Career JHS1 s1 ss1 - Personal Hygiene and Food Hygiene": PracticeModel(
+    audioPath: '',
+    questions: [
+      PracticeQuestion(
+        scenario:
+            "Question 1  [BECE 2024, Paper 2, Question 3(b)]\n\nAraba cut some fruits to prepare the family's "
+            "favourite fruit salad but found out that the colour of the cut bananas had changed after an hour. "
+            "Describe what caused the change in colour.",
+        answer:
+            "1.  Oxidation is the cause: The browning of the cut bananas is caused by a process called "
+            "oxidation. It starts as soon as the inside of the fruit is opened up and left uncovered.\n\n2.  "
+            "Exposure to air: When the bananas are peeled and sliced, the flesh that was protected by the skin "
+            "comes into direct contact with the oxygen in the air.\n\n3.  Enzymes react with oxygen: Natural "
+            "enzymes inside the banana flesh react with this oxygen. The reaction produces brown substances on "
+            "the cut surfaces, which is why the slices turn brown (enzymatic browning).\n\n4.  Effect on the food: "
+            "The browning makes the exposed surface look unattractive and less pleasant to eat. However, it does "
+            "not destroy the food value of the banana.\n\nNote: Tip: Sprinkling cut bananas with lemon or lime "
+            "juice, or cutting them just before serving, slows down the browning.",
+        explanation: '',
+      ),
+      PracticeQuestion(
+        scenario:
+            "Question 2  [BECE 2024, Paper 2, Question 3(c)]\n\nKwame realises that his mother's pot of rice has "
+            "become slimy the next morning. State one cause of the spoilage.",
+        answer:
+            "1.  Bacterial contamination: The cooked rice was left at room temperature for too long (overnight). "
+            "Bacteria grew and multiplied in it, making it slimy.\n\n2.  Contamination by moulds: Mould spores "
+            "from the air or from unclean utensils settled on the rice and began to grow on it.\n\n3.  Warmth: "
+            "Cooked rice kept warm for many hours provides the right temperature for micro-organisms to multiply "
+            "quickly, so it spoils.\n\nNote: Any one of the causes above earns the mark.",
+        explanation: '',
+      ),
+      PracticeQuestion(
+        scenario:
+            "Question 3  [BECE 2024, Paper 2, Question 3(d)]\n\nSafe substances are used for preserving different "
+            "types of foods. List one safe substance for preserving each of the following foods: (i) fresh fish; "
+            "(ii) fruits; (iii) onion.",
+        answer:
+            "1.  (i) Fresh fish: brine (salt water) or salt: Salt draws water out of the fish. Without enough "
+            "water, the bacteria that cause the fish to rot cannot grow, so the fish keeps longer.\n\n2.  (ii) "
+            "Fruits: sugar: Fruits are preserved in a heavy sugar syrup or made into jam. The high amount of "
+            "sugar prevents micro-organisms from multiplying.\n\n3.  (iii) Onion: vinegar: Onions (like other "
+            "vegetables) can be pickled in vinegar. The acid in vinegar stops the growth of the micro-organisms "
+            "that cause spoilage.",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS1 s1 ss2 - Personal, Workshop and Food Laboratory Safety":
+      PracticeModel(
+        audioPath: '',
+        questions: [
+          PracticeQuestion(
+            scenario:
+                "Question 1  [BECE 2025, Paper 2, Question 2(c)]\n\nIn the sewing workshop, equipment and tools must "
+                "be well arranged to prevent the occurrence of accidents. Describe any one of the accidents likely "
+                "to occur in the workshop.  [2 marks]",
+            answer:
+                "1.  Fall: A person may suddenly trip over cables, bags or fabric left on the floor, or slip on a "
+                "wet floor, and fall. This happens when items are not kept in their proper places.\n\n2.  Cuts: "
+                "Sharp-edged tools such as scissors, shears, pins and seam rippers can cut the skin when they are "
+                "left lying carelessly or are not well arranged.\n\n3.  Bruise: Poorly arranged equipment can cause a "
+                "person to fall or knock against a hard object. This damages the skin and the tissue below it, "
+                "leaving a bruise.\n\n4.  Choking: Pins, buttons, thimbles or tailor's chalk left within the reach of "
+                "small children may be swallowed accidentally. The object can lodge in the throat and make breathing "
+                "difficult.\n\n5.  Fainting: When the workshop is overcrowded and poorly ventilated, it becomes too "
+                "hot. A worker may feel weak and faint.\n\n6.  Suffocation: A workshop that is stuffy because of poor "
+                "arrangement of equipment and lack of fresh air may make it hard for people to breathe.\n\n7.  "
+                "Electric shock: This happens when a person touches exposed electric wires or a faulty appliance, "
+                "such as an electric iron or machine that is not properly plugged in. The current passes through the "
+                "body and causes a shock.\n\n8.  Prick: Needles and pins scattered around the work table can prick the "
+                "fingers.\n\n9.  Burns: These occur when the skin comes into contact with dry heat, for example a hot "
+                "iron that is not placed safely on its stand.\n\nNote: Describe any ONE accident for 2 marks.",
+            explanation: '',
+          ),
+          PracticeQuestion(
+            scenario:
+                "Question 2  [BECE 2026, Paper 2, Question 3(a)]\n\nFavour opened a new food laboratory in her "
+                "community. List four types of accidents that could occur in the food laboratory.  [4 marks]",
+            answer:
+                "1.  Falls: A person can slip on a wet or greasy floor, or trip over objects left on the floor.\n\n2.  "
+                "Cuts: Knives, graters and broken glass can cut the skin.\n\n3.  Burns: The skin may touch dry heat, "
+                "such as a hot oven, hot pan or open flame.\n\n4.  Scalds: Hot liquids such as boiling water, hot oil "
+                "or steam can splash onto the skin.\n\n5.  Bruises: A knock against a cupboard door, a fall or a heavy "
+                "object dropping on the body can cause bruising.\n\n6.  Electric shock: Touching faulty electrical "
+                "appliances or wires with wet hands can lead to a shock.\n\n7.  Explosion: A leaking gas cylinder or a "
+                "pressure cooker that is wrongly used can explode.\n\n8.  Choking: Food or small objects may get stuck "
+                "in the throat.\n\n9.  Suffocation: Smoke or gas in a poorly ventilated laboratory can make breathing "
+                "difficult.\n\n10.  Fainting: Heat and poor ventilation can make a person feel weak and faint.\n\nNote: "
+                "Any four of the accidents above, 1 mark each.",
+            explanation: '',
+          ),
+        ],
+      ),
+  "Career JHS1 s1 ss3 - Environmental Health": PracticeModel(
+    audioPath: '',
+    questions: [
+      PracticeQuestion(
+        scenario:
+            "Question 1  [BECE 2025, Paper 2, Question 2(d)]\n\nKojo's teacher took the class out to plant trees. "
+            "State two guidelines the class will follow during the tree planting exercise.  [4 marks]",
+        answer:
+            "1.  Site evaluation: Study the place where the tree will be planted. Check the soil, the amount of "
+            "sunlight and the space available so that the tree can grow well.\n\n2.  Plant selection: Choose a "
+            "healthy seedling of a tree species that suits the soil and climate of the area.\n\n3.  Site "
+            "preparation: Clear the weeds and dig a hole that is wide and deep enough for the roots of the "
+            "seedling.\n\n4.  Setting the plant: Remove the seedling carefully from its container and place it "
+            "upright in the middle of the hole without damaging the roots.\n\n5.  Backfilling the planting hole: "
+            "Fill the hole with the soil that was dug out and press it down gently around the seedling so that "
+            "it stands firmly.\n\n6.  Watering: Water the seedling immediately after planting and continue to "
+            "water it regularly, especially in the dry season.\n\n7.  Maturing: Protect and care for the young "
+            "tree as it grows, for example by fencing it and weeding around it.\n\n8.  Pruning: Cut off dead, weak "
+            "or unwanted branches so that the tree develops a good shape.\n\nNote: Any two guidelines, 2 marks "
+            "each.",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS1 s2 ss4 - Food Commodities (Animal and Plant Sources)":
+      PracticeModel(
+        audioPath: '',
+        questions: [
+          PracticeQuestion(
+            scenario:
+                "Question 1  [BECE 2026, Paper 2, Question 2(b)]\n\nA maidservant was asked to purchase a list of food "
+                "items from the supermarket. When she entered the supermarket, she noticed that the shelf that had "
+                "the food items was labelled 'food commodities'. How would she differentiate between food "
+                "commodities and food?  [4 marks]",
+            answer:
+                "1.  Meaning of food commodities: Food commodities are the ingredients used in preparing a dish or a "
+                "meal. They may be raw food items, such as fish, yam, okro or oranges, or processed products, such "
+                "as flour, sugar, canned milk and cooking oil. They are what we buy to cook with.\n\n2.  Meaning of "
+                "food: Food is any substance, solid or liquid, which, when taken into the body and digested, "
+                "nourishes the body, protects it from diseases and provides energy and warmth.\n\n3.  The key "
+                "difference: Food commodities are the raw or processed materials (ingredients) used to make meals. "
+                "Food is what we actually eat to keep the body alive and healthy. For example, rice grains on the "
+                "supermarket shelf are a food commodity, while the cooked rice served on a plate is food.",
+            explanation: '',
+          ),
+        ],
+      ),
+  "Career JHS1 s3 ss1 - Measuring and Marking Out": PracticeModel(
+    audioPath: '',
+    questions: [
+      PracticeQuestion(
+        scenario:
+            "Question 1  [BECE 2024, Paper 2, Question 5]\n\n(a)  Copy and complete Table 1 below.\n\nTable 1: Place "
+            "of work | One measuring tool | One marking out tool\n\ni. Building site\n\nii. Wood workshop\n\niii. "
+            "Metal workshop\n\n(b)(i)  Make a freehand pictorial sketch of the centre punch.\n\n(b)(ii)  Indicate "
+            "the point angle of the centre punch sketched in (b)(i).\n\n(b)(iii)  State one use of the centre "
+            "punch.",
+        answer: '',
+        explanation:
+            "1.  How to complete the table: For each place of work, write ONE measuring tool and ONE marking out "
+            "tool used there. Any one tool from each cell in the completed table above is acceptable.\n\n2.  "
+            "Remember the difference: A measuring tool tells you the size, length or quantity (for example, a "
+            "tape measure). A marking out tool transfers that measurement onto the material as a line, point or "
+            "position (for example, a scriber or a peg).\n\n(b)(i)  Make a freehand pictorial sketch of the centre "
+            "punch.\n\nAnswer:\n\n1.  Step 1: Draw the body: Lightly sketch a long, round (cylindrical) bar. This is "
+            "the body of the centre punch.\n\n2.  Step 2: Show the knurled grip: Draw criss-cross lines on the "
+            "middle part of the body to show the knurled (rough) grip that stops the punch slipping in the "
+            "hand.\n\n3.  Step 3: Draw the head: At the top end, draw a short, flat-ended section. This is the "
+            "head that is struck with a hammer.\n\n4.  Step 4: Draw the point: At the bottom end, draw the body "
+            "tapering down to a sharp conical point.\n\n5.  Step 5: Finish the sketch: Darken the outlines with "
+            "firm lines and add light shading to give a three-dimensional look.\n\n(b)(ii)  Indicate the point "
+            "angle of the centre punch sketched in (b)(i).\n\nAnswer:\n\n1.  Point angle: 90°: The point of a centre "
+            "punch is ground to an angle of 90°. On your sketch, draw two short lines along the sides of the "
+            "cone at the tip, draw an arc between them and write 90° beside the arc.\n\n(b)(iii)  State one use of "
+            "the centre punch.\n\nAnswer:\n\n1.  Locating the centre of a hole: A centre punch is used to make a "
+            "small dent that marks the exact centre of a hole to be drilled in metal. The dent guides the drill "
+            "bit and stops it from wandering.\n\n2.  Correcting an off-centre position: It is also used to correct "
+            "the position of a hole to be drilled when the first mark is not exactly at the centre.\n\nNote: Any "
+            "one use earns the mark.",
+        answerTableHeaders: [
+          "Place of work",
+          "One measuring tool",
+          "One marking out tool",
+        ],
+        answerTableData: [
+          [
+            "i. Building site",
+            "Tape measure, head pan, gauge box, folding rule or wheelbarrow",
+            "Peg, line and pins, chalk line, builder's square or lath",
+          ],
+          [
+            "ii. Wood workshop",
+            "Ruler, folding rule or tape measure",
+            "Marking gauge, pencil, mortise gauge, marking knife or cutting gauge",
+          ],
+          [
+            "iii. Metal workshop",
+            "Vernier caliper, steel rule or inside caliper",
+            "Scriber, dot punch, centre punch or try square",
+          ],
+        ],
+      ),
+    ],
+  ),
+  "Career JHS1 s3 ss3 - Joining and Assembling": PracticeModel(
+    audioPath: '',
+    questions: [
+      PracticeQuestion(
+        scenario:
+            "Question 1  [BECE 2026, Paper 2, Question 6(a)]\n\n(a)(i)  Make a sketch of a G-clamp and identify "
+            "the frame and the fixed jaw.\n\n(a)(ii)  State one use of the G-clamp.  [8 marks for (a)]",
+        answer:
+            "1.  Step 1: Draw the frame: Sketch a thick letter 'G' or 'C' shape. This curved body is the frame "
+            "of the G-clamp.\n\n2.  Step 2: Draw the fixed jaw: At the end of the lower arm of the frame, draw a "
+            "small flat pad facing upwards. This is the fixed jaw, which does not move.\n\n3.  Step 3: Draw the "
+            "screw: Through the end of the upper arm, draw a threaded screw (spindle) running down towards the "
+            "fixed jaw.\n\n4.  Step 4: Draw the swivel shoe and handle: At the bottom of the screw, draw a small "
+            "round pad (the swivel shoe or movable jaw). At the top of the screw, draw a short bar (the tommy "
+            "bar or handle) used to turn it.\n\n5.  Step 5: Label the parts: Draw a leader line to the curved body "
+            "and write 'Frame'. Draw another leader line to the pad on the lower arm and write 'Fixed "
+            "jaw'.\n\nNote: Marks: correct sketch with resemblance (2), correct proportions (2), correct labelling "
+            "of frame and fixed jaw (2).\n\n(a)(ii)  State one use of the G-clamp.  [8 marks for (a)]\n\nAnswer:\n\n1. "
+            " Holding workpieces: A G-clamp is used to hold workpieces firmly together, or to hold a workpiece "
+            "firmly onto a bench, while working on them. For example, it holds glued pieces of wood together "
+            "until the glue sets.",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS1 s3 ss5 - Finishes and Finishing": PracticeModel(
+    audioPath: '',
+    questions: [
+      PracticeQuestion(
+        scenario:
+            "Question 1  [BECE 2024, Paper 2, Question 2(a)]\n\nDela is organising a buffet party for her work "
+            "colleagues.\n\n(i)  State two reasons why she should garnish the food to be served.\n\n(ii)  State "
+            "three suitable food items that can be used to garnish plain rice at the buffet party.",
+        answer:
+            "1.  It makes the food attractive: Garnishes add colour and beauty, so the dishes look more "
+            "appealing on the buffet table.\n\n2.  It adds flavour and texture: Items such as herbs, nuts and "
+            "vegetables give the food extra taste and a pleasant crunch.\n\n3.  It shows the creativity of the "
+            "cook: Well-arranged garnishes show the guests that the cook or caterer is creative.\n\n4.  It shows "
+            "the skill of the cook: Neatly cut and arranged garnishes show the skill and care of the cook or "
+            "caterer.\n\n5.  It whets the appetite: When food looks attractive, the guests feel more like eating "
+            "it.\n\nNote: Any two reasons.\n\n(ii)  State three suitable food items that can be used to garnish "
+            "plain rice at the buffet party.\n\nAnswer:\n\n1.  Fresh herbs: Parsley or coriander leaves sprinkled on "
+            "top add green colour and freshness.\n\n2.  Sliced vegetables: Thin strips of bell pepper (green, red "
+            "or yellow) or carrots add bright colour.\n\n3.  Sliced cucumber and tomatoes: These give colour and a "
+            "fresh, juicy taste.\n\n4.  Green peas and sweet corn: Small, colourful vegetables that brighten the "
+            "pale rice.\n\n5.  Sliced boiled egg: Adds colour (yellow and white) and extra food value.\n\n6.  Other "
+            "suitable items: Sliced onions, toasted nuts or seeds (almonds, sesame), and a light sprinkling of "
+            "powdered cayenne pepper.\n\nNote: Any three items.",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS1 s4 ss1 - Simple Structures and Mechanisms, Electric and Electronic Systems":
+      PracticeModel(
+        audioPath: '',
+        questions: [
+          PracticeQuestion(
+            scenario:
+                "Question 1  [BECE 2025, Paper 2, Question 6(c)]\n\n(i)  State two primary purposes of frame "
+                "structures.\n\n(ii)  List three examples of frame structures.  [5 marks for (c)]",
+            answer:
+                "1.  Stability: A frame structure keeps an object steady so that it does not topple over.\n\n2.  "
+                "Strength: It enables the object to carry the load it was designed for without breaking.\n\n3.  "
+                "Rigidity: It keeps the object stiff so that it does not bend or change shape under a load.\n\n4.  "
+                "Shape: It gives the object its form or outline.\n\n5.  Support: It holds up and supports the various "
+                "parts of the object.\n\n6.  Safety: It prevents the object from collapsing, which protects the people "
+                "who use it.\n\nNote: Any two purposes.\n\n(ii)  List three examples of frame structures.  [5 marks for "
+                "(c)]\n\nAnswer:\n\n1.  Buildings and roof trusses: The skeleton of pillars and beams in a building, and "
+                "the triangulated timber frame of a roof.\n\n2.  Bridges: Many bridges are made of connected steel or "
+                "concrete members.\n\n3.  Door and window frames: The wooden or metal frames that hold doors and "
+                "windows.\n\n4.  Cranes and scaffolds: Lattice frameworks used on construction sites.\n\n5.  Electricity "
+                "pylons and communication masts: Tall steel lattice towers.\n\n6.  Other examples: Formwork, human "
+                "skeletons and the chassis of motor vehicles.\n\nNote: Any three examples.",
+            explanation: '',
+          ),
+        ],
+      ),
+  "Career JHS1 s5 ss3 - Planning for Making Artefacts/Products": PracticeModel(
+    audioPath: '',
+    questions: [
+      PracticeQuestion(
+        scenario:
+            "Question 1  [BECE 2026, Paper 2, Question 1(b)]\n\nA couple had visitors unexpectedly during the "
+            "weekend. They served queen cakes and a fruit drink. Outline three reasons for the couple's decision "
+            "to serve a fruit drink with the queen cakes.  [6 marks]",
+        answer:
+            "1.  It serves as a wash-down: The drink helps to wash down the cake after eating.\n\n2.  It makes "
+            "swallowing easy: Queen cakes are dry, so the drink moistens the cake in the mouth and makes it "
+            "easier to swallow.\n\n3.  It provides nutrients: Fruit drinks contain vitamins and minerals, which "
+            "add to the food value of the snack.\n\n4.  It improves the taste: The fruity flavour goes well with "
+            "the sweetness of the cakes and makes the snack more enjoyable.\n\n5.  It is refreshing: A cool fruit "
+            "drink refreshes the visitors, especially in hot weather.\n\n6.  It makes the snack complete: A snack "
+            "is normally served with something to drink, so the drink completes the snack.\n\nNote: Any three "
+            "reasons.",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS1 s5 ss4 - Making Artefacts from Compliant, Resistant Materials and Food Ingredients":
+      PracticeModel(
+        audioPath: '',
+        questions: [
+          PracticeQuestion(
+            scenario:
+                "Question 1  [BECE 2024, Paper 2, Question 1]\n\nYour sister is celebrating her birthday at home. "
+                "Plain rice and fruit salad are to be served.\n\n(a)(i)  Describe how the plain rice is "
+                "boiled.\n\n(a)(ii)  State two changes observed in the rice after it has been boiled.\n\n(b)  Outline "
+                "the steps to be followed in the preparation of the syrup for the fruit salad.",
+            answer:
+                "1.  Step 1: Prepare the saucepan: Put water into a clean saucepan with a lid and place it on the "
+                "fire to boil.\n\n2.  Step 2: Pick and wash the rice: Remove stones and dirt from the rice. Wash it "
+                "thoroughly under cold water to remove the excess starch, which would make the rice sticky.\n\n3.  "
+                "Step 3: Measure the water: Add the rice to the pot with a measured amount of water. A common ratio "
+                "is 1 cup of rice to 2 cups of water.\n\n4.  Step 4: Season and cover: Add salt to taste, stir once "
+                "and cover the pot.\n\n5.  Step 5: Cook on high heat: Allow the rice to cook over high heat until it "
+                "comes to the boil.\n\n6.  Step 6: Simmer: Once it is boiling, reduce the heat to low. Let it simmer "
+                "for about 15 to 20 minutes, until all the water is absorbed and the rice is tender.\n\n7.  Step 7: "
+                "Rest the rice: Remove the pot from the heat and leave it covered for a few minutes. This lets the "
+                "grains firm up and separate.\n\n(a)(ii)  State two changes observed in the rice after it has been "
+                "boiled.\n\nAnswer:\n\n1.  The grains become soft and tender: The hard, raw grains soften as they "
+                "cook.\n\n2.  The volume increases: The grains swell and get bigger because they absorb water.\n\n3.  "
+                "The flavour improves: Cooking brings out the pleasant taste of the rice.\n\n4.  The colour changes: "
+                "The colour changes from light cream to white.\n\nNote: Any two changes.\n\n(b)  Outline the steps to be "
+                "followed in the preparation of the syrup for the fruit salad.\n\nAnswer:\n\n1.  Step 1: Measure and "
+                "dissolve: Put a measured quantity of sugar and water into a saucepan, for example 100 g of sugar to "
+                "250 ml of water.\n\n2.  Step 2: Heat gently: Heat the mixture over medium heat, stirring all the time "
+                "until the sugar dissolves completely.\n\n3.  Step 3: Boil and simmer: Bring the mixture to a gentle "
+                "boil, then let it simmer for a few minutes until it thickens slightly.\n\n4.  Step 4: Cool: Remove "
+                "the saucepan from the heat and let the syrup cool completely.\n\n5.  Step 5: Flavour: Add a squeeze "
+                "of lemon juice or a few drops of vanilla essence for extra flavour.\n\n6.  Step 6: Chill and serve: "
+                "Chill the syrup, pour it over the prepared fruit salad and serve with the rice.",
+            explanation: '',
+          ),
+        ],
+      ),
+  "Career JHS2 s1 ss1 - Personal Hygiene and Food Hygiene": PracticeModel(
+    audioPath: '',
+    questions: [
+      PracticeQuestion(
+        scenario:
+            "Question 1  [BECE 2024, Paper 2, Question 3(a)]\n\nAkosua felt unwell after eating waakye from the "
+            "school canteen. The doctor confirmed it was food poisoning. List four signs and symptoms she "
+            "exhibited.",
+        answer:
+            "1.  Nausea: A feeling of sickness in the stomach, as if about to vomit.\n\n2.  Vomiting: Throwing up "
+            "the contents of the stomach through the mouth.\n\n3.  Diarrhoea: Passing loose, watery stools several "
+            "times.\n\n4.  Stomach ache: Cramps, pains or general upset in the stomach.\n\n5.  Fever: A high body "
+            "temperature.\n\n6.  General body weakness: Feeling tired and lacking strength.\n\nNote: Any four signs "
+            "and symptoms.",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS2 s2 ss1 - Compliant Materials": PracticeModel(
+    audioPath: '',
+    questions: [
+      PracticeQuestion(
+        scenario:
+            "Question 1  [BECE 2025, Paper 2, Question 3(d)]\n\nCotton fabric is the best choice for use as dish "
+            "cloths and tea towels in the kitchen. Explain one reason why cotton fabric is the best choice for "
+            "kitchen cloths.  [3 marks]",
+        answer:
+            "1.  It is durable: Cotton is strong and lasts long, so it can withstand the daily washing that "
+            "kitchen cloths need.\n\n2.  It withstands high temperatures: Cotton can be boiled. Boiling removes "
+            "grease and kills bacteria, which keeps the cloths hygienic.\n\n3.  It is not affected by bleach: "
+            "Bleach can be used on cotton without damaging it, so white kitchen cloths can be kept white.\n\n4.  "
+            "It is very absorbent: Cotton soaks up water and other liquids easily, so it can mop up spills and "
+            "dry wet utensils, chopping boards and other items.\n\nNote: Explain any ONE reason for 3 marks.",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS2 s2 ss4 - Food Commodities (Animal and Plant Sources)":
+      PracticeModel(
+        audioPath: '',
+        questions: [
+          PracticeQuestion(
+            scenario:
+                "Question 1  [BECE 2025, Paper 2, Question 2(b)]\n\nMrs. Boadu prepared soup with fish powder for her "
+                "toddler. State one specific function of the major nutrient in the soup.  [2 marks]",
+            answer:
+                "1.  Identify the nutrient: Fish powder is rich in protein, so protein is the major nutrient in the "
+                "soup.\n\n2.  Body building and growth: Protein builds the body and helps the toddler to grow.\n\n3.  "
+                "Repair of worn-out tissues: Protein repairs tissues in the body that are damaged or worn out.\n\n4.  "
+                "Fluid balance: Protein helps to keep the right balance of fluids in the body.\n\nNote: State any ONE "
+                "function of protein.",
+            explanation: '',
+          ),
+        ],
+      ),
+  "Career JHS2 s3 ss1 - Measuring and Marking Out": PracticeModel(
+    audioPath: '',
+    questions: [
+      PracticeQuestion(
+        scenario:
+            "Question 1  [BECE 2026, Paper 2, Question 1(a)]\n\nA group of unemployed mothers in your community "
+            "have approached you to demonstrate the making of sweet pancakes for them to learn. Outline the "
+            "recipe needed for making the sweet pancakes.  [6 marks]",
+        answer:
+            "1.  Ingredients: Wheat flour; diluted milk (or other liquid); egg; a pinch of salt; sugar; oil for "
+            "frying; flavouring (such as vanilla or nutmeg). (1 mark each)\n\n2.  Method Step 1: Combine the dry "
+            "ingredients: Sift the flour and salt together into a bowl and add the sugar.\n\n3.  Method Step 2: "
+            "Prepare the liquid: Break the egg into a separate bowl and mix it with the diluted milk.\n\n4.  "
+            "Method Step 3: Make the batter: Make a well in the middle of the flour. Pour the liquid into the "
+            "well gradually, mixing with a wooden spoon or whisk.\n\n5.  Method Step 4: Beat and rest: Beat "
+            "lightly to get a smooth, lump-free batter. Leave it to stand for a while to get rid of air "
+            "bubbles.\n\n6.  Method Step 5: Fry: Heat a frying pan and oil it lightly. Pour in a little batter at "
+            "a time and fry until golden brown on both sides.\n\nNote: If the method is written descriptively, "
+            "award up to 6 marks.",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS2 s3 ss2 - Cutting/Shaping": PracticeModel(
+    audioPath: '',
+    questions: [
+      PracticeQuestion(
+        scenario:
+            "Question 1  [BECE 2024, Paper 2, Question 6(b)]\n\nIn designing and making a kitchen stool, which saw "
+            "would be appropriate for cutting a given length of wood: (i) across the grain; (ii) along the grain?",
+        answer:
+            "1.  (i) Across the grain: cross-cut saw: A cross-cut saw has knife-like teeth that cut through the "
+            "wood fibres cleanly. A tenon saw, hand saw or panel saw can also be used to cut across the "
+            "grain.\n\n2.  (ii) Along the grain: rip saw: A rip saw has chisel-like teeth that cut along the "
+            "length of the fibres. This makes it suitable for cutting along the grain.",
+        explanation: '',
+      ),
+      PracticeQuestion(
+        scenario:
+            "Question 2  [BECE 2025, Paper 2, Question 2(a)]\n\nDescribe one of the techniques used to shape "
+            "biscuits during their preparation.  [2 marks]",
+        answer:
+            "1.  Piping: Prepare a soft biscuit mixture and put it into a piping bag. Squeeze it out in shapes "
+            "onto a greased baking sheet.\n\n2.  Dropping: Prepare the dough and drop spoonfuls of it onto a "
+            "baking sheet. This gives the biscuits a more rustic, irregular shape.\n\n3.  Shaping by hand: Prepare "
+            "the dough and roll it. Use the hands to shape it into forms such as balls or logs.\n\n4.  Pinching: "
+            "Prepare the dough and roll it, then cut it into shapes. Pinch the edges with the fingers to create "
+            "a decorative border.\n\n5.  Rolling and cutting: Roll the biscuit dough out evenly on a floured "
+            "board. Use biscuit (cookie) cutters to cut it into the shapes you want.\n\nNote: Describe any ONE "
+            "technique for 2 marks.",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS2 s3 ss3 - Joining and Assembling": PracticeModel(
+    audioPath: '',
+    questions: [
+      PracticeQuestion(
+        scenario:
+            "Question 1  [BECE 2024, Paper 2, Question 4]\n\nFigure 1 shows the sketch of a tenon. [Figure: a "
+            "rectangular wooden workpiece with a reduced tongue (the tenon) cut at one end, with the waste "
+            "removed from both sides.]\n\n(a)  Re-arrange the following operations for preparing the tenon in "
+            "sequential order:\n\nI. cut off the wastes on the sides of the tenon;\n\nII. prepare the workpiece to "
+            "the required dimensions;\n\nIII. clean the workpiece with the appropriate tool;\n\nIV. measure and cut "
+            "the workpiece;\n\nV. mark out to the required sizes;\n\nVI. hold the workpiece firmly in position and "
+            "cut the sides of the tenon.\n\n(b)(i)  List two tools for preparing the tenon.\n\n(b)(ii)  List two "
+            "adhesives for assembling the joint.\n\n(c)(i)  State one reason why safety must be observed in the "
+            "workshop when making the joint.\n\n(c)(ii)  Give one importance of appraising the tenon produced.",
+        answer:
+            "1.  1st: II: Prepare the workpiece to the required dimensions (plane it straight, square and to the "
+            "correct thickness).\n\n2.  2nd: IV: Measure and cut the workpiece to the required length.\n\n3.  3rd: "
+            "V: Mark out the tenon to the required sizes using a marking gauge or mortise gauge and a try "
+            "square.\n\n4.  4th: VI: Hold the workpiece firmly in position (in the vice) and saw down the sides "
+            "(cheeks) of the tenon.\n\n5.  5th: I: Cut off the wastes on the sides (shoulders) of the tenon.\n\n6.  "
+            "6th: III: Clean the workpiece with the appropriate tool, such as a chisel or smoothing "
+            "plane.\n\nNote: Correct order: II, IV, V, VI, I, III.\n\n(b)(i)  List two tools for preparing the "
+            "tenon.\n\nAnswer:\n\n1.  Cutting tools: Tenon saw, dovetail saw, chisel and table saw.\n\n2.  Planing "
+            "tools: Smoothing plane and jack plane.\n\n3.  Measuring and marking tools: Try square, rule, tape "
+            "measure, marking knife and pencil.\n\n4.  Holding tool: G-clamp.\n\nNote: Any two tools.\n\n(b)(ii)  List "
+            "two adhesives for assembling the joint.\n\nAnswer:\n\n1.  Wood glue: A general glue made for joining "
+            "wood.\n\n2.  PVA (polyvinyl acetate) glue: Also called white glue; the most common woodworking "
+            "glue.\n\n3.  Contact glue: Bonds surfaces on contact after the glue has become tacky.\n\n4.  Epoxy: A "
+            "strong two-part adhesive.\n\nNote: Any two adhesives.\n\n(c)(i)  State one reason why safety must be "
+            "observed in the workshop when making the joint.\n\nAnswer:\n\n1.  To prevent injuries: Saws, chisels "
+            "and machines are sharp and dangerous. Safety rules prevent injuries from them.\n\n2.  To prevent "
+            "damage to materials: Careful, safe working prevents spoiling the wood.\n\n3.  To prevent damage to "
+            "tools and equipment: Safe use keeps tools and machines in good condition.\n\nNote: Any one "
+            "reason.\n\n(c)(ii)  Give one importance of appraising the tenon produced.\n\nAnswer:\n\n1.  To check the "
+            "fit and strength: Appraising shows whether the tenon fits properly into the mortise and is strong "
+            "enough for its intended use.\n\n2.  To identify strengths and weaknesses: It shows what was done well "
+            "and what needs improvement.\n\n3.  To make modifications: Faults found can be corrected before final "
+            "assembly.\n\n4.  To assess quality: It helps to judge the overall quality of the work.\n\nNote: Any one "
+            "importance.",
+        explanation: '',
+      ),
+      PracticeQuestion(
+        scenario:
+            "Question 2  [BECE 2025, Paper 2, Question 5(b)]\n\n(i)  Make a pictorial sketch of a Warrington "
+            "hammer and label any two parts on the tool sketched.  [9 marks]\n\n(ii)  State one use of the "
+            "Warrington hammer.",
+        answer:
+            "1.  Step 1: Draw the handle: Sketch a long, slightly tapered wooden handle (shaft) drawn at an "
+            "angle, in pictorial form (showing its thickness).\n\n2.  Step 2: Draw the head: At the top of the "
+            "handle, draw the steel head across it, at right angles to the handle.\n\n3.  Step 3: Show the two "
+            "ends of the head: One end of the head is a flat, square striking face. The other end is a thin, "
+            "wedge-shaped cross pein.\n\n4.  Step 4: Show the eye and wedge: Draw the eye (the hole in the head "
+            "where the handle passes through) and the wedge that holds the handle tight.\n\n5.  Step 5: Label the "
+            "parts: Use leader lines to label any two parts: handle/shaft, head, striking face, cross pein, "
+            "cheek, neck, eye or wedge.\n\nNote: Correct pictorial sketch = 5 marks; correct labelling of any two "
+            "parts = 2 marks each.\n\n(ii)  State one use of the Warrington hammer.\n\nAnswer:\n\n1.  Driving small "
+            "nails: It is used for driving panel pins, small nails and brads into wood.\n\n2.  Starting small "
+            "nails: The cross pein is used to start (position) small nails held between the fingers without "
+            "hitting the fingers.\n\n3.  Nailing in awkward places: Its narrow pein reaches into tight or awkward "
+            "places.\n\nNote: Any one use.",
+        explanation: '',
+      ),
+      PracticeQuestion(
+        scenario:
+            "Question 3  [BECE 2026, Paper 2, Question 2(d)]\n\nThe twins missed the lesson on sewing tools and "
+            "equipment. As the class prefect, list any three parts of the sewing machine to help the twins "
+            "understand the lesson they missed.  [3 marks]",
+        answer:
+            "1.  Thread-holding parts: Spool pin, thread guides, tension disc and bobbin winder.\n\n2.  Stitching "
+            "parts: Needle, needle clamp, presser foot, presser bar, presser bar lifter and feed dog.\n\n3.  Lower "
+            "parts: Throat plate and bobbin case.\n\n4.  Control parts: Balance wheel, stop motion screw and "
+            "stitch length regulator.\n\nNote: Any three parts, 1 mark each.",
+        explanation: '',
+      ),
+      PracticeQuestion(
+        scenario:
+            "Question 4  [BECE 2026, Paper 2, Question 5(b)]\n\nCopy and complete Table 1.\n\nTable 1: Tool | One "
+            "use | One care and maintenance\n\n(i) Trowel\n\n(ii) Spirit level\n\n(iii) Float  [7 marks]",
+        answer: '',
+        explanation:
+            "1.  How to answer: Copy the table and fill in ONE use and ONE care and maintenance point for each "
+            "tool. Any one point from each cell of the completed table above is acceptable.\n\nNote: Copying the "
+            "table = 1 mark; any use of each tool = 1 mark each (3 marks); any care and maintenance for each "
+            "tool = 1 mark each (3 marks). Total 7 marks.",
+        answerTableHeaders: ["Tool", "One use", "One care and maintenance"],
+        answerTableData: [
+          [
+            "(i) Trowel",
+            "Spreading mortar evenly on bricks or blocks during construction; picking mortar from the mortar "
+                "board; mixing small amounts of mortar for minor repairs; pointing works.",
+            "Wash off mortar, cement and dirt immediately after work so they do not harden on the blade; apply a "
+                "light coat of oil to prevent rust; keep it in a toolbox or dry storage area.",
+          ],
+          [
+            "(ii) Spirit level",
+            "Checking whether a surface is perfectly level (horizontal); checking that a wall is vertical "
+                "(plumbing a wall).",
+            "Wipe off dust, mortar and grease after work to keep it accurate and readable; keep it in a dry, "
+                "safe place such as a toolbox or storage rack.",
+          ],
+          [
+            "(iii) Float",
+            "Smoothing and levelling plastered walls; holding mortar during block laying; plastering and "
+                "rendering walls; rubbing mortar on walls.",
+            "Remove mortar or plaster from the float immediately and wash it after use; keep it in a dry, safe "
+                "place such as a toolbox or storage rack.",
+          ],
+        ],
+      ),
+    ],
+  ),
+  "Career JHS2 s3 ss5 - Finishes and Finishing": PracticeModel(
+    audioPath: '',
+    questions: [
+      PracticeQuestion(
+        scenario:
+            "Question 1  [BECE 2024, Paper 2, Question 3(e)]\n\nState two ways of finishing the edge of a plain "
+            "seam.",
+        answer:
+            "1.  Pinking: Trim the raw edges with pinking shears, which cut a zigzag edge that reduces "
+            "fraying.\n\n2.  Overcasting (oversewing): Work slanting hand stitches over the raw edges to stop them "
+            "fraying.\n\n3.  Binding: Enclose the raw edges in bias binding or tape.\n\n4.  Zigzag stitching: Stitch "
+            "along the raw edges using the zigzag stitch on the sewing machine.\n\n5.  Overlocking (serging): Use "
+            "an overlock machine, which trims and encloses the edge with stitches in one operation.\n\n6.  Turning "
+            "and stitching: Fold the raw edge under and machine stitch close to the fold.\n\nNote: Any two ways.",
+        explanation: '',
+      ),
+      PracticeQuestion(
+        scenario:
+            "Question 2  [BECE 2025, Paper 2, Question 3(b)]\n\nEkua made a petticoat and finished the hem using "
+            "lace trimming. She is excited seeing the finished article. State two benefits of her choice of "
+            "finishing.  [4 marks]",
+        answer:
+            "1.  It beautifies the article: The lace improves the appearance of the petticoat and makes it "
+            "attractive.\n\n2.  It strengthens and neatens the hem: The lace covers the raw edges and makes the "
+            "hem neat and firm.\n\n3.  It prevents fraying: The raw edges are enclosed, so the threads do not come "
+            "loose.\n\n4.  It lengthens the petticoat: The lace adds a little extra length to the article.\n\nNote: "
+            "Any two benefits, 2 marks each.",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS2 s5 ss1 - Communicating Designs": PracticeModel(
+    audioPath: '',
+    questions: [
+      PracticeQuestion(
+        scenario:
+            "Question 1  [BECE 2025, Paper 2, Question 6(a)]\n\nFigure 2 shows the front view of an L-shaped "
+            "wooden block. Draw the figure in single-point perspective below the eye level. [Figure 2: an L "
+            "shape made of a tall vertical arm and a short horizontal foot.]  [6 marks]",
+        answer:
+            "1.  Step 1: Draw the horizon line: Draw a horizontal line near the top of the paper. This is the "
+            "eye level (horizon line).\n\n2.  Step 2: Fix the vanishing point: Mark one vanishing point (VP) on "
+            "the horizon line, slightly to one side of where the block will be drawn.\n\n3.  Step 3: Draw the "
+            "front view: Below the horizon line, draw the L-shaped front view exactly as given in Figure 2, "
+            "using a tee-square and set square.\n\n4.  Step 4: Draw the receding lines: From each corner of the L "
+            "shape, draw thin construction lines to the vanishing point.\n\n5.  Step 5: Fix the depth: Decide on "
+            "the depth of the block. Draw the back edges parallel to the front edges, stopping where they meet "
+            "the receding lines.\n\n6.  Step 6: Complete and line in: Join the back corners. Darken the visible "
+            "outlines and leave the construction lines faint. Because the block is below eye level, its top "
+            "surfaces will be visible.",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS2 s5 ss2 - Designing": PracticeModel(
+    audioPath: '',
+    questions: [
+      PracticeQuestion(
+        scenario:
+            "Question 1  [BECE 2026, Paper 2, Question 1(c)]\n\nJoana is using the freehand cutting technique to "
+            "sew a shirt for her brother. State any three preparations to be done before the shirt could be "
+            "ready for sewing.  [3 marks]",
+        answer:
+            "1.  Taking body measurements: Take and record her brother's measurements, such as chest, shoulder, "
+            "length and sleeve length.\n\n2.  Graining the fabric: Straighten the grain of the fabric so that the "
+            "shirt hangs well.\n\n3.  Pressing the fabric: Iron the fabric to remove creases before cutting.\n\n4.  "
+            "Folding and laying out the fabric: Fold the fabric in two, right sides facing, and lay it flat on "
+            "the cutting table.\n\n5.  Marking out the measurements: Transfer the measurements directly onto the "
+            "fabric using tailor's chalk.\n\n6.  Cutting out the shirt: Cut along the marked lines to obtain the "
+            "parts of the shirt.\n\nNote: Any three preparations, 1 mark each.",
+        explanation: '',
+      ),
+      PracticeQuestion(
+        scenario:
+            "Question 2  [BECE 2026, Paper 2, Question 3(c)]\n\nIn Mr Asare's home, banku and okro soup is "
+            "prepared every evening. His wife pays much attention to the cutting of the okro for the soup, and "
+            "this always delays the preparation for dinner. State one design brief for the problem of eating "
+            "late.  [2 marks]",
+        answer:
+            "1.  Design brief: Design and make a grating unit or food processor that can be used to cut okro "
+            "better and faster.\n\n2.  Why this is a good design brief: It is a short, clear statement that names "
+            "what is to be designed and made (a grating unit or food processor) and the problem it must solve "
+            "(cutting okro quickly so that dinner is not delayed).",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS2 s5 ss3 - Planning for Making Artefacts/Products": PracticeModel(
+    audioPath: '',
+    questions: [
+      PracticeQuestion(
+        scenario:
+            "Question 1  [BECE 2024, Paper 2, Question 2(c)]\n\nState two functions of a table cloth in table "
+            "setting.",
+        answer:
+            "1.  It protects the table: The table cloth protects the table surface from spills, scratches and "
+            "stains.\n\n2.  It improves appearance: It enhances the overall presentation and decoration of the "
+            "dining table.\n\n3.  It indicates the type of service: The type of cloth used tells the diners about "
+            "the type of table service to expect.\n\n4.  It covers an unattractive surface: It hides a table top "
+            "that is old or ugly.\n\nNote: Any two functions.",
+        explanation: '',
+      ),
+      PracticeQuestion(
+        scenario:
+            "Question 2  [BECE 2026, Paper 2, Question 2(c)]\n\nAkorfa went to a restaurant and insisted that a "
+            "table should be set for her visitors. State two reasons why it is important to set the table.  [2 "
+            "marks]",
+        answer:
+            "1.  It makes eating more pleasant: A well-set table creates a comfortable and enjoyable atmosphere "
+            "for eating.\n\n2.  It stimulates appetite: A nicely laid table makes the customers more eager to "
+            "eat.\n\n3.  It shows neatness: It shows how neat and organised the restaurant operator is.\n\n4.  It "
+            "shows creativity: It shows the creative skills of the restaurant staff.\n\n5.  It reduces clutter: "
+            "Everything is in its place, which prevents confusion during the meal.\n\n6.  It informs the customer: "
+            "The items laid out tell the customers the type of meal available.\n\n7.  It promotes good manners: It "
+            "encourages good table manners and orderliness.\n\nNote: Any two reasons, 1 mark each.",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS2 s5 ss4 - Making Artefacts from Compliant, Resistant Materials and Food Ingredients":
+      PracticeModel(
+        audioPath: '',
+        questions: [
+          PracticeQuestion(
+            scenario:
+                "Question 1  [BECE 2025, Paper 2, Question 4]\n\nA student loved the idea of savings but always found "
+                "it difficult to keep money without spending it. He was advised to get a money box as shown in "
+                "Figure 1. [Figure 1: a rectangular wooden box with a slot cut in the top.]\n\n(a)(i)  List two "
+                "different types of timber suitable for producing the money box.\n\n(a)(ii)  Name two suitable joints "
+                "to be used for assembling the body to the base.\n\n(a)(iii)  List two different tools for cutting the "
+                "slot.  [6 marks for (a)]\n\n(b)  Re-arrange the following procedures for making the money box in "
+                "sequential order:\n\nI. mark out and cut the top hole;\n\nII. assemble the workpieces by gluing;\n\nIII. "
+                "finish off the artefact with glasspaper and apply lacquer;\n\nIV. measure and mark out the "
+                "workpieces;\n\nV. cut the workpieces into sizes;\n\nVI. prepare the joints.  [6 marks]\n\n(c)(i)  State "
+                "one type of adhesive to be used to assemble the unit.\n\n(c)(ii)  List two types of fasteners that "
+                "can be used to strengthen the joint.",
+            answer:
+                "1.  Local hardwoods: Odum, sapele, wawa, ofram, mahogany and emire.\n\n2.  Other suitable timbers: "
+                "Teak, oak and cedar.\n\nNote: Any two types of timber.\n\n(a)(ii)  Name two suitable joints to be used "
+                "for assembling the body to the base.\n\nAnswer:\n\n1.  Pin joint (finger or comb joint): Interlocking "
+                "fingers that make a strong corner.\n\n2.  Housing joint (dado or slotted joint): The base sits in a "
+                "groove cut in the sides.\n\n3.  Dowel joint: Wooden pegs (dowels) fit into holes in both parts.\n\n4.  "
+                "Butt joint: The parts are simply glued and nailed together.\n\nNote: Any two joints.\n\n(a)(iii)  List "
+                "two different tools for cutting the slot.  [6 marks for (a)]\n\nAnswer:\n\n1.  Chisels: Firmer chisel "
+                "or mortise chisel, used with a mallet.\n\n2.  Saws: Keyhole saw or pad saw, for cutting inside the "
+                "board.\n\n3.  Boring tool: Brace and bit, to bore starting holes.\n\nNote: Any two tools.\n\n(b)  "
+                "Re-arrange the following procedures for making the money box in sequential order:\n\nI. mark out and "
+                "cut the top hole;\n\nII. assemble the workpieces by gluing;\n\nIII. finish off the artefact with "
+                "glasspaper and apply lacquer;\n\nIV. measure and mark out the workpieces;\n\nV. cut the workpieces into "
+                "sizes;\n\nVI. prepare the joints.  [6 marks]\n\nAnswer:\n\n1.  1st: IV: Measure and mark out the "
+                "workpieces.\n\n2.  2nd: V: Cut the workpieces into sizes.\n\n3.  3rd: VI: Prepare the joints.\n\n4.  4th: "
+                "I: Mark out and cut the top hole (slot).\n\n5.  5th: II: Assemble the workpieces by gluing.\n\n6.  6th: "
+                "III: Finish off the artefact with glasspaper and apply lacquer.\n\nNote: Correct order: IV, V, VI, I, "
+                "II, III.\n\n(c)(i)  State one type of adhesive to be used to assemble the unit.\n\nAnswer:\n\n1.  "
+                "Suitable adhesives: White glue / polyvinyl acetate (PVA), casein glue, animal glue, wood glue or "
+                "super glue.\n\nNote: Any one adhesive.\n\n(c)(ii)  List two types of fasteners that can be used to "
+                "strengthen the joint.\n\nAnswer:\n\n1.  Suitable fasteners: Panel pins, screws, nails and "
+                "dowels.\n\nNote: Any two fasteners.",
+            explanation: '',
+          ),
+        ],
+      ),
+  "Career JHS2 s6 ss2 - Establishing and Managing a Small Business Enterprise":
+      PracticeModel(
+        audioPath: '',
+        questions: [
+          PracticeQuestion(
+            scenario:
+                "Question 1  [BECE 2026, Paper 2, Question 3(b)]\n\nMrs. Owusu is a housewife and she wants to support "
+                "her husband to take care of the home financially. She decides to establish a small-scale business "
+                "in her area. Explain the first three steps involved in setting up the business.  [9 marks]",
+            answer:
+                "1.  Step 1: Identify a business idea: She needs to identify what she likes to do, or a hobby, that "
+                "can solve a problem in her area. If the product is already in the area, she should study the market "
+                "and the complaints of customers, and use them to improve what she intends to produce.\n\n2.  Step 2: "
+                "Validate the business idea: At this stage, she checks whether her idea is workable (feasible). She "
+                "asks: will customers actually pay for this product? She also sets the short-term and long-term "
+                "goals of the business.\n\n3.  Step 3: Develop a business name and logo: She chooses a name and "
+                "designs a logo that identify the business and represent the brand. They should clearly show what "
+                "she does, attract customers and be unique.\n\nNote: Any three steps explained, 3 marks each.",
+            explanation: '',
+          ),
+        ],
+      ),
+  "Career JHS3 s1 ss3 - Environmental Health": PracticeModel(
+    audioPath: '',
+    questions: [
+      PracticeQuestion(
+        scenario:
+            "Question 1  [BECE 2024, Paper 2, Question 2(b)]\n\nAunty Mary uses charcoal as fuel for cooking at "
+            "home. Give two reasons to convince her to use Liquefied Petroleum Gas (LPG) instead of charcoal.",
+        answer:
+            "1.  It is cleaner: LPG burns cleanly and produces much less smoke. This protects the cook's health "
+            "and improves indoor air quality.\n\n2.  It protects the forest: Charcoal is made from trees. Using "
+            "LPG reduces tree cutting and helps prevent deforestation.\n\n3.  It is environmentally friendly: LPG "
+            "gives off fewer harmful emissions than charcoal.\n\n4.  It saves time and labour: LPG lights "
+            "instantly and heats quickly, so cooking is faster and easier.\n\n5.  It is easy to control: The flame "
+            "can be turned up or down, giving better temperature control than charcoal.\n\n6.  It is efficient and "
+            "economical: LPG can be bought in small quantities, and less fuel is wasted.\n\n7.  It is convenient: "
+            "It can be used anywhere, including indoors.\n\nNote: Any two reasons.",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS3 s2 ss1 - Compliant Materials": PracticeModel(
+    audioPath: '',
+    questions: [
+      PracticeQuestion(
+        scenario:
+            "Question 1  [BECE 2025, Paper 2, Question 3(a)]\n\nFiifi's mother sent him to buy sewing materials. "
+            "Outline two factors Fiifi should consider when choosing the sewing materials.  [4 marks]",
+        answer:
+            "1.  Suitability for the wearer: The materials should suit the person who will wear the garment, for "
+            "example their age, sex and figure type.\n\n2.  Colour: The colour of the thread and other materials "
+            "should match the garment or article being made.\n\n3.  Durability and quality: He should choose "
+            "strong, good-quality materials that will last.\n\n4.  Ease of handling: The materials should be easy "
+            "to work with.\n\n5.  Suitability for the article: The materials should be appropriate for the article "
+            "being made.\n\n6.  Ease of care: The materials should be easy to launder.\n\n7.  Cost: He should "
+            "consider how much money is available and buy within that budget.\n\nNote: Any two factors, 2 marks "
+            "each.",
+        explanation: '',
+      ),
+      PracticeQuestion(
+        scenario:
+            "Question 2  [BECE 2026, Paper 2, Question 2(a)]\n\nAs a Career Technology learner, explain any two "
+            "factors that can influence a school's choice of fabric for their school uniform.  [6 marks]",
+        answer:
+            "1.  Comfort: The fabric should be comfortable to wear in any weather, so learners can concentrate "
+            "in class.\n\n2.  Durability: It should be strong and able to stand frequent washing without losing "
+            "its shape, since uniforms are worn and washed almost daily.\n\n3.  Colour fastness: The colour should "
+            "not run in the wash or fade when the uniform is dried in the sun.\n\n4.  Resistance to heat: It "
+            "should withstand different temperatures during ironing without being damaged.\n\n5.  Ease of care: "
+            "The fabric should be easy to wash and iron.\n\n6.  Cost: It should be affordable for parents.\n\n7.  "
+            "Safety: It should not catch fire easily.\n\n8.  Texture: The texture should be comfortable on the "
+            "skin and should not attract dust.\n\n9.  Colour for identification: The colour should help to "
+            "identify the school and suit the weather.\n\nNote: Explain any two factors, 3 marks each.",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS3 s2 ss2 - Resistant Materials": PracticeModel(
+    audioPath: '',
+    questions: [
+      PracticeQuestion(
+        scenario:
+            "Question 1  [BECE 2025, Paper 2, Question 5(a)]\n\nState one reason for carrying out each of the "
+            "following workshop operations: (i) taking accurate measurements and marking out workpieces; (ii) "
+            "glasspapering a wooden artefact before applying a finish; (iii) fixing a hacksaw blade with the "
+            "teeth pointing away from the handle.  [6 marks]",
+        answer:
+            "1.  (i) Accurate measuring and marking out: To prevent waste of materials; to ensure the parts fit "
+            "together properly; to prevent joints that do not match or are out of line; and to save time and "
+            "money.\n\n2.  (ii) Glasspapering before finishing: To obtain a smooth surface; to prepare a key "
+            "surface that the finish can grip; and to remove scratches, dents and other imperfections from the "
+            "surface.\n\n3.  (iii) Hacksaw teeth pointing away from the handle: So that the hacksaw cuts "
+            "effectively on the forward (pushing) stroke, and the cut is smooth.\n\nNote: Any one reason for each "
+            "operation, 2 marks each.",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS3 s2 ss4 - Food Commodities (Animal and Plant Sources)":
+      PracticeModel(
+        audioPath: '',
+        questions: [
+          PracticeQuestion(
+            scenario:
+                "Question 1  [BECE 2025, Paper 2, Question 3(c)]\n\nAzumah wants to buy fresh meat to prepare "
+                "groundnut soup for his grandmother. State two factors he should consider when selecting the meat "
+                "for the soup.  [4 marks]",
+            answer:
+                "1.  Colour: The meat should have its natural colour (deep red for beef) and no greenish tinge.\n\n2.  "
+                "Firmness: It should be firm and elastic, springing back when touched.\n\n3.  Fat: The fat should be "
+                "marbled within the flesh and should not be oily.\n\n4.  Smell: It should have a pleasant smell.\n\n5.  "
+                "Surface: It should have a moist surface, with no liquid oozing out of it.\n\n6.  Source: It should be "
+                "bought from a clean place and from a traceable source.\n\nNote: Any two factors, 2 marks each.",
+            explanation: '',
+          ),
+        ],
+      ),
+  "Career JHS3 s3 ss3 - Joining and Assembling": PracticeModel(
+    audioPath: '',
+    questions: [
+      PracticeQuestion(
+        scenario:
+            "Question 1  [BECE 2024, Paper 2, Question 6(c)]\n\nA craftsman has been tasked to produce a table. "
+            "State two suitable materials each used for joining a: (i) wooden top to a metal base; (ii) plastic "
+            "top to a wooden base.",
+        answer:
+            "1.  (i) Wooden top to a metal base: Screws, bolts and nuts, brackets, angle plates, epoxy adhesive "
+            "and pop rivets.\n\n2.  (ii) Plastic top to a wooden base: Angle plates, silicone adhesive, screws and "
+            "brackets.\n\nNote: Any two materials for each.",
+        explanation: '',
+      ),
+      PracticeQuestion(
+        scenario:
+            "Question 2  [BECE 2026, Paper 2, Question 4]\n\nFigure 1 shows the sketch of two sheet metals joined "
+            "together. Use it to answer the questions that follow. [Figure 1: two overlapping metal plates "
+            "joined by a row of rivets.]\n\n(a)(i)  Identify the type of joint used to join the sheet "
+            "metals.\n\n(a)(ii)  List three tools for making the joint.  [5 marks for (a)]\n\n(b)  Re-arrange the "
+            "following steps for making the joint in sequential order:\n\nI. hold down the plates with a rivet "
+            "set;\n\nII. finish off the riveting with an appropriate hammer;\n\nIII. separate plates and remove all "
+            "burrs;\n\nIV. mark out the holes to receive the rivet and drill;\n\nV. select a suitable rivet and "
+            "insert it in the holes from the back;\n\nVI. remove the rivet set and use the face of the hammer to "
+            "spread out the tail end of the rivet.  [6 marks]\n\n(c)(i)  State two safety precautions to be "
+            "observed when drilling the hole.\n\n(c)(ii)  State one reason why riveting was chosen as the best "
+            "method of assembling the sheet metals.  [4 marks for (c)]",
+        answer:
+            "1.  Riveted lap joint: The two plates overlap and are held together by rivets, so it is a riveted "
+            "lap joint.\n\n(a)(ii)  List three tools for making the joint.  [5 marks for (a)]\n\nAnswer:\n\n1.  "
+            "Riveting tools: Rivet set, ball-pein hammer and dolly.\n\n2.  Marking and drilling tools: Centre "
+            "punch, scriber, steel rule and twist drill.\n\n3.  Supporting and cutting tools: Anvil, bench vice "
+            "and snips/shears.\n\nNote: Any three tools, 2 marks each in the scheme.\n\n(b)  Re-arrange the "
+            "following steps for making the joint in sequential order:\n\nI. hold down the plates with a rivet "
+            "set;\n\nII. finish off the riveting with an appropriate hammer;\n\nIII. separate plates and remove all "
+            "burrs;\n\nIV. mark out the holes to receive the rivet and drill;\n\nV. select a suitable rivet and "
+            "insert it in the holes from the back;\n\nVI. remove the rivet set and use the face of the hammer to "
+            "spread out the tail end of the rivet.  [6 marks]\n\nAnswer:\n\n1.  1st: IV: Mark out the holes to "
+            "receive the rivet and drill.\n\n2.  2nd: III: Separate the plates and remove all burrs.\n\n3.  3rd: V: "
+            "Select a suitable rivet and insert it in the holes from the back.\n\n4.  4th: I: Hold down the plates "
+            "with a rivet set.\n\n5.  5th: VI: Remove the rivet set and use the face of the hammer to spread out "
+            "the tail end of the rivet.\n\n6.  6th: II: Finish off the riveting with an appropriate hammer.\n\nNote: "
+            "Correct order: IV, III, V, I, VI, II. Full marks can be given if only the Roman numerals are "
+            "written in the right order.\n\n(c)(i)  State two safety precautions to be observed when drilling the "
+            "hole.\n\nAnswer:\n\n1.  Secure the workpiece: Hold the workpieces firmly (in a vice or clamp) when "
+            "drilling.\n\n2.  Wear PPE: Wear goggles and other personal protective equipment.\n\n3.  Secure the "
+            "drill bit: Tighten the drill bit firmly in the jaws of the chuck.\n\n4.  Use gentle pressure: Do not "
+            "press too hard on the drill.\n\n5.  Keep hands clear: Keep hands away from the rotating drill.\n\nNote: "
+            "Any two precautions.\n\n(c)(ii)  State one reason why riveting was chosen as the best method of "
+            "assembling the sheet metals.  [4 marks for (c)]\n\nAnswer:\n\n1.  Strength and durability: Riveted "
+            "joints are strong and last long.\n\n2.  No heat required: It does not need heat to join the "
+            "workpieces.\n\n3.  Simplicity: It is simple and easy to make.\n\n4.  Cost and maintenance: It is cost "
+            "effective, easy to maintain and reliable.\n\nNote: Any one reason.",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS3 s3 ss5 - Finishes and Finishing": PracticeModel(
+    audioPath: '',
+    questions: [
+      PracticeQuestion(
+        scenario:
+            "Question 1  [BECE 2024, Paper 2, Question 6(a)]\n\nState one finish suitable for each of the "
+            "following products: (i) plastered block wall; (ii) metal gate; (iii) wooden wardrobe.",
+        answer:
+            "1.  (i) Plastered block wall: Paint (emulsion or oil), wall paper, tiles, wood panelling, plastic "
+            "panelling or terrazzo.\n\n2.  (ii) Metal gate: Oil paint, powder coating, galvanising, anodising or "
+            "epoxy coating.\n\n3.  (iii) Wooden wardrobe: Varnish, lacquer, paint, wax, wood stain or synthetic "
+            "sheets.\n\nNote: Any one finish for each product.",
+        explanation: '',
+      ),
+      PracticeQuestion(
+        scenario:
+            "Question 2  [BECE 2026, Paper 2, Question 6(b)]\n\n(i)  A cabinet maker is making wooden tables for a "
+            "nursery school. Identify two suitable finishes that can be applied on the furniture.\n\n(ii)  List "
+            "two thinning agents used to dilute finishes to make application easy.  [4 marks for (b)]",
+        answer:
+            "1.  Cellulose lacquer or varnish: These give a clear, hard and attractive finish that shows the "
+            "beauty of the wood.\n\n2.  Oil paint: Oil paint gives a bright, colourful and durable surface that is "
+            "good for children's furniture.\n\n(ii)  List two thinning agents used to dilute finishes to make "
+            "application easy.  [4 marks for (b)]\n\nAnswer:\n\n1.  Cellulose thinner: Used for diluting "
+            "lacquer.\n\n2.  Turpentine: Used for diluting oil paint.\n\n3.  Water: Used for diluting emulsion "
+            "paint.\n\nNote: Any two thinning agents.",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS3 s4 ss1 - Simple Structures and Mechanisms, Electric and Electronic Systems":
+      PracticeModel(
+        audioPath: '',
+        questions: [
+          PracticeQuestion(
+            scenario:
+                "Question 1  [BECE 2026, Paper 2, Question 6(c)]\n\nState three factors to consider when choosing a "
+                "mechanism for a project.  [3 marks]",
+            answer:
+                "1.  Ease of use: The mechanism should be easy to use and operate.\n\n2.  Availability: The mechanism "
+                "should be easy to get.\n\n3.  Cost: The mechanism should be affordable.\n\n4.  Skill of the designer: "
+                "The designer should have the skill needed to use the mechanism.\n\n5.  Function: The mechanism should "
+                "perform the movement the project needs.\n\n6.  Safety: It should be safe for users.\n\n7.  Material: "
+                "The materials needed for the mechanism should suit the project.\n\n8.  Type of project: The type of "
+                "mechanism should suit the project.\n\nNote: Any three factors.",
+            explanation: '',
+          ),
+        ],
+      ),
+  "Career JHS3 s5 ss1 - Communicating Designs": PracticeModel(
+    audioPath: '',
+    questions: [
+      PracticeQuestion(
+        scenario:
+            "Question 1  [BECE 2026, Paper 2, Question 5(a)]\n\nFigure 2 shows the front view of a "
+            "three-dimensional geometrical figure. [Figure 2: an isosceles triangle with a base of diameter 40 "
+            "mm and a vertical height of 80 mm.]\n\n(i)  Identify the name of the three-dimensional geometrical "
+            "figure.  [2 marks]\n\n(ii)  Draw to full size in First Angle Projection the: (α) front view; (β) "
+            "plan.  [8 marks]",
+        answer:
+            "1.  Cone: A triangular front view with a circular base (diameter 40 mm) shows that the figure is a "
+            "cone.\n\n(ii)  Draw to full size in First Angle Projection the: (α) front view; (β) plan.  [8 "
+            "marks]\n\nAnswer:\n\n1.  Step 1: Draw the centre line: Draw a vertical centre line for both views.\n\n2.  "
+            "Step 2: Draw the front view (base line): Draw a horizontal base line 40 mm long, centred on the "
+            "centre line.\n\n3.  Step 3: Draw the front view (apex): Mark the apex 80 mm above the base on the "
+            "centre line. Join the apex to each end of the base line with two inclined lines to form the "
+            "triangle.\n\n4.  Step 4: Position the plan: In first angle projection, the plan is drawn BELOW the "
+            "front view. Project two vertical projection lines down from the ends of the base.\n\n5.  Step 5: Draw "
+            "the plan: Draw horizontal and vertical centre lines below the front view. With the compass set to a "
+            "20 mm radius, draw a circle of diameter 40 mm centred where the centre lines cross.\n\n6.  Step 6: "
+            "Finish: Line in the outlines firmly, keep projection lines faint, and label the views 'Front view' "
+            "and 'Plan'.\n\nNote: Front view: two inclined lines at ½ mark each, base horizontal line 1 mark (2 "
+            "marks). Plan: circle 2 marks, centre lines ½ mark each, four projection lines ½ mark each (4 "
+            "marks). If the drawing is out of dimension, half of the marks are awarded.",
+        explanation: '',
+      ),
+    ],
+  ),
+  "Career JHS3 s5 ss4 - Making Artefacts from Compliant, Resistant Materials and Food Ingredients":
+      PracticeModel(
+        audioPath: '',
+        questions: [
+          PracticeQuestion(
+            scenario:
+                "Question 1  [BECE 2025, Paper 2, Question 1]\n\nMansah and her classmates are going on an excursion "
+                "to Akosombo Textiles Limited. She has asked you to teach her how to prepare rock buns to be served "
+                "with a fruit drink as a snack for the class.\n\n(a)(i)  Describe how to prepare the rock buns.  [5 "
+                "marks]\n\n(a)(ii)  State two advantages of measuring the ingredients to be used for the rock buns.  "
+                "[4 marks]\n\n(b)  State one function each of the following ingredients to be used for the preparation "
+                "of the rock buns: (i) eggs; (ii) flour; (iii) sugar.  [6 marks]",
+            answer:
+                "1.  Step 1: Prepare the tray and oven: Grease the baking tray and preheat the oven.\n\n2.  Step 2: "
+                "Rub in the fat: Sift the flour and baking powder into a mixing bowl. Add the fat and rub it in with "
+                "the fingertips until the mixture looks like fine breadcrumbs.\n\n3.  Step 3: Add sugar, fruit and "
+                "liquid: Mix in the sugar and currants with a fork or palette knife. Add the liquid (beaten egg and "
+                "milk) and flavouring to form a stiff dough.\n\n4.  Step 4: Shape: Use a teaspoon to place the dough "
+                "in small, rough heaps on the baking tray.\n\n5.  Step 5: Bake and serve: Bake in a hot oven for about "
+                "20 minutes until golden brown. Cool and serve with the fruit drink.\n\n(a)(ii)  State two advantages "
+                "of measuring the ingredients to be used for the rock buns.  [4 marks]\n\nAnswer:\n\n1.  Correct texture "
+                "and consistency: Measuring gives the right texture and consistency.\n\n2.  Right number of portions: "
+                "It produces the expected number of buns.\n\n3.  Good taste: It gives the right taste.\n\n4.  Good "
+                "flavour: It gives the right flavour.\n\n5.  Good colour: It gives the right colour.\n\nNote: Any two "
+                "advantages, 2 marks each.\n\n(b)  State one function each of the following ingredients to be used for "
+                "the preparation of the rock buns: (i) eggs; (ii) flour; (iii) sugar.  [6 marks]\n\nAnswer:\n\n1.  (i) "
+                "Eggs: Bind the ingredients together; give colour to the mixture; improve the texture of the dough; "
+                "add nourishment (nutrients).\n\n2.  (ii) Flour: Gives body to the bun; serves as the structure or "
+                "frame that gives the bun its shape; its gluten helps the dough to expand and rise.\n\n3.  (iii) "
+                "Sugar: Sweetens the buns; gives colour to the buns; improves the texture; gives flavour.\n\nNote: Any "
+                "one function for each ingredient, 2 marks each.",
+            explanation: '',
+          ),
+        ],
+      ),
+  "Career JHS3 s6 ss2 - Establishing and Managing a Small Business Enterprise":
+      PracticeModel(
+        audioPath: '',
+        questions: [
+          PracticeQuestion(
+            scenario:
+                "Question 1  [BECE 2024, Paper 2, Question 6(d)]\n\nA JHS graduate is planning to establish a susu box "
+                "manufacturing business. State four factors to consider in setting up the business.",
+            answer:
+                "1.  Market demand: Find out whether people in the community need susu boxes, and how many.\n\n2.  "
+                "Initial capital: Work out the amount of money required to start the business.\n\n3.  Location: Choose "
+                "a strategic place for making and selling the boxes.\n\n4.  Raw materials: Make sure there is a "
+                "reliable supply of materials, such as wood, for making the boxes.\n\n5.  Power source: Check that "
+                "electricity or another power source is available for the machines.\n\n6.  Labour: Make sure there are "
+                "skilled workers to help with the production.\n\n7.  Land: Get a suitable piece of land or space for "
+                "the workshop.\n\nNote: Any four factors.",
+            explanation: '',
+          ),
+          PracticeQuestion(
+            scenario:
+                "Question 2  [BECE 2025, Paper 2, Question 2(e)]\n\nMrs Owusu owns a small-scale business. State two "
+                "processes she would follow to manage the business successfully.  [4 marks]",
+            answer:
+                "1.  Planning: Setting goals for the business, developing a business plan, deciding on objectives "
+                "and the steps and resources needed to reach them.\n\n2.  Organising: Defining roles and "
+                "responsibilities, setting up workflows and processes, and allocating resources well.\n\n3.  "
+                "Communicating: Sharing information clearly with workers, customers, suppliers and other "
+                "stakeholders to build trust and good relationships.\n\n4.  Delegating: Giving the right tasks to the "
+                "right people, with clear guidance and expectations, and checking that they are completed.\n\n5.  "
+                "Monitoring: Setting clear goals, giving feedback and creating a positive working environment that "
+                "supports growth.\n\n6.  Controlling: Checking performance against targets, finding areas to improve "
+                "and adjusting to changing circumstances so the business stays on track.\n\nNote: Any two processes, 2 "
+                "marks each.",
+            explanation: '',
+          ),
+          PracticeQuestion(
+            scenario:
+                "Question 3  [BECE 2025, Paper 2, Question 6(b)]\n\nA graduate aspires to be a successful business "
+                "manager in the near future. List four management processes the graduate should be familiar with in "
+                "order to become a good manager.  [4 marks]",
+            answer:
+                "1.  Planning: Setting goals and deciding how to achieve them.\n\n2.  Organising: Arranging people, "
+                "roles and resources.\n\n3.  Directing: Guiding and leading workers.\n\n4.  Controlling: Checking "
+                "performance against targets.\n\n5.  Supervision / monitoring: Overseeing work as it is done.\n\n6.  "
+                "Communicating: Sharing information clearly.\n\n7.  Delegating: Assigning tasks to others.\n\n8.  "
+                "Motivating: Encouraging workers to give their best.\n\n9.  Training: Building the skills of "
+                "workers.\n\n10.  Evaluating: Reviewing results to improve.\n\nNote: Any four processes, 1 mark each.",
+            explanation: '',
+          ),
+        ],
+      ),
 };

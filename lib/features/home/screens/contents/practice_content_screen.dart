@@ -4,6 +4,7 @@ import 'package:flutter_sarpongoy_twelve/core/flutter_math_fork/lib/flutter_math
 import 'package:flutter_sarpongoy_twelve/features/home/screens/contents/controller/practice_controller.dart';
 import 'package:get/get.dart';
 import 'package:flutter_sarpongoy_twelve/features/home/models/strand_model.dart';
+import 'widgets/bece_document_text.dart';
 
 class PracticeContentScreen extends StatefulWidget {
   final Lesson lesson;
@@ -483,6 +484,16 @@ class _PracticeContentScreenState extends State<PracticeContentScreen> {
 
   Widget _buildFormattedText(String text,
       {required TextStyle style, TextAlign? textAlign}) {
+    if (controller.isBece &&
+        const {'COMPUTING', 'CREATIVE ARTS', 'CAREER TECHNOLOGY'}.contains(
+          controller.courseName?.trim().toUpperCase(),
+        )) {
+      return BeceDocumentText(
+        text: text,
+        style: style,
+        textAlign: textAlign ?? TextAlign.start,
+      );
+    }
     final List<InlineSpan> spans = [];
 
     // Regex to find LaTeX environments, bold text, LaTeX brace command blocks (like \frac{...}{...}), OR words separated by spaces

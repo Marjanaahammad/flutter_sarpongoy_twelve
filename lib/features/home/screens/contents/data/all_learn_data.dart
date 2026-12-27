@@ -3289,7 +3289,7 @@ final LearnModel creativeArtsJhs2S2Ss1Lesson3LearnData = LearnModel(
 final LearnModel creativeArtsJhs2S2Ss1Lesson2LearnData = LearnModel(
   parts: [
     LearnPart(
-      imagePath: "assets/images/CreativeArts/JHS2_s2_ss1_L2/H.jpg",
+      imagePath: "assets/images/CreativeArts/JHS2_s2_ss1_L2/P1.jpg",
       audioPath: "assets/audio/CreativeArts/JHS2_s2_ss1_L2/3. Teach Part A.mp3",
     ),
     LearnPart(
