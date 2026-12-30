@@ -1,3 +1,4 @@
+import 'french_bece_data.dart';
 import '../model/practice_model.dart';
 
 /// BECE Past Exam – Theory (Guided Practice) questions.
@@ -35039,4 +35040,5 @@ final Map<String, PracticeModel> becePracticeData = {
           ),
         ],
       ),
+  ...frenchBecePracticeData,
 };

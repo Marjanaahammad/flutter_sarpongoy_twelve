@@ -1,0 +1,53 @@
+{
+  "source_drive": "https://drive.google.com/drive/folders/1Z92PxjbGSJlErzZrEnoGmaErh_zsQ3nc",
+  "date": "2026-12-30",
+  "files_retrieved_and_hashed": 831,
+  "changed_or_renamed_images": 7,
+  "unchanged_images": 824,
+  "all_asset_roles_match_word_lesson_identity": true,
+  "corrected_files": [
+    {
+      "lesson": "JHS1_s1_ss4_L1",
+      "file": "CO.jpg",
+      "sha256": "50185db6c2055ee995030da94a1ec78b8dbf78fd11c3bd5e01fa5f3b846df0f3",
+      "source_id": "1nvySbzCM88mMP7vZXIVjVuK6sKtyIIiR"
+    },
+    {
+      "lesson": "JHS1_s2_ss2_L1",
+      "file": "HOOK.jpg",
+      "sha256": "b2866975cc5009fcd3859d053921771d37d1c027417aaf45a73cb5aece320ea3",
+      "source_id": "1vNsjrZAyXj23w7Rbo0Z5-JuGEQsmyEh7"
+    },
+    {
+      "lesson": "JHS1_s3_ss2_L4",
+      "file": "P A.jpg",
+      "sha256": "fc21cc5437c7980234c2c04e189b8e1b6ab687547be729ee662b3ba7f9a9d688",
+      "source_id": "1qtgmssDlHpZTkGegjT1RbWAVLiYe8IOx"
+    },
+    {
+      "lesson": "JHS2_s2_ss3_L4",
+      "file": "P B.jpg",
+      "sha256": "c3344f4dfecf4bbcc303b6473281392875e8fd7e740bb79e79d37183c921e62f",
+      "source_id": "17TRfAoGqxvaba6C4wl1atCuAS8ro8PaY"
+    },
+    {
+      "lesson": "JHS2_s4_ss1_L2",
+      "file": "HOOK.jpg",
+      "sha256": "0ed7dd22fa43163a07212d1ffb1a587a08af1a5ee66e3a97e3bad83eda61d34a",
+      "source_id": "11Z3NQQW5MsUb4XhRstjBjUt7RJktTkqv"
+    },
+    {
+      "lesson": "JHS3_s4_ss1_L1",
+      "file": "HOOK.jpg",
+      "sha256": "7b4c80987f95012e08047d04310c5bc787a6a0ae28cc2e2d666f138ad8bedbc6",
+      "source_id": "1x-pJxKGJdzD1vOJo9HJxyO1EFjW5cUYS"
+    },
+    {
+      "lesson": "JHS3_s4_ss1_L1",
+      "file": "P C.jpg",
+      "sha256": "530e269db8b0015e61a44e8188e788a7909ac35a93ca13fa67d5c65c0b40f3e5",
+      "source_id": "1QsBSjr3PyreHfbqvGRV9TrGD4roqky2R"
+    }
+  ],
+  "audio_files_rehashed_unchanged": 1329
+}

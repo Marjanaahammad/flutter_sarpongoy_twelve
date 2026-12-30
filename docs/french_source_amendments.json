@@ -1,0 +1,2218 @@
+{
+  "source_body_replacements": [
+    {
+      "lesson": "JHS1_s1_ss2_L4",
+      "question": 7,
+      "type": "later complete source replacement"
+    },
+    {
+      "lesson": "JHS1_s1_ss2_L4",
+      "question": 10,
+      "type": "later complete source replacement"
+    },
+    {
+      "lesson": "JHS1_s2_ss1_L3",
+      "question": 9,
+      "type": "inline source replacement"
+    }
+  ],
+  "source_qa_amendments": [
+    {
+      "lesson": "JHS1_s1_ss1_L1",
+      "question": 9,
+      "kind": "explicit QA final letter map; correct option text preserved",
+      "old_index": 2,
+      "new_index": 0
+    },
+    {
+      "lesson": "JHS1_s1_ss1_L1",
+      "question": 10,
+      "kind": "explicit QA final letter map; correct option text preserved",
+      "old_index": 2,
+      "new_index": 3
+    },
+    {
+      "lesson": "JHS1_s1_ss1_L3",
+      "question": 2,
+      "kind": "explicit QA final letter map; correct option text preserved",
+      "old_index": 1,
+      "new_index": 3
+    },
+    {
+      "lesson": "JHS1_s1_ss1_L3",
+      "question": 6,
+      "kind": "explicit QA final letter map; correct option text preserved",
+      "old_index": 1,
+      "new_index": 3
+    },
+    {
+      "lesson": "JHS1_s1_ss1_L4",
+      "question": 4,
+      "kind": "explicit QA final letter map; correct option text preserved",
+      "old_index": 0,
+      "new_index": 2
+    },
+    {
+      "lesson": "JHS1_s1_ss1_L4",
+      "question": 6,
+      "kind": "explicit QA final letter map; correct option text preserved",
+      "old_index": 0,
+      "new_index": 1
+    },
+    {
+      "lesson": "JHS1_s1_ss5_L2",
+      "question": 4,
+      "kind": "explicit QA option block",
+      "before": {
+        "options": [
+          "Son tante vit à Koforidua.",
+          "Sa tante vit à Koforidua.",
+          "Ses tante vit à Koforidua.",
+          "Ta tante vit à Koforidua."
+        ],
+        "correctIndex": 1
+      },
+      "after": {
+        "options": [
+          "Sa tante vit à Koforidua.",
+          "Son tante vit à Koforidua.",
+          "Ses tante vit à Koforidua.",
+          "Ta tante vit à Koforidua."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "lesson": "JHS1_s1_ss5_L4",
+      "question": 3,
+      "kind": "explicit QA option block",
+      "before": {
+        "options": [
+          "Mon grand frère et ma petite sœur vont au collège à Koforidua.",
+          "Ma grand frère et mon petite sœur vont au collège à Koforidua.",
+          "Mes grand frère et petite sœur vont au collège à Koforidua.",
+          "Son grand frère et sa petite sœur va au collège à Koforidua."
+        ],
+        "correctIndex": 0
+      },
+      "after": {
+        "options": [
+          "Ma grand frère et mon petite sœur vont au collège à Koforidua.",
+          "Mes grand frère et petite sœur vont au collège à Koforidua.",
+          "Mon grand frère et ma petite sœur vont au collège à Koforidua.",
+          "Son grand frère et sa petite sœur va au collège à Koforidua."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "lesson": "JHS1_s1_ss5_L4",
+      "question": 4,
+      "kind": "explicit QA option block",
+      "before": {
+        "options": [
+          "Dans ma famille, nous sommes six.",
+          "Dans ma famille, nous ont six.",
+          "Dans ma famille, il est six.",
+          "Dans ma famille, vous êtes six."
+        ],
+        "correctIndex": 0
+      },
+      "after": {
+        "options": [
+          "Dans ma famille, nous ont six.",
+          "Dans ma famille, nous sommes six.",
+          "Dans ma famille, il est six.",
+          "Dans ma famille, vous êtes six."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "lesson": "JHS1_s1_ss5_L4",
+      "question": 8,
+      "kind": "explicit QA option block",
+      "before": {
+        "options": [
+          "Mon pere et ma mere habitent avec mon frere.",
+          "Mon péré et ma méré habitent avec mon fréré.",
+          "Mon père et ma mère habitent avec mon frère.",
+          "Mon pêre et ma mêre habitent avec mon frêre."
+        ],
+        "correctIndex": 2
+      },
+      "after": {
+        "options": [
+          "Mon pere et ma mere habitent avec mon frere.",
+          "Mon péré et ma méré habitent avec mon fréré.",
+          "Mon pêre et ma mêre habitent avec mon frêre.",
+          "Mon père et ma mère habitent avec mon frère."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "lesson": "JHS1_s1_ss5_L4",
+      "question": 9,
+      "kind": "explicit QA option block",
+      "before": {
+        "options": [
+          "Les enfants de ma tante est mes neveux.",
+          "Les enfants de mon oncle sont mes cousins.",
+          "Les fils de ma sœur sont mes cousins.",
+          "La fille de mon frère est ma tante."
+        ],
+        "correctIndex": 1
+      },
+      "after": {
+        "options": [
+          "Les enfants de ma tante est mes neveux.",
+          "Les fils de ma sœur sont mes cousins.",
+          "La fille de mon frère est ma tante.",
+          "Les enfants de mon oncle sont mes cousins."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "lesson": "JHS1_s2_ss1_L2",
+      "question": 7,
+      "kind": "explicit QA final letter map; correct option text preserved",
+      "old_index": 0,
+      "new_index": 1
+    },
+    {
+      "lesson": "JHS1_s2_ss2_L2",
+      "question": 10,
+      "kind": "explicit QA option block",
+      "before": {
+        "options": [
+          "C'est Madame Mensah, le directeur adjoint.",
+          "Voici Madame Mensah, notre nouveau gardien.",
+          "C'est Madame Mensah, notre bibliothécaire.",
+          "Voici Madame Mensah, un bon professeur mâle."
+        ],
+        "correctIndex": 2
+      },
+      "after": {
+        "options": [
+          "C'est Madame Mensah, le directeur adjoint.",
+          "Voici Madame Mensah, notre nouveau gardien.",
+          "C'est Madame Mensah, un bon professeur mâle.",
+          "C'est Madame Mensah, notre bibliothécaire."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "lesson": "JHS1_s2_ss2_L4",
+      "question": 4,
+      "kind": "explicit QA option block",
+      "before": {
+        "options": [
+          "Retrouve-moi au terrain de sport après les cours.",
+          "Retrouve-moi à la cantine pour jouer au football.",
+          "Retrouve-moi dans le bureau pour taper le ballon.",
+          "Retrouve-moi à l'infirmerie pour courir dehors."
+        ],
+        "correctIndex": 0
+      },
+      "after": {
+        "options": [
+          "Retrouve-moi à la cantine pour jouer au football.",
+          "Retrouve-moi dans le bureau pour taper le ballon.",
+          "Retrouve-moi à l'infirmerie pour courir dehors.",
+          "Retrouve-moi au terrain de sport après les cours."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "lesson": "JHS1_s2_ss2_L4",
+      "question": 6,
+      "kind": "explicit QA option block",
+      "before": {
+        "options": [
+          "Mon école avoir vingt salle de classe.",
+          "Il y a vingt salles de classe dans mon école.",
+          "Mon école est avec vingt des salles.",
+          "Dans mon école il sont vingt classes."
+        ],
+        "correctIndex": 1
+      },
+      "after": {
+        "options": [
+          "Mon école avoir vingt salle de classe.",
+          "Mon école est avec vingt des salles.",
+          "Il y a vingt salles de classe dans mon école.",
+          "Dans mon école il sont vingt classes."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "lesson": "JHS1_s2_ss2_L4",
+      "question": 9,
+      "kind": "explicit QA option block",
+      "before": {
+        "options": [
+          "L'infirmerie accueille les élèves malades chaque jour.",
+          "La cantine soigne les blessures graves des élèves.",
+          "La bibliothèque donne des médicaments aux élèves.",
+          "Le terrain de sport traite les élèves malades."
+        ],
+        "correctIndex": 0
+      },
+      "after": {
+        "options": [
+          "La cantine soigne les blessures graves des élèves.",
+          "L'infirmerie accueille les élèves malades chaque jour.",
+          "La bibliothèque donne des médicaments aux élèves.",
+          "Le terrain de sport traite les élèves malades."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "lesson": "JHS1_s2_ss2_L4",
+      "question": 10,
+      "kind": "explicit QA final letter map; correct option text preserved",
+      "old_index": 1,
+      "new_index": 3
+    },
+    {
+      "lesson": "JHS1_s3_ss1_L1",
+      "question": 7,
+      "kind": "explicit QA option block",
+      "before": {
+        "options": [
+          "Lunch of jollof rice at ten cedis",
+          "Breakfast of porridge at eight cedis",
+          "Dinner of banku and fish at eight cedis",
+          "Dinner of jollof rice at ten cedis"
+        ],
+        "correctIndex": 2
+      },
+      "after": {
+        "options": [
+          "Breakfast of porridge at eight cedis",
+          "Dinner of banku and fish at eight cedis",
+          "Lunch of jollof rice at ten cedis",
+          "Dinner of jollof rice at ten cedis"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "lesson": "JHS1_s3_ss1_L1",
+      "question": 9,
+      "kind": "explicit QA option block",
+      "before": {
+        "options": [
+          "Nous mangeons du bon fufu à la maison.",
+          "Elles prennent le petit déjeuner ensemble.",
+          "Mon père aime beaucoup la poisson frit.",
+          "Vous préférez boire du thé chaud le matin."
+        ],
+        "correctIndex": 2
+      },
+      "after": {
+        "options": [
+          "Mon père aime beaucoup la poisson frit.",
+          "Nous mangeons du bon fufu à la maison.",
+          "Elles prennent le petit déjeuner ensemble.",
+          "Vous préférez boire du thé chaud le matin."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "lesson": "JHS1_s3_ss1_L4",
+      "question": 8,
+      "kind": "explicit QA option block",
+      "before": {
+        "options": [
+          "Mon pere prefere le poisson roti et salé.",
+          "Mon père préfere le poissone rôti et sale.",
+          "Mon père préfère le poisson rôti et salé.",
+          "Mon pére préfére le poisson roti et sale."
+        ],
+        "correctIndex": 2
+      },
+      "after": {
+        "options": [
+          "Mon père préfère le poisson rôti et salé.",
+          "Mon père préfere le poissone rôti et sale.",
+          "Mon pere prefere le poisson roti et salé.",
+          "Mon pére préfére le poisson roti et sale."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "lesson": "JHS1_s3_ss1_L4",
+      "question": 8,
+      "kind": "explicit QA option block",
+      "before": {
+        "options": [
+          "Mon père préfère le poisson rôti et salé.",
+          "Mon père préfere le poissone rôti et sale.",
+          "Mon pere prefere le poisson roti et salé.",
+          "Mon pére préfére le poisson roti et sale."
+        ],
+        "correctIndex": 0
+      },
+      "after": {
+        "options": [
+          "Mon père préfère le poisson rôti et salé.",
+          "Mon père préfere le poissone rôti et sale.",
+          "Mon pere prefere le poisson roti et salé.",
+          "Mon pére préfére le poisson roti et sale."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "lesson": "JHS1_s4_ss3_L1",
+      "question": 10,
+      "kind": "explicit QA option block",
+      "before": {
+        "options": [
+          "5:00 a.m.",
+          "6:00 p.m.",
+          "12:05 p.m.",
+          "5:00 p.m."
+        ],
+        "correctIndex": 3
+      },
+      "after": {
+        "options": [
+          "6:00 p.m.",
+          "5:00 p.m.",
+          "12:05 p.m.",
+          "5:00 a.m."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "lesson": "JHS1_s4_ss3_L2",
+      "question": 10,
+      "kind": "explicit QA option block",
+      "before": {
+        "options": [
+          "Il est deux heures cinq.",
+          "Il est deux heures moins cinq.",
+          "Il est une heure cinquante-cinq minutes du soir.",
+          "Il est une heure moins cinq."
+        ],
+        "correctIndex": 1
+      },
+      "after": {
+        "options": [
+          "Il est deux heures moins cinq.",
+          "Il est deux heures cinq.",
+          "Il est une heure cinquante-cinq minutes du soir.",
+          "Il est une heure moins cinq."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "lesson": "JHS1_s4_ss3_L3",
+      "question": 10,
+      "kind": "explicit QA option block",
+      "before": {
+        "options": [
+          "en retard",
+          "à l'heure",
+          "après la fermeture",
+          "à minuit pile"
+        ],
+        "correctIndex": 1
+      },
+      "after": {
+        "options": [
+          "à l'heure",
+          "en retard",
+          "après la fermeture",
+          "à minuit pile"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "lesson": "JHS1_s5_ss1_L3",
+      "question": 10,
+      "kind": "explicit QA option block",
+      "before": {
+        "options": [
+          "soixante-treize ananas",
+          "quatre-vingt-trois ananas",
+          "soixante-trois ananas",
+          "soixante-quatorze ananas"
+        ],
+        "correctIndex": 0
+      },
+      "after": {
+        "options": [
+          "quatre-vingt-trois ananas",
+          "soixante-trois ananas",
+          "soixante-quatorze ananas",
+          "soixante-treize ananas"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "lesson": "JHS2_s1_ss1_L1",
+      "question": 9,
+      "kind": "explicit QA option block",
+      "before": {
+        "options": [
+          "Elle est mécanicien au grand atelier.",
+          "Elle est une mécanicienne à l'atelier.",
+          "Elle est mécanicienne à l'atelier.",
+          "Elle travaille mécanicienne chez l'atelier."
+        ],
+        "correctIndex": 2
+      },
+      "after": {
+        "options": [
+          "Elle est mécanicien au grand atelier.",
+          "Elle est mécanicienne à l'atelier.",
+          "Elle est une mécanicienne à l'atelier.",
+          "Elle travaille mécanicienne chez l'atelier."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "lesson": "JHS2_s1_ss1_L3",
+      "question": 7,
+      "kind": "explicit QA option block",
+      "before": {
+        "options": [
+          "un directeur principal",
+          "directrice générale",
+          "directeur d'école",
+          "une directrice générale"
+        ],
+        "correctIndex": 1
+      },
+      "after": {
+        "options": [
+          "un directeur principal",
+          "une directrice générale",
+          "directeur d'école",
+          "directrice générale"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "lesson": "JHS2_s1_ss3_L1",
+      "question": 4,
+      "kind": "explicit QA final letter map; correct option text preserved",
+      "old_index": 1,
+      "new_index": 0
+    },
+    {
+      "lesson": "JHS2_s1_ss3_L1",
+      "question": 8,
+      "kind": "explicit QA final letter map; correct option text preserved",
+      "old_index": 2,
+      "new_index": 3
+    },
+    {
+      "lesson": "JHS2_s2_ss2_L1",
+      "question": 4,
+      "kind": "explicit QA option block",
+      "before": {
+        "options": [
+          "À l'ouest se trouve la Côte d'Ivoire.",
+          "À l'ouest se trouve le pays du Bénin.",
+          "À l'ouest se trouve la ville de Lomé.",
+          "À l'ouest se trouve la République du Togo."
+        ],
+        "correctIndex": 0
+      },
+      "after": {
+        "options": [
+          "À l'ouest se trouve le pays du Bénin.",
+          "À l'ouest se trouve la Côte d'Ivoire.",
+          "À l'ouest se trouve la ville de Lomé.",
+          "À l'ouest se trouve la République du Togo."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "lesson": "JHS2_s2_ss3_L1",
+      "question": 5,
+      "kind": "explicit QA option block",
+      "before": {
+        "options": [
+          "C'est la saison des pluies.",
+          "C'est l'époque des neiges.",
+          "C'est la grande inondation.",
+          "C'est le temps du harmattan."
+        ],
+        "correctIndex": 3
+      },
+      "after": {
+        "options": [
+          "C'est le temps du harmattan.",
+          "C'est l'époque des neiges.",
+          "C'est la grande inondation.",
+          "C'est la saison des pluies."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "lesson": "JHS2_s2_ss3_L1",
+      "question": 5,
+      "kind": "explicit QA option block",
+      "before": {
+        "options": [
+          "C'est le temps du harmattan.",
+          "C'est l'époque des neiges.",
+          "C'est la grande inondation.",
+          "C'est la saison des pluies."
+        ],
+        "correctIndex": 0
+      },
+      "after": {
+        "options": [
+          "C'est le temps du harmattan.",
+          "C'est l'époque des neiges.",
+          "C'est la grande inondation.",
+          "C'est la saison des pluies."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "lesson": "JHS2_s3_ss1_L1",
+      "question": 6,
+      "kind": "explicit QA final letter map; correct option text preserved",
+      "old_index": 0,
+      "new_index": 2
+    },
+    {
+      "lesson": "JHS2_s3_ss1_L1",
+      "question": 7,
+      "kind": "explicit QA final letter map; correct option text preserved",
+      "old_index": 0,
+      "new_index": 3
+    },
+    {
+      "lesson": "JHS2_s3_ss1_L1",
+      "question": 8,
+      "kind": "explicit QA final letter map; correct option text preserved",
+      "old_index": 3,
+      "new_index": 1
+    },
+    {
+      "lesson": "JHS2_s3_ss1_L1",
+      "question": 9,
+      "kind": "explicit QA final letter map; correct option text preserved",
+      "old_index": 1,
+      "new_index": 0
+    },
+    {
+      "lesson": "JHS2_s3_ss1_L1",
+      "question": 10,
+      "kind": "explicit QA final letter map; correct option text preserved",
+      "old_index": 0,
+      "new_index": 3
+    },
+    {
+      "lesson": "JHS2_s4_ss1_L2",
+      "question": 10,
+      "kind": "explicit QA option block",
+      "before": {
+        "options": [
+          "C'est cinq cedis la boîte.",
+          "Il y a cinq boîtes ici.",
+          "Prenez une bouteille d'eau.",
+          "Je cherche une boîte de lait."
+        ],
+        "correctIndex": 0
+      },
+      "after": {
+        "options": [
+          "Prenez une bouteille d'eau.",
+          "Il y a cinq boîtes ici.",
+          "Je cherche une boîte de lait.",
+          "C'est cinq cedis la boîte."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "lesson": "JHS2_s4_ss2_L1",
+      "question": 8,
+      "kind": "explicit QA option block",
+      "before": {
+        "options": [
+          "The online payment was rejected",
+          "The item was placed in the cart",
+          "The shop ran out of inventory",
+          "The package arrived at your door"
+        ],
+        "correctIndex": 1
+      },
+      "after": {
+        "options": [
+          "The item was placed in the cart",
+          "The online payment was rejected",
+          "The shop ran out of inventory",
+          "The package arrived at your door"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "lesson": "JHS2_s4_ss2_L1",
+      "question": 10,
+      "kind": "explicit QA final letter map; correct option text preserved",
+      "old_index": 1,
+      "new_index": 3
+    },
+    {
+      "lesson": "JHS2_s4_ss2_L2",
+      "question": 4,
+      "kind": "explicit QA option block",
+      "before": {
+        "options": [
+          "Est-ce que vous pouvez me donner un kilo de viande ?",
+          "Vous mangez de la viande tous les jours.",
+          "La viande est fraîchement préparée ici.",
+          "Je préfère le poisson au poulet frais."
+        ],
+        "correctIndex": 0
+      },
+      "after": {
+        "options": [
+          "Vous mangez de la viande tous les jours.",
+          "La viande est fraîchement préparée ici.",
+          "Est-ce que vous pouvez me donner un kilo de viande ?",
+          "Je préfère le poisson au poulet frais."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "lesson": "JHS2_s4_ss2_L2",
+      "question": 9,
+      "kind": "explicit QA option block",
+      "before": {
+        "options": [
+          "He will give the item for free.",
+          "He cannot reduce the price any further.",
+          "He wants you to suggest a higher price.",
+          "He is closing down his shop permanently."
+        ],
+        "correctIndex": 1
+      },
+      "after": {
+        "options": [
+          "He will give the item for free.",
+          "He wants you to suggest a higher price.",
+          "He is closing down his shop permanently.",
+          "He cannot reduce the price any further."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "lesson": "JHS2_s5_ss2_L1",
+      "question": 9,
+      "kind": "explicit QA final letter map; correct option text preserved",
+      "old_index": 2,
+      "new_index": 0
+    },
+    {
+      "lesson": "JHS2_s5_ss2_L4",
+      "question": 2,
+      "kind": "explicit QA final letter map; correct option text preserved",
+      "old_index": 3,
+      "new_index": 2
+    },
+    {
+      "lesson": "JHS2_s5_ss2_L4",
+      "question": 5,
+      "kind": "explicit QA final letter map; correct option text preserved",
+      "old_index": 0,
+      "new_index": 2
+    },
+    {
+      "lesson": "JHS2_s5_ss2_L4",
+      "question": 7,
+      "kind": "explicit QA final letter map; correct option text preserved",
+      "old_index": 0,
+      "new_index": 1
+    },
+    {
+      "lesson": "JHS2_s5_ss3_L1",
+      "question": 7,
+      "kind": "explicit QA final letter map; correct option text preserved",
+      "old_index": 0,
+      "new_index": 1
+    },
+    {
+      "lesson": "JHS2_s5_ss3_L1",
+      "question": 10,
+      "kind": "explicit QA final letter map; correct option text preserved",
+      "old_index": 0,
+      "new_index": 3
+    },
+    {
+      "lesson": "JHS2_s6_ss1_L1",
+      "question": 7,
+      "kind": "explicit QA option block",
+      "before": {
+        "options": [
+          "Kofi and Kwame have finished swimming.",
+          "Kofi and Kwame are going to swim.",
+          "Kofi and Kwame will swim next month.",
+          "Kofi and Kwame never swim after school."
+        ],
+        "correctIndex": 1
+      },
+      "after": {
+        "options": [
+          "Kofi and Kwame are going to swim.",
+          "Kofi and Kwame have finished swimming.",
+          "Kofi and Kwame will swim next month.",
+          "Kofi and Kwame never swim after school."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "lesson": "JHS2_s6_ss1_L1",
+      "question": 8,
+      "kind": "explicit QA option block",
+      "before": {
+        "options": [
+          "Je voyagerai pour",
+          "J'ai déjà fini de",
+          "Je vais",
+          "Tu vas"
+        ],
+        "correctIndex": 2
+      },
+      "after": {
+        "options": [
+          "Je voyagerai pour",
+          "J'ai déjà fini de",
+          "Tu vas",
+          "Je vais"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "lesson": "JHS1_s1_ss1_L3",
+      "question": 2,
+      "kind": "manually reviewed explicit inline QA option order",
+      "before": {
+        "options": [
+          "Extremely energized.",
+          "Delighted and thrilled.",
+          "Severely injured.",
+          "Just so-so or fair."
+        ],
+        "correctIndex": 3
+      },
+      "after": {
+        "options": [
+          "Extremely energized.",
+          "Severely injured.",
+          "Delighted and thrilled.",
+          "Just so-so or fair."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "lesson": "JHS1_s1_ss1_L4",
+      "question": 4,
+      "kind": "manually reviewed explicit inline QA option order",
+      "before": {
+        "options": [
+          "Nous vont bien.",
+          "Nous va bien.",
+          "Nous allons bien.",
+          "Nous vas bien."
+        ],
+        "correctIndex": 2
+      },
+      "after": {
+        "options": [
+          "Nous va bien.",
+          "Nous vont bien.",
+          "Nous allons bien.",
+          "Nous vas bien."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "lesson": "JHS1_s1_ss1_L4",
+      "question": 6,
+      "kind": "manually reviewed explicit inline QA option order",
+      "before": {
+        "options": [
+          "Je me sens très bien.",
+          "Je ne me sens pas bien.",
+          "Je vais extrêmement bien.",
+          "Tout va bien chez moi."
+        ],
+        "correctIndex": 1
+      },
+      "after": {
+        "options": [
+          "Je me sens très bien.",
+          "Je ne me sens pas bien.",
+          "Je vais extrêmement bien.",
+          "Tout va bien chez moi."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "lesson": "JHS1_s2_ss1_L2",
+      "question": 7,
+      "kind": "manually reviewed explicit inline QA option order",
+      "before": {
+        "options": [
+          "Cement block.",
+          "Red brick.",
+          "Timber wood.",
+          "Packed earth."
+        ],
+        "correctIndex": 1
+      },
+      "after": {
+        "options": [
+          "Cement block.",
+          "Red brick.",
+          "Timber wood.",
+          "Packed earth."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "lesson": "JHS2_s5_ss2_L1",
+      "question": 9,
+      "kind": "manually reviewed explicit inline QA option order",
+      "before": {
+        "options": [
+          "du",
+          "au",
+          "à la",
+          "de la"
+        ],
+        "correctIndex": 0
+      },
+      "after": {
+        "options": [
+          "du",
+          "au",
+          "à la",
+          "de la"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "lesson": "JHS2_s5_ss2_L4",
+      "question": 2,
+      "kind": "manually reviewed explicit inline QA option order",
+      "before": {
+        "options": [
+          "de basket",
+          "de boxe",
+          "de course",
+          "de natation"
+        ],
+        "correctIndex": 2
+      },
+      "after": {
+        "options": [
+          "de basket",
+          "de boxe",
+          "de course",
+          "de natation"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "lesson": "JHS2_s5_ss2_L4",
+      "question": 5,
+      "kind": "manually reviewed explicit inline QA option order",
+      "before": {
+        "options": [
+          "ont perdu",
+          "ont nagé",
+          "ont gagné",
+          "ont sauté"
+        ],
+        "correctIndex": 2
+      },
+      "after": {
+        "options": [
+          "ont nagé",
+          "ont perdu",
+          "ont gagné",
+          "ont sauté"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "lesson": "JHS2_s5_ss2_L4",
+      "question": 7,
+      "kind": "manually reviewed explicit inline QA option order",
+      "before": {
+        "options": [
+          "pour ... en",
+          "de ... à",
+          "avec ... sans",
+          "sur ... sous"
+        ],
+        "correctIndex": 1
+      },
+      "after": {
+        "options": [
+          "pour ... en",
+          "de ... à",
+          "avec ... sans",
+          "sur ... sous"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "lesson": "JHS2_s5_ss3_L1",
+      "question": 7,
+      "kind": "manually reviewed explicit inline QA option order",
+      "before": {
+        "options": [
+          "du basket",
+          "au basket",
+          "de la basket",
+          "pour basket"
+        ],
+        "correctIndex": 1
+      },
+      "after": {
+        "options": [
+          "de la guitare",
+          "au basket",
+          "du judo",
+          "faire vélo"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "lesson": "JHS2_s5_ss3_L1",
+      "question": 10,
+      "kind": "manually reviewed explicit inline QA option order",
+      "before": {
+        "options": [
+          "To the stadium",
+          "To the market",
+          "To the library",
+          "To the cinema"
+        ],
+        "correctIndex": 3
+      },
+      "after": {
+        "options": [
+          "au stade pour nager",
+          "au marché pour chanter",
+          "à l'église pour courir",
+          "au cinéma pour regarder un film"
+        ],
+        "correctIndex": 3
+      }
+    }
+  ],
+  "explanation_alignment_notes": [
+    {
+      "lesson": "JHS1_s1_ss1_L4",
+      "question": 4,
+      "action": "aligned source explanation option letters with source QA option order",
+      "before": "The first-person plural form of the verb aller is \"allons\" (Nous allons bien). Options B, C, and D feature incorrect conjugations.",
+      "after": "The first-person plural form of the verb aller is \"allons\" (Nous allons bien). Options A, B, and D feature incorrect conjugations."
+    },
+    {
+      "lesson": "JHS1_s1_ss1_L4",
+      "question": 6,
+      "action": "aligned source explanation option letters with source QA option order",
+      "before": "\"Je ne me sens pas bien\" correctly expresses feeling unwell using the negative form of se sentir / aller. Options B, C, and D express that Yaw is perfectly healthy.",
+      "after": "\"Je ne me sens pas bien\" correctly expresses feeling unwell using the negative form of se sentir / aller. Options A, C, and D express that Yaw is perfectly healthy."
+    },
+    {
+      "lesson": "JHS1_s1_ss5_L2",
+      "question": 4,
+      "action": "aligned source explanation option letters with source QA option order",
+      "before": "The word tante is feminine singular and begins with a consonant, so it requires sa, regardless of the owner's gender. Option A incorrectly uses the masculine son.",
+      "after": "The word tante is feminine singular and begins with a consonant, so it requires sa, regardless of the owner's gender. Option B incorrectly uses the masculine son."
+    },
+    {
+      "lesson": "JHS1_s1_ss5_L4",
+      "question": 3,
+      "action": "aligned source explanation option letters with source QA option order",
+      "before": "Frère is masculine (mon grand frère) and sœur is feminine (ma petite sœur), and together they take the plural verb vont. Option B incorrectly switches the genders of the possessive adjectives.",
+      "after": "Frère is masculine (mon grand frère) and sœur is feminine (ma petite sœur), and together they take the plural verb vont. Option A incorrectly switches the genders of the possessive adjectives."
+    },
+    {
+      "lesson": "JHS1_s1_ss5_L4",
+      "question": 4,
+      "action": "aligned source explanation option letters with source QA option order",
+      "before": "The standard idiom to write one's household size is nous sommes six (or il y a six personnes). Option B mistakenly uses the verb avoir (ont) instead of être.",
+      "after": "The standard idiom to write one's household size is nous sommes six (or il y a six personnes). Option A mistakenly uses the verb avoir (ont) instead of être."
+    },
+    {
+      "lesson": "JHS1_s2_ss1_L2",
+      "question": 7,
+      "action": "aligned source explanation option letters with source QA option order",
+      "before": "En brique means made of brick, and rouge means red. Option B is en ciment.",
+      "after": "En brique means made of brick, and rouge means red. Option A is en ciment."
+    },
+    {
+      "lesson": "JHS1_s3_ss1_L1",
+      "question": 9,
+      "action": "aligned source explanation option letters with source QA option order",
+      "before": "Poisson is masculine, so it must take the masculine article le (le poisson frit), making option C ungrammatical. Options A, B, and D are all grammatically sound.",
+      "after": "Poisson is masculine, so it must take the masculine article le (le poisson frit), making option C ungrammatical. Options B, C, and D are all grammatically sound."
+    },
+    {
+      "lesson": "JHS1_s4_ss3_L1",
+      "question": 10,
+      "action": "aligned source explanation option letters with source QA option order",
+      "before": "Cinq heures means five o'clock, and de l'après-midi designates the afternoon (5:00 p.m.). Option A refers to morning (a.m.).",
+      "after": "Cinq heures means five o'clock, and de l'après-midi designates the afternoon (5:00 p.m.). Option D refers to morning (a.m.)."
+    },
+    {
+      "lesson": "JHS1_s4_ss3_L2",
+      "question": 10,
+      "action": "aligned source explanation option letters with source QA option order",
+      "before": "Five minutes to two is expressed by taking the upcoming hour (two o'clock) and subtracting five: Il est deux heures moins cinq. Option A means five past two.",
+      "after": "Five minutes to two is expressed by taking the upcoming hour (two o'clock) and subtracting five: Il est deux heures moins cinq. Option B means five past two."
+    },
+    {
+      "lesson": "JHS1_s4_ss3_L3",
+      "question": 10,
+      "action": "aligned source explanation option letters with source QA option order",
+      "before": "À l'heure means on time/punctually, which completes the thought that disciplined students arrive on time for lessons. Option A means late.",
+      "after": "À l'heure means on time/punctually, which completes the thought that disciplined students arrive on time for lessons. Option B means late."
+    },
+    {
+      "lesson": "JHS2_s1_ss1_L1",
+      "question": 9,
+      "action": "aligned source explanation option letters with source QA option order",
+      "before": "\"Mécanicienne\" is the correct feminine form, the profession requires no article after \"est,\" and the workplace \"atelier\" begins with a vowel, taking \"à l'\". Option B incorrectly adds the article \"une.\"",
+      "after": "\"Mécanicienne\" is the correct feminine form, the profession requires no article after \"est,\" and the workplace \"atelier\" begins with a vowel, taking \"à l'\". Option C incorrectly adds the article \"une.\""
+    },
+    {
+      "lesson": "JHS2_s1_ss3_L1",
+      "question": 4,
+      "action": "aligned source explanation option letters with source QA option order",
+      "before": "« Je ne peux pas » comes from the verb pouvoir (to be able to) and is the standard phrase for \"I cannot.\" Je ne veux pas (Option A) sounds impolite and blunt.",
+      "after": "« Je ne peux pas » comes from the verb pouvoir (to be able to) and is the standard phrase for \"I cannot.\" Je ne veux pas (Option B) sounds impolite and blunt."
+    },
+    {
+      "lesson": "JHS2_s3_ss1_L1",
+      "question": 9,
+      "action": "aligned source explanation option letters with source QA option order",
+      "before": "Motorbikes are mounted vehicles, so the correct preposition is à (à moto), making sentence B erroneous. Options A, C, and D all use the prepositions correctly.",
+      "after": "Motorbikes are mounted vehicles, so the correct preposition is à (à moto), making sentence B erroneous. Options B, C, and D all use the prepositions correctly."
+    },
+    {
+      "lesson": "JHS2_s4_ss2_L1",
+      "question": 8,
+      "action": "aligned source explanation option letters with source QA option order",
+      "before": "Ajoutée au panier means \"added to the cart/basket.\" Option A mistakes an addition confirmation for a payment error.",
+      "after": "Ajoutée au panier means \"added to the cart/basket.\" Option B mistakes an addition confirmation for a payment error."
+    },
+    {
+      "lesson": "JHS2_s4_ss2_L1",
+      "question": 10,
+      "action": "aligned source explanation option letters with source QA option order",
+      "before": "Baissez un peu le prix literally means \"Lower the price a little,\" which is the standard way to bargain. Option D confuses baisser le prix (lowering price) with voice volume.",
+      "after": "Baissez un peu le prix literally means \"Lower the price a little,\" which is the standard way to bargain. Option B confuses baisser le prix (lowering price) with voice volume."
+    },
+    {
+      "lesson": "JHS2_s4_ss2_L2",
+      "question": 4,
+      "action": "aligned source explanation option letters with source QA option order",
+      "before": "Est-ce que vous pouvez me donner... is a polite and accurate spoken request structure. Option B is an irrelevant statement about the butcher's eating habits.",
+      "after": "Est-ce que vous pouvez me donner... is a polite and accurate spoken request structure. Option A is an irrelevant statement about the butcher's eating habits."
+    },
+    {
+      "lesson": "JHS2_s4_ss2_L2",
+      "question": 9,
+      "action": "aligned source explanation option letters with source QA option order",
+      "before": "C'est mon dernier prix means that thirty cedis is the bottom line and no further reductions will be made. Option C misunderstands the purpose of setting a final price.",
+      "after": "C'est mon dernier prix means that thirty cedis is the bottom line and no further reductions will be made. Option B misunderstands the purpose of setting a final price."
+    },
+    {
+      "lesson": "JHS2_s5_ss2_L4",
+      "question": 2,
+      "action": "aligned source explanation option letters with source QA option order",
+      "before": "\"Entraînement de course\" relates directly to runners (\"coureurs\") who compete in sprint events like the 100 metres. Options A, B, and C refer to basketball, boxing, and swimming.",
+      "after": "\"Entraînement de course\" relates directly to runners (\"coureurs\") who compete in sprint events like the 100 metres. Options A, B, and D refer to basketball, boxing, and swimming."
+    },
+    {
+      "lesson": "JHS2_s5_ss2_L4",
+      "question": 5,
+      "action": "aligned source explanation option letters with source QA option order",
+      "before": "\"Ont gagné\" (won) fits the context of dominating the game and winning by three goals to one. Option C (\"ont perdu\") means lost, which contradicts having dominated the game.",
+      "after": "\"Ont gagné\" (won) fits the context of dominating the game and winning by three goals to one. Option B (\"ont perdu\") means lost, which contradicts having dominated the game."
+    },
+    {
+      "lesson": "JHS2_s5_ss2_L4",
+      "question": 7,
+      "action": "aligned source explanation option letters with source QA option order",
+      "before": "In French, time ranges (\"from... to...\") are expressed using the paired prepositions \"de ... à\". Option B (\"pour ... en\") is ungrammatical for scheduling time intervals.",
+      "after": "In French, time ranges (\"from... to...\") are expressed using the paired prepositions \"de ... à\". Option A (\"pour ... en\") is ungrammatical for scheduling time intervals."
+    },
+    {
+      "lesson": "JHS2_s5_ss3_L1",
+      "question": 7,
+      "action": "omitted stale distractor-reference sentence after source QA replacement",
+      "source_sentences": [
+        "Option B incorrectly uses du, which is reserved for musical instruments."
+      ]
+    },
+    {
+      "lesson": "JHS2_s5_ss3_L1",
+      "question": 7,
+      "action": "aligned source explanation option letters with source QA option order",
+      "before": "Ball sports use jouer à. Because basket is masculine, à + le contracts to au. Option B incorrectly uses du, which is reserved for musical instruments.",
+      "after": "Ball sports use jouer à. Because basket is masculine, à + le contracts to au."
+    },
+    {
+      "lesson": "JHS2_s5_ss3_L1",
+      "question": 10,
+      "action": "omitted stale distractor-reference sentence after source QA replacement",
+      "source_sentences": [
+        "Option D is tempting because of entertainment, but stadium is le stade."
+      ]
+    },
+    {
+      "lesson": "JHS2_s5_ss3_L1",
+      "question": 10,
+      "action": "aligned source explanation option letters with source QA option order",
+      "before": "Aller au cinéma means going to the cinema or movie theatre. Option D is tempting because of entertainment, but stadium is le stade.",
+      "after": "Aller au cinéma means going to the cinema or movie theatre."
+    },
+    {
+      "lesson": "JHS2_s6_ss1_L1",
+      "question": 7,
+      "action": "aligned source explanation option letters with source QA option order",
+      "before": "Vont nager is the near future form of nager, meaning \"are going to swim\" right after school. Option A is past, and Option C introduces a distant timeframe not present in the French stem.",
+      "after": "Vont nager is the near future form of nager, meaning \"are going to swim\" right after school. Option B is past, and Option C introduces a distant timeframe not present in the French stem."
+    },
+    {
+      "lesson": "JHS2_s6_ss1_L1",
+      "question": 8,
+      "action": "aligned source explanation option letters with source QA option order",
+      "before": "To respond to what one is doing right now using an infinitive (préparer), the first-person near future Je vais is required. Option B uses past tense, while Option D has the wrong subject pronoun.",
+      "after": "To respond to what one is doing right now using an infinitive (préparer), the first-person near future Je vais is required. Option B uses past tense, while Option C has the wrong subject pronoun."
+    }
+  ],
+  "jhs3": {
+    "source_body_replacements": [],
+    "source_qa_amendments": [
+      {
+        "lesson": "JHS3_s1_ss1_L1",
+        "question": 10,
+        "kind": "explicit QA option block",
+        "before": {
+          "options": [
+            "Réparer les robinets de l'école.",
+            "Planter des légumes au jardin.",
+            "Nettoyer la cour du collège.",
+            "Peindre les murs de la classe."
+          ],
+          "correctIndex": 2
+        },
+        "after": {
+          "options": [
+            "Réparer les robinets de l'école.",
+            "Nettoyer la cour du collège.",
+            "Planter des légumes au jardin.",
+            "Peindre les murs de la classe."
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "lesson": "JHS3_s3_ss1_L3",
+        "question": 8,
+        "kind": "explicit QA option block",
+        "before": {
+          "options": [
+            "Le monument de la Renaissance",
+            "La ville historique de Saint-Louis",
+            "La réserve naturelle de Bandia",
+            "L'île de Gorée"
+          ],
+          "correctIndex": 3
+        },
+        "after": {
+          "options": [
+            "L'île de Gorée",
+            "La ville historique de Saint-Louis",
+            "La réserve naturelle de Bandia",
+            "Le monument de la Renaissance"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "lesson": "JHS3_s3_ss1_L3",
+        "question": 8,
+        "kind": "explicit QA option block",
+        "before": {
+          "options": [
+            "L'île de Gorée",
+            "La ville historique de Saint-Louis",
+            "La réserve naturelle de Bandia",
+            "Le monument de la Renaissance"
+          ],
+          "correctIndex": 0
+        },
+        "after": {
+          "options": [
+            "L'île de Gorée",
+            "La ville historique de Saint-Louis",
+            "La réserve naturelle de Bandia",
+            "Le monument de la Renaissance"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "lesson": "JHS3_s3_ss1_L4",
+        "question": 5,
+        "kind": "explicit QA option block",
+        "before": {
+          "options": [
+            "Le bus partira hier à dix heures.",
+            "Le bus ne veut plus démarrer ici.",
+            "Le car part à six heures du matin.",
+            "Les passagers descendent du grand car."
+          ],
+          "correctIndex": 2
+        },
+        "after": {
+          "options": [
+            "Le bus partira hier à dix heures.",
+            "Le bus ne veut plus démarrer ici.",
+            "Les passagers descendent du grand car.",
+            "Le car part à six heures du matin."
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "lesson": "JHS3_s4_ss1_L1",
+        "question": 1,
+        "kind": "explicit QA final letter map; correct option text preserved",
+        "old_index": 2,
+        "new_index": 0
+      },
+      {
+        "lesson": "JHS3_s4_ss1_L1",
+        "question": 3,
+        "kind": "explicit QA final letter map; correct option text preserved",
+        "old_index": 2,
+        "new_index": 1
+      },
+      {
+        "lesson": "JHS3_s4_ss1_L1",
+        "question": 6,
+        "kind": "explicit QA final letter map; correct option text preserved",
+        "old_index": 1,
+        "new_index": 2
+      },
+      {
+        "lesson": "JHS3_s4_ss1_L1",
+        "question": 9,
+        "kind": "explicit QA final letter map; correct option text preserved",
+        "old_index": 2,
+        "new_index": 3
+      },
+      {
+        "lesson": "JHS3_s4_ss2_L2",
+        "question": 1,
+        "kind": "explicit QA option block",
+        "before": {
+          "options": [
+            "Enfin",
+            "Tout d'abord",
+            "Demain",
+            "Souvent"
+          ],
+          "correctIndex": 1
+        },
+        "after": {
+          "options": [
+            "Tout d'abord",
+            "Enfin",
+            "Demain",
+            "Souvent"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "lesson": "JHS3_s4_ss2_L2",
+        "question": 4,
+        "kind": "explicit QA option block",
+        "before": {
+          "options": [
+            "Tout d'abord, nous avons gagné.",
+            "Enfin, nous avons soulevé le trophée.",
+            "Demain, nous allons jouer.",
+            "Actuellement, je dors."
+          ],
+          "correctIndex": 1
+        },
+        "after": {
+          "options": [
+            "Tout d'abord, nous avons gagné.",
+            "Demain, nous allons jouer.",
+            "Actuellement, je dors.",
+            "Enfin, nous avons soulevé le trophée."
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "lesson": "JHS3_s4_ss2_L2",
+        "question": 5,
+        "kind": "explicit QA option block",
+        "before": {
+          "options": [
+            "They went to the beach.",
+            "They drank coconut water.",
+            "They played football.",
+            "They washed their clothes."
+          ],
+          "correctIndex": 1
+        },
+        "after": {
+          "options": [
+            "They went to the beach.",
+            "They played football.",
+            "They drank coconut water.",
+            "They washed their clothes."
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "lesson": "JHS3_s4_ss2_L2",
+        "question": 6,
+        "kind": "explicit QA option block",
+        "before": {
+          "options": [
+            "Demain, il va pleuvoir.",
+            "Il pleut tous les jours.",
+            "Il a plu toute l'après-midi.",
+            "Je veux un parapluie."
+          ],
+          "correctIndex": 2
+        },
+        "after": {
+          "options": [
+            "Demain, il va pleuvoir.",
+            "Il pleut tous les jours.",
+            "Je veux un parapluie.",
+            "Il a plu toute l'après-midi."
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "lesson": "JHS3_s4_ss2_L2",
+        "question": 7,
+        "kind": "explicit QA option block",
+        "before": {
+          "options": [
+            "Je vais à Tamale avec ma famille.",
+            "J'ai passé mes vacances à Cape Coast.",
+            "Je veux voyager l'année prochaine.",
+            "Je mange du riz auvergnat."
+          ],
+          "correctIndex": 1
+        },
+        "after": {
+          "options": [
+            "J'ai passé mes vacances à Cape Coast.",
+            "Je veux voyager l'année prochaine.",
+            "Je mange du riz auvergnat.",
+            "Je vais à Tamale avec ma famille."
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "lesson": "JHS3_s4_ss2_L2",
+        "question": 8,
+        "kind": "explicit QA option block",
+        "before": {
+          "options": [
+            "Enfin, je me suis réveillé. Ensuite, je suis allé à l'école. Tout d'abord, j'ai pris mon petit-déjeuner.",
+            "Tout d'abord, je me suis réveillé. Ensuite, j'ai pris mon petit-déjeuner. Enfin, je suis allé à l'école.",
+            "Ensuite, je suis allé à l'école. Tout d'abord, je me suis réveillé. Enfin, j'ai pris mon petit-déjeuner.",
+            "Demain, je vais me réveiller. Puis, je vais manger. Enfin, je vais dormir."
+          ],
+          "correctIndex": 1
+        },
+        "after": {
+          "options": [
+            "Enfin, je me suis réveillé. Ensuite, je suis allé à l'école. Tout d'abord, je haut pris mon petit-déjeuner.",
+            "Ensuite, je suis allé à l'école. Tout d'abord, je me suis réveillé. Enfin, j'ai pris mon petit-déjeuner.",
+            "Demain, je vais me réveiller. Puis, je vais manger. Enfin, je vais dormir.",
+            "Tout d'abord, je me suis réveillé. Ensuite, j'ai pris mon petit-déjeuner. Enfin, je suis allé à l'école."
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "lesson": "JHS3_s4_ss2_L2",
+        "question": 9,
+        "kind": "explicit QA option block",
+        "before": {
+          "options": [
+            "Quel temps fait-il ?",
+            "Comment s'appelle ton ami ?",
+            "Où est la gare ?",
+            "À quelle heure est-il minuit ?"
+          ],
+          "correctIndex": 1
+        },
+        "after": {
+          "options": [
+            "Quel temps fait-il ?",
+            "Comment s'appelle ton ami ?",
+            "Où est la gare ?",
+            "À quelle heure est-il minuit ?"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "lesson": "JHS3_s4_ss2_L2",
+        "question": 10,
+        "kind": "explicit QA option block",
+        "before": {
+          "options": [
+            "j'ai rencontré",
+            "je rencontre",
+            "je vais rencontrer",
+            "je rencontrais"
+          ],
+          "correctIndex": 0
+        },
+        "after": {
+          "options": [
+            "j'ai rencontré",
+            "je rencontre",
+            "je vais rencontrer",
+            "je rencontrais"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "lesson": "JHS3_s4_ss2_L3",
+        "question": 6,
+        "kind": "explicit QA option block",
+        "before": {
+          "options": [
+            "À midi",
+            "À dix heures",
+            "À seize heures",
+            "À quatorze heures"
+          ],
+          "correctIndex": 3
+        },
+        "after": {
+          "options": [
+            "À quatorze heures",
+            "À dix heures",
+            "À seize heures",
+            "À midi"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "lesson": "JHS3_s4_ss2_L4",
+        "question": 9,
+        "kind": "explicit QA option block",
+        "before": {
+          "options": [
+            "visité",
+            "visiter",
+            "visitent",
+            "visités"
+          ],
+          "correctIndex": 0
+        },
+        "after": {
+          "options": [
+            "visiter",
+            "visité",
+            "visitent",
+            "visités"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "lesson": "JHS3_s5_ss1_L1",
+        "question": 6,
+        "kind": "explicit QA option block",
+        "before": {
+          "options": [
+            "Bonne nuit !",
+            "Bon voyage !",
+            "Bon appétit !",
+            "Bonne fête !"
+          ],
+          "correctIndex": 2
+        },
+        "after": {
+          "options": [
+            "Bon appétit !",
+            "Bon voyage !",
+            "Bonne nuit !",
+            "Bonne fête !"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "lesson": "JHS3_s5_ss1_L2",
+        "question": 9,
+        "kind": "explicit QA option block",
+        "before": {
+          "options": [
+            "voyagé",
+            "voyager",
+            "voyages",
+            "voyagez"
+          ],
+          "correctIndex": 1
+        },
+        "after": {
+          "options": [
+            "voyagé",
+            "voyagez",
+            "voyager",
+            "voyages"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "lesson": "JHS3_s5_ss1_L3",
+        "question": 6,
+        "kind": "explicit QA option block",
+        "before": {
+          "options": [
+            "Employed people and labourers in town",
+            "International tourists visiting parks",
+            "Primary school pupils on excursion",
+            "Airline pilots boarding their planes"
+          ],
+          "correctIndex": 0
+        },
+        "after": {
+          "options": [
+            "International tourists visiting parks",
+            "Primary school pupils on excursion",
+            "Airline pilots boarding their planes",
+            "Employed people and labourers in town"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "lesson": "JHS3_s5_ss1_L3",
+        "question": 7,
+        "kind": "explicit QA option block",
+        "before": {
+          "options": [
+            "Take time to relax and recover energy",
+            "Complete all past exam questions now",
+            "Plant new crops before the dry season",
+            "Travel to Accra for a football tournament"
+          ],
+          "correctIndex": 0
+        },
+        "after": {
+          "options": [
+            "Complete all past exam questions now",
+            "Plant new crops before the dry season",
+            "Take time to relax and recover energy",
+            "Travel to Accra for a football tournament"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "lesson": "JHS3_s5_ss1_L3",
+        "question": 9,
+        "kind": "explicit QA option block",
+        "before": {
+          "options": [
+            "Bonne fête de Noël !",
+            "Merci beaucoup, c'est gentil !",
+            "Bon voyage pour ton vol !",
+            "Bon rétablissement mon ami !"
+          ],
+          "correctIndex": 1
+        },
+        "after": {
+          "options": [
+            "Merci beaucoup, c'est très gentil !",
+            "Bonne fête de Noël à toute la famille !",
+            "Bon voyage pour ton prochain vol !",
+            "Bon rétablissement mon cher ami !"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "lesson": "JHS3_s5_ss1_L3",
+        "question": 10,
+        "kind": "explicit QA option block",
+        "before": {
+          "options": [
+            "A fun holiday trip across the country",
+            "A speedy restoration of health and strength",
+            "A peaceful retirement after many years",
+            "A safe flight across the Atlantic ocean"
+          ],
+          "correctIndex": 1
+        },
+        "after": {
+          "options": [
+            "A fun holiday trip across the country",
+            "A peaceful retirement after many years",
+            "A safe flight across the Atlantic ocean",
+            "A speedy restoration of health and strength"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "lesson": "JHS3_s5_ss1_L4",
+        "question": 5,
+        "kind": "explicit QA option block",
+        "before": {
+          "options": [
+            "A wish for a speedy recovery from sickness",
+            "A wish for a restful night of deep sleep",
+            "An invitation to an afternoon party",
+            "A request for urgent help with homework"
+          ],
+          "correctIndex": 0
+        },
+        "after": {
+          "options": [
+            "An invitation to an afternoon party",
+            "A wish for a speedy recovery from sickness",
+            "A wish for a restful night of deep sleep",
+            "A request for urgent help with homework"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "lesson": "JHS3_s5_ss1_L4",
+        "question": 7,
+        "kind": "explicit QA option block",
+        "before": {
+          "options": [
+            "te",
+            "tu",
+            "toi",
+            "ton"
+          ],
+          "correctIndex": 0
+        },
+        "after": {
+          "options": [
+            "tu",
+            "toi",
+            "te",
+            "ton"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "lesson": "JHS3_s6_ss2_L2",
+        "question": 2,
+        "kind": "explicit QA option block",
+        "before": {
+          "options": [
+            "Tu dois expliquer le problème au maître.",
+            "Ne mange pas dans la cour de l'école.",
+            "Il faut chanter devant toute la classe.",
+            "Félicitations pour tes excellentes notes !"
+          ],
+          "correctIndex": 0
+        },
+        "after": {
+          "options": [
+            "Ne mange pas dans la cour de l'école.",
+            "Tu dois expliquer le problème au maître.",
+            "Il faut chanter devant toute la classe.",
+            "Félicitations pour tes excellentes notes !"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "lesson": "JHS3_s6_ss2_L2",
+        "question": 8,
+        "kind": "explicit QA option block",
+        "before": {
+          "options": [
+            "Ne dors pas pendant le cours !",
+            "Tu peux chanter avec le maître.",
+            "Ne mangeons pas de bananes mûres.",
+            "Vous devez sortir de la classe."
+          ],
+          "correctIndex": 0
+        },
+        "after": {
+          "options": [
+            "Vous devez sortir de la classe.",
+            "Tu peux chanter avec le maître.",
+            "Ne mangeons pas de bananes mûres.",
+            "Ne dors pas pendant le cours !"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "lesson": "JHS3_s6_ss3_L3",
+        "question": 10,
+        "kind": "explicit QA option block",
+        "before": {
+          "options": [
+            "A completely negative rejection of local trade",
+            "An uncritical praise of traffic conditions",
+            "A balanced view weighing benefits and drawbacks",
+            "A factual description without any evaluative words"
+          ],
+          "correctIndex": 2
+        },
+        "after": {
+          "options": [
+            "A completely negative rejection of local trade",
+            "An uncritical praise of traffic conditions",
+            "A factual description without any evaluative words",
+            "A balanced view weighing benefits and drawbacks"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "lesson": "JHS3_s6_ss3_L4",
+        "question": 9,
+        "kind": "explicit QA option block",
+        "before": {
+          "options": [
+            "Peut-être",
+            "De plus",
+            "De rien",
+            "Alors"
+          ],
+          "correctIndex": 1
+        },
+        "after": {
+          "options": [
+            "Peut-être",
+            "De rien",
+            "De plus",
+            "Alors"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "lesson": "JHS3_s7_ss2_L3",
+        "question": 7,
+        "kind": "explicit QA option block",
+        "before": {
+          "options": [
+            "Se connecter au réseau Wi-Fi.",
+            "Remplacer la batterie usée.",
+            "Acheter un dictionnaire papier.",
+            "Supprimer le compte utilisateur."
+          ],
+          "correctIndex": 0
+        },
+        "after": {
+          "options": [
+            "Remplacer la batterie usée.",
+            "Se connecter au réseau Wi-Fi.",
+            "Acheter un dictionnaire papier.",
+            "Supprimer le compte utilisateur."
+          ],
+          "correctIndex": 1
+        }
+      }
+    ],
+    "explanation_alignment_notes": [
+      {
+        "lesson": "JHS3_s4_ss2_L2",
+        "question": 1,
+        "action": "aligned source explanation option letters with source QA option order",
+        "before": "Tout d'abord means \"First of all,\" making it the ideal opening sequence marker. Options A (Enfin) is for concluding, while Options C and D refer to future or habitual frequency rather than story sequencing.",
+        "after": "Tout d'abord means \"First of all,\" making it the ideal opening sequence marker. Options B (Enfin) is for concluding, while Options C and D refer to future or habitual frequency rather than story sequencing."
+      },
+      {
+        "lesson": "JHS3_s4_ss2_L2",
+        "question": 4,
+        "action": "aligned source explanation option letters with source QA option order",
+        "before": "Enfin, nous avons soulevé le trophée uses enfin (\"Finally\") to cap off the chronological narrative. Option A uses a beginning marker for an ending, and Options C and D use future and present tenses.",
+        "after": "Enfin, nous avons soulevé le trophée uses enfin (\"Finally\") to cap off the chronological narrative. Option A uses a beginning marker for an ending, and Options B and C use future and present tenses."
+      },
+      {
+        "lesson": "JHS3_s4_ss2_L2",
+        "question": 7,
+        "action": "aligned source explanation option letters with source QA option order",
+        "before": "J'ai passé mes vacances à Cape Coast directly answers where he spent his holidays using the matching past tense. Option A uses present tense.",
+        "after": "J'ai passé mes vacances à Cape Coast directly answers where he spent his holidays using the matching past tense. Option D uses present tense."
+      },
+      {
+        "lesson": "JHS3_s4_ss2_L2",
+        "question": 8,
+        "action": "aligned source explanation option letters with source QA option order",
+        "before": "Option B correctly orders the sequence: waking up first (Tout d'abord), eating breakfast next (Ensuite), and going to school last (Enfin). All other options scramble the chronological logic.",
+        "after": "Option D correctly orders the sequence: waking up first (Tout d'abord), eating breakfast next (Ensuite), and going to school last (Enfin). All other options scramble the chronological logic."
+      },
+      {
+        "lesson": "JHS3_s4_ss2_L3",
+        "question": 6,
+        "action": "aligned source explanation option letters with source QA option order",
+        "before": "The text states à quatorze heures (two o'clock in the afternoon). Options A, B, and C provide incorrect times.",
+        "after": "The text states à quatorze heures (two o'clock in the afternoon). Options D, B, and C provide incorrect times."
+      },
+      {
+        "lesson": "JHS3_s5_ss1_L1",
+        "question": 6,
+        "action": "aligned source explanation option letters with source QA option order",
+        "before": "Option C is correct because Bon appétit ! is the universal French formula spoken immediately before enjoying food. Option B is incorrect because dining at a table is not a journey.",
+        "after": "Option A is correct because Bon appétit ! is the universal French formula spoken immediately before enjoying food. Option B is incorrect because dining at a table is not a journey."
+      },
+      {
+        "lesson": "JHS3_s5_ss1_L2",
+        "question": 9,
+        "action": "aligned source explanation option letters with source QA option order",
+        "before": "Option B is correct because the verb espérer directly takes an infinitive (voyager) when the subject is the same. Option A is incorrect because voyagé is a past participle.",
+        "after": "Option C is correct because the verb espérer directly takes an infinitive (voyager) when the subject is the same. Option A is incorrect because voyagé is a past participle."
+      },
+      {
+        "lesson": "JHS3_s5_ss1_L3",
+        "question": 6,
+        "action": "aligned source explanation option letters with source QA option order",
+        "before": "Option A is correct because fête du Travail is Labour Day and travailleurs means workers. Option C is incorrect because pupils are not workers.",
+        "after": "Option D is correct because fête du Travail is Labour Day and travailleurs means workers. Option B is incorrect because pupils are not workers."
+      },
+      {
+        "lesson": "JHS3_s5_ss1_L3",
+        "question": 7,
+        "action": "aligned source explanation option letters with source QA option order",
+        "before": "Option A is correct because reposez-vous bien specifically advises readers to rest and rejuvenate during the holidays. Option B is incorrect because no academic homework is assigned in the text.",
+        "after": "Option C is correct because reposez-vous bien specifically advises readers to rest and rejuvenate during the holidays. Option A is incorrect because no academic homework is assigned in the text."
+      },
+      {
+        "lesson": "JHS3_s5_ss1_L3",
+        "question": 9,
+        "action": "retained source reason without obsolete option labels",
+        "source_reason": "receiving a birthday gift warrants a polite expression of thanks (Merci beaucoup, c'est gentil !)."
+      },
+      {
+        "lesson": "JHS3_s5_ss1_L3",
+        "question": 9,
+        "action": "omitted stale distractor-reference sentence after source QA replacement",
+        "source_sentences": [
+          "Option B is correct because receiving a birthday gift warrants a polite expression of thanks (Merci beaucoup, c'est gentil !).",
+          "Option A is incorrect because birthday gifts are not Christmas greetings."
+        ]
+      },
+      {
+        "lesson": "JHS3_s5_ss1_L3",
+        "question": 9,
+        "action": "aligned source explanation option letters with source QA option order",
+        "before": "Option B is correct because receiving a birthday gift warrants a polite expression of thanks (Merci beaucoup, c'est gentil !). Option A is incorrect because birthday gifts are not Christmas greetings.",
+        "after": "Receiving a birthday gift warrants a polite expression of thanks (Merci beaucoup, c'est gentil !)."
+      },
+      {
+        "lesson": "JHS3_s5_ss1_L3",
+        "question": 10,
+        "action": "aligned source explanation option letters with source QA option order",
+        "before": "Option B is correct because reviens-nous vite en pleine forme expresses the wish for someone to regain their health and physical fitness quickly. Option A is incorrect because the card is addressed to someone in hospital.",
+        "after": "Option D is correct because reviens-nous vite en pleine forme expresses the wish for someone to regain their health and physical fitness quickly. Option A is incorrect because the card is addressed to someone in hospital."
+      },
+      {
+        "lesson": "JHS3_s5_ss1_L4",
+        "question": 5,
+        "action": "aligned source explanation option letters with source QA option order",
+        "before": "Option A is correct because rétablis-toi vite means \"get well quickly\". Option B is incorrect because sleep is not mentioned.",
+        "after": "Option B is correct because rétablis-toi vite means \"get well quickly\". Option C is incorrect because sleep is not mentioned."
+      },
+      {
+        "lesson": "JHS3_s5_ss1_L4",
+        "question": 7,
+        "action": "aligned source explanation option letters with source QA option order",
+        "before": "Option A is correct because te functions as the direct object pronoun placed before the verb protège (\"May God protect you\"). Option B is incorrect because tu is a subject pronoun.",
+        "after": "Option C is correct because te functions as the direct object pronoun placed before the verb protège (\"May God protect you\"). Option A is incorrect because tu is a subject pronoun."
+      },
+      {
+        "lesson": "JHS3_s6_ss2_L2",
+        "question": 8,
+        "action": "aligned source explanation option letters with source QA option order",
+        "before": "« Ne dors pas pendant le cours ! » correctly uses the second-person singular imperative (dors) surrounded by ne... pas to advise a friend. Option D uses vous devez, which is a modal statement rather than a negative command.",
+        "after": "« Ne dors pas pendant le cours ! » correctly uses the second-person singular imperative (dors) surrounded by ne... pas to advise a friend. Option A uses vous devez, which is a modal statement rather than a negative command."
+      },
+      {
+        "lesson": "JHS3_s6_ss3_L4",
+        "question": 9,
+        "action": "aligned source explanation option letters with source QA option order",
+        "before": "\"De plus\" (Furthermore / Moreover) is the formal transitional connector used to add an additional supporting argument to an existing point. Option C (\"De rien\") means \"You're welcome\", which is nonsensical in this context.",
+        "after": "\"De plus\" (Furthermore / Moreover) is the formal transitional connector used to add an additional supporting argument to an existing point. Option B (\"De rien\") means \"You're welcome\", which is nonsensical in this context."
+      },
+      {
+        "lesson": "JHS3_s7_ss2_L3",
+        "question": 7,
+        "action": "aligned source explanation option letters with source QA option order",
+        "before": "The instruction reads: \"Connectez-vous au réseau Wi-Fi de l'établissement pour lancer l'installation.\" Option B is tempting because device updates sometimes relate to power, but the prompt specifically demands connecting to Wi-Fi.",
+        "after": "The instruction reads: \"Connectez-vous au réseau Wi-Fi de l'établissement pour lancer l'installation.\" Option A is tempting because device updates sometimes relate to power, but the prompt specifically demands connecting to Wi-Fi."
+      },
+      {
+        "lesson": "JHS3_s7_ss1_L1",
+        "action": "source omitted difficulty; existing UI metadata defaults to Medium",
+        "question": "1. Difficulty: Easy\nAgyei listens to a sports discussion programme on his radio set every Saturday morning. In this situation, Agyei is:"
+      },
+      {
+        "lesson": "JHS3_s7_ss1_L1",
+        "action": "source omitted difficulty; existing UI metadata defaults to Medium",
+        "question": "2. Difficulty: Medium\nFati opens her laptop to check the online version of a national newspaper. Which phrase correctly describes what she is doing?"
+      },
+      {
+        "lesson": "JHS3_s7_ss1_L1",
+        "action": "source omitted difficulty; existing UI metadata defaults to Medium",
+        "question": "3. Difficulty: Easy\nMr Boateng wants to know the forecast before drying his harvest in Tamale. Which section of the television news must he watch?"
+      },
+      {
+        "lesson": "JHS3_s7_ss1_L1",
+        "action": "source omitted difficulty; existing UI metadata defaults to Medium",
+        "question": "4. Difficulty: Hard\nListen to this short phone exchange:\n— « Allô, Mansa ? Pourquoi tu ne réponds pas ? »\n— « Désolée, je suis devant mon poste, je regarde le journal télévisé de vingt heures. »\nWhat is Mansa doing?"
+      },
+      {
+        "lesson": "JHS3_s7_ss1_L1",
+        "action": "source omitted difficulty; existing UI metadata defaults to Medium",
+        "question": "5. Difficulty: Medium\nA vendor at Kejetia market explains that a particular youth magazine comes out only once every seven days. How does he classify it?"
+      },
+      {
+        "lesson": "JHS3_s7_ss1_L1",
+        "action": "source omitted difficulty; existing UI metadata defaults to Medium",
+        "question": "6. Difficulty: Easy\nEfe and her brother are sitting in the living room watching a documentary about Lake Bosomtwe on television. In this role, what are they?"
+      },
+      {
+        "lesson": "JHS3_s7_ss1_L1",
+        "action": "source omitted difficulty; existing UI metadata defaults to Medium",
+        "question": "7. Difficulty: Hard\nWhich sentence correctly describes a female radio presenter hosting a midday show?"
+      },
+      {
+        "lesson": "JHS3_s7_ss1_L1",
+        "action": "source omitted difficulty; existing UI metadata defaults to Medium",
+        "question": "8. Difficulty: Medium\nYour friend wants to know what the front page of a newspaper is called in French when discussing the main headlines. You tell him:"
+      },
+      {
+        "lesson": "JHS3_s7_ss1_L1",
+        "action": "source omitted difficulty; existing UI metadata defaults to Medium",
+        "question": "9. Difficulty: Medium\nDuring a classroom presentation in Kumasi, a student says:  « Mon père s'abonne à deux quotidiens. »  What does this mean?"
+      },
+      {
+        "lesson": "JHS3_s7_ss1_L1",
+        "action": "source omitted difficulty; existing UI metadata defaults to Medium",
+        "question": "10. Difficulty: Hard\nRead this statement from an interview:  « Chers auditeurs, bienvenue à notre émission spéciale sur l'éducation en milieu rural. »  Where is this statement being made?"
+      },
+      {
+        "lesson": "JHS3_s7_ss1_L2",
+        "action": "source omitted difficulty; existing UI metadata defaults to Medium",
+        "question": "1. Difficulty: Easy\nA reporter from an Accra radio station approaches a trader at Makola Market with a microphone and asks: « Qu'est-ce qui s'est passé ici ce matin ? » What is the reporter asking?"
+      },
+      {
+        "lesson": "JHS3_s7_ss1_L2",
+        "action": "source omitted difficulty; existing UI metadata defaults to Medium",
+        "question": "2. Difficulty: Medium\nAn eyewitness in Ho is describing a road incident to a French-language reporter. Which sentence correctly expresses what she saw?"
+      },
+      {
+        "lesson": "JHS3_s7_ss1_L2",
+        "action": "source omitted difficulty; existing UI metadata defaults to Medium",
+        "question": "3. Difficulty: Hard\nDuring a live broadcast, the radio presenter says: « Selon nos reporters sur place, le calme est revenu dans le quartier. » What does Selon nos reporters sur place mean?"
+      },
+      {
+        "lesson": "JHS3_s7_ss1_L2",
+        "action": "source omitted difficulty; existing UI metadata defaults to Medium",
+        "question": "4. Difficulty: Easy\nYou want to ask your friend in French which newspaper he buys every weekend. What should you ask?"
+      },
+      {
+        "lesson": "JHS3_s7_ss1_L2",
+        "action": "source omitted difficulty; existing UI metadata defaults to Medium",
+        "question": "5. Difficulty: Medium\nIn a classroom debate about the press in Tamale, Baaba says:  « À mon avis, la presse écrite donne plus de détails que la télévision. »  What view is Baaba expressing?"
+      },
+      {
+        "lesson": "JHS3_s7_ss1_L2",
+        "action": "source omitted difficulty; existing UI metadata defaults to Medium",
+        "question": "6. Difficulty: Easy\nA student journalist in Tema wants to know the time a community meeting took place. Which question should she ask?"
+      },
+      {
+        "lesson": "JHS3_s7_ss1_L2",
+        "action": "source omitted difficulty; existing UI metadata defaults to Medium",
+        "question": "7. Difficulty: Hard\nComplete the journalist's question during an interview with a witness:\n« Monsieur, vous étiez là pendant l'incident. Pouvez-vous nous dire ___ ? »"
+      },
+      {
+        "lesson": "JHS3_s7_ss1_L2",
+        "action": "source omitted difficulty; existing UI metadata defaults to Medium",
+        "question": "8. Difficulty: Medium\nRead this short dialogue between two friends in Cape Coast:\n— Kwesi : « Tu as suivi le journal télévisé hier soir ? »\n— Esi : « Oui, ___ »\nWhich reply best completes Esi's response?"
+      },
+      {
+        "lesson": "JHS3_s7_ss1_L2",
+        "action": "source omitted difficulty; existing UI metadata defaults to Medium",
+        "question": "9. Difficulty: Medium\nA radio presenter asks callers to telephone the studio to share their opinions on road safety: « Chers auditeurs, appelez notre standard pour ___ vos avis en direct. » Which verb correctly completes the sentence?"
+      },
+      {
+        "lesson": "JHS3_s7_ss1_L2",
+        "action": "source omitted difficulty; existing UI metadata defaults to Medium",
+        "question": "10. Difficulty: Hard\nA reporter arrives after a storm in Navrongo and speaks to the village chief. The chief says: « Heureusement, aucun bâtiment n'est détruit et il n'y a pas de victimes. » What headline should the reporter broadcast?"
+      },
+      {
+        "lesson": "JHS3_s7_ss1_L3",
+        "action": "source omitted difficulty; existing UI metadata defaults to Medium",
+        "question": "1. Difficulty: Easy\nRead the headline from a Cape Coast bulletin:\n« OUVERTURE DU GRAND MARCHÉ ARTISANAL CE VENDREDI. »\nWhat is the subject of this headline?"
+      },
+      {
+        "lesson": "JHS3_s7_ss1_L3",
+        "action": "source omitted difficulty; existing UI metadata defaults to Medium",
+        "question": "2. Difficulty: Medium\nRead this short news extract:\n« Selon notre correspondant à Tamale, les agriculteurs attendent la pluie avec impatience pour commencer les semailles. »\nWho provided this information?"
+      },
+      {
+        "lesson": "JHS3_s7_ss1_L3",
+        "action": "source omitted difficulty; existing UI metadata defaults to Medium",
+        "question": "3. Difficulty: Easy\nA box at the bottom of a sports page says:\n« Résultats complets des matches de football en page quatre. »\nWhere should a reader look to find the full match scores?"
+      },
+      {
+        "lesson": "JHS3_s7_ss1_L3",
+        "action": "source omitted difficulty; existing UI metadata defaults to Medium",
+        "question": "4. Difficulty: Hard\nRead this editorial note from a student magazine:\n« Notre équipe remercie tous les fidèles lecteurs pour leurs lettres enrichissantes. Continuez à nous écrire à notre adresse électronique ! »\nWhat is the main purpose of this note?"
+      },
+      {
+        "lesson": "JHS3_s7_ss1_L3",
+        "action": "source omitted difficulty; existing UI metadata defaults to Medium",
+        "question": "5. Difficulty: Medium\nRead this sentence from a cultural article:\n« La fête traditionnelle d'Asafotufiam a réuni plus de dix mille participants le mois dernier. »\nWhat detail does the phrase le mois dernier provide?"
+      },
+      {
+        "lesson": "JHS3_s7_ss1_L3",
+        "action": "source omitted difficulty; existing UI metadata defaults to Medium",
+        "question": "6. Difficulty: Easy\nYou read this headline on a health page:\n« CAMPAGNE NATIONALE DE VACCINATION DANS TOUTES LES ÉCOLES. »\nWhich phrase gives a suitable positive reaction to this text?"
+      },
+      {
+        "lesson": "JHS3_s7_ss1_L3",
+        "action": "source omitted difficulty; existing UI metadata defaults to Medium",
+        "question": "7. Difficulty: Hard\nRead this short review snippet from a literary column:\n« Ce nouveau magazine pour adolescents propose des articles variés sur la science, la musique et le sport. Les illustrations sont magnifiques et le style est accessible à tous. »\nHow does the author evaluate the magazine?"
+      },
+      {
+        "lesson": "JHS3_s7_ss1_L3",
+        "action": "source omitted difficulty; existing UI metadata defaults to Medium",
+        "question": "8. Difficulty: Medium\nRead this headline:\n« RÉPARATION TERMINÉE DU PONT DE SALAGA : LE TRAFIC REPREND CE MATIN. »\nWhat has happened in Salaga?"
+      },
+      {
+        "lesson": "JHS3_s7_ss1_L3",
+        "action": "source omitted difficulty; existing UI metadata defaults to Medium",
+        "question": "9. Difficulty: Medium\nAt the end of an investigative article, the text says:\n« Suite et fin de notre enquête exclusive dans le numéro de demain. »\nWhat does this tell the reader?"
+      },
+      {
+        "lesson": "JHS3_s7_ss1_L3",
+        "action": "source omitted difficulty; existing UI metadata defaults to Medium",
+        "question": "10. Difficulty: Hard\nRead this weather warning in an Accra daily:\n« Météo : Fortes pluies prévues sur la côte cet après-midi. La population est invitée à la prudence sur les routes. »\nWhat advice does the text give to the public?"
+      },
+      {
+        "lesson": "JHS3_s7_ss1_L4",
+        "action": "source omitted difficulty; existing UI metadata defaults to Medium",
+        "question": "1. Difficulty: Easy\nA student posts this short comment under an online interview:  « Bravo pour cet entretien passionnant ! »  What is the student doing?"
+      },
+      {
+        "lesson": "JHS3_s7_ss1_L4",
+        "action": "source omitted difficulty; existing UI metadata defaults to Medium",
+        "question": "2. Difficulty: Medium\nYou are writing a short report for your school wall bulletin about an inter-schools quiz competition. Which sentence correctly describes the students' participation?"
+      },
+      {
+        "lesson": "JHS3_s7_ss1_L4",
+        "action": "source omitted difficulty; existing UI metadata defaults to Medium",
+        "question": "3. Difficulty: Easy\nYou want to post an online comment thanking a health website for an informative report on clean drinking water. What do you write?"
+      },
+      {
+        "lesson": "JHS3_s7_ss1_L4",
+        "action": "source omitted difficulty; existing UI metadata defaults to Medium",
+        "question": "4. Difficulty: Hard\nRead this draft paragraph written by an editor for a student monthly review:\n« Chers lecteurs, notre rédaction prépare un numéro spécial sur la protection de l'environnement. Envoyez vos articles et vos photographies avant le quinze de ce mois à notre adresse courriel. »\nWhat does the editor ask readers to do?"
+      },
+      {
+        "lesson": "JHS3_s7_ss1_L4",
+        "action": "source omitted difficulty; existing UI metadata defaults to Medium",
+        "question": "5. Difficulty: Medium\nYou receive this WhatsApp message from your classmate Kwabena:\n« Salut ! J'ai rédigé un petit texte pour le journal de l'école. Tu peux le relire s'il te plaît ? »\nHow should you reply to offer help?"
+      },
+      {
+        "lesson": "JHS3_s7_ss1_L4",
+        "action": "source omitted difficulty; existing UI metadata defaults to Medium",
+        "question": "6. Difficulty: Easy\nWhich title is most appropriate for a student article about the commissioning of a new solar bore-hole in a village school?"
+      },
+      {
+        "lesson": "JHS3_s7_ss1_L4",
+        "action": "source omitted difficulty; existing UI metadata defaults to Medium",
+        "question": "7. Difficulty: Hard\nIn an online comments section under an editorial debate, you read:\n« Contrairement à l'auteur, je pense que la presse sur papier gardera toujours sa place auprès des personnes âgées. »\nWhat point is the commenter making?"
+      },
+      {
+        "lesson": "JHS3_s7_ss1_L4",
+        "action": "source omitted difficulty; existing UI metadata defaults to Medium",
+        "question": "8. Difficulty: Medium\nYou want to share an article link in a WhatsApp study group and encourage everyone to discuss it. What is the best message to write?"
+      },
+      {
+        "lesson": "JHS3_s7_ss1_L4",
+        "action": "source omitted difficulty; existing UI metadata defaults to Medium",
+        "question": "9. Difficulty: Medium\nComplete this sentence for an article headline in the school weekly:\n« Succès total : notre chorale scolaire a remporté le premier prix ___ concours national. »"
+      },
+      {
+        "lesson": "JHS3_s7_ss1_L4",
+        "action": "source omitted difficulty; existing UI metadata defaults to Medium",
+        "question": "10. Difficulty: Hard\nRead this post on Instagram by a youth community group in Ho:\n« Vous aimez écrire ? Rejoignez notre équipe de jeunes rédacteurs pour concevoir ensemble le prochain numéro de notre gazette ! »\nWhat opportunity is being offered to youth?"
+      }
+    ]
+  }
+}

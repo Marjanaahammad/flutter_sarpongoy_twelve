@@ -116,7 +116,8 @@ void main() {
             });
           }
         }
-        expect(audit.length, 24);
+        // French now exposes BECE in all three grades alongside the 24 existing entries.
+        expect(audit.length, 27);
         File(
           '/tmp/bece_titles_actual.json',
         ).writeAsStringSync(const JsonEncoder.withIndent('  ').convert(audit));

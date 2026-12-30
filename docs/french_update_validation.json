@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-30",
+  "normal_french_lessons": 166,
+  "jhs3_lessons_added": 48,
+  "audio_files": 1329,
+  "image_files": 831,
+  "asset_bundle_loads": 2160,
+  "tests_passed": 87,
+  "french_bece": {
+    "groups": 42,
+    "objectives": 1515,
+    "theory_exercise_groups": 320,
+    "reading_cloze_contexts": 74
+  },
+  "existing_bece_explanations_added": {
+    "Computing": 80,
+    "Creative Arts": 80,
+    "Career Technology": 120
+  },
+  "client_review_pending": {
+    "confirmed_source_image_corrections": 0,
+    "source_image_files": 0,
+    "french_bece_repeated_option_questions": 13,
+    "repeated_correct_option_questions": 6,
+    "other_bece_source_ambiguities": "See bece_source_review_client.md"
+  },
+  "all_images_manually_proofread": false,
+  "all_recordings_manually_auditioned": false,
+  "testflight_uploaded": false,
+  "client_corrected_images_installed": 7,
+  "all_current_image_hashes_verified": true,
+  "canonical_image_filename_exceptions": 0,
+  "whole_project_analyzer_errors": 0,
+  "existing_non_error_notices_on_unchanged_code": 2769,
+  "fresh_source_capture": {
+    "shares": 41,
+    "lessons": 162,
+    "retained_reviewed_source_shares": 1,
+    "retained_reviewed_source_lessons": 4
+  }
+}

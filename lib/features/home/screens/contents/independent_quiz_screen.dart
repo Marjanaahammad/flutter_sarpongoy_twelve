@@ -679,6 +679,9 @@ class _IndependentQuizScreenState extends State<IndependentQuizScreen> {
   }
 
   Widget _buildFormattedText(String text, {required TextStyle style}) {
+    if (widget.lesson.courseName?.trim().toUpperCase() == 'FRENCH') {
+      return Text(text, style: style);
+    }
     final List<InlineSpan> spans = [];
 
     // Regex to find LaTeX environments, bold text, OR words separated by spaces

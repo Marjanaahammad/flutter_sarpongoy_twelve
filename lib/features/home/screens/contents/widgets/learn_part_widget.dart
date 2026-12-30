@@ -7,6 +7,7 @@ import '../controller/learn_controller.dart';
 import 'forward_button.dart';
 import 'next_button.dart';
 import 'play_audio.dart';
+import 'lesson_source_text.dart';
 
 /// A single generic widget that renders any numbered learn part.
 /// It reads [controller.currentPartIndex] to know which part to show.
@@ -133,6 +134,8 @@ class LearnPartWidget extends StatelessWidget {
                                   ),
                                 ),
                         )
+                      : part.text != null
+                      ? LessonSourceText(text: part.text!)
                       : Image.asset(
                           part.imagePath,
                           width: MediaQuery.of(context).size.width,

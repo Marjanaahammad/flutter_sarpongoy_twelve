@@ -53,6 +53,14 @@ void main() {
           )
           as Map<String, dynamic>;
   final records = (fixture['records'] as List).cast<Map<String, dynamic>>();
+  final supplements =
+      (jsonDecode(
+                File(
+                  'docs/bece_objective_explanations.json',
+                ).readAsStringSync(),
+              )['records']
+              as List)
+          .cast<Map<String, dynamic>>();
 
   test('every imported field matches the source character for character', () {
     final expectedKeys = records.map((r) => r['key'] as String).toSet();
@@ -70,7 +78,15 @@ void main() {
           for (final q in beceQuizData[key]?.questions ?? <QuizQuestion>[])
             _quiz(q),
         ],
-        r['objectives'],
+        [
+          for (var i = 0; i < (r['objectives'] as List).length; i++)
+            {
+              ...r['objectives'][i] as Map<String, dynamic>,
+              'explanation': supplements.singleWhere(
+                (e) => e['key'] == key && e['index'] == i,
+              )['explanation'],
+            },
+        ],
         reason: '$key objectives: text, option order, answer key and notes',
       );
       expect(

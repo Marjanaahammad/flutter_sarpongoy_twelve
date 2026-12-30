@@ -667,6 +667,9 @@ class _QuizScreenState extends State<QuizScreen> {
   }
 
   Widget _buildFormattedText(String text, {required TextStyle style}) {
+    if (widget.courseName?.trim().toUpperCase() == 'FRENCH') {
+      return Text(text, style: style);
+    }
     final List<InlineSpan> spans = [];
 
     // Regex to find LaTeX environments, bold text, LaTeX brace command blocks (like \frac{...}{...}), OR words separated by spaces

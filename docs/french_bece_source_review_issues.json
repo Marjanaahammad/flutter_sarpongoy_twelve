@@ -1,0 +1,174 @@
+{
+  "issues": [
+    {
+      "key": "French JHS1 s1 ss2 - Se présenter et présenter quelqu'un",
+      "question_number": 43,
+      "question": "43. Mes chers amis, je vous présente Histro. Il a quarante-six ans. C’est ________ célèbre.  (BECE 2024)",
+      "options": [
+        "une femme",
+        "une fille",
+        "un garçon",
+        "un garçon"
+      ],
+      "correctIndex": 2,
+      "duplicate_correct_option": true
+    },
+    {
+      "key": "French JHS1 s1 ss4 - Décrire quelqu'un",
+      "question_number": 1,
+      "question": "1. Nous avons ________ belle maison.  (BECE 1990)",
+      "options": [
+        "une",
+        "un",
+        "le",
+        "Une"
+      ],
+      "correctIndex": 0,
+      "duplicate_correct_option": true
+    },
+    {
+      "key": "French JHS1 s1 ss4 - Décrire quelqu'un",
+      "question_number": 70,
+      "question": "70. Son grand-père aime porter des chaussures ________ .  (BECE 2019, June)",
+      "options": [
+        "blancs",
+        "blanches",
+        "blanche",
+        "blanches"
+      ],
+      "correctIndex": 1,
+      "duplicate_correct_option": true
+    },
+    {
+      "key": "French JHS1 s2 ss2 - Parler de son école",
+      "question_number": 1,
+      "question": "1. ________ homme arrive.  (BECE 1990)",
+      "options": [
+        "La",
+        "Les",
+        "la",
+        "L'"
+      ],
+      "correctIndex": 3,
+      "duplicate_correct_option": false
+    },
+    {
+      "key": "French JHS1 s2 ss2 - Parler de son école",
+      "question_number": 68,
+      "question": "68. Les professeurs ________ de partir.  (BECE 2009, April)",
+      "options": [
+        "vient",
+        "viendront",
+        "vient",
+        "viennent"
+      ],
+      "correctIndex": 3,
+      "duplicate_correct_option": false
+    },
+    {
+      "key": "French JHS1 s2 ss2 - Parler de son école",
+      "question_number": 115,
+      "question": "Cloze passage: À l'école\n\nBECE 2008. Choose the word that fits each numbered gap. Questions 109 to 118 give the gap number.\n\nDu lundi au vendredi, ma sœur et -1- allons à l'école. Nous -2- allons à pied car l'école n'est -3- loin de la maison. L'école primaire est -4- juste à côté de l'école secondaire. Je suis à l'école primaire et ma sœur est à l'école secondaire. Alors. Pendant les récréations, nous nous voyons. Dans -5- école, il y a seize professeurs et un directeur. Il y a six femmes -6- ces professeurs. Le directeur les -7- bien parce qu'elles travaillent beaucoup. -8- emploi du temps est assez chargé mais nous -9- deux récréations. La première est à dix heures et la deuxième -10- midi.\n\n115. Le directeur les -7- bien parce qu'elles travaillent beaucoup.  (BECE 2008)",
+      "options": [
+        "aime",
+        "aimes",
+        "aiment",
+        "aiment"
+      ],
+      "correctIndex": 0,
+      "duplicate_correct_option": false
+    },
+    {
+      "key": "French JHS1 s3 ss2 - Parler de l'hygiène et de la santé",
+      "question_number": 8,
+      "question": "8. Ama est très ________  (BECE 1994)",
+      "options": [
+        "fatigué",
+        "fatiguée",
+        "fatigué",
+        "fatigués"
+      ],
+      "correctIndex": 1,
+      "duplicate_correct_option": false
+    },
+    {
+      "key": "French JHS2 s1 ss1 - Parler des professions et des métiers",
+      "question_number": 1,
+      "question": "1. Nous écrivons ________ tableau.  (BECE 1990)",
+      "options": [
+        "au",
+        "aux",
+        "à la",
+        "au"
+      ],
+      "correctIndex": 0,
+      "duplicate_correct_option": true
+    },
+    {
+      "key": "French JHS2 s1 ss2 - Entrer en contact par téléphone",
+      "question_number": 12,
+      "question": "12. Tu vois le bâtiment? Oui, je ________ vois  (BECE 2003, April)",
+      "options": [
+        "la",
+        "l'",
+        "le",
+        "le"
+      ],
+      "correctIndex": 2,
+      "duplicate_correct_option": true
+    },
+    {
+      "key": "French JHS2 s2 ss2 - Parler de son pays",
+      "question_number": 11,
+      "question": "Cloze passage: Le Ghana\n\nBECE 2019. Choose the word that fits each numbered gap. Questions 9 to 18 give the gap number.\n\nLe Ghana\n\nLe Ghana 31 en Afrique. Il est un 32 indépendant depuis 1957. La langue officielle 33 l’anglais mais il y a aussi beaucoup 34 langues locales.\n\nLe Ghana 35 seize régions. La plupart des Ghanéens 36 cultivateurs, pêcheurs 37 commerçants.\n\nAujourd’hui, le Ghana est en train de se 38. Maintenant, dans 39 village, il y a 40 potable et l’électricité.\n\n11. Blank 33  (BECE 2019, June)",
+      "options": [
+        "es",
+        "êtes",
+        "est",
+        "es"
+      ],
+      "correctIndex": 2,
+      "duplicate_correct_option": false
+    },
+    {
+      "key": "French JHS3 s4 ss1 - Parler des événements du passé",
+      "question_number": 26,
+      "question": "Cloze passage: À la chasse des oiseaux\n\nBECE 2001. Choose the word that fits each numbered gap. Questions 18 to 27 give the gap number.\n\nUn beau matin, Samba et 1 ami Kitouli ont décidé d'aller à la chasse des oiseaux. Ils sont allés dans une forêt qui se trouvait à cinq kilomètres 2 village. Samba et Kitouli se sont mis 3 route de très bonne heure. Chacun d'eux a pris son fusil. Arrivés à la forêt, les deux 4 garçons ont décidé de nager dans une petite rivière avant de commencer la chasse. Ils ont enlevé 5 habits et les ont placés sous un grand arbre. Les deux amis ont 6 pendant une heure parce qu'il faisait beau. Finalement, ils sont sortis de l'eau. Ils 7voulaient s'habiller 8 les habits n'étaient pas là. Samba, les plus courageux, a cherché partout pour trouver les vêtements perdus. Kitouli, lui, s'est assis par terre et a commencé à pleurer. Après quelques instants, Samba a crié très fort et a appelé son ami 9 il venait de trouver leurs habits sur un arbre. En même temps ils ont entendu les cris des singes. Samba est monté sur l'arbre et a ramassé les habits. Les malheureux garçons sont 10 chez eux tristes et sans oiseaux.\n\n26. (Passage A - Blank 9) ________ Samba a crié très fort et a appelé son ami 9 il venait de trouver leurs habits sur un arbre.  (BECE 2001)",
+      "options": [
+        "parce-que",
+        "puisque",
+        "Heureusement",
+        "Puisque"
+      ],
+      "correctIndex": 1,
+      "duplicate_correct_option": true
+    },
+    {
+      "key": "French JHS3 s4 ss3 - Parler du monde d'hier et celui d'aujourd'hui",
+      "question_number": 1,
+      "question": "1. Les documents et les objets ________ sont gardés dans un musée.  (BECE 2009, April)",
+      "options": [
+        "ancien",
+        "ancienne",
+        "anciens",
+        "ancienne"
+      ],
+      "correctIndex": 2,
+      "duplicate_correct_option": false
+    },
+    {
+      "key": "French JHS3 s6 ss2 - Donner des conseils et des avertissements",
+      "question_number": 1,
+      "question": "1. Il faut faire ________ correction.  (BECE 1993)",
+      "options": [
+        "les",
+        "le",
+        "les",
+        "la"
+      ],
+      "correctIndex": 3,
+      "duplicate_correct_option": false
+    }
+  ],
+  "policy": "Source questions and answer keys preserved. Identical answer choices require client review; no unapproved key or wording changes."
+}

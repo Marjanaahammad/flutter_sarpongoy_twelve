@@ -1,0 +1,4775 @@
+{
+  "summary": {
+    "total_audio_files": 945,
+    "explicit_narration_scripts_compared": 591,
+    "narration_text_matches": 590,
+    "intro_text_matches": 354,
+    "known_script_content_mismatches": 1,
+    "all_recordings_manually_auditioned": false,
+    "regeneration_required": false
+  },
+  "issue": {
+    "lesson": "JHS1_s3_ss1_L3",
+    "role": "Teach Part B",
+    "audio": "assets/audio/french/JHS1_s3_ss1_L3/Teach Part B.mp3",
+    "reason": "Uploaded generation script appends the next Part C heading and its on-screen vocabulary after the correct Part B narration.",
+    "corrected_script": "docs/french_audio_corrections/JHS1_s3_ss1_L3_Teach_Part_B.txt",
+    "corrected_script_sha256": "20a94dae181da72b19ddd7d773e8793776ff4ab693ab93315bbec045a74dd9f6",
+    "audio_modified": false
+  },
+  "comparisons": [
+    {
+      "lesson": "JHS1_s1_ss1_L1",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 469,
+      "generated_script_characters": 469,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss1_L1",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 554,
+      "generated_script_characters": 554,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss1_L1",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1034,
+      "generated_script_characters": 1034,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss1_L1",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1194,
+      "generated_script_characters": 1194,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss1_L1",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1058,
+      "generated_script_characters": 1058,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss1_L2",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 480,
+      "generated_script_characters": 480,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss1_L2",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 502,
+      "generated_script_characters": 502,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss1_L2",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 973,
+      "generated_script_characters": 973,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss1_L2",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1102,
+      "generated_script_characters": 1102,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss1_L2",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1005,
+      "generated_script_characters": 1005,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss1_L3",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 443,
+      "generated_script_characters": 443,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss1_L3",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 544,
+      "generated_script_characters": 544,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss1_L3",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 965,
+      "generated_script_characters": 965,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss1_L3",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 902,
+      "generated_script_characters": 902,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss1_L3",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 942,
+      "generated_script_characters": 942,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss1_L4",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 461,
+      "generated_script_characters": 461,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss1_L4",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 462,
+      "generated_script_characters": 462,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss1_L4",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 931,
+      "generated_script_characters": 931,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss1_L4",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1063,
+      "generated_script_characters": 1063,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss1_L4",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1023,
+      "generated_script_characters": 1023,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss2_L1",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 286,
+      "generated_script_characters": 286,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss2_L1",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 428,
+      "generated_script_characters": 428,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss2_L1",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1057,
+      "generated_script_characters": 1057,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss2_L1",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 959,
+      "generated_script_characters": 959,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss2_L1",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1097,
+      "generated_script_characters": 1097,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss2_L2",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 326,
+      "generated_script_characters": 326,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss2_L2",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 465,
+      "generated_script_characters": 465,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss2_L2",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1186,
+      "generated_script_characters": 1186,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss2_L2",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 938,
+      "generated_script_characters": 938,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss2_L2",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1025,
+      "generated_script_characters": 1025,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss2_L3",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 334,
+      "generated_script_characters": 334,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss2_L3",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 493,
+      "generated_script_characters": 493,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss2_L3",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 867,
+      "generated_script_characters": 867,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss2_L3",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 986,
+      "generated_script_characters": 986,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss2_L3",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1079,
+      "generated_script_characters": 1079,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss2_L4",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 360,
+      "generated_script_characters": 360,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss2_L4",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 508,
+      "generated_script_characters": 508,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss2_L4",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 907,
+      "generated_script_characters": 907,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss2_L4",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 886,
+      "generated_script_characters": 886,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss2_L4",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 844,
+      "generated_script_characters": 844,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss3_L1",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 479,
+      "generated_script_characters": 479,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss3_L1",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 652,
+      "generated_script_characters": 652,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss3_L1",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1086,
+      "generated_script_characters": 1086,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss3_L1",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1243,
+      "generated_script_characters": 1243,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss3_L1",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1106,
+      "generated_script_characters": 1106,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss3_L2",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 470,
+      "generated_script_characters": 470,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss3_L2",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 627,
+      "generated_script_characters": 627,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss3_L2",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1175,
+      "generated_script_characters": 1175,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss3_L2",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1104,
+      "generated_script_characters": 1104,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss3_L2",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1255,
+      "generated_script_characters": 1255,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss3_L3",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 551,
+      "generated_script_characters": 551,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss3_L3",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 705,
+      "generated_script_characters": 705,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss3_L3",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1222,
+      "generated_script_characters": 1222,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss3_L3",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1122,
+      "generated_script_characters": 1122,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss3_L3",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 911,
+      "generated_script_characters": 911,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss3_L4",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 532,
+      "generated_script_characters": 532,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss3_L4",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 703,
+      "generated_script_characters": 703,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss3_L4",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1061,
+      "generated_script_characters": 1061,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss3_L4",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1013,
+      "generated_script_characters": 1013,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss3_L4",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 999,
+      "generated_script_characters": 999,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss4_L1",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 376,
+      "generated_script_characters": 376,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss4_L1",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 464,
+      "generated_script_characters": 464,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss4_L1",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1880,
+      "generated_script_characters": 1880,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss4_L1",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 2116,
+      "generated_script_characters": 2116,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss4_L2",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 390,
+      "generated_script_characters": 390,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss4_L2",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 528,
+      "generated_script_characters": 528,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss4_L2",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1916,
+      "generated_script_characters": 1916,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss4_L2",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1912,
+      "generated_script_characters": 1912,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss4_L3",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 336,
+      "generated_script_characters": 336,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss4_L3",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 418,
+      "generated_script_characters": 418,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss4_L3",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1481,
+      "generated_script_characters": 1481,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss4_L3",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1677,
+      "generated_script_characters": 1677,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss4_L4",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 412,
+      "generated_script_characters": 412,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss4_L4",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 433,
+      "generated_script_characters": 433,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss4_L4",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1451,
+      "generated_script_characters": 1451,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss4_L4",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1439,
+      "generated_script_characters": 1439,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss5_L1",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 508,
+      "generated_script_characters": 508,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss5_L1",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 580,
+      "generated_script_characters": 580,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss5_L1",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1132,
+      "generated_script_characters": 1132,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss5_L1",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1276,
+      "generated_script_characters": 1276,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss5_L1",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1116,
+      "generated_script_characters": 1116,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss5_L2",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 505,
+      "generated_script_characters": 505,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss5_L2",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 614,
+      "generated_script_characters": 614,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss5_L2",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1084,
+      "generated_script_characters": 1084,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss5_L2",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1327,
+      "generated_script_characters": 1327,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss5_L2",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1240,
+      "generated_script_characters": 1240,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss5_L3",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 459,
+      "generated_script_characters": 459,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss5_L3",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 582,
+      "generated_script_characters": 582,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss5_L3",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 951,
+      "generated_script_characters": 951,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss5_L3",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1009,
+      "generated_script_characters": 1009,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss5_L3",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1025,
+      "generated_script_characters": 1025,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss5_L4",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 475,
+      "generated_script_characters": 475,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss5_L4",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 648,
+      "generated_script_characters": 648,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss5_L4",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1096,
+      "generated_script_characters": 1096,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss5_L4",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1087,
+      "generated_script_characters": 1087,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s1_ss5_L4",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 947,
+      "generated_script_characters": 947,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s2_ss1_L1",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 472,
+      "generated_script_characters": 472,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s2_ss1_L1",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 609,
+      "generated_script_characters": 609,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s2_ss1_L1",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1686,
+      "generated_script_characters": 1686,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s2_ss1_L1",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1489,
+      "generated_script_characters": 1489,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s2_ss1_L1",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1880,
+      "generated_script_characters": 1880,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s2_ss1_L2",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 473,
+      "generated_script_characters": 473,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s2_ss1_L2",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 670,
+      "generated_script_characters": 670,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s2_ss1_L2",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1463,
+      "generated_script_characters": 1463,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s2_ss1_L2",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1517,
+      "generated_script_characters": 1517,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s2_ss1_L2",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1504,
+      "generated_script_characters": 1504,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s2_ss1_L3",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 491,
+      "generated_script_characters": 491,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s2_ss1_L3",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 658,
+      "generated_script_characters": 658,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s2_ss1_L3",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1560,
+      "generated_script_characters": 1560,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s2_ss1_L3",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1598,
+      "generated_script_characters": 1598,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s2_ss1_L3",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1591,
+      "generated_script_characters": 1591,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s2_ss1_L4",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 581,
+      "generated_script_characters": 581,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s2_ss1_L4",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 783,
+      "generated_script_characters": 783,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s2_ss1_L4",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1435,
+      "generated_script_characters": 1435,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s2_ss1_L4",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1286,
+      "generated_script_characters": 1286,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s2_ss1_L4",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1402,
+      "generated_script_characters": 1402,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s2_ss2_L1",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 541,
+      "generated_script_characters": 541,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s2_ss2_L1",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 572,
+      "generated_script_characters": 572,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s2_ss2_L1",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1613,
+      "generated_script_characters": 1613,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s2_ss2_L1",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1380,
+      "generated_script_characters": 1380,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s2_ss2_L1",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1118,
+      "generated_script_characters": 1118,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s2_ss2_L2",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 529,
+      "generated_script_characters": 529,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s2_ss2_L2",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 599,
+      "generated_script_characters": 599,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s2_ss2_L2",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1270,
+      "generated_script_characters": 1270,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s2_ss2_L2",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1189,
+      "generated_script_characters": 1189,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s2_ss2_L2",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 983,
+      "generated_script_characters": 983,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s2_ss2_L3",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 534,
+      "generated_script_characters": 534,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s2_ss2_L3",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 607,
+      "generated_script_characters": 607,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s2_ss2_L3",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1113,
+      "generated_script_characters": 1113,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s2_ss2_L3",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1094,
+      "generated_script_characters": 1094,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s2_ss2_L3",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 998,
+      "generated_script_characters": 998,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s2_ss2_L4",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 546,
+      "generated_script_characters": 546,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s2_ss2_L4",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 536,
+      "generated_script_characters": 536,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s2_ss2_L4",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1081,
+      "generated_script_characters": 1081,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s2_ss2_L4",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 894,
+      "generated_script_characters": 894,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s2_ss2_L4",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 801,
+      "generated_script_characters": 801,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s3_ss1_L1",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 379,
+      "generated_script_characters": 379,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s3_ss1_L1",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 473,
+      "generated_script_characters": 473,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s3_ss1_L1",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1156,
+      "generated_script_characters": 1156,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s3_ss1_L1",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1327,
+      "generated_script_characters": 1327,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s3_ss1_L1",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1172,
+      "generated_script_characters": 1172,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s3_ss1_L2",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 380,
+      "generated_script_characters": 380,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s3_ss1_L2",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 434,
+      "generated_script_characters": 434,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s3_ss1_L2",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1413,
+      "generated_script_characters": 1413,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s3_ss1_L2",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1364,
+      "generated_script_characters": 1364,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s3_ss1_L2",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1187,
+      "generated_script_characters": 1187,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s3_ss1_L3",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 387,
+      "generated_script_characters": 387,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s3_ss1_L3",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 466,
+      "generated_script_characters": 466,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s3_ss1_L3",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1246,
+      "generated_script_characters": 1246,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s3_ss1_L3",
+      "role": "Teach Part B",
+      "match": false,
+      "source_characters": 1246,
+      "generated_script_characters": 1531,
+      "similarity": 0.897371,
+      "source": "Now let us examine cooking instructions and simple recipes. When following a recipe, you need to recognize action verbs to know what to do with your ingredients! To cut vegetables such as onions or peppers, the recipe will use the verb: couper. Repeat after me: couper. When you need to put extra ingredients into your pot, you will see the verb: ajouter. Say it clearly: ajouter. That means to add. For cooking over heat, we have two common actions. To fry in oil, like when making plantain chips, we use: faire frire. Listen again: faire frire. And when cooking in bubbling water, we use: bouillir. Let us say it together: bouillir. You must also recognize the cooking tools. A frying pan is: une poêle. Say that with me: une poêle. While a cooking pot or saucepan is: une casserole. Repeat: une casserole. Listen to how these words combine in a Ghanaian recipe text: Coupez les oignons et faites frire dans une poêle chaude. That instruction says: \"Cut the onions and fry in a hot frying pan.\" Next, listen to how cassava is prepared: Faites bouillir le manioc dans une casserole d'eau salée. That means: \"Boil the cassava in a pot of salted water.\" When you see these verbs, you will immediately picture what the cook is doing in the kitchen!",
+      "script": "Now let us examine cooking instructions and simple recipes. When following a recipe, you need to recognize action verbs to know what to do with your ingredients! To cut vegetables such as onions or peppers, the recipe will use the verb: couper. Repeat after me: couper. When you need to put extra ingredients into your pot, you will see the verb: ajouter. Say it clearly: ajouter. That means to add. For cooking over heat, we have two common actions. To fry in oil, like when making plantain chips, we use: faire frire. Listen again: faire frire. And when cooking in bubbling water, we use: bouillir. Let us say it together: bouillir. You must also recognize the cooking tools. A frying pan is: une poêle. Say that with me: une poêle. While a cooking pot or saucepan is: une casserole. Repeat: une casserole. Listen to how these words combine in a Ghanaian recipe text: Coupez les oignons et faites frire dans une poêle chaude. That instruction says: \"Cut the onions and fry in a hot frying pan.\" Next, listen to how cassava is prepared: Faites bouillir le manioc dans une casserole d'eau salée. That means: \"Boil the cassava in a pot of salted water.\" When you see these verbs, you will immediately picture what the cook is doing in the kitchen! Part C: Comprendre des Messages et des Notes sur les Plats (Understanding Notes and Messages About Food) Le goûter (luh goo-tay): Afternoon snack or light bite. Avoir faim (ah-vwahr fan): To be hungry. Avoir soif (ah-vwahr swahf): To be thirsty. À emporter (ah ahm-por-tay): Takeaway.",
+      "match_after_metadata_and_spacing_normalisation": false
+    },
+    {
+      "lesson": "JHS1_s3_ss1_L3",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1118,
+      "generated_script_characters": 1118,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s3_ss1_L4",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 327,
+      "generated_script_characters": 327,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s3_ss1_L4",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 445,
+      "generated_script_characters": 445,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s3_ss1_L4",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1203,
+      "generated_script_characters": 1203,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s3_ss1_L4",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1146,
+      "generated_script_characters": 1146,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s3_ss1_L4",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1200,
+      "generated_script_characters": 1200,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s3_ss2_L1",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 595,
+      "generated_script_characters": 595,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s3_ss2_L1",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 740,
+      "generated_script_characters": 740,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s3_ss2_L1",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1608,
+      "generated_script_characters": 1608,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s3_ss2_L1",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1619,
+      "generated_script_characters": 1619,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s3_ss2_L1",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1765,
+      "generated_script_characters": 1765,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s3_ss2_L2",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 564,
+      "generated_script_characters": 564,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s3_ss2_L2",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 816,
+      "generated_script_characters": 816,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s3_ss2_L2",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1634,
+      "generated_script_characters": 1634,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s3_ss2_L2",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1554,
+      "generated_script_characters": 1554,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s3_ss2_L2",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1584,
+      "generated_script_characters": 1584,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s3_ss2_L3",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 618,
+      "generated_script_characters": 618,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s3_ss2_L3",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 741,
+      "generated_script_characters": 741,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s3_ss2_L3",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1573,
+      "generated_script_characters": 1573,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s3_ss2_L3",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1766,
+      "generated_script_characters": 1766,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s3_ss2_L3",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1532,
+      "generated_script_characters": 1532,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s3_ss2_L4",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 578,
+      "generated_script_characters": 578,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s3_ss2_L4",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 745,
+      "generated_script_characters": 745,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s3_ss2_L4",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1212,
+      "generated_script_characters": 1212,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s3_ss2_L4",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1239,
+      "generated_script_characters": 1239,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s3_ss2_L4",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1280,
+      "generated_script_characters": 1280,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss1_L1",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 437,
+      "generated_script_characters": 437,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss1_L1",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 515,
+      "generated_script_characters": 515,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss1_L1",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 916,
+      "generated_script_characters": 916,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss1_L1",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 900,
+      "generated_script_characters": 900,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss1_L1",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 873,
+      "generated_script_characters": 873,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss1_L2",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 540,
+      "generated_script_characters": 540,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss1_L2",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 561,
+      "generated_script_characters": 561,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss1_L2",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1001,
+      "generated_script_characters": 1001,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss1_L2",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1078,
+      "generated_script_characters": 1078,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss1_L2",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 965,
+      "generated_script_characters": 965,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss1_L3",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 556,
+      "generated_script_characters": 556,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss1_L3",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 486,
+      "generated_script_characters": 486,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss1_L3",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1059,
+      "generated_script_characters": 1059,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss1_L3",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1013,
+      "generated_script_characters": 1013,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss1_L3",
+      "role": "Teach Part C",
+      "match": false,
+      "source_characters": 1041,
+      "generated_script_characters": 1039,
+      "similarity": 0.999038,
+      "source": "Finally, let us look at words that tell you which way someone is heading or where an establishment sits among others. The first word is vers . Repeat it with me: vers . Notice that the final letter \"s\" is completely silent. Vers means \"towards\" or \"in the direction of\". When a text message says marche vers le marché , it instructs the reader to head towards the market. Next is au milieu de , which means \"in the middle of\". When it comes before plural nouns, de + les contracts to des , giving us au milieu des arbres or au milieu des boutiques . Now look at the text message from Mansa on your screen. Read along: Salut Kweku ! Quand tu arrives au rond-point, marche vers la grande pharmacie. Notre école est au milieu des deux banques. In this message, Mansa gives two clear reading clues: first, move in the direction of the pharmacy ( vers la grande pharmacie ); second, find the school sitting right in the middle of two banks ( au milieu des deux banques ). When you read short informational texts, trace each landmark step by step!",
+      "script": "Finally, let us look at words that tell you which way someone is heading or where an establishment sits among others. The first word is vers . Repeat it with me: vers . Notice that the final letter \"s\" is completely silent. Vers means \"towards\" or \"in the direction of\". When a text message says marche vers le marché , it instructs the reader to head towards the market. Next is au milieu de , which means \"in the middle of\". When it comes before plural nouns, de + les contracts to des , giving us au milieu des arbres or au milieu des boutiques . Now look at the text message from Mansa on your screen. Read along: Salut Kweku ! Quand tu arrives au rond-point, marche vers la grande pharmacie. Notre école est au milieu des deux banques. In this message, Mansa gives two clear reading clues: first, move in the direction of the pharmacy (vers la grande pharmacie ); second, find the school sitting right in the middle of two banks (au milieu des deux banques ). When you read short informational texts, trace each landmark step by step!",
+      "match_after_metadata_and_spacing_normalisation": true
+    },
+    {
+      "lesson": "JHS1_s4_ss1_L4",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 549,
+      "generated_script_characters": 549,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss1_L4",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 526,
+      "generated_script_characters": 526,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss1_L4",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 935,
+      "generated_script_characters": 935,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss1_L4",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1049,
+      "generated_script_characters": 1049,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss1_L4",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 854,
+      "generated_script_characters": 854,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss2_L1",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 458,
+      "generated_script_characters": 458,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss2_L1",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 560,
+      "generated_script_characters": 560,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss2_L1",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1285,
+      "generated_script_characters": 1285,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss2_L1",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1375,
+      "generated_script_characters": 1375,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss2_L1",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1370,
+      "generated_script_characters": 1370,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss2_L2",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 419,
+      "generated_script_characters": 419,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss2_L2",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 502,
+      "generated_script_characters": 502,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss2_L2",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1266,
+      "generated_script_characters": 1266,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss2_L2",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1194,
+      "generated_script_characters": 1194,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss2_L2",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1243,
+      "generated_script_characters": 1243,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss2_L3",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 470,
+      "generated_script_characters": 470,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss2_L3",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 590,
+      "generated_script_characters": 590,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss2_L3",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1210,
+      "generated_script_characters": 1210,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss2_L3",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1310,
+      "generated_script_characters": 1310,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss2_L3",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1273,
+      "generated_script_characters": 1273,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss2_L4",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 533,
+      "generated_script_characters": 533,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss2_L4",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 619,
+      "generated_script_characters": 619,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss2_L4",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1264,
+      "generated_script_characters": 1264,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss2_L4",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1224,
+      "generated_script_characters": 1224,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss2_L4",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1193,
+      "generated_script_characters": 1193,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss3_L1",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 465,
+      "generated_script_characters": 465,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss3_L1",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 585,
+      "generated_script_characters": 585,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss3_L1",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 992,
+      "generated_script_characters": 992,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss3_L1",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 974,
+      "generated_script_characters": 974,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss3_L1",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 983,
+      "generated_script_characters": 983,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss3_L2",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 437,
+      "generated_script_characters": 437,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss3_L2",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 554,
+      "generated_script_characters": 554,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss3_L2",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 893,
+      "generated_script_characters": 893,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss3_L2",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 862,
+      "generated_script_characters": 862,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss3_L2",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 989,
+      "generated_script_characters": 989,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss3_L3",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 562,
+      "generated_script_characters": 562,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss3_L3",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 618,
+      "generated_script_characters": 618,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss3_L3",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1102,
+      "generated_script_characters": 1102,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss3_L3",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1009,
+      "generated_script_characters": 1009,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss3_L3",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 998,
+      "generated_script_characters": 998,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss3_L4",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 534,
+      "generated_script_characters": 534,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss3_L4",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 546,
+      "generated_script_characters": 546,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss3_L4",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1141,
+      "generated_script_characters": 1141,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss3_L4",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 941,
+      "generated_script_characters": 941,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss3_L4",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1101,
+      "generated_script_characters": 1101,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss4_L1",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 493,
+      "generated_script_characters": 493,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss4_L1",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 573,
+      "generated_script_characters": 573,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss4_L1",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1292,
+      "generated_script_characters": 1292,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss4_L1",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1230,
+      "generated_script_characters": 1230,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss4_L1",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1163,
+      "generated_script_characters": 1163,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss4_L2",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 511,
+      "generated_script_characters": 511,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss4_L2",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 567,
+      "generated_script_characters": 567,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss4_L2",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1366,
+      "generated_script_characters": 1366,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss4_L2",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1258,
+      "generated_script_characters": 1258,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss4_L2",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1390,
+      "generated_script_characters": 1390,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss4_L3",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 511,
+      "generated_script_characters": 511,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss4_L3",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 563,
+      "generated_script_characters": 563,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss4_L3",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1283,
+      "generated_script_characters": 1283,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss4_L3",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1339,
+      "generated_script_characters": 1339,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss4_L3",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1181,
+      "generated_script_characters": 1181,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss4_L4",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 494,
+      "generated_script_characters": 494,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss4_L4",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 507,
+      "generated_script_characters": 507,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss4_L4",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1312,
+      "generated_script_characters": 1312,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss4_L4",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1158,
+      "generated_script_characters": 1158,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s4_ss4_L4",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1230,
+      "generated_script_characters": 1230,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s5_ss1_L1",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 422,
+      "generated_script_characters": 422,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s5_ss1_L1",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 552,
+      "generated_script_characters": 552,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s5_ss1_L1",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1293,
+      "generated_script_characters": 1293,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s5_ss1_L1",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1058,
+      "generated_script_characters": 1058,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s5_ss1_L1",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1050,
+      "generated_script_characters": 1050,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s5_ss1_L2",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 499,
+      "generated_script_characters": 499,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s5_ss1_L2",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 623,
+      "generated_script_characters": 623,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s5_ss1_L2",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1218,
+      "generated_script_characters": 1218,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s5_ss1_L2",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1163,
+      "generated_script_characters": 1163,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s5_ss1_L2",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1112,
+      "generated_script_characters": 1112,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s5_ss1_L3",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 488,
+      "generated_script_characters": 488,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s5_ss1_L3",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 668,
+      "generated_script_characters": 668,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s5_ss1_L3",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1271,
+      "generated_script_characters": 1271,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s5_ss1_L3",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1182,
+      "generated_script_characters": 1182,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s5_ss1_L3",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1071,
+      "generated_script_characters": 1071,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s5_ss1_L4",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 488,
+      "generated_script_characters": 488,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s5_ss1_L4",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 635,
+      "generated_script_characters": 635,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s5_ss1_L4",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1403,
+      "generated_script_characters": 1403,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s5_ss1_L4",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1196,
+      "generated_script_characters": 1196,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s5_ss1_L4",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1033,
+      "generated_script_characters": 1033,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s6_ss1_L1",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 546,
+      "generated_script_characters": 546,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s6_ss1_L1",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 602,
+      "generated_script_characters": 602,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s6_ss1_L1",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1161,
+      "generated_script_characters": 1161,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s6_ss1_L1",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1214,
+      "generated_script_characters": 1214,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s6_ss1_L1",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1272,
+      "generated_script_characters": 1272,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s6_ss1_L2",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 468,
+      "generated_script_characters": 468,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s6_ss1_L2",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 619,
+      "generated_script_characters": 619,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s6_ss1_L2",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1053,
+      "generated_script_characters": 1053,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s6_ss1_L2",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1033,
+      "generated_script_characters": 1033,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s6_ss1_L2",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1103,
+      "generated_script_characters": 1103,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s6_ss1_L3",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 521,
+      "generated_script_characters": 521,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s6_ss1_L3",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 625,
+      "generated_script_characters": 625,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s6_ss1_L3",
+      "role": "Teach Part A",
+      "match": false,
+      "source_characters": 1236,
+      "generated_script_characters": 1218,
+      "similarity": 0.992665,
+      "source": "Let us begin Part A by exploring common signs found around school buildings. When you see notices in written French, they often use short, powerful phrases. The first common sign is Entrée interdite. This means \"No entry\" or \"Unauthorized entry is forbidden.\" Say it out loud: Entrée interdite. Next, look at the door of an exam hall: you will often see Silence ! Examen en cours. This translates to \"Silence! Examination in progress.\" If a classroom has just been scrubbed by the duty prefects, you will see a sign near the mat reading Essuyez vos pieds ! which instructs you to wipe your feet before stepping inside. When leaving an air-conditioned library, the door sign will state Fermez la porte ! meaning \"Close the door!\" Repeat that with me: Fermez la porte ! In laboratories or secure rooms, you might also read Déposez vos sacs ici, which tells you to drop your school bags right there on the shelf. Look at our worked example from Wesley Girls Basic School. On the staffroom door, the notice reads: Salle des professeurs. Frappez avant d'entrer et fermez la porte ! Anyone reading this knows that they cannot just walk straight inside; they must knock first, and they must close the door firmly behind them. 1000778714.jpg+ 1",
+      "script": "Let us begin Part A by exploring common signs found around school buildings. When you see notices in written French, they often use short, powerful phrases. The first common sign is Entrée interdite. This means \"No entry\" or \"Unauthorized entry is forbidden.\" Say it out loud: Entrée interdite. Next, look at the door of an exam hall: you will often see Silence ! Examen en cours. This translates to \"Silence! Examination in progress.\" If a classroom has just been scrubbed by the duty prefects, you will see a sign near the mat reading Essuyez vos pieds ! which instructs you to wipe your feet before stepping inside. When leaving an air-conditioned library, the door sign will state Fermez la porte ! meaning \"Close the door!\" Repeat that with me: Fermez la porte ! In laboratories or secure rooms, you might also read Déposez vos sacs ici, which tells you to drop your school bags right there on the shelf. Look at our worked example from Wesley Girls Basic School. On the staffroom door, the notice reads: Salle des professeurs. Frappez avant d'entrer et fermez la porte ! Anyone reading this knows that they cannot just walk straight inside; they must knock first, and they must close the door firmly behind them.",
+      "match_after_metadata_and_spacing_normalisation": true
+    },
+    {
+      "lesson": "JHS1_s6_ss1_L3",
+      "role": "Teach Part B",
+      "match": false,
+      "source_characters": 1210,
+      "generated_script_characters": 1192,
+      "similarity": 0.992506,
+      "source": "In Part B, let us examine notices that protect public health, safety, and community order. In French-speaking towns and border areas, written bans frequently begin with two key phrases: Défense de... or C'est interdit de... Look at the phrase Défense de fumer. This is the official written way to say \"No smoking.\" Repeat it after me: Défense de fumer. To protect clean gutters and school grounds, authorities write Défense de jeter des ordures, which means \"No dumping of refuse or rubbish.\" On perimeter walls along streets and open spaces, you will frequently see the sign Défense d'uriner ici, reminding everyone that urinating on the wall is against sanitation rules. Say that: Défense d'uriner ici. When cars must not block an entrance to an ambulance bay, the sign displays C'est interdit de stationner, which translates to \"No parking.\" If museum displays or fragile laboratory equipment are on view, the notice says C'est interdit de toucher, meaning \"Do not touch.\" In our worked example in Sunyani, the hospital wall displays: Défense de jeter des ordures sous peine d'amende. A student reading this knows instantly that dumping waste here will cause legal trouble and a cash fine! 1000778714.jpg+ 1",
+      "script": "In Part B, let us examine notices that protect public health, safety, and community order. In French-speaking towns and border areas, written bans frequently begin with two key phrases: Défense de... or C'est interdit de... Look at the phrase Défense de fumer. This is the official written way to say \"No smoking.\" Repeat it after me: Défense de fumer. To protect clean gutters and school grounds, authorities write Défense de jeter des ordures, which means \"No dumping of refuse or rubbish.\" On perimeter walls along streets and open spaces, you will frequently see the sign Défense d'uriner ici, reminding everyone that urinating on the wall is against sanitation rules. Say that: Défense d'uriner ici. When cars must not block an entrance to an ambulance bay, the sign displays C'est interdit de stationner, which translates to \"No parking.\" If museum displays or fragile laboratory equipment are on view, the notice says C'est interdit de toucher, meaning \"Do not touch.\" In our worked example in Sunyani, the hospital wall displays: Défense de jeter des ordures sous peine d'amende. A student reading this knows instantly that dumping waste here will cause legal trouble and a cash fine!",
+      "match_after_metadata_and_spacing_normalisation": true
+    },
+    {
+      "lesson": "JHS1_s6_ss1_L3",
+      "role": "Teach Part C",
+      "match": false,
+      "source_characters": 1310,
+      "generated_script_characters": 1292,
+      "similarity": 0.993082,
+      "source": "Now in Part C, let us learn how to read written messages, revision timetables, and classroom study instructions. During class prep or home study, your teacher may write instructions on the board or send a group message. Look at this common direction: Lisez le texte à la page vingt ! This tells you to read the passage on page twenty. Practice saying the action word: Lisez ! After reading, you will often see Écrivez les réponses dans vos cahiers ! which instructs the whole class to write their answers neatly into their exercise books. To maintain discipline when teachers are in a staff briefing, prefects write this notice on the chalkboard: Ne bavardez pas pendant le cours ! This directly orders: \"Do not chat during the lesson!\" Repeat that: Ne bavardez pas pendant le cours ! When projects are due, you will see a date reminder like Rendez vos devoirs vendredi matin ! meaning \"Hand in your assignments on Friday morning!\" Look at our worked example from Tamale International School. The note on the notice board states: Chers élèves, lisez le texte de français et répondez aux questions. Ne sortez pas avant la fin de l'heure ! Students reading this notice understand both parts: they must read and write their answers, and they must stay seated until the period is officially over. 1000778714.jpg+ 3",
+      "script": "Now in Part C, let us learn how to read written messages, revision timetables, and classroom study instructions. During class prep or home study, your teacher may write instructions on the board or send a group message. Look at this common direction: Lisez le texte à la page vingt ! This tells you to read the passage on page twenty. Practice saying the action word: Lisez ! After reading, you will often see Écrivez les réponses dans vos cahiers ! which instructs the whole class to write their answers neatly into their exercise books. To maintain discipline when teachers are in a staff briefing, prefects write this notice on the chalkboard: Ne bavardez pas pendant le cours ! This directly orders: \"Do not chat during the lesson!\" Repeat that: Ne bavardez pas pendant le cours ! When projects are due, you will see a date reminder like Rendez vos devoirs vendredi matin ! meaning \"Hand in your assignments on Friday morning!\" Look at our worked example from Tamale International School. The note on the notice board states: Chers élèves, lisez le texte de français et répondez aux questions. Ne sortez pas avant la fin de l'heure ! Students reading this notice understand both parts: they must read and write their answers, and they must stay seated until the period is officially over.",
+      "match_after_metadata_and_spacing_normalisation": true
+    },
+    {
+      "lesson": "JHS1_s6_ss1_L4",
+      "role": "CHAPTER OVERVIEW",
+      "match": false,
+      "source_characters": 532,
+      "generated_script_characters": 514,
+      "similarity": 0.982792,
+      "source": "Welcome to Lesson 4! You have already mastered listening, speaking, and reading commands and bans. Now comes the final, creative step: writing them yourself. Whether you are composing a quick text message to remind your group members to bring their textbooks, or designing a bright cardboard notice to stop people from littering near your classroom, writing accurate French ensures that your instructions are understood by everyone. Let us pick up our pens and learn how to write effective orders and prohibitions! 1000778714.jpg+ 1",
+      "script": "Welcome to Lesson 4! You have already mastered listening, speaking, and reading commands and bans. Now comes the final, creative step: writing them yourself. Whether you are composing a quick text message to remind your group members to bring their textbooks, or designing a bright cardboard notice to stop people from littering near your classroom, writing accurate French ensures that your instructions are understood by everyone. Let us pick up our pens and learn how to write effective orders and prohibitions!",
+      "match_after_metadata_and_spacing_normalisation": true
+    },
+    {
+      "lesson": "JHS1_s6_ss1_L4",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 586,
+      "generated_script_characters": 586,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s6_ss1_L4",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1003,
+      "generated_script_characters": 1003,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s6_ss1_L4",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 937,
+      "generated_script_characters": 937,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s6_ss1_L4",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1078,
+      "generated_script_characters": 1078,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s6_ss2_L1",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 521,
+      "generated_script_characters": 521,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s6_ss2_L1",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 658,
+      "generated_script_characters": 658,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s6_ss2_L1",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 931,
+      "generated_script_characters": 931,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s6_ss2_L1",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 686,
+      "generated_script_characters": 686,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s6_ss2_L1",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 821,
+      "generated_script_characters": 821,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s6_ss2_L2",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 476,
+      "generated_script_characters": 476,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s6_ss2_L2",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 667,
+      "generated_script_characters": 667,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s6_ss2_L2",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 938,
+      "generated_script_characters": 938,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s6_ss2_L2",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 726,
+      "generated_script_characters": 726,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s6_ss2_L2",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 780,
+      "generated_script_characters": 780,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s6_ss2_L3",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 503,
+      "generated_script_characters": 503,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s6_ss2_L3",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 652,
+      "generated_script_characters": 652,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s6_ss2_L3",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 776,
+      "generated_script_characters": 776,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s6_ss2_L3",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 719,
+      "generated_script_characters": 719,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s6_ss2_L3",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 789,
+      "generated_script_characters": 789,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s6_ss2_L4",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 364,
+      "generated_script_characters": 364,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s6_ss2_L4",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 612,
+      "generated_script_characters": 612,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s6_ss2_L4",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 725,
+      "generated_script_characters": 725,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s6_ss2_L4",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 600,
+      "generated_script_characters": 600,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS1_s6_ss2_L4",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 638,
+      "generated_script_characters": 638,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss1_L1",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 494,
+      "generated_script_characters": 494,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss1_L1",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 667,
+      "generated_script_characters": 667,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss1_L1",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1018,
+      "generated_script_characters": 1018,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss1_L1",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1251,
+      "generated_script_characters": 1251,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss1_L1",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1305,
+      "generated_script_characters": 1305,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss1_L2",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 480,
+      "generated_script_characters": 480,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss1_L2",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 731,
+      "generated_script_characters": 731,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss1_L2",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 969,
+      "generated_script_characters": 969,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss1_L2",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1128,
+      "generated_script_characters": 1128,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss1_L2",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 842,
+      "generated_script_characters": 842,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss1_L3",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 498,
+      "generated_script_characters": 498,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss1_L3",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 714,
+      "generated_script_characters": 714,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss1_L3",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1094,
+      "generated_script_characters": 1094,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss1_L3",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1169,
+      "generated_script_characters": 1169,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss1_L3",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1045,
+      "generated_script_characters": 1045,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss2_L1",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 456,
+      "generated_script_characters": 456,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss2_L1",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 467,
+      "generated_script_characters": 467,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss2_L1",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 981,
+      "generated_script_characters": 981,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss2_L1",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 887,
+      "generated_script_characters": 887,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss2_L1",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1090,
+      "generated_script_characters": 1090,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss2_L2",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 482,
+      "generated_script_characters": 482,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss2_L2",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 523,
+      "generated_script_characters": 523,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss2_L2",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1056,
+      "generated_script_characters": 1056,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss2_L2",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1082,
+      "generated_script_characters": 1082,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss2_L2",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1044,
+      "generated_script_characters": 1044,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss2_L3",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 479,
+      "generated_script_characters": 479,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss2_L3",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 484,
+      "generated_script_characters": 484,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss2_L3",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 896,
+      "generated_script_characters": 896,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss2_L3",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 853,
+      "generated_script_characters": 853,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss2_L3",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 777,
+      "generated_script_characters": 777,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss2_L4",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 444,
+      "generated_script_characters": 444,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss2_L4",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 450,
+      "generated_script_characters": 450,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss2_L4",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 797,
+      "generated_script_characters": 797,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss2_L4",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 904,
+      "generated_script_characters": 904,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss2_L4",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 785,
+      "generated_script_characters": 785,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss2_L4",
+      "role": "Teach Part D",
+      "match": true,
+      "source_characters": 785,
+      "generated_script_characters": 785,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss3_L1",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 531,
+      "generated_script_characters": 531,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss3_L1",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 648,
+      "generated_script_characters": 648,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss3_L1",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 944,
+      "generated_script_characters": 944,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss3_L1",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 993,
+      "generated_script_characters": 993,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss3_L1",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1120,
+      "generated_script_characters": 1120,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss3_L2",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 450,
+      "generated_script_characters": 450,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss3_L2",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 675,
+      "generated_script_characters": 675,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss3_L2",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1027,
+      "generated_script_characters": 1027,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss3_L2",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 910,
+      "generated_script_characters": 910,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss3_L2",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 958,
+      "generated_script_characters": 958,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss3_L3",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 544,
+      "generated_script_characters": 544,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss3_L3",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 732,
+      "generated_script_characters": 732,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss3_L3",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1178,
+      "generated_script_characters": 1178,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss3_L3",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1205,
+      "generated_script_characters": 1205,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss3_L3",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1249,
+      "generated_script_characters": 1249,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss3_L4",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 566,
+      "generated_script_characters": 566,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss3_L4",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 748,
+      "generated_script_characters": 748,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss3_L4",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1197,
+      "generated_script_characters": 1197,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss3_L4",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1084,
+      "generated_script_characters": 1084,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s1_ss3_L4",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1101,
+      "generated_script_characters": 1101,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss1_L1",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 527,
+      "generated_script_characters": 527,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss1_L1",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 647,
+      "generated_script_characters": 647,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss1_L1",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1152,
+      "generated_script_characters": 1152,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss1_L1",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1243,
+      "generated_script_characters": 1243,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss1_L1",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1248,
+      "generated_script_characters": 1248,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss1_L2",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 566,
+      "generated_script_characters": 566,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss1_L2",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 632,
+      "generated_script_characters": 632,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss1_L2",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1188,
+      "generated_script_characters": 1188,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss1_L2",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1216,
+      "generated_script_characters": 1216,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss1_L2",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1362,
+      "generated_script_characters": 1362,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss1_L3",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 640,
+      "generated_script_characters": 640,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss1_L3",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 718,
+      "generated_script_characters": 718,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss1_L3",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1306,
+      "generated_script_characters": 1306,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss1_L3",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1090,
+      "generated_script_characters": 1090,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss1_L3",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1091,
+      "generated_script_characters": 1091,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss1_L4",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 691,
+      "generated_script_characters": 691,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss1_L4",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 692,
+      "generated_script_characters": 692,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss1_L4",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1261,
+      "generated_script_characters": 1261,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss1_L4",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1302,
+      "generated_script_characters": 1302,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss1_L4",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1187,
+      "generated_script_characters": 1187,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss2_L1",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 369,
+      "generated_script_characters": 369,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss2_L1",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 604,
+      "generated_script_characters": 604,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss2_L1",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1103,
+      "generated_script_characters": 1103,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss2_L1",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1113,
+      "generated_script_characters": 1113,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss2_L1",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1138,
+      "generated_script_characters": 1138,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss2_L2",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 483,
+      "generated_script_characters": 483,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss2_L2",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 706,
+      "generated_script_characters": 706,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss2_L2",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1253,
+      "generated_script_characters": 1253,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss2_L2",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1161,
+      "generated_script_characters": 1161,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss2_L2",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1034,
+      "generated_script_characters": 1034,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss2_L3",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 474,
+      "generated_script_characters": 474,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss2_L3",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 671,
+      "generated_script_characters": 671,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss2_L3",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1156,
+      "generated_script_characters": 1156,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss2_L3",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1020,
+      "generated_script_characters": 1020,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss2_L3",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1121,
+      "generated_script_characters": 1121,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss2_L4",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 490,
+      "generated_script_characters": 490,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss2_L4",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 668,
+      "generated_script_characters": 668,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss2_L4",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1152,
+      "generated_script_characters": 1152,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss2_L4",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1162,
+      "generated_script_characters": 1162,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss2_L4",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1105,
+      "generated_script_characters": 1105,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss3_L1",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 460,
+      "generated_script_characters": 460,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss3_L1",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 519,
+      "generated_script_characters": 519,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss3_L1",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1091,
+      "generated_script_characters": 1091,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss3_L1",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1326,
+      "generated_script_characters": 1326,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss3_L1",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1091,
+      "generated_script_characters": 1091,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss3_L2",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 562,
+      "generated_script_characters": 562,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss3_L2",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 569,
+      "generated_script_characters": 569,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss3_L2",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1095,
+      "generated_script_characters": 1095,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss3_L2",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1168,
+      "generated_script_characters": 1168,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss3_L2",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1157,
+      "generated_script_characters": 1157,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss3_L3",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 487,
+      "generated_script_characters": 487,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss3_L3",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 589,
+      "generated_script_characters": 589,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss3_L3",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1203,
+      "generated_script_characters": 1203,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss3_L3",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1201,
+      "generated_script_characters": 1201,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss3_L3",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1199,
+      "generated_script_characters": 1199,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss3_L4",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 530,
+      "generated_script_characters": 530,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss3_L4",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 657,
+      "generated_script_characters": 657,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss3_L4",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1271,
+      "generated_script_characters": 1271,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss3_L4",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 997,
+      "generated_script_characters": 997,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s2_ss3_L4",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1266,
+      "generated_script_characters": 1266,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s3_ss1_L1",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 487,
+      "generated_script_characters": 487,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s3_ss1_L1",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 579,
+      "generated_script_characters": 579,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s3_ss1_L1",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1145,
+      "generated_script_characters": 1145,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s3_ss1_L1",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1399,
+      "generated_script_characters": 1399,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s3_ss1_L1",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1352,
+      "generated_script_characters": 1352,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s3_ss1_L2",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 566,
+      "generated_script_characters": 566,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s3_ss1_L2",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 671,
+      "generated_script_characters": 671,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s3_ss1_L2",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1313,
+      "generated_script_characters": 1313,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s3_ss1_L2",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1279,
+      "generated_script_characters": 1279,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s3_ss1_L2",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1322,
+      "generated_script_characters": 1322,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s3_ss1_L3",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 652,
+      "generated_script_characters": 652,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s3_ss1_L3",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 713,
+      "generated_script_characters": 713,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s3_ss1_L3",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1241,
+      "generated_script_characters": 1241,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s3_ss1_L3",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1149,
+      "generated_script_characters": 1149,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s3_ss1_L3",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1316,
+      "generated_script_characters": 1316,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s3_ss1_L4",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 665,
+      "generated_script_characters": 665,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s3_ss1_L4",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 764,
+      "generated_script_characters": 764,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s3_ss1_L4",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1149,
+      "generated_script_characters": 1149,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s3_ss1_L4",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1012,
+      "generated_script_characters": 1012,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s3_ss1_L4",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1122,
+      "generated_script_characters": 1122,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss1_L1",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 473,
+      "generated_script_characters": 473,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss1_L1",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 593,
+      "generated_script_characters": 593,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss1_L1",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1094,
+      "generated_script_characters": 1094,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss1_L1",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1188,
+      "generated_script_characters": 1188,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss1_L1",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1155,
+      "generated_script_characters": 1155,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss1_L2",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 391,
+      "generated_script_characters": 391,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss1_L2",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 534,
+      "generated_script_characters": 534,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss1_L2",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1081,
+      "generated_script_characters": 1081,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss1_L2",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1100,
+      "generated_script_characters": 1100,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss1_L2",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 974,
+      "generated_script_characters": 974,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss1_L3",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 425,
+      "generated_script_characters": 425,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss1_L3",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 527,
+      "generated_script_characters": 527,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss1_L3",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1089,
+      "generated_script_characters": 1089,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss1_L3",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 959,
+      "generated_script_characters": 959,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss1_L3",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1021,
+      "generated_script_characters": 1021,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss1_L4",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 386,
+      "generated_script_characters": 386,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss1_L4",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 522,
+      "generated_script_characters": 522,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss1_L4",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 847,
+      "generated_script_characters": 847,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss1_L4",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 923,
+      "generated_script_characters": 923,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss1_L4",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 975,
+      "generated_script_characters": 975,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss2_L1",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 549,
+      "generated_script_characters": 549,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss2_L1",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 687,
+      "generated_script_characters": 687,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss2_L1",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1103,
+      "generated_script_characters": 1103,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss2_L1",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1135,
+      "generated_script_characters": 1135,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss2_L1",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1271,
+      "generated_script_characters": 1271,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss2_L2",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 577,
+      "generated_script_characters": 577,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss2_L2",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 696,
+      "generated_script_characters": 696,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss2_L2",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 953,
+      "generated_script_characters": 953,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss2_L2",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 953,
+      "generated_script_characters": 953,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss2_L2",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1142,
+      "generated_script_characters": 1142,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss2_L3",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 545,
+      "generated_script_characters": 545,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss2_L3",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 651,
+      "generated_script_characters": 651,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss2_L3",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 951,
+      "generated_script_characters": 951,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss2_L3",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 945,
+      "generated_script_characters": 945,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss2_L3",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1021,
+      "generated_script_characters": 1021,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss2_L4",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 648,
+      "generated_script_characters": 648,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss2_L4",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 704,
+      "generated_script_characters": 704,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss2_L4",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1009,
+      "generated_script_characters": 1009,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss2_L4",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 938,
+      "generated_script_characters": 938,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss2_L4",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 929,
+      "generated_script_characters": 929,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss3_L1",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 462,
+      "generated_script_characters": 462,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss3_L1",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 495,
+      "generated_script_characters": 495,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss3_L1",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1021,
+      "generated_script_characters": 1021,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss3_L1",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 857,
+      "generated_script_characters": 857,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss3_L1",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 925,
+      "generated_script_characters": 925,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss3_L2",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 502,
+      "generated_script_characters": 502,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss3_L2",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 530,
+      "generated_script_characters": 530,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss3_L2",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 926,
+      "generated_script_characters": 926,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss3_L2",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 918,
+      "generated_script_characters": 918,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss3_L2",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 826,
+      "generated_script_characters": 826,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss3_L3",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 511,
+      "generated_script_characters": 511,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss3_L3",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 554,
+      "generated_script_characters": 554,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss3_L3",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 712,
+      "generated_script_characters": 712,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss3_L3",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 695,
+      "generated_script_characters": 695,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss3_L3",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 715,
+      "generated_script_characters": 715,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss3_L4",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 530,
+      "generated_script_characters": 530,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss3_L4",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 587,
+      "generated_script_characters": 587,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss3_L4",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 920,
+      "generated_script_characters": 920,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss3_L4",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 820,
+      "generated_script_characters": 820,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s4_ss3_L4",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 970,
+      "generated_script_characters": 970,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss1_L1",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 608,
+      "generated_script_characters": 608,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss1_L1",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 616,
+      "generated_script_characters": 616,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss1_L1",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1106,
+      "generated_script_characters": 1106,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss1_L1",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1172,
+      "generated_script_characters": 1172,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss1_L1",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1032,
+      "generated_script_characters": 1032,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss1_L2",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 624,
+      "generated_script_characters": 624,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss1_L2",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 604,
+      "generated_script_characters": 604,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss1_L2",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1151,
+      "generated_script_characters": 1151,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss1_L2",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1104,
+      "generated_script_characters": 1104,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss1_L2",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1173,
+      "generated_script_characters": 1173,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss1_L3",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 618,
+      "generated_script_characters": 618,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss1_L3",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 657,
+      "generated_script_characters": 657,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss1_L3",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1185,
+      "generated_script_characters": 1185,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss1_L3",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1089,
+      "generated_script_characters": 1089,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss1_L3",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1248,
+      "generated_script_characters": 1248,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss1_L4",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 557,
+      "generated_script_characters": 557,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss1_L4",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 629,
+      "generated_script_characters": 629,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss1_L4",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 961,
+      "generated_script_characters": 961,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss1_L4",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1066,
+      "generated_script_characters": 1066,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss1_L4",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1122,
+      "generated_script_characters": 1122,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss2_L1",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 430,
+      "generated_script_characters": 430,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss2_L1",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 556,
+      "generated_script_characters": 556,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss2_L1",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1323,
+      "generated_script_characters": 1323,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss2_L1",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1392,
+      "generated_script_characters": 1392,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss2_L1",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1291,
+      "generated_script_characters": 1291,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss2_L2",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 395,
+      "generated_script_characters": 395,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss2_L2",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 515,
+      "generated_script_characters": 515,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss2_L2",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1271,
+      "generated_script_characters": 1271,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss2_L2",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1257,
+      "generated_script_characters": 1257,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss2_L2",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1327,
+      "generated_script_characters": 1327,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss2_L3",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 442,
+      "generated_script_characters": 442,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss2_L3",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 614,
+      "generated_script_characters": 614,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss2_L3",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1403,
+      "generated_script_characters": 1403,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss2_L3",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1263,
+      "generated_script_characters": 1263,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss2_L3",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1291,
+      "generated_script_characters": 1291,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss2_L4",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 407,
+      "generated_script_characters": 407,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss2_L4",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 574,
+      "generated_script_characters": 574,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss2_L4",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1192,
+      "generated_script_characters": 1192,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss2_L4",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1201,
+      "generated_script_characters": 1201,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss2_L4",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1265,
+      "generated_script_characters": 1265,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss3_L1",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 515,
+      "generated_script_characters": 515,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss3_L1",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 650,
+      "generated_script_characters": 650,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss3_L1",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1444,
+      "generated_script_characters": 1444,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss3_L1",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1274,
+      "generated_script_characters": 1274,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss3_L1",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1443,
+      "generated_script_characters": 1443,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss3_L1",
+      "role": "Teach Part D",
+      "match": true,
+      "source_characters": 1465,
+      "generated_script_characters": 1465,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss3_L2",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 610,
+      "generated_script_characters": 610,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss3_L2",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 628,
+      "generated_script_characters": 628,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss3_L2",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1301,
+      "generated_script_characters": 1301,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss3_L2",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1300,
+      "generated_script_characters": 1300,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss3_L2",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1250,
+      "generated_script_characters": 1250,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss3_L2",
+      "role": "Teach Part D",
+      "match": true,
+      "source_characters": 1374,
+      "generated_script_characters": 1374,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss3_L3",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 590,
+      "generated_script_characters": 590,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss3_L3",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 703,
+      "generated_script_characters": 703,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss3_L3",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1229,
+      "generated_script_characters": 1229,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss3_L3",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1093,
+      "generated_script_characters": 1093,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss3_L3",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1076,
+      "generated_script_characters": 1076,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss3_L3",
+      "role": "Teach Part D",
+      "match": true,
+      "source_characters": 1090,
+      "generated_script_characters": 1090,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss3_L4",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 617,
+      "generated_script_characters": 617,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss3_L4",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 667,
+      "generated_script_characters": 667,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss3_L4",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 1143,
+      "generated_script_characters": 1143,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss3_L4",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 1162,
+      "generated_script_characters": 1162,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss3_L4",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1070,
+      "generated_script_characters": 1070,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s5_ss3_L4",
+      "role": "Teach Part D",
+      "match": true,
+      "source_characters": 1035,
+      "generated_script_characters": 1035,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s6_ss1_L1",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 506,
+      "generated_script_characters": 506,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s6_ss1_L1",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 564,
+      "generated_script_characters": 564,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s6_ss1_L1",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 854,
+      "generated_script_characters": 854,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s6_ss1_L1",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 771,
+      "generated_script_characters": 771,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s6_ss1_L1",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 845,
+      "generated_script_characters": 845,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s6_ss1_L2",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 522,
+      "generated_script_characters": 522,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s6_ss1_L2",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 636,
+      "generated_script_characters": 636,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s6_ss1_L2",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 831,
+      "generated_script_characters": 831,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s6_ss1_L2",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 873,
+      "generated_script_characters": 873,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s6_ss1_L2",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 939,
+      "generated_script_characters": 939,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s6_ss1_L3",
+      "role": "CHAPTER OVERVIEW",
+      "match": true,
+      "source_characters": 505,
+      "generated_script_characters": 505,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s6_ss1_L3",
+      "role": "HOOK",
+      "match": true,
+      "source_characters": 630,
+      "generated_script_characters": 630,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s6_ss1_L3",
+      "role": "Teach Part A",
+      "match": true,
+      "source_characters": 953,
+      "generated_script_characters": 953,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s6_ss1_L3",
+      "role": "Teach Part B",
+      "match": true,
+      "source_characters": 974,
+      "generated_script_characters": 974,
+      "similarity": 1.0
+    },
+    {
+      "lesson": "JHS2_s6_ss1_L3",
+      "role": "Teach Part C",
+      "match": true,
+      "source_characters": 1015,
+      "generated_script_characters": 1015,
+      "similarity": 1.0
+    }
+  ],
+  "current_replacement_status": {
+    "installed": true,
+    "destination": "assets/audio/french/JHS1_s3_ss1_L3/Teach Part B.mp3",
+    "sha256": "9a361812e458eb68078344be4bbfb5fee1bfc8bb35f138785b50cdc0ab15883d",
+    "source": "/Users/betopia/Downloads/new voice.mp3",
+    "scope": "Original comparison results below remain historical; replacement MP3 has been fully decoded but not independently transcribed."
+  }
+}

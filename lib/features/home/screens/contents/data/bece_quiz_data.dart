@@ -1,3 +1,4 @@
+import 'french_bece_data.dart';
 import '../model/quiz_model.dart';
 
 /// BECE Past Exam – Objectives (Multiple Choice) questions.
@@ -89266,7 +89267,7 @@ explanation:
             options: ["log.", "account.", "configuration.", "customization."],
             correctIndex: 1,
             difficulty: "Easy",
-            explanation: "",
+            explanation: "A user account holds that user's settings, permissions and access rights in Windows.",
           ),
           QuizQuestion(
             question:
@@ -89281,7 +89282,7 @@ explanation:
             ],
             correctIndex: 0,
             difficulty: "Easy",
-            explanation: "",
+            explanation: "File Explorer manages local files and folders, including organising, copying, moving and renaming them; a web browser accesses Internet pages.",
           ),
           QuizQuestion(
             question:
@@ -89296,7 +89297,7 @@ explanation:
             ],
             correctIndex: 1,
             difficulty: "Easy",
-            explanation: "",
+            explanation: "Third-generation computers used integrated circuits, replacing the individual transistors associated with the second generation.",
           ),
           QuizQuestion(
             question:
@@ -89306,7 +89307,7 @@ explanation:
             options: ["Guest.", "Remote.", "Standard.", "Administrator."],
             correctIndex: 3,
             difficulty: "Easy",
-            explanation: "",
+            explanation: "An Administrator account has permission to change system-wide settings and manage other accounts.",
           ),
           QuizQuestion(
             question:
@@ -89320,7 +89321,7 @@ explanation:
             ],
             correctIndex: 2,
             difficulty: "Easy",
-            explanation: "",
+            explanation: "Fourth-generation computers introduced microprocessors, integrating the processor onto a chip and enabling smaller, faster systems.",
           ),
           QuizQuestion(
             question:
@@ -89334,7 +89335,7 @@ explanation:
             ],
             correctIndex: 0,
             difficulty: "Easy",
-            explanation: "",
+            explanation: "Storage devices retain data and allow it to be retrieved later; processing and display are different functions.",
           ),
           QuizQuestion(
             question:
@@ -89345,7 +89346,7 @@ explanation:
             options: ["printer.", "plotter.", "monitor.", "projector."],
             correctIndex: 3,
             difficulty: "Easy",
-            explanation: "",
+            explanation: "A projector displays a computer's images and videos on a large screen so the whole class can see them.",
           ),
           QuizQuestion(
             question:
@@ -89360,7 +89361,7 @@ explanation:
             ],
             correctIndex: 2,
             difficulty: "Easy",
-            explanation: "",
+            explanation: "The Recent items list provides shortcuts to documents that the user has recently opened or worked on.",
           ),
         ],
       ),
@@ -89379,7 +89380,7 @@ explanation:
         ],
         correctIndex: 0,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "Green computing means using and disposing of computing resources responsibly, including reducing energy use and electronic waste.",
       ),
       QuizQuestion(
         question:
@@ -89394,7 +89395,7 @@ explanation:
         ],
         correctIndex: 2,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "Augmented reality can present digital artefacts within an interactive view of a real environment. It is the supplied answer for this virtual-museum scenario; a fully simulated museum can also use virtual reality.",
       ),
     ],
   ),
@@ -89409,7 +89410,7 @@ explanation:
         options: ["font.", "paragraph.", "styles.", "clipboard."],
         correctIndex: 0,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "Font controls set the typeface and its size, style and colour.",
       ),
       QuizQuestion(
         question:
@@ -89418,10 +89419,7 @@ explanation:
         options: ["subscript.", "underline.", "superscript.", "strikethrough."],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation:
-            "Note on Question 2: All four options are text formatting features in Microsoft Word. The source key "
-            "gives B (underline), the most basic of the four. Teachers may use this item to discuss all four "
-            "features.",
+        explanation: "Note on Question 2: All four options are text formatting features in Microsoft Word. The source key gives B (underline), the most basic of the four. Teachers may use this item to discuss all four features.\n\nUnderline adds a line beneath selected text, so it is a text-formatting feature.",
       ),
     ],
   ),
@@ -89435,7 +89433,7 @@ explanation:
         options: ["WordArt.", "Font Colour.", "Text Effects.", "Quick Styles."],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "Quick Styles apply a ready-made combination of text formatting without setting each property separately.",
       ),
     ],
   ),
@@ -89454,7 +89452,7 @@ explanation:
         ],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "Merge & Center combines the selected cells into one larger cell and centres the retained content. It does not concatenate the separate contents of all selected cells.",
       ),
     ],
   ),
@@ -89468,7 +89466,7 @@ explanation:
         options: ["client.", "server.", "switch.", "hub."],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "A server provides shared resources or services to other computers, called clients, on a network.",
       ),
       QuizQuestion(
         question:
@@ -89482,7 +89480,7 @@ explanation:
         ],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "Installing Wi-Fi networks is a networking service that a technician can offer to organisations for payment.",
       ),
       QuizQuestion(
         question:
@@ -89498,7 +89496,7 @@ explanation:
         ],
         correctIndex: 0,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "A networking consultant can advise clients on planning, installing, securing and maintaining networks, providing a business opportunity.",
       ),
       QuizQuestion(
         question:
@@ -89513,7 +89511,7 @@ explanation:
         ],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "An Ethernet adaptor connects a computer to a wired network through an Ethernet cable.",
       ),
       QuizQuestion(
         question:
@@ -89522,7 +89520,7 @@ explanation:
         options: ["Junk", "Trojan", "Firewall", "Defragmenter"],
         correctIndex: 2,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "A firewall controls network traffic according to security rules, helping to restrict unwanted connections.",
       ),
     ],
   ),
@@ -89536,7 +89534,7 @@ explanation:
         options: ["WhatsApp.", "Messenger.", "Facebook.", "Forums."],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "An online forum organises discussion threads where members ask questions and contribute replies.",
       ),
       QuizQuestion(
         question:
@@ -89547,7 +89545,7 @@ explanation:
         options: ["draft.", "folders.", "attach files.", "address book."],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "An address book stores and organises contact details. When contacts are saved to an online account, they can be accessed from another authorised device.",
       ),
     ],
   ),
@@ -89567,7 +89565,7 @@ explanation:
         ],
         correctIndex: 0,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "A URL identifies the address of a web resource. Entering a different address can open a different website.",
       ),
     ],
   ),
@@ -89586,7 +89584,7 @@ explanation:
         ],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "Debugging is the process of locating and correcting errors in program code.",
       ),
       QuizQuestion(
         question:
@@ -89600,7 +89598,7 @@ explanation:
         ],
         correctIndex: 0,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "Comments explain code to human readers; they are not executed as program instructions.",
       ),
     ],
   ),
@@ -89614,7 +89612,7 @@ explanation:
         options: ["efficiency.", "simplicity.", "correctness.", "complexity."],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "An algorithm should have clear, finite and effective steps. Unnecessary complexity is not a desirable defining characteristic.",
       ),
     ],
   ),
@@ -89633,7 +89631,7 @@ explanation:
         ],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "A collaborative robot, or cobot, is designed to work alongside people under appropriate safety arrangements.",
       ),
       QuizQuestion(
         question:
@@ -89647,7 +89645,7 @@ explanation:
         ],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "An autonomous vehicle uses sensors and control systems to navigate or perform driving tasks, making it an application of robotics.",
       ),
     ],
   ),
@@ -89666,7 +89664,7 @@ explanation:
         ],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "Biased training data or design choices can produce unfair AI decisions, which is an ethical concern.",
       ),
       QuizQuestion(
         question:
@@ -89681,10 +89679,7 @@ explanation:
         ],
         correctIndex: 0,
         difficulty: "Easy",
-        explanation:
-            "Note on Question 2: The source book's key gives D (logical reasoning). Suggesting related content "
-            "based on browsing habits is a recommendation task driven by machine learning, so A (deep learning) "
-            "is the most accurate option. Teachers may wish to confirm against the official WAEC marking scheme.",
+        explanation: "Note on Question 2: The source book's key gives D (logical reasoning). Suggesting related content based on browsing habits is a recommendation task driven by machine learning, so A (deep learning) is the most accurate option. Teachers may wish to confirm against the official WAEC marking scheme.\n\nDeep learning can learn patterns from user activity to support recommendations. The supplied key selects deep learning, although recommendations can also use other methods.",
       ),
     ],
   ),
@@ -89704,7 +89699,7 @@ explanation:
             ],
             correctIndex: 1,
             difficulty: "Easy",
-            explanation: "",
+            explanation: "A fingerprint scanner captures an image of a fingerprint pattern, so its input is image data.",
           ),
           QuizQuestion(
             question:
@@ -89714,7 +89709,7 @@ explanation:
             options: ["caching.", "burning.", "reading.", "writing."],
             correctIndex: 2,
             difficulty: "Easy",
-            explanation: "",
+            explanation: "Reading retrieves data from a storage device; writing saves data to it.",
           ),
           QuizQuestion(
             question:
@@ -89728,7 +89723,7 @@ explanation:
             ],
             correctIndex: 2,
             difficulty: "Easy",
-            explanation: "",
+            explanation: "Fifth-generation computing is commonly associated in the curriculum with artificial intelligence and knowledge-based processing.",
           ),
           QuizQuestion(
             question:
@@ -89743,7 +89738,7 @@ explanation:
             ],
             correctIndex: 1,
             difficulty: "Easy",
-            explanation: "",
+            explanation: "Thermal-transfer printing uses heat to transfer wax-based or resin-based ink from a ribbon to the output medium.",
           ),
           QuizQuestion(
             question:
@@ -89757,7 +89752,7 @@ explanation:
             ],
             correctIndex: 3,
             difficulty: "Easy",
-            explanation: "",
+            explanation: "A graphics tablet records stylus movements as input for handwriting, drawing and related graphic work.",
           ),
           QuizQuestion(
             question:
@@ -89771,7 +89766,7 @@ explanation:
             ],
             correctIndex: 3,
             difficulty: "Easy",
-            explanation: "",
+            explanation: "Ultra-large-scale integration places very large numbers of electronic components on a chip, supporting powerful, compact processors.",
           ),
         ],
       ),
@@ -89792,7 +89787,7 @@ explanation:
             ],
             correctIndex: 1,
             difficulty: "Easy",
-            explanation: "",
+            explanation: "Breaks give the eyes and muscles a rest from sustained screen viewing and fixed posture.",
           ),
         ],
       ),
@@ -89811,7 +89806,7 @@ explanation:
         ],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "The table grid specifies columns first and rows second, so 4 by 3 creates four columns and three rows.",
       ),
     ],
   ),
@@ -89831,7 +89826,7 @@ explanation:
         ],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "Format Picture contains picture-adjustment controls such as brightness and contrast.",
       ),
       QuizQuestion(
         question:
@@ -89845,7 +89840,7 @@ explanation:
         ],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "The Screenshot feature can capture an available application window for insertion into a slide.",
       ),
       QuizQuestion(
         question:
@@ -89855,7 +89850,7 @@ explanation:
         options: ["Charts.", "Shapes.", "WordArt.", "SmartArt."],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "SmartArt provides editable diagram layouts for processes, relationships, hierarchies and other organised information.",
       ),
     ],
   ),
@@ -89874,7 +89869,7 @@ explanation:
         ],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "Printing outputs an existing publication; it is not a method of creating a new document.",
       ),
       QuizQuestion(
         question:
@@ -89883,7 +89878,7 @@ explanation:
         options: ["margins.", "layout.", "guides.", "ruler."],
         correctIndex: 2,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "Guides are non-printing alignment aids that help position text, images and other objects consistently.",
       ),
       QuizQuestion(
         question:
@@ -89897,7 +89892,7 @@ explanation:
         ],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "A template supplies a reusable layout and formatting as a starting point for a new publication.",
       ),
     ],
   ),
@@ -89917,7 +89912,7 @@ explanation:
         ],
         correctIndex: 0,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "The formula begins with =, names the SUM function and uses a colon to specify the range A10 through A17.",
       ),
       QuizQuestion(
         question:
@@ -89927,7 +89922,7 @@ explanation:
         options: ["DATEVALUE().", "DATE().", "CURDATE().", "DATEDIF()."],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "DATE combines year, month and day values into an Excel date. The cell's number format controls how that date is displayed.",
       ),
       QuizQuestion(
         question:
@@ -89937,7 +89932,7 @@ explanation:
         options: ["MAX.", "MIN.", "SUM.", "AVG."],
         correctIndex: 0,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "MAX returns the largest numeric value in the selected range.",
       ),
       QuizQuestion(
         question:
@@ -89951,7 +89946,7 @@ explanation:
         ],
         correctIndex: 0,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "IF tests whether A1 is greater than 10, returning Pass when true and Fail otherwise.",
       ),
       QuizQuestion(
         question:
@@ -89965,7 +89960,7 @@ explanation:
         ],
         correctIndex: 2,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "IF evaluates a logical condition and returns one result when it is true and another when it is false.",
       ),
       QuizQuestion(
         question:
@@ -89974,7 +89969,7 @@ explanation:
         options: ["1", "9", "10", "11"],
         correctIndex: 2,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "COUNT counts numeric cells, not every occupied cell. The supplied answer 10 applies only if all ten cells A1:A10 contain numbers; without their contents the exact result cannot be determined.",
       ),
       QuizQuestion(
         question:
@@ -89984,7 +89979,7 @@ explanation:
         options: ["value.", "address.", "content.", "function."],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "A cell address combines its column letter and row number, such as B4, to identify the cell.",
       ),
       QuizQuestion(
         question:
@@ -89998,7 +89993,7 @@ explanation:
         ],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "IF uses a logical test followed by the results for true and false: =IF(logical_test, value_if_true, value_if_false).",
       ),
     ],
   ),
@@ -90012,7 +90007,7 @@ explanation:
         options: ["TCP.", "HTTP.", "FTP.", "SMTP."],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "SMTP is the protocol used to submit and transfer outgoing email messages.",
       ),
     ],
   ),
@@ -90032,7 +90027,7 @@ explanation:
         ],
         correctIndex: 2,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "The attachment feature adds a picture or another file to an email message.",
       ),
     ],
   ),
@@ -90051,7 +90046,7 @@ explanation:
         ],
         correctIndex: 0,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "An interruption attack makes a resource or communication unavailable, obstructing normal data transmission.",
       ),
     ],
   ),
@@ -90070,7 +90065,7 @@ explanation:
         ],
         correctIndex: 0,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "A search engine indexes and searches web resources to help users find relevant information on the Internet.",
       ),
     ],
   ),
@@ -90089,7 +90084,7 @@ explanation:
         ],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "Indentation shows the structure of code blocks, including the statements belonging to a condition. In languages such as Python it also determines block boundaries.",
       ),
     ],
   ),
@@ -90104,7 +90099,7 @@ explanation:
         options: ["parallelogram.", "rhombus.", "oval.", "rectangle."],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "A rectangle is the standard flowchart symbol for a processing operation or calculation.",
       ),
     ],
   ),
@@ -90123,7 +90118,7 @@ explanation:
         ],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "A proximity sensor detects the presence or nearness of objects without needing physical contact.",
       ),
       QuizQuestion(
         question:
@@ -90133,7 +90128,7 @@ explanation:
         options: ["motors.", "sensors.", "batteries.", "controllers."],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "A controller receives inputs and directs the robot's actions, so it performs a coordinating role comparable to the brain.",
       ),
     ],
   ),
@@ -90152,7 +90147,7 @@ explanation:
         ],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "Neural networks use connected processing units whose learned weights support tasks such as pattern recognition and prediction; they are inspired by aspects of brain function.",
       ),
     ],
   ),
@@ -90172,7 +90167,7 @@ explanation:
             ],
             correctIndex: 3,
             difficulty: "Easy",
-            explanation: "",
+            explanation: "An ergonomic chair supports the body and helps maintain suitable alignment during work.",
           ),
         ],
       ),
@@ -90192,7 +90187,7 @@ explanation:
         ],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "Interactive buttons and links allow a document reader to navigate or activate linked content, rather than only reading static text.",
       ),
     ],
   ),
@@ -90212,7 +90207,7 @@ explanation:
         ],
         correctIndex: 0,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "The Insert tab contains the command for adding an online video to a presentation.",
       ),
       QuizQuestion(
         question:
@@ -90228,7 +90223,7 @@ explanation:
         ],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "Rehearse Timings records the time spent on each slide during a practice presentation.",
       ),
     ],
   ),
@@ -90242,7 +90237,7 @@ explanation:
         options: ["layout.", "template.", "overflow.", "alignment."],
         correctIndex: 2,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "Text overflow occurs when a text container cannot display all the text assigned to it.",
       ),
     ],
   ),
@@ -90261,7 +90256,7 @@ explanation:
         ],
         correctIndex: 0,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "PivotTable is available from the Insert tab and summarises a selected data set.",
       ),
       QuizQuestion(
         question:
@@ -90276,7 +90271,7 @@ explanation:
         ],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "Conditional formatting applies formats such as cell colours when specified conditions are met.",
       ),
       QuizQuestion(
         question:
@@ -90286,7 +90281,7 @@ explanation:
         options: ["pie chart.", "bar chart.", "line chart.", "scatter chart."],
         correctIndex: 0,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "A pie chart shows how the parts contribute to a whole, making it suitable for shares of a property.",
       ),
     ],
   ),
@@ -90306,7 +90301,7 @@ explanation:
         ],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "Privacy settings restrict the audience allowed to view posts and personal information.",
       ),
       QuizQuestion(
         question:
@@ -90321,7 +90316,7 @@ explanation:
         ],
         correctIndex: 0,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "Public personal details can be collected and misused to impersonate someone, increasing the risk of identity theft.",
       ),
     ],
   ),
@@ -90340,7 +90335,7 @@ explanation:
         ],
         correctIndex: 2,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "Threatening or harassing someone repeatedly through digital platforms is cyberbullying.",
       ),
       QuizQuestion(
         question:
@@ -90350,7 +90345,7 @@ explanation:
         options: ["hacking.", "encryption.", "cyberbully.", "authentication."],
         correctIndex: 0,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "Gaining access to a computer system without permission is unauthorised access, commonly described here as hacking.",
       ),
     ],
   ),
@@ -90365,7 +90360,7 @@ explanation:
         options: ["flag.", "uniform.", "logo.", "crest."],
         correctIndex: 2,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "A school logo gives the blog a recognisable visual identity linked to the school.",
       ),
       QuizQuestion(
         question:
@@ -90379,7 +90374,7 @@ explanation:
         ],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "Comments let readers respond to a post and discuss its content with the author or other readers.",
       ),
       QuizQuestion(
         question:
@@ -90393,7 +90388,7 @@ explanation:
         ],
         correctIndex: 0,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "Choosing the blog's name and subject area establishes its identity and the audience it will serve.",
       ),
       QuizQuestion(
         question:
@@ -90402,7 +90397,7 @@ explanation:
         options: ["post.", "name.", "status.", "account."],
         correctIndex: 0,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "A post is an individual published entry that can contain text, images and other media.",
       ),
     ],
   ),
@@ -90416,7 +90411,7 @@ explanation:
         options: ["11001", "10010", "10100", "10011"],
         correctIndex: 2,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "20 = 16 + 4, so the 16, 8, 4, 2 and 1 place values give 10100 in binary.",
       ),
       QuizQuestion(
         question:
@@ -90426,7 +90421,7 @@ explanation:
         options: ["10000110₂", "10100010₂", "10010001₂", "10001010₂"],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "Hexadecimal A is binary 1010 and hexadecimal 2 is binary 0010. Combining the four-bit groups gives 10100010.",
       ),
     ],
   ),
@@ -90443,7 +90438,7 @@ explanation:
         ],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "A FOR loop repeats a block for a specified sequence or range; in this elementary example the number of iterations is predetermined.",
       ),
       QuizQuestion(
         question:
@@ -90457,7 +90452,7 @@ explanation:
         ],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: "",
+        explanation: "Pseudocode describes a program's logic in structured, informal language without requiring the exact syntax of a programming language.",
       ),
     ],
   ),
@@ -90484,7 +90479,7 @@ explanation:
             ],
             correctIndex: 0,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "Sand particles, stones and seeds. Dots are tiny round marks. Sand grains, small stones and seeds are natural things that look like dots. Tyres, balls and beads are manmade.",
           ),
           QuizQuestion(
             question:
@@ -90493,7 +90488,7 @@ explanation:
             options: ["Vertical", "Horizontal", "Diagonal", "Curved"],
             correctIndex: 2,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "Diagonal. Diagonal (slanting) lines look unstable, as if falling or moving, so they suggest action and energy. Vertical and horizontal lines suggest stillness and calm.",
           ),
           QuizQuestion(
             question:
@@ -90507,7 +90502,7 @@ explanation:
             ],
             correctIndex: 0,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "A formal balance. Formal (symmetrical) balance means matching objects of the same kind and weight are placed on both sides of a centre line, like a mirror image.",
           ),
           QuizQuestion(
             question: "Design can be described as a [2025 Q35]",
@@ -90519,7 +90514,7 @@ explanation:
             ],
             correctIndex: 2,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "Plan within a work of art. Design is the plan or arrangement of the elements (lines, shapes, colours) within an artwork to achieve a purpose.",
           ),
           QuizQuestion(
             question: "The area occupied by the objects in a composition is described as the [2025 Q36]",
@@ -90531,7 +90526,7 @@ explanation:
             ],
             correctIndex: 3,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "Positive space. Positive space is the area the objects themselves take up. Negative space is the empty area around and between them.",
           ),
         ],
       ),
@@ -90551,7 +90546,7 @@ explanation:
             ],
             correctIndex: 2,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "They have endless colour options. Digital tools offer a huge range of colours at a click, which is a real benefit. Size can be changed either way, and digital tools have many undo options, not limited ones.",
           ),
           QuizQuestion(
             question:
@@ -90565,7 +90560,7 @@ explanation:
             ],
             correctIndex: 3,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "Scanner, Adobe Photoshop and a computer. Digital tools are electronic devices and software: a scanner (hardware), Adobe Photoshop (software) and a computer. A-4 sheets are paper, a manual material.",
           ),
         ],
       ),
@@ -90585,7 +90580,7 @@ explanation:
             ],
             correctIndex: 3,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "Test stage. In the test stage the designer shows the prototype to the client or users to get feedback before making the final product.",
           ),
           QuizQuestion(
             question: "In designing a school bag, the role of a working drawing is to [2024 Q31]",
@@ -90597,7 +90592,7 @@ explanation:
             ],
             correctIndex: 3,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "Serve as a guide for production. A working drawing shows exact measurements and details, so it serves as a guide for producing the article.",
           ),
           QuizQuestion(
             question: "In the design process, investigating a problem includes determining the [2025 Q4]",
@@ -90609,7 +90604,7 @@ explanation:
             ],
             correctIndex: 0,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "Size and forms of the article to produce. Investigating the problem means finding out what the article must be like, including its size and forms, before ideas are developed.",
           ),
         ],
       ),
@@ -90625,7 +90620,7 @@ explanation:
         options: ["Starch", "Twine", "Raffia", "Wax"],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Wax. In batik, hot wax is applied to cloth to stop (resist) dye from reaching those areas. Wax is the standard resist material.",
       ),
       QuizQuestion(
         question:
@@ -90639,7 +90634,7 @@ explanation:
         ],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Hatching. Hatching is shading with parallel lines. Criss-crossing (cross-hatching) uses lines that cross, mass shading uses solid tone, and stippling uses dots.",
       ),
       QuizQuestion(
         question:
@@ -90647,7 +90642,7 @@ explanation:
         options: ["6", "8", "10", "12"],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "8. A semibreve has 4 beats and a quaver has half a beat. 4 divided by 1/2 gives 8 quavers.",
       ),
       QuizQuestion(
         question:
@@ -90656,9 +90651,7 @@ explanation:
         options: ["C flat", "D flat", "D natural", "E natural"],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation:
-            "* Question 4: Corrected. The source book key gives D (E natural). The A flat major scale is A flat, "
-            "B flat, C, D flat, so the fourth degree is D flat.",
+        explanation: "* Question 4: Corrected. The source book key gives D (E natural). The A flat major scale is A flat, B flat, C, D flat, so the fourth degree is D flat.\n\nD flat. The A flat major scale goes A flat (1), B flat (2), C (3), D flat (4). The fourth degree is D flat.",
       ),
       QuizQuestion(
         question:
@@ -90673,14 +90666,14 @@ explanation:
         ],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "I, II and IV only. Dance and drama both educate and entertain, both have elements (such as movement, plot, characters), and both are taught in schools. Statement III is false because both have characters.",
       ),
       QuizQuestion(
         question: "Which of the following is a technique for creating drama? [2024 Q29]",
         options: ["Diction", "Dynamics", "Interpolation", "Pitch"],
         correctIndex: 0,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Diction. Diction is how clearly and correctly an actor pronounces words. It is a key technique for drama. Dynamics, interpolation and pitch are mainly music terms.",
       ),
       QuizQuestion(
         question: "A quarter note is placed on the 4th line of the staff. Its stem will be drawn [2024 Q37]",
@@ -90692,14 +90685,14 @@ explanation:
         ],
         correctIndex: 2,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Downward and on the left of the note. Notes on or above the middle (third) line take a stem that goes down, attached on the left side of the note head. The 4th line is above the middle line.",
       ),
       QuizQuestion(
         question: "Select the most appropriate binder used in papier mâché. [2025 Q3]",
         options: ["Formica glue", "Resin", "Starch", "White glue"],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "White glue. White glue (PVA) mixed with water binds the paper strips or pulp firmly and dries clear and hard. It is the most suitable binder for papier mâché.",
       ),
       QuizQuestion(
         question:
@@ -90713,7 +90706,7 @@ explanation:
         ],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "A triangular pattern. 3/4 time has three beats in a bar, so the conductor uses a three-beat (triangular) pattern: down, right (out), up.",
       ),
       QuizQuestion(
         question: "How long should you hold a half note (minim) in 4/4 time? [2025 Q9]",
@@ -90725,7 +90718,7 @@ explanation:
         ],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "2 beats/counts. In 4/4 time a crotchet gets 1 beat, and a minim (half note) is worth two crotchets, so it is held for 2 beats.",
       ),
       QuizQuestion(
         question: "What does the circular movement in Ghanaian traditional dance represent? [2025 Q11]",
@@ -90737,7 +90730,7 @@ explanation:
         ],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Togetherness and community. Dancing in a circle keeps everyone connected and facing each other, so it represents togetherness, unity and community.",
       ),
       QuizQuestion(
         question: "If a dancer kneels or squats in a traditional dance, what message might she be conveying? [2025 Q13]",
@@ -90749,14 +90742,14 @@ explanation:
         ],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "She is showing respect or submission. In Ghanaian culture kneeling or squatting before someone is a sign of humility, respect or submission, for example before a chief or an elder.",
       ),
       QuizQuestion(
         question: "Select the technique that involves shaping materials into three-dimensional forms. [2025 Q14]",
         options: ["Knitting", "Modelling", "Printing", "Appliquéing"],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Modelling. Modelling is building up a soft material such as clay, plasticine or papier mâché into a three-dimensional form.",
       ),
       QuizQuestion(
         question:
@@ -90765,9 +90758,7 @@ explanation:
         options: ["Kerosine", "Lacquer", "Alcohol", "Turpentine"],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation:
-            "* Question 14: The printed question lists the solvents as B to E after an \"A. paints\" line that "
-            "belongs to the stem; options are re-lettered A to D here, so Turpentine is D.",
+        explanation: "* Question 14: The printed question lists the solvents as B to E after an \"A. paints\" line that belongs to the stem; options are re-lettered A to D here, so Turpentine is D.\n\nTurpentine. Turpentine is the solvent used to thin oil paints and make them dry faster. Kerosine, lacquer and alcohol are not suitable for oil painting.",
       ),
       QuizQuestion(
         question:
@@ -90781,7 +90772,7 @@ explanation:
         ],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Spray diffuser, paper and poster colour. A patterned wrapper can be made by spraying (spattering) poster colour onto paper with a spray diffuser. All three items are needed for the spraying technique.",
       ),
       QuizQuestion(
         question: "To prevent injury when working in the art studio, one has to [2025 Q30]",
@@ -90793,7 +90784,7 @@ explanation:
         ],
         correctIndex: 2,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Pack tools in the toolbox after use. Packing tools in a toolbox after use keeps sharp tools out of the way so no one is hurt. Pocketing sharp tools or leaving them lying around causes injury.",
       ),
       QuizQuestion(
         question:
@@ -90802,7 +90793,7 @@ explanation:
         options: ["Audience area", "Backstage", "Sound booth", "Lighting grid"],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Backstage. Backstage is the area behind the stage where actors get ready, change costumes and wait before going on.",
       ),
       QuizQuestion(
         question:
@@ -90816,7 +90807,7 @@ explanation:
         ],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Crayon, pastel and charcoal. Dry media are used without water or liquid: crayon, pastel and charcoal. Poster colour is a wet medium.",
       ),
       QuizQuestion(
         question:
@@ -90825,7 +90816,7 @@ explanation:
         options: ["Sound booth", "Wings", "Audience area", "Lighting grid"],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Wings. The wings are the hidden side areas of the stage where actors wait and from which they enter without being seen.",
       ),
     ],
   ),
@@ -90846,7 +90837,7 @@ explanation:
         ],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Talk about the good qualities in the artworks displayed. Art appreciation means looking closely at artworks and talking about their good qualities, such as use of colour, design and skill.",
       ),
       QuizQuestion(
         question:
@@ -90860,7 +90851,7 @@ explanation:
         ],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Symbols of ancestral heritage. Symbols of ancestral heritage, such as Adinkra symbols, stools and kente motifs, carry Ghanaian traditions. The other options are modern or political subjects.",
       ),
       QuizQuestion(
         question: "Art appreciation helps one to become aware of [2025 Q25]",
@@ -90872,7 +90863,7 @@ explanation:
         ],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "All the good qualities of an art. Appreciating art helps a person notice and value the good qualities of an artwork, such as its beauty, skill and meaning.",
       ),
     ],
   ),
@@ -90892,7 +90883,7 @@ explanation:
             ],
             correctIndex: 1,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "Rattle and Donno. Traditional ensembles use indigenous instruments such as the rattle and the donno (talking drum). Piano, guitar and organ are Western instruments.",
           ),
           QuizQuestion(
             question:
@@ -90906,14 +90897,14 @@ explanation:
             ],
             correctIndex: 2,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "Western art music. The \"Hallelujah Chorus\" is from Handel's \"Messiah\", a composed classical work. It belongs to Western art music.",
           ),
           QuizQuestion(
             question: "Which of the following traditional instruments belongs to the membranophone family? [2025 Q28]",
             options: ["Gankogui", "Gyile", "Atumpan", "Axatse"],
             correctIndex: 2,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "Atumpan. Membranophones produce sound from a stretched skin. The atumpan is a pair of talking drums covered with skin. Gankogui and axatse are idiophones; the gyile is a xylophone (idiophone).",
           ),
         ],
       ),
@@ -90928,7 +90919,7 @@ explanation:
             options: ["Line", "Shape", "Space", "Texture"],
             correctIndex: 3,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "Texture. Texture is how a surface feels or looks as if it would feel. Fur is soft and hairy, so it shows texture.",
           ),
           QuizQuestion(
             question:
@@ -90942,7 +90933,7 @@ explanation:
             ],
             correctIndex: 2,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "Use of random lines. Tree bark is rough and uneven, so random, irregular lines best show its rough texture. Colours alone do not show texture.",
           ),
           QuizQuestion(
             question:
@@ -90956,7 +90947,7 @@ explanation:
             ],
             correctIndex: 2,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "Mineral wealth of the country. In the Ghana flag, yellow (gold) stands for the mineral wealth of the country, such as gold.",
           ),
           QuizQuestion(
             question:
@@ -90970,7 +90961,7 @@ explanation:
             ],
             correctIndex: 0,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "Variety, unity and balance. A good pattern for wear needs variety (different motifs), unity (parts that belong together) and balance (even spread). Colour, lines and form are elements, not principles.",
           ),
           QuizQuestion(
             question:
@@ -90984,7 +90975,7 @@ explanation:
             ],
             correctIndex: 0,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "Displeasure about poor working conditions. At funerals black and red show grief. Worn by demonstrators, the same colours show anger and displeasure, for example about poor working conditions.",
           ),
           QuizQuestion(
             question:
@@ -90993,7 +90984,7 @@ explanation:
             options: ["Green", "Orange", "Yellow", "Violet"],
             correctIndex: 3,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "Violet. Red and blue are primary colours. Mixing equal amounts of them gives the secondary colour violet (purple).",
           ),
           QuizQuestion(
             question:
@@ -91007,7 +90998,7 @@ explanation:
             ],
             correctIndex: 1,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "Green, violet and blue. Cool colours are blue, green and violet, which remind us of water, grass and the sky. Red, orange and yellow are warm colours.",
           ),
           QuizQuestion(
             question: "The red colour in the national flag of Ghana symbolises [2025 Q33]",
@@ -91019,7 +91010,7 @@ explanation:
             ],
             correctIndex: 2,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "Struggle for independence. Red in the Ghana flag stands for the blood of those who died in the struggle for independence.",
           ),
         ],
       ),
@@ -91040,7 +91031,7 @@ explanation:
         ],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Apatampa and Adowa. Apatampa is a well-known Fante dance, and Adowa is also danced by the Fante and other Akan groups. Bamaya and Gome are not Fante dances.",
       ),
       QuizQuestion(
         question:
@@ -91054,7 +91045,7 @@ explanation:
         ],
         correctIndex: 2,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Preserving cultural heritage. Borborbor is a social dance that keeps Ewe music, dance and traditions alive, so its main importance is preserving cultural heritage.",
       ),
       QuizQuestion(
         question: "The Atsiagbekor dance of the Ewe people of Ghana is said to be a [2024 Q19]",
@@ -91066,7 +91057,7 @@ explanation:
         ],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "War dance. Atsiagbekor was originally performed by Ewe warriors before and after battle, so it is a war dance.",
       ),
       QuizQuestion(
         question:
@@ -91082,14 +91073,14 @@ explanation:
         ],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Serigraphy printing. Serigraphy (screen printing) is best for printing large numbers of cloths quickly and cheaply with clear colours, as needed for 800,000 delegates.",
       ),
       QuizQuestion(
         question: "(Same scenario.) Select the number of screens to be developed in printing the clothes. [2024 Q23]",
         options: ["One", "Two", "Three", "Four"],
         correctIndex: 2,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Three. In screen printing each colour needs its own screen. The party has three colours (yellow, blue, black), so three screens are needed.",
       ),
       QuizQuestion(
         question:
@@ -91098,7 +91089,7 @@ explanation:
         options: ["Blue", "Black", "Green", "Yellow"],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Yellow. Light colours are printed first and dark colours last, so the dark colours cover any overlaps. Yellow is the lightest of the party colours.",
       ),
       QuizQuestion(
         question:
@@ -91107,7 +91098,7 @@ explanation:
         options: ["CAC", "ABC", "ABA", "BCA"],
         correctIndex: 2,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "ABA. Three sections where the last is the same as the first is ternary form, written ABA.",
       ),
       QuizQuestion(
         question:
@@ -91121,7 +91112,7 @@ explanation:
         ],
         correctIndex: 0,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Fell of the stole. The fell is the edge of the woven cloth where the last weft was placed. Each new weft is beaten against the fell to keep the weave tight.",
       ),
       QuizQuestion(
         question:
@@ -91130,14 +91121,14 @@ explanation:
         options: ["Brayer", "Ink pad", "Palette knife", "Block"],
         correctIndex: 0,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Brayer. A brayer is a hand roller used to spread paste or ink evenly over a surface in printing.",
       ),
       QuizQuestion(
         question: "Which of the following Northern traditional dances is a war dance? [2025 Q19]",
         options: ["Bamaaya", "Nagla", "Takai", "Damba"],
         correctIndex: 2,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Takai. Takai is a Dagomba dance that began as a warrior dance, performed with metal rods. Bamaaya is a harvest dance and Damba is a festival dance.",
       ),
       QuizQuestion(
         question:
@@ -91146,9 +91137,7 @@ explanation:
         options: ["Crescendo", "Diminuendo", "Forte", "Piano"],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation:
-            "* Question 11: Corrected. The source book key gives A (Crescendo), but crescendo means gradually "
-            "louder. Gradually softer is Diminuendo.",
+        explanation: "* Question 11: Corrected. The source book key gives A (Crescendo), but crescendo means gradually louder. Gradually softer is Diminuendo.\n\nDiminuendo. Diminuendo means gradually becoming softer. Crescendo means gradually becoming louder, forte means loud and piano means soft.",
       ),
       QuizQuestion(
         question:
@@ -91162,7 +91151,7 @@ explanation:
         ],
         correctIndex: 2,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Beat the thread tighter. Beating each weft thread tightly into place makes the weave firm and even so the mat lies flat.",
       ),
       QuizQuestion(
         question:
@@ -91171,7 +91160,7 @@ explanation:
         options: ["Forte", "Andante", "Piano", "Allegro"],
         correctIndex: 2,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Piano. Piano (p) is the dynamic mark for soft. Forte means loud, while andante and allegro are tempo (speed) marks.",
       ),
       QuizQuestion(
         question:
@@ -91180,7 +91169,7 @@ explanation:
         options: ["Largo", "Moderato", "Andante", "Allegro"],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Allegro. Allegro means lively and fast. Largo is very slow, andante is walking pace and moderato is moderate speed.",
       ),
       QuizQuestion(
         question: "Johnny created a drawing from a scene in a dream he had. Johnny is into [2025 Q40]",
@@ -91192,7 +91181,7 @@ explanation:
         ],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Imaginative drawing. Drawing from a dream comes from the mind, not from looking at real objects, so it is imaginative drawing.",
       ),
     ],
   ),
@@ -91208,7 +91197,7 @@ explanation:
         options: ["composer.", "choreographer.", "instructor.", "producer."],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Choreographer. A choreographer creates and arranges dance movements and trains dancers to perform them.",
       ),
     ],
   ),
@@ -91230,9 +91219,7 @@ explanation:
             ],
             correctIndex: 0,
             difficulty: "Easy",
-            explanation:
-                "* Question 1: Corrected. The source book key gives B. The Twi line means \"I do not envy (covet) "
-                "your shoes\", so the lesson is \"Do not be envious\". Please confirm with a Twi-speaking teacher.",
+            explanation: "* Question 1: Corrected. The source book key gives B. The Twi line means \"I do not envy (covet) your shoes\", so the lesson is \"Do not be envious\". Please confirm with a Twi-speaking teacher.\n\nDo not be envious. \"Mani mmere wo mpaboa no ho\" means \"I do not envy (covet) your shoes\", so the lesson is not to be envious of what others have.",
           ),
           QuizQuestion(
             question:
@@ -91246,7 +91233,7 @@ explanation:
             ],
             correctIndex: 2,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "Bold strokes with a palette knife. Ablade Glover is famous for paintings of Ghanaian markets and crowds made with bold strokes of thick paint using a palette knife.",
           ),
           QuizQuestion(
             question:
@@ -91260,7 +91247,7 @@ explanation:
             ],
             correctIndex: 2,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "Narrative art. Narrative art tells a story, often through a series of pictures in order.",
           ),
           QuizQuestion(
             question: "Which of these artists makes paintings of marine animals and their environment? [2024 Q40]",
@@ -91272,7 +91259,7 @@ explanation:
             ],
             correctIndex: 3,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "Kobina Nyarko. Kobina Nyarko is a Ghanaian painter known for paintings of fish and other marine life in their underwater environment.",
           ),
           QuizQuestion(
             question:
@@ -91286,7 +91273,7 @@ explanation:
             ],
             correctIndex: 0,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "Ablade Glover. Ablade Glover paints with a palette knife instead of a brush, giving his work thick, textured paint.",
           ),
           QuizQuestion(
             question: "A well-known playwright in Ghana is [2025 Q15]",
@@ -91298,7 +91285,7 @@ explanation:
             ],
             correctIndex: 1,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "Ebo Whyte. Ebo Whyte (Uncle Ebo Whyte) is a well-known Ghanaian playwright and producer of stage plays. The others are mainly film actors.",
           ),
           QuizQuestion(
             question:
@@ -91312,23 +91299,21 @@ explanation:
             ],
             correctIndex: 2,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "Afronita and Abigail. Afronita and Abigail promoted Ghanaian dance on Britain's Got Talent in 2024.",
           ),
           QuizQuestion(
             question: "Martin Owusu is known for his contribution to the development of Ghanaian [2025 Q32]",
             options: ["music.", "dance.", "poetry.", "drama."],
             correctIndex: 3,
             difficulty: "Easy",
-            explanation:
-                "* Question 8: Corrected. The source book key gives A (music). Martin Owusu is a playwright and "
-                "drama lecturer, so the answer is drama.",
+            explanation: "* Question 8: Corrected. The source book key gives A (music). Martin Owusu is a playwright and drama lecturer, so the answer is drama.\n\nDrama. Martin Owusu is a Ghanaian playwright and drama lecturer, known for plays such as \"The Story Ananse Told\".",
           ),
           QuizQuestion(
             question: "Francis Nii Yartey is known for his contribution to the development of [2025 Q34]",
             options: ["music.", "dance.", "poetry.", "drama."],
             correctIndex: 1,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "Dance. Francis Nii Yartey was a choreographer and artistic director of the Ghana Dance Ensemble, so he developed Ghanaian dance.",
           ),
         ],
       ),
@@ -91345,14 +91330,14 @@ explanation:
             options: ["H", "2H", "B", "2B"],
             correctIndex: 3,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "2B. Soft pencils (B grades) give dark, smooth tones for mass shading. 2B is softer and darker than B, while H and 2H are hard and light.",
           ),
           QuizQuestion(
             question: "A three-dimensional form of a square is the [2025 Q5]",
             options: ["cone.", "cube.", "cuboid.", "cylinder."],
             correctIndex: 1,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "Cube. A square is a flat (2-D) shape with four equal sides. Its 3-D form, with six equal square faces, is the cube.",
           ),
         ],
       ),
@@ -91370,7 +91355,7 @@ explanation:
         options: ["Appliqué", "Attachment", "Crocheting", "Hemming"],
         correctIndex: 0,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Appliqué. Appliqué is cutting a shape from fabric and stitching it onto another fabric to decorate it.",
       ),
       QuizQuestion(
         question: "(Same scenario.) Select the statement that explains the reason for decorating the T-shirt. [2024 Q4]",
@@ -91382,7 +91367,7 @@ explanation:
         ],
         correctIndex: 0,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "To enhance the visual appeal. Decorating the T-shirt makes it more attractive, that is, it enhances its visual appeal.",
       ),
       QuizQuestion(
         question: "Select the statement that describes a plot. [2024 Q8]",
@@ -91394,7 +91379,7 @@ explanation:
         ],
         correctIndex: 0,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "An orderly arrangement of events of a play. A plot is the planned, orderly arrangement of events in a play from beginning to end.",
       ),
       QuizQuestion(
         question:
@@ -91403,9 +91388,7 @@ explanation:
         options: ["Chord II", "Chord III", "Chord VI", "Chord VII"],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation:
-            "* Question 4: Corrected. The source book key gives C (Chord VI). Chord VI is lah, doh, me and has "
-            "no soh. Chord III (me, soh, te) contains soh.",
+        explanation: "* Question 4: Corrected. The source book key gives C (Chord VI). Chord VI is lah, doh, me and has no soh. Chord III (me, soh, te) contains soh.\n\nChord III. Chord I is doh, me, soh. Chord III is me, soh, te, so it also contains soh. Chords II, VI and VII do not contain soh.",
       ),
       QuizQuestion(
         question:
@@ -91421,7 +91404,7 @@ explanation:
         ],
         correctIndex: 0,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Combines found objects into sculpture. Assemblage is a 3-D artwork made by putting together found objects. It is not limited to natural or manmade materials only.",
       ),
       QuizQuestion(
         question:
@@ -91430,7 +91413,7 @@ explanation:
         options: ["Carving", "Assemblage", "Etching", "Engraving"],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Assemblage. Assemblage is gathering found or discarded materials and joining them to make a new artwork. Carving, etching and engraving remove material instead.",
       ),
       QuizQuestion(
         question: "In producing sculpture, the artist uses which of the following sets of materials? [2025 Q31]",
@@ -91442,7 +91425,7 @@ explanation:
         ],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Metal, wood and clay. Sculpture is 3-D art made from solid materials such as metal, wood and clay. Charcoal, conté and acrylic are drawing and painting media.",
       ),
     ],
   ),
@@ -91461,7 +91444,7 @@ explanation:
         ],
         correctIndex: 2,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "A temporary display of artworks for sales and public viewing. An exhibition is a temporary display of artworks for the public to view and, often, to buy.",
       ),
       QuizQuestion(
         question:
@@ -91476,7 +91459,7 @@ explanation:
         ],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Use humour and relatable characters. Humour and characters learners can relate to keep the audience interested and make the message easy to remember.",
       ),
       QuizQuestion(
         question:
@@ -91490,7 +91473,7 @@ explanation:
         ],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Listening carefully. Transcribing means writing down music you hear, so the first key step is listening carefully to the song.",
       ),
     ],
   ),
@@ -91511,7 +91494,7 @@ explanation:
         ],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Water replaces fluid lost from the body and supports normal body functions, so drinking it helps maintain hydration.",
       ),
       QuizQuestion(
         question:
@@ -91525,7 +91508,7 @@ explanation:
         ],
         correctIndex: 2,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Adequate food, rest, posture and personal care are habits associated with a healthy lifestyle.",
       ),
       QuizQuestion(
         question:
@@ -91539,7 +91522,7 @@ explanation:
         ],
         correctIndex: 0,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Good personal hygiene reduces the transfer of dirt and disease-causing organisms.",
       ),
       QuizQuestion(
         question:
@@ -91553,7 +91536,7 @@ explanation:
         ],
         correctIndex: 0,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Many food-spoilage organisms grow when nutrients, moisture and suitable warmth are available.",
       ),
     ],
   ),
@@ -91573,7 +91556,7 @@ explanation:
             ],
             correctIndex: 2,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "Organised tools are easier to find and reach, reducing unnecessary movement and wasted working time.",
           ),
           QuizQuestion(
             question: "2.  An important safety rule to observe in the food laboratory is to [BECE 2025]",
@@ -91585,7 +91568,7 @@ explanation:
             ],
             correctIndex: 3,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "Cutting away from the body helps keep the blade's path away from the user if it slips.",
           ),
           QuizQuestion(
             question: "3.  To prevent scalds in the kitchen, it is advisable to [BECE 2026]",
@@ -91597,7 +91580,7 @@ explanation:
             ],
             correctIndex: 3,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "Potholders provide insulation between the hand and a hot cooking vessel. Steam and hot liquids must also be handled carefully to prevent scalds.",
           ),
         ],
       ),
@@ -91614,7 +91597,7 @@ explanation:
         ],
         correctIndex: 2,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Cholera can spread when drinking water is contaminated with the organism that causes it, often through faecal pollution.",
       ),
       QuizQuestion(
         question:
@@ -91628,7 +91611,7 @@ explanation:
         ],
         correctIndex: 0,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Factory emissions can introduce harmful gases into the atmosphere, causing air pollution.",
       ),
     ],
   ),
@@ -91642,7 +91625,7 @@ explanation:
         options: ["Compliant", "Modern", "Resistant", "Smart"],
         correctIndex: 0,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "The source key selects compliant materials. Such materials are readily bent or shaped; consistent, predictable properties alone do not distinguish them from all other material classes.",
       ),
       QuizQuestion(
         question: "2.  A fabric made from cotton fibre can be classified as [BECE 2026]",
@@ -91654,7 +91637,7 @@ explanation:
         ],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Cotton fibres come from the cotton plant, so they are plant-origin fibres.",
       ),
     ],
   ),
@@ -91673,7 +91656,7 @@ explanation:
         ],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Modern materials are developed or modified to offer improved performance for particular uses, such as sportswear.",
       ),
       QuizQuestion(
         question:
@@ -91682,7 +91665,7 @@ explanation:
         options: ["dust.", "heat.", "light.", "moisture."],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Thermochromic materials change colour in response to a change in temperature.",
       ),
       QuizQuestion(
         question:
@@ -91696,9 +91679,7 @@ explanation:
         ],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation:
-            "Note on Question 3: The textbook answer grid gives D, but the NaCCA curriculum (B7.2.3.1.1) defines "
-            "modern materials as materials developed to have improved properties, so B is used here.",
+        explanation: "Note on Question 3: The textbook answer grid gives D, but the NaCCA curriculum (B7.2.3.1.1) defines modern materials as materials developed to have improved properties, so B is used here.\n\nModern materials are engineered to provide improved properties for a specified purpose.",
       ),
     ],
   ),
@@ -91715,7 +91696,7 @@ explanation:
         ],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Food commodities are the raw food materials and ingredients used to prepare dishes.",
       ),
     ],
   ),
@@ -91734,7 +91715,7 @@ explanation:
         ],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Dividers mark circles and arcs by rotating one point around the other on the work surface.",
       ),
       QuizQuestion(
         question:
@@ -91748,7 +91729,7 @@ explanation:
         ],
         correctIndex: 0,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Accurate measurement ensures pieces are cut to the required dimensions, reducing mistakes and material waste.",
       ),
       QuizQuestion(
         question:
@@ -91762,7 +91743,7 @@ explanation:
         ],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "A steel rule measures and marks short dimensions accurately before the material is cut.",
       ),
     ],
   ),
@@ -91780,7 +91761,7 @@ explanation:
         ],
         correctIndex: 2,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "A paring knife has a small blade suited to peeling fruit and other close, controlled cutting tasks.",
       ),
       QuizQuestion(
         question:
@@ -91794,7 +91775,7 @@ explanation:
         ],
         correctIndex: 2,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "A seam ripper cuts unwanted stitches so the seam can be opened without unnecessarily damaging the fabric.",
       ),
     ],
   ),
@@ -91806,7 +91787,7 @@ explanation:
         options: ["decorators.", "garnishes.", "preserves.", "enhancers."],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "A garnish is a small edible decoration added to improve a dish's appearance.",
       ),
     ],
   ),
@@ -91824,7 +91805,7 @@ explanation:
             ],
             correctIndex: 3,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "As inadequately seasoned timber dries and shrinks, its dimensions change and furniture joints can loosen.",
           ),
           QuizQuestion(
             question:
@@ -91838,7 +91819,7 @@ explanation:
             ],
             correctIndex: 1,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "A diagonal brace stiffens the frame and helps stop it from distorting sideways, improving stability.",
           ),
           QuizQuestion(
             question:
@@ -91847,7 +91828,7 @@ explanation:
             options: ["linkage.", "strut.", "tie.", "triangulation."],
             correctIndex: 3,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "Adding the diagonal member divides the rectangular frame into triangles, a technique called triangulation.",
           ),
         ],
       ),
@@ -91866,7 +91847,7 @@ explanation:
         ],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "The tee-square provides a reference edge while a set-square guides the required inclined line.",
       ),
     ],
   ),
@@ -91883,7 +91864,7 @@ explanation:
         ],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Seasonal foods are generally more plentiful locally, which can reduce their purchase cost.",
       ),
       QuizQuestion(
         question:
@@ -91897,7 +91878,7 @@ explanation:
         ],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "A tight-fitting lid limits heat and steam loss, helping maintain the steaming environment.",
       ),
       QuizQuestion(
         question:
@@ -91906,14 +91887,14 @@ explanation:
         options: ["steaming.", "roasting.", "boiling.", "grilling."],
         correctIndex: 2,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Boiling is a straightforward method in which food is cooked in liquid at its boiling point.",
       ),
       QuizQuestion(
         question: "4.  A dish that can be served both as a snack and a dessert is [BECE 2025]",
         options: ["jam rolls.", "pancake.", "ice cream.", "chocolate."],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Pancakes can be served in small portions as a snack or with suitable accompaniments as a dessert.",
       ),
       QuizQuestion(
         question:
@@ -91922,7 +91903,7 @@ explanation:
         options: ["yam.", "plantain.", "rice.", "cassava."],
         correctIndex: 2,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "In the absorption method, rice takes up a measured amount of cooking water as it cooks.",
       ),
     ],
   ),
@@ -91941,7 +91922,7 @@ explanation:
         ],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Judging a candidate's capability from assumptions about being a woman rather than her individual ability is gender bias.",
       ),
       QuizQuestion(
         question:
@@ -91950,7 +91931,7 @@ explanation:
         options: ["bias.", "culture.", "gender.", "religion."],
         correctIndex: 0,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Restricting a course because of a learner's sex is a prejudiced restriction rather than a judgement of individual ability.",
       ),
     ],
   ),
@@ -91965,7 +91946,7 @@ explanation:
             options: ["confident.", "dedicated.", "determined.", "innovative."],
             correctIndex: 3,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "Innovation involves introducing or applying improved ideas, products or methods.",
           ),
           QuizQuestion(
             question:
@@ -91974,7 +91955,7 @@ explanation:
             options: ["introverts.", "outgoing.", "outspoken.", "risk takers."],
             correctIndex: 3,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "Entrepreneurs commit resources to uncertain opportunities and therefore take business risks.",
           ),
           QuizQuestion(
             question:
@@ -91988,7 +91969,7 @@ explanation:
             ],
             correctIndex: 3,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "Creativity is the ability to generate new ideas and explore approaches beyond familiar solutions.",
           ),
         ],
       ),
@@ -92005,7 +91986,7 @@ explanation:
         ],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Washing utensils before use removes dirt and helps prevent food contamination.",
       ),
       QuizQuestion(
         question:
@@ -92019,7 +92000,7 @@ explanation:
         ],
         correctIndex: 0,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Cleaning utensils removes food residues and reduces contamination that could cause illness.",
       ),
       QuizQuestion(
         question:
@@ -92033,7 +92014,7 @@ explanation:
         ],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Bathing removes sweat and dirt from the skin, helping control body odour after physical activity.",
       ),
     ],
   ),
@@ -92052,21 +92033,21 @@ explanation:
         ],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Cotton takes up suitable dyes well, allowing it to be produced in many colours and patterns.",
       ),
       QuizQuestion(
         question: "2.  One property of cardboard that makes it suitable for making greeting cards is its [BECE 2025]",
         options: ["elasticity.", "flexibility.", "softness.", "stiffness."],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Cardboard is stiff enough to hold a greeting card's shape while still allowing it to be folded.",
       ),
       QuizQuestion(
         question: "3.  The ability of fabric that makes it resistant to tear and good for apparel is its [BECE 2026]",
         options: ["durability.", "porosity.", "flexibility.", "elasticity."],
         correctIndex: 0,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Durability is the ability to withstand wear and repeated use, including damage such as tearing.",
       ),
     ],
   ),
@@ -92085,7 +92066,7 @@ explanation:
         ],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Wood conducts heat poorly compared with metal, helping reduce heat transfer from the pan to the handle.",
       ),
       QuizQuestion(
         question:
@@ -92099,7 +92080,7 @@ explanation:
         ],
         correctIndex: 2,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Suitable non-ferrous alloys resist corrosion, which is useful for fittings exposed to moisture.",
       ),
       QuizQuestion(
         question:
@@ -92108,7 +92089,7 @@ explanation:
         options: ["cement.", "sand.", "stones.", "water."],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Sand forms part of the aggregate in mortar or concrete, reducing the proportion of shrinking cement paste and helping control shrinkage.",
       ),
     ],
   ),
@@ -92125,7 +92106,7 @@ explanation:
         ],
         correctIndex: 2,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Smart food-packaging materials can help monitor or control conditions that affect spoilage, extending useful product life.",
       ),
     ],
   ),
@@ -92144,7 +92125,7 @@ explanation:
         ],
         correctIndex: 2,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Iron deficiency can reduce the blood's ability to carry oxygen and cause fatigue; the supplied answer also lists loss of appetite.",
       ),
       QuizQuestion(
         question:
@@ -92158,7 +92139,7 @@ explanation:
         ],
         correctIndex: 0,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Vitamins are micronutrients needed in small amounts for normal growth and body functions.",
       ),
       QuizQuestion(
         question:
@@ -92167,7 +92148,7 @@ explanation:
         options: ["growth.", "satiety.", "repair.", "protection."],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Fruits and vegetables supply vitamins and other nutrients that support normal protective body functions.",
       ),
       QuizQuestion(
         question:
@@ -92181,7 +92162,7 @@ explanation:
         ],
         correctIndex: 2,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Iodine deficiency can lead to enlargement of the thyroid gland, producing a swelling in the neck called goitre.",
       ),
     ],
   ),
@@ -92200,7 +92181,7 @@ explanation:
         ],
         correctIndex: 2,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Correct ingredient proportions are needed to produce the intended mixture and texture in rock buns.",
       ),
       QuizQuestion(
         question: "2.  A dressmaker is required to take body measurements to ensure that the [BECE 2024]",
@@ -92212,7 +92193,7 @@ explanation:
         ],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Accurate body measurements allow garment pieces to be sized and shaped to fit the wearer.",
       ),
       QuizQuestion(
         question:
@@ -92226,7 +92207,7 @@ explanation:
         ],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Flour provides the batter's structure, while egg and diluted milk form the liquid mixture used to coat the fish.",
       ),
       QuizQuestion(
         question: "4.  When sewing a shirt for Sam, in order to obtain his shoulder length, measure [BECE 2025]",
@@ -92238,7 +92219,7 @@ explanation:
         ],
         correctIndex: 0,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Shoulder length is measured along the shoulder from the base of the neck to where the arm begins.",
       ),
       QuizQuestion(
         question:
@@ -92252,7 +92233,7 @@ explanation:
         ],
         correctIndex: 2,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "The supplied key selects a sewing gauge. A sewing gauge is used for short measurements and allowances around features such as necklines; measuring the full curved armhole or neckline normally requires a flexible tape measure.",
       ),
     ],
   ),
@@ -92271,7 +92252,7 @@ explanation:
         ],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Measuring and marking establish the correct size; squaring the line guides a straight cross-cut across the grain.",
       ),
       QuizQuestion(
         question:
@@ -92285,7 +92266,7 @@ explanation:
         ],
         correctIndex: 2,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Ripping means sawing along the direction of the wood grain, whereas cross-cutting goes across it.",
       ),
       QuizQuestion(
         question:
@@ -92299,7 +92280,7 @@ explanation:
         ],
         correctIndex: 2,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "A club hammer provides controlled striking force to drive a bolster when cutting bricks.",
       ),
     ],
   ),
@@ -92316,7 +92297,7 @@ explanation:
         ],
         correctIndex: 2,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "A sewing machine forms stitches that join garment pieces efficiently.",
       ),
       QuizQuestion(
         question:
@@ -92330,7 +92311,7 @@ explanation:
         ],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "The machine's features and complexity should suit the operator's skill so it can be used safely and effectively.",
       ),
       QuizQuestion(
         question: "3.  To prevent the needle from breaking when sewing, it is important to [BECE 2026]",
@@ -92342,7 +92323,7 @@ explanation:
         ],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "A properly tightened needle screw holds the needle securely, reducing movement that can lead to breakage.",
       ),
       QuizQuestion(
         question:
@@ -92356,7 +92337,7 @@ explanation:
         ],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "The amount of gelatin affects how strongly the liquid sets or thickens, so it must be measured accurately.",
       ),
     ],
   ),
@@ -92375,7 +92356,7 @@ explanation:
         ],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Regular sharpening restores the cutting edge, helping a knife cut efficiently.",
       ),
       QuizQuestion(
         question:
@@ -92389,7 +92370,7 @@ explanation:
         ],
         correctIndex: 0,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "A clean tea towel is intended for drying crockery and similar washed kitchen items.",
       ),
       QuizQuestion(
         question: "3.  To maintain the efficiency of a kitchen knife set, it is important to [BECE 2026]",
@@ -92401,7 +92382,7 @@ explanation:
         ],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Sharpening restores a dull cutting edge and maintains the knife's cutting efficiency.",
       ),
     ],
   ),
@@ -92418,7 +92399,7 @@ explanation:
         ],
         correctIndex: 0,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Pinking shears cut a zigzag edge that helps reduce fraying on suitable fabrics.",
       ),
       QuizQuestion(
         question:
@@ -92428,7 +92409,7 @@ explanation:
         options: ["Kerosene", "Thinner", "Turpentine", "Water"],
         correctIndex: 2,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Turpentine is a solvent traditionally used to thin compatible oil-based paints and clean application tools.",
       ),
       QuizQuestion(
         question:
@@ -92441,7 +92422,7 @@ explanation:
         ],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Overcasting stitches wrap over a raw fabric edge to help stop it from fraying.",
       ),
     ],
   ),
@@ -92459,7 +92440,7 @@ explanation:
             ],
             correctIndex: 0,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "Pillars support loads that push down on them, so they must resist compression.",
           ),
           QuizQuestion(
             question: "2.  The type of force that tends to pull a structure apart is [BECE 2026]",
@@ -92471,7 +92452,7 @@ explanation:
             ],
             correctIndex: 1,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "Tension is a pulling force that tends to stretch a member or pull its ends apart.",
           ),
           QuizQuestion(
             question:
@@ -92485,7 +92466,7 @@ explanation:
             ],
             correctIndex: 0,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "Considering loads and forces helps ensure the building remains stable under the conditions it will experience.",
           ),
         ],
       ),
@@ -92505,7 +92486,7 @@ explanation:
         ],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "The horizon line establishes eye level and provides the line on which the two vanishing points are placed.",
       ),
     ],
   ),
@@ -92524,7 +92505,7 @@ explanation:
         ],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Freehand cutting requires enough fabric for the garment's layout and cutting allowances, so fabric quantity must be considered.",
       ),
       QuizQuestion(
         question:
@@ -92533,7 +92514,7 @@ explanation:
         options: ["construction.", "ergonomics.", "function.", "safety."],
         correctIndex: 0,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Choosing how the parts will be joined concerns the artefact's construction.",
       ),
       QuizQuestion(
         question:
@@ -92547,7 +92528,7 @@ explanation:
         ],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Annotations explain why design ideas were selected or rejected and make the decisions understandable.",
       ),
       QuizQuestion(
         question:
@@ -92556,7 +92537,7 @@ explanation:
         options: ["aesthetics.", "cost.", "functionality.", "size."],
         correctIndex: 2,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Functionality testing checks whether the filtering device performs its intended task. For actual drinking-water use, safety and water-quality testing are also necessary.",
       ),
       QuizQuestion(
         question:
@@ -92570,7 +92551,7 @@ explanation:
         ],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Cutting directly on the fabric avoids some separate pattern-making steps, which can save time and effort for a skilled worker.",
       ),
       QuizQuestion(
         question:
@@ -92584,7 +92565,7 @@ explanation:
         ],
         correctIndex: 2,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "The finished table should be checked against the design specifications to determine whether it meets the original requirements.",
       ),
       QuizQuestion(
         question: "7.  In the design process, an important reason for creating folios is to [BECE 2026]",
@@ -92596,7 +92577,7 @@ explanation:
         ],
         correctIndex: 2,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "A design folio brings research, sketches and decisions together in an organised presentation.",
       ),
     ],
   ),
@@ -92615,7 +92596,7 @@ explanation:
         ],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "A buffet allows many guests to select and serve food from a shared arrangement, making it practical for a large group.",
       ),
       QuizQuestion(
         question:
@@ -92629,7 +92610,7 @@ explanation:
         ],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Identifying workshop hazards and suitable safety measures prepares the student to carry out the making process safely.",
       ),
       QuizQuestion(
         question:
@@ -92644,7 +92625,7 @@ explanation:
         ],
         correctIndex: 0,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "A sequence of operations sets out the ordered construction steps required to make the product.",
       ),
     ],
   ),
@@ -92665,7 +92646,7 @@ explanation:
             ],
             correctIndex: 0,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "A continuous-wrap opening provides an opening that can be used in children's garments to make dressing easier.",
           ),
           QuizQuestion(
             question:
@@ -92679,7 +92660,7 @@ explanation:
             ],
             correctIndex: 1,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "The workpiece must first be marked and dimensioned so later cutting and assembly follow the required sizes.",
           ),
           QuizQuestion(
             question:
@@ -92688,7 +92669,7 @@ explanation:
             options: ["pleats.", "tucks.", "darts.", "gathers."],
             correctIndex: 2,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "Darts remove excess fabric in selected places so a garment can follow the wearer's body shape more closely.",
           ),
         ],
       ),
@@ -92708,7 +92689,7 @@ explanation:
             ],
             correctIndex: 3,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "A mushroomed chisel head can chip when struck, sending fragments towards the worker or bystanders.",
           ),
           QuizQuestion(
             question:
@@ -92717,7 +92698,7 @@ explanation:
             options: ["contact lens.", "face mask.", "goggles.", "spectacles."],
             correctIndex: 2,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "The supplied answer is goggles: appropriate welding-rated eye protection shields the eyes from the hazards of the welding process; ordinary clear goggles are not sufficient protection for every welding operation.",
           ),
           QuizQuestion(
             question: "3.  In a construction workshop, preventing accidents is a top priority to ensure a [BECE 2025]",
@@ -92729,7 +92710,7 @@ explanation:
             ],
             correctIndex: 3,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "Preventing accidents reduces exposure to hazards and makes the workshop safer for its users.",
           ),
           QuizQuestion(
             question:
@@ -92738,7 +92719,7 @@ explanation:
             options: ["Gloves", "Goggles", "Helmet", "Mask"],
             correctIndex: 0,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "Suitable protective gloves provide a barrier against sharp edges during appropriate handling tasks; they must be selected to suit the activity.",
           ),
           QuizQuestion(
             question: "5.  Students going to work in the workshop must wear appropriate footwear in order to [BECE 2026]",
@@ -92750,7 +92731,7 @@ explanation:
             ],
             correctIndex: 1,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "Protective footwear helps stop sharp objects from penetrating the sole and injuring the feet.",
           ),
         ],
       ),
@@ -92767,7 +92748,7 @@ explanation:
         ],
         correctIndex: 0,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Without adequate sanitation some people resort to open defecation, which can contaminate water bodies.",
       ),
     ],
   ),
@@ -92786,7 +92767,7 @@ explanation:
         ],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Silicone rubber is flexible and can bend comfortably around the wrist, making it suitable for a compliant wristband.",
       ),
     ],
   ),
@@ -92801,7 +92782,7 @@ explanation:
         options: ["mild steel.", "Odum.", "polyvinyl chloride.", "wawa."],
         correctIndex: 0,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Mild steel provides strength for the container. For outdoor use it also needs suitable corrosion protection, such as a maintained coating.",
       ),
     ],
   ),
@@ -92820,7 +92801,7 @@ explanation:
         ],
         correctIndex: 2,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Pawpaw plant material contains papain, an enzyme that breaks down meat proteins and can tenderise meat. The wording and answer are retained from the supplied paper.",
       ),
     ],
   ),
@@ -92834,7 +92815,7 @@ explanation:
         options: ["gauge box.", "mould box.", "shovel.", "wheel barrow."],
         correctIndex: 0,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "A gauge box measures consistent volumes of materials when batching a concrete mix.",
       ),
     ],
   ),
@@ -92853,7 +92834,7 @@ explanation:
         ],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Removing burrs eliminates sharp projections left by cutting or filing and makes the edges safer to handle.",
       ),
       QuizQuestion(
         question:
@@ -92867,7 +92848,7 @@ explanation:
         ],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "A tinman's anvil supports sheet metal while it is worked and flattened.",
       ),
     ],
   ),
@@ -92879,7 +92860,7 @@ explanation:
         options: ["brazing.", "gluing.", "riveting.", "soldering."],
         correctIndex: 2,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Rivets make a firm mechanical connection between the handle scales and the knife's metal tang.",
       ),
       QuizQuestion(
         question:
@@ -92893,7 +92874,7 @@ explanation:
         ],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Zinc-chloride flux residues are corrosive and can attack the joint if they are not removed appropriately.",
       ),
       QuizQuestion(
         question:
@@ -92902,7 +92883,7 @@ explanation:
         options: ["bolting.", "riveting.", "screwing.", "soldering."],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Solder can seal a properly made sheet-metal joint, helping make a container watertight.",
       ),
       QuizQuestion(
         question:
@@ -92917,7 +92898,7 @@ explanation:
         ],
         correctIndex: 2,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "A mortise-and-tenon joint joins a projecting tenon on the rail to a matching recess in the chair leg.",
       ),
       QuizQuestion(
         question:
@@ -92931,7 +92912,7 @@ explanation:
         ],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Wood glue bonds the meeting surfaces, while nails provide additional mechanical fastening in the supplied construction.",
       ),
     ],
   ),
@@ -92945,7 +92926,7 @@ explanation:
         options: ["Juicer", "Blender", "Mixer", "Toaster"],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "A blender's moving blades break down soft fruit into a smooth puree.",
       ),
     ],
   ),
@@ -92959,7 +92940,7 @@ explanation:
         options: ["abrasive.", "adhesive.", "aggregate.", "paint."],
         correctIndex: 0,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "An abrasive smooths the wood and removes surface irregularities before the finish is applied.",
       ),
       QuizQuestion(
         question:
@@ -92973,7 +92954,7 @@ explanation:
         ],
         correctIndex: 1,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Removing dust helps the finish adhere to the clean surface and avoids trapping particles in the coating.",
       ),
     ],
   ),
@@ -92994,7 +92975,7 @@ explanation:
             ],
             correctIndex: 0,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "A lever transfers a force to lift or move the lid, providing a practical opening mechanism.",
           ),
           QuizQuestion(
             question:
@@ -93003,7 +92984,7 @@ explanation:
             options: ["cam.", "gear.", "pulley.", "screw."],
             correctIndex: 0,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "A cam converts rotary motion into a repeating movement, such as the rhythmic motion of a toy's parts.",
           ),
         ],
       ),
@@ -93023,7 +93004,7 @@ explanation:
         ],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "In third-angle projection, the plan or top view is placed above the front elevation.",
       ),
       QuizQuestion(
         question:
@@ -93032,7 +93013,7 @@ explanation:
         options: ["football.", "map.", "paper.", "poster."],
         correctIndex: 0,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "A football has length, width and height, making it a familiar example of a three-dimensional object.",
       ),
       QuizQuestion(
         question:
@@ -93042,7 +93023,7 @@ explanation:
         options: ["Cone", "Cube", "Cylinder", "Prism"],
         correctIndex: 0,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "A cone-shaped form provides the taper used in a funnel to direct liquid towards a small outlet.",
       ),
     ],
   ),
@@ -93059,7 +93040,7 @@ explanation:
         ],
         correctIndex: 0,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Descriptive notes clarify the intention, features and reasoning behind a possible design solution.",
       ),
     ],
   ),
@@ -93078,7 +93059,7 @@ explanation:
         ],
         correctIndex: 2,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Marinating allows seasonings to flavour the fish and can affect its texture before grilling.",
       ),
       QuizQuestion(
         question:
@@ -93092,7 +93073,7 @@ explanation:
         ],
         correctIndex: 3,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "An à la carte menu lists dishes separately, with an individual price for each item.",
       ),
     ],
   ),
@@ -93112,7 +93093,7 @@ explanation:
             ],
             correctIndex: 3,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "Chain stitch forms a visible linked pattern that can be used as decorative stitching on a garment.",
           ),
           QuizQuestion(
             question:
@@ -93126,7 +93107,7 @@ explanation:
             ],
             correctIndex: 1,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "Adding flour and egg in small alternating amounts helps keep the mixture combined and reduces curdling.",
           ),
         ],
       ),
@@ -93145,7 +93126,7 @@ explanation:
         ],
         correctIndex: 0,
         difficulty: "Easy",
-        explanation: '',
+        explanation: "Short-term goals provide achievable steps towards a longer-term career ambition.",
       ),
     ],
   ),
@@ -93163,7 +93144,7 @@ explanation:
             ],
             correctIndex: 3,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "Assigning specific roles makes each worker's duties and accountability clear.",
           ),
           QuizQuestion(
             question:
@@ -93177,7 +93158,7 @@ explanation:
             ],
             correctIndex: 2,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "Personal savings provide the founders' own start-up capital without requiring an outside lender.",
           ),
           QuizQuestion(
             question:
@@ -93191,7 +93172,7 @@ explanation:
             ],
             correctIndex: 1,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "Market research investigates potential customers, demand and competition before the business is established.",
           ),
           QuizQuestion(
             question:
@@ -93205,7 +93186,7 @@ explanation:
             ],
             correctIndex: 1,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "A cooperative is owned and controlled by its members, who use its services and share its benefits.",
           ),
           QuizQuestion(
             question:
@@ -93219,8 +93200,9 @@ explanation:
             ],
             correctIndex: 2,
             difficulty: "Easy",
-            explanation: '',
+            explanation: "Clear, attractive branding helps customers recognise and distinguish the packaged products.",
           ),
         ],
       ),
+  ...frenchBeceQuizData,
 };

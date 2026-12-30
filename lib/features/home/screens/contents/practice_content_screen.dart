@@ -484,6 +484,9 @@ class _PracticeContentScreenState extends State<PracticeContentScreen> {
 
   Widget _buildFormattedText(String text,
       {required TextStyle style, TextAlign? textAlign}) {
+    if (controller.courseName?.trim().toUpperCase() == 'FRENCH') {
+      return Text(text, style: style, textAlign: textAlign ?? TextAlign.start);
+    }
     if (controller.isBece &&
         const {'COMPUTING', 'CREATIVE ARTS', 'CAREER TECHNOLOGY'}.contains(
           controller.courseName?.trim().toUpperCase(),

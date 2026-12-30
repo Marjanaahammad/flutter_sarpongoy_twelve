@@ -9,6 +9,7 @@ import '../../home/screens/contents/data/creative_arts_jhs3_s2_ss3_l3_learn_data
 import '../../home/screens/contents/data/all_practice_data.dart';
 import '../../home/screens/contents/data/all_independent_quiz_data.dart';
 import '../../home/screens/contents/data/all_quiz_data.dart';
+import '../../home/screens/contents/data/french_lesson_data.dart';
 import '../../home/screens/contents/data/bece_quiz_data.dart';
 import '../../home/screens/contents/data/bece_practice_data.dart';
 import '../../home/screens/contents/model/practice_model.dart';
@@ -1565,7 +1566,6 @@ class SidebarController extends GetxController {
                 "S'EXPRIMER POUR PROTÉGER NOTRE ENVIRONNEMENT",
                 "LIRE ET RÉAGIR À DES TEXTES SUR LA PROTECTION DE L'ENVIRONNEMENT",
                 "ÉCRIRE POUR PROTÉGER NOTRE ENVIRONNEMENT",
-                "",
               ],
             },
           ],
@@ -2120,7 +2120,6 @@ class SidebarController extends GetxController {
         strands: _generateDummyStrands(
           "FRENCH",
           selectedGrade.value,
-          includeBece: false,
         ),
       ),
     ]);
@@ -15455,9 +15454,24 @@ class SidebarController extends GetxController {
                 quizData = RMEjhs3s6ss1Lesson3QuizData;
               }
 
+              FrenchLessonData? french;
+              if (courseTitle == 'FRENCH') {
+                final key = '${grade.replaceAll(' ', '')}_s${sIndex + 1}'
+                    '_ss${ssIndex + 1}_L${lIndex + 1}';
+                french = frenchLessonData[key];
+                if (french == null) {
+                  throw StateError('Missing French lesson content: $key');
+                }
+                getReadyData = french.getReady;
+                learnData = french.learn;
+                practiceData = french.practice;
+                independentPracticeData = french.independent;
+                quizData = french.quiz;
+              }
+
               return Lesson(
                 title: "Lesson ${lIndex + 1}",
-                topic: topicName,
+                topic: french?.title ?? topicName,
                 isCompleted: false,
                 isLocked: isStrandLocked,
                 getReady: getReadyData,

@@ -1,0 +1,3817 @@
+{
+  "word_index_links_verified": 42,
+  "lessons": [
+    {
+      "lesson": "JHS1_s1_ss1_L1",
+      "source_url": "https://share.gemini.google/FUugmwyCtG2u",
+      "doc_grade": 1,
+      "doc_strand": 1,
+      "doc_substrand": 1,
+      "lesson_title": "LISTENING TO GREETINGS AND FAREWELLS",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "741c82f45b99d3eb4604a7985e906a4ad9f057ae773d838ece0757aee8193e06",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s1_ss1_L2",
+      "source_url": "https://share.gemini.google/FUugmwyCtG2u",
+      "doc_grade": 1,
+      "doc_strand": 1,
+      "doc_substrand": 1,
+      "lesson_title": "SPEAKING AND INTERACTING WITH GREETINGS AND FAREWELLS",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "57fe596bf4d9408b26298614bb4faa76068ed04dc3f58bd8adf9932f0659f903",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s1_ss1_L3",
+      "source_url": "https://share.gemini.google/FUugmwyCtG2u",
+      "doc_grade": 1,
+      "doc_strand": 1,
+      "doc_substrand": 1,
+      "lesson_title": "READING AND COMPREHENDING GREETINGS AND FAREWELLS",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "3238c6a5d1433f61daa8b6c16c74e2d14468e46712812a525bf0422ebcc94f9d",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s1_ss1_L4",
+      "source_url": "https://share.gemini.google/FUugmwyCtG2u",
+      "doc_grade": 1,
+      "doc_strand": 1,
+      "doc_substrand": 1,
+      "lesson_title": "WRITING AND EXCHANGING GREETINGS AND FAREWELLS",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "1bc0e57d44620ff7a7e54e4f5850f7091890a8a32397dabd6f9f1e729ec553f8",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s1_ss2_L1",
+      "source_url": "https://share.gemini.google/Ge1uPNKkrmZ7",
+      "doc_grade": 1,
+      "doc_strand": 1,
+      "doc_substrand": 2,
+      "lesson_title": "SE PRÉSENTER ET ÉCOUTER UNE PRÉSENTATION",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "f4340976ebfa1e92ae840bc636f15546b88447c668ea49b39461f723328205e7",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s1_ss2_L2",
+      "source_url": "https://share.gemini.google/Ge1uPNKkrmZ7",
+      "doc_grade": 1,
+      "doc_strand": 1,
+      "doc_substrand": 2,
+      "lesson_title": "PRÉSENTER QUELQU'UN ET DÉCOUVRIR UNE AUTRE PERSONNE",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "f266de7826275e29427a097c5d59fe04fdaf754ae28850c9c5b492d03bfac3d2",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s1_ss2_L3",
+      "source_url": "https://share.gemini.google/Ge1uPNKkrmZ7",
+      "doc_grade": 1,
+      "doc_strand": 1,
+      "doc_substrand": 2,
+      "lesson_title": "LIRE ET COMPRENDRE UN TEXTE DE PRÉSENTATION",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "038e677d0a542659806f5365b325d1a1b29e27e7e9c294bce498e84c16077a2d",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s1_ss2_L4",
+      "source_url": "https://share.gemini.google/Ge1uPNKkrmZ7",
+      "doc_grade": 1,
+      "doc_strand": 1,
+      "doc_substrand": 2,
+      "lesson_title": "ÉCRIRE ET ÉCHANGER POUR SE PRÉSENTER OU PRÉSENTER QUELQU'UN",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "a5fcd4c3a2b4fdfea4d916b56c5645e3dde6c1afa43be84c587ec28364316ff8",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s1_ss3_L1",
+      "source_url": "https://share.gemini.google/T9lji5k0I56b",
+      "doc_grade": 1,
+      "doc_strand": 1,
+      "doc_substrand": 3,
+      "lesson_title": "LISTENING TO LIKES AND DISLIKES",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "ae67112e4e9659fd5b62aa63d9ca04fd269d58598a2d0470dd1e55128d3a2d8e",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s1_ss3_L2",
+      "source_url": "https://share.gemini.google/T9lji5k0I56b",
+      "doc_grade": 1,
+      "doc_strand": 1,
+      "doc_substrand": 3,
+      "lesson_title": "SPEAKING ABOUT LIKES AND DISLIKES",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "15c12aec39eeb913474460ffb138384687a542fc74bbf2528cd97fce4c8d6925",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s1_ss3_L3",
+      "source_url": "https://share.gemini.google/T9lji5k0I56b",
+      "doc_grade": 1,
+      "doc_strand": 1,
+      "doc_substrand": 3,
+      "lesson_title": "READING ABOUT LIKES AND DISLIKES",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "3b27cbfa2498eabac1958555f4294dad3856d330eb0621c96cad06ea1f98bcc0",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s1_ss3_L4",
+      "source_url": "https://share.gemini.google/T9lji5k0I56b",
+      "doc_grade": 1,
+      "doc_strand": 1,
+      "doc_substrand": 3,
+      "lesson_title": "WRITING ABOUT LIKES AND DISLIKES",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "0cf5dfd84f70e0c4829fab38a4e43c110369272f952ac9ec7bf7749a85cc7561",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s1_ss4_L1",
+      "source_url": "https://share.gemini.google/04T5bqqnoNMW",
+      "doc_grade": 1,
+      "doc_strand": 1,
+      "doc_substrand": 4,
+      "lesson_title": "LISTENING TO DESCRIPTIONS OF PEOPLE",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "2af89c70a90322bc582e15c043bc5ca6ce0f4ab60805e356bb3232e074c4e8f6",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B"
+      ],
+      "expected_parts": [
+        "A",
+        "B"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s1_ss4_L2",
+      "source_url": "https://share.gemini.google/04T5bqqnoNMW",
+      "doc_grade": 1,
+      "doc_strand": 1,
+      "doc_substrand": 4,
+      "lesson_title": "DESCRIBING PEOPLE (SPEAKING AND INTERACTION)",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "674e2eb0b25e7f21832a213dcd452fff5cb030393ecdc4cf059eb8f23e859c3a",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B"
+      ],
+      "expected_parts": [
+        "A",
+        "B"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s1_ss4_L3",
+      "source_url": "https://share.gemini.google/04T5bqqnoNMW",
+      "doc_grade": 1,
+      "doc_strand": 1,
+      "doc_substrand": 4,
+      "lesson_title": "READING AND UNDERSTANDING DESCRIPTIONS OF PEOPLE",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "13cbdc30efe200a2e14e5c38223abda12ec01c81672f011551ccf492a879b729",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B"
+      ],
+      "expected_parts": [
+        "A",
+        "B"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s1_ss4_L4",
+      "source_url": "https://share.gemini.google/04T5bqqnoNMW",
+      "doc_grade": 1,
+      "doc_strand": 1,
+      "doc_substrand": 4,
+      "lesson_title": "WRITING DESCRIPTIONS OF PEOPLE",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "88d5d71ea21097886d389f7b7565b5e78df137af8017ac1fdcdf69d6d0dbec61",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B"
+      ],
+      "expected_parts": [
+        "A",
+        "B"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s1_ss5_L1",
+      "source_url": "https://share.gemini.google/63dKxeXq14wF",
+      "doc_grade": 1,
+      "doc_strand": 1,
+      "doc_substrand": 5,
+      "lesson_title": "LISTENING TO PEOPLE TALK ABOUT FAMILY MEMBERS AND RELATIONSHIPS",
+      "source_capture": "Previously reviewed Gemini source preserved in fixture and audio-generation scripts; live public page returned only the app shell",
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s1_ss5_L2",
+      "source_url": "https://share.gemini.google/63dKxeXq14wF",
+      "doc_grade": 1,
+      "doc_strand": 1,
+      "doc_substrand": 5,
+      "lesson_title": "SPEAKING AND INTERACTING ABOUT FAMILY MEMBERS AND RELATIONSHIPS",
+      "source_capture": "Previously reviewed Gemini source preserved in fixture and audio-generation scripts; live public page returned only the app shell",
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s1_ss5_L3",
+      "source_url": "https://share.gemini.google/63dKxeXq14wF",
+      "doc_grade": 1,
+      "doc_strand": 1,
+      "doc_substrand": 5,
+      "lesson_title": "READING AND UNDERSTANDING TEXTS ABOUT FAMILY MEMBERS AND RELATIONSHIPS",
+      "source_capture": "Previously reviewed Gemini source preserved in fixture and audio-generation scripts; live public page returned only the app shell",
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s1_ss5_L4",
+      "source_url": "https://share.gemini.google/63dKxeXq14wF",
+      "doc_grade": 1,
+      "doc_strand": 1,
+      "doc_substrand": 5,
+      "lesson_title": "WRITING TO PRESENT FAMILY MEMBERS AND RELATIONSHIPS",
+      "source_capture": "Previously reviewed Gemini source preserved in fixture and audio-generation scripts; live public page returned only the app shell",
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s2_ss1_L1",
+      "source_url": "https://share.gemini.google/9bKYLrvSIgZ6",
+      "doc_grade": 1,
+      "doc_strand": 2,
+      "doc_substrand": 1,
+      "lesson_title": "ÉCOUTER ET RÉAGIR À UNE DESCRIPTION DE LA MAISON",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "c11bfca9456e71ff61cf83e7b6ff46a721c24fe40f6471cd74a34590e86397a8",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s2_ss1_L2",
+      "source_url": "https://share.gemini.google/9bKYLrvSIgZ6",
+      "doc_grade": 1,
+      "doc_strand": 2,
+      "doc_substrand": 1,
+      "lesson_title": "DÉCRIRE LA MAISON ET INTERAGIR",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "c52bd0ca3d82fb716348c9cb1a0a38d467cea29a96dfadd9cc91a72b09b619a2",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s2_ss1_L3",
+      "source_url": "https://share.gemini.google/9bKYLrvSIgZ6",
+      "doc_grade": 1,
+      "doc_strand": 2,
+      "doc_substrand": 1,
+      "lesson_title": "LIRE ET COMPRENDRE DES TEXTES SUR LA MAISON",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "3a2c30ce421d8845b827a6b4ee9b5a13e6f45785239efab5c8cec98158fc2803",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s2_ss1_L4",
+      "source_url": "https://share.gemini.google/9bKYLrvSIgZ6",
+      "doc_grade": 1,
+      "doc_strand": 2,
+      "doc_substrand": 1,
+      "lesson_title": "ÉCRIRE UN TEXTE SIMPLE POUR DÉCRIRE LA MAISON ET SES ENVIRONS",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "4e96e992d1d7471a0c6d5f066ee9d7fc459967ed8a63189c503d48d721c204ef",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s2_ss2_L1",
+      "source_url": "https://share.gemini.google/652pxLO7F3MT",
+      "doc_grade": 1,
+      "doc_strand": 2,
+      "doc_substrand": 2,
+      "lesson_title": "ÉCOUTER ET COMPRENDRE UNE CONVERSATION SUR L'ÉCOLE",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "fb59624d9f97651010e063bc5712469c87b0cf2cb50da870f42a8461971a1da1",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s2_ss2_L2",
+      "source_url": "https://share.gemini.google/652pxLO7F3MT",
+      "doc_grade": 1,
+      "doc_strand": 2,
+      "doc_substrand": 2,
+      "lesson_title": "PARLER DE DIFFÉRENTS LIEUX, OBJETS ET PERSONNES DE L'ÉCOLE",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "d2fd46834aaefb2331b14566dbc8545f8150e96d60cb1eadd5d9ad2c288dd28a",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s2_ss2_L3",
+      "source_url": "https://share.gemini.google/652pxLO7F3MT",
+      "doc_grade": 1,
+      "doc_strand": 2,
+      "doc_substrand": 2,
+      "lesson_title": "LIRE ET COMPRENDRE UN TEXTE SUR L'ÉCOLE",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "87d34eea8ad0b67918bc7a8d82f6f555d2ecf2f8da89d84ebf0c77c0fe34e450",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s2_ss2_L4",
+      "source_url": "https://share.gemini.google/652pxLO7F3MT",
+      "doc_grade": 1,
+      "doc_strand": 2,
+      "doc_substrand": 2,
+      "lesson_title": "ÉCRIRE UN TEXTE SIMPLE SUR SON ÉCOLE",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "f3e1e38c450609b2e027ca04a8ed86cb2f83d0374d3fdbe036e7b4a382cf513a",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s3_ss1_L1",
+      "source_url": "https://share.gemini.google/A6YksDBY0HrZ",
+      "doc_grade": 1,
+      "doc_strand": 3,
+      "doc_substrand": 1,
+      "lesson_title": "ÉCOUTER ET PARLER DES REPAS ET DES PLATS QUOTIDIENS",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "18c4641b449b714e6abac76cf638a397586d8b6ff551d8849abac229d00ff49b",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s3_ss1_L2",
+      "source_url": "https://share.gemini.google/A6YksDBY0HrZ",
+      "doc_grade": 1,
+      "doc_strand": 3,
+      "doc_substrand": 1,
+      "lesson_title": "S'EXPRIMER SUR LES ALIMENTS ET LES PLATS",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "5f46cf6a0f41c92e5d99c3d0f4d62b0c99adc11a2cdd383b4d5456477e9ad65a",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s3_ss1_L3",
+      "source_url": "https://share.gemini.google/A6YksDBY0HrZ",
+      "doc_grade": 1,
+      "doc_strand": 3,
+      "doc_substrand": 1,
+      "lesson_title": "LIRE, COMPRENDRE ET RÉAGIR À UN TEXTE SUR LES ALIMENTS ET LES PLATS",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "4f926a967005988d6ec703f3a832cb52739dc45d16ca424e9dd3b71be389595a",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s3_ss1_L4",
+      "source_url": "https://share.gemini.google/A6YksDBY0HrZ",
+      "doc_grade": 1,
+      "doc_strand": 3,
+      "doc_substrand": 1,
+      "lesson_title": "ÉCRIRE UN TEXTE SIMPLE SUR LES ALIMENTS ET LES PLATS",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "d99830d9c5269d4cf77a41421899582f4ac5ae6adf979224d7517217beb49d07",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s3_ss2_L1",
+      "source_url": "https://share.gemini.google/NAZtOhC7Ahmj",
+      "doc_grade": 1,
+      "doc_strand": 3,
+      "doc_substrand": 2,
+      "lesson_title": "ÉCOUTER ET PARLER DE L'ÉTAT DE SANTÉ",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "bb352e6ead41fe2d429aabb62e8dee8d9f9506200065ef669a415d5ac73f9708",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s3_ss2_L2",
+      "source_url": "https://share.gemini.google/NAZtOhC7Ahmj",
+      "doc_grade": 1,
+      "doc_strand": 3,
+      "doc_substrand": 2,
+      "lesson_title": "S'EXPRIMER SUR LES MESURES D'HYGIÈNE ET LA SANTÉ",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "904e5b3c17add6df86dbf1f6ecfc07cfe5a1baba0c59fefd732e199e21282e7b",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s3_ss2_L3",
+      "source_url": "https://share.gemini.google/NAZtOhC7Ahmj",
+      "doc_grade": 1,
+      "doc_strand": 3,
+      "doc_substrand": 2,
+      "lesson_title": "LIRE ET COMPRENDRE DES TEXTES SUR LA SANTÉ ET L'HYGIÈNE",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "0c09413236f45bc29f4b3076e64e8036e76a0926007df0707b8f0fe49fdda8ad",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s3_ss2_L4",
+      "source_url": "https://share.gemini.google/NAZtOhC7Ahmj",
+      "doc_grade": 1,
+      "doc_strand": 3,
+      "doc_substrand": 2,
+      "lesson_title": "ÉCRIRE SUR L'HYGIÈNE ET LA SANTÉ",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "4ca33efdbb3d33969bf8b033d898283cd7e9215dbc6903748c4b1c2a901693b3",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s4_ss1_L1",
+      "source_url": "https://share.gemini.google/eUNOh3AWaMit",
+      "doc_grade": 1,
+      "doc_strand": 4,
+      "doc_substrand": 1,
+      "lesson_title": "ÉCOUTER ET COMPRENDRE LA POSITION DES OBJETS ET DES PERSONNES",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "6fe035a0f8bc17416fe7f84e64d9b57f86febe87e874afcd9524ee3ff65abe36",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s4_ss1_L2",
+      "source_url": "https://share.gemini.google/eUNOh3AWaMit",
+      "doc_grade": 1,
+      "doc_strand": 4,
+      "doc_substrand": 1,
+      "lesson_title": "PARLER DE LA POSITION DES OBJETS, DES PERSONNES ET DES LIEUX",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "d8bfc24dda82b43ab3dac3af20eef399cf0b26b387663a81478e88f9aacfb1e6",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s4_ss1_L3",
+      "source_url": "https://share.gemini.google/eUNOh3AWaMit",
+      "doc_grade": 1,
+      "doc_strand": 4,
+      "doc_substrand": 1,
+      "lesson_title": "LIRE ET COMPRENDRE DES TEXTES SIMPLES SUR LA POSITION ET LES LIEUX",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "5ea8e8746a8e4ab43f4da3d9a56e6de9f1d60731a301cb07c97f9c759041d9d6",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s4_ss1_L4",
+      "source_url": "https://share.gemini.google/eUNOh3AWaMit",
+      "doc_grade": 1,
+      "doc_strand": 4,
+      "doc_substrand": 1,
+      "lesson_title": "ÉCRIRE ET ÉCHANGER SUR LA POSITION DES LIEUX ET DES OBJETS",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "e364ce3c405a5561dbd0d4033415e80c058b867d70822cf9f4cebd189de4c2de",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s4_ss2_L1",
+      "source_url": "https://share.gemini.google/KUkIunS9w8DW",
+      "doc_grade": 1,
+      "doc_strand": 4,
+      "doc_substrand": 2,
+      "lesson_title": "COMPRENDRE UN ITINÉRAIRE DANS UNE CONVERSATION",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "50fbdb7140e04833c03d3ea5ab42296259afb46d809f46ef957d34a3d5deda45",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s4_ss2_L2",
+      "source_url": "https://share.gemini.google/KUkIunS9w8DW",
+      "doc_grade": 1,
+      "doc_strand": 4,
+      "doc_substrand": 2,
+      "lesson_title": "DEMANDER ET INDIQUER L'ITINÉRAIRE À QUELQU'UN",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "11733c508f92a7056f0f6c7e8e15f6ef7cd4dad9fbfb38d3b229fe19d16c9547",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s4_ss2_L3",
+      "source_url": "https://share.gemini.google/KUkIunS9w8DW",
+      "doc_grade": 1,
+      "doc_strand": 4,
+      "doc_substrand": 2,
+      "lesson_title": "LIRE ET COMPRENDRE UN ITINÉRAIRE OU UN PLAN",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "c805d541a634b49354124ec4bc33a42eadae899f51d71e7615a63a70492db066",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s4_ss2_L4",
+      "source_url": "https://share.gemini.google/KUkIunS9w8DW",
+      "doc_grade": 1,
+      "doc_strand": 4,
+      "doc_substrand": 2,
+      "lesson_title": "ÉCRIRE POUR DEMANDER OU INDIQUER UN ITINÉRAIRE",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "100193a21dfd2f52d302e4c6ca62c3a393d13f00bee2189c93cac3cac20ff3e1",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s4_ss3_L1",
+      "source_url": "https://share.gemini.google/gYbPhTSivI0h",
+      "doc_grade": 1,
+      "doc_strand": 4,
+      "doc_substrand": 3,
+      "lesson_title": "LISTENING TO PEOPLE ASKING AND TELLING THE TIME",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "a240f5ace739ecf29e8b83a3ffd849e25e98dcaa7311e8aad09df2a8cc76573f",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s4_ss3_L2",
+      "source_url": "https://share.gemini.google/gYbPhTSivI0h",
+      "doc_grade": 1,
+      "doc_strand": 4,
+      "doc_substrand": 3,
+      "lesson_title": "ASKING AND TELLING THE TIME IN A CONVERSATION",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "da047824d155cab94ade90267a734b3c90f717a5c8dfb2385bcc0d4939c6b4e3",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s4_ss3_L3",
+      "source_url": "https://share.gemini.google/gYbPhTSivI0h",
+      "doc_grade": 1,
+      "doc_strand": 4,
+      "doc_substrand": 3,
+      "lesson_title": "READING AND REACTING TO WRITTEN TEXTS ABOUT TIME",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "b9c4dd0060ae7bf4020c4d48c3eeb6d6a139f11e72afeaff7e317ecf6621bfc3",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s4_ss3_L4",
+      "source_url": "https://share.gemini.google/gYbPhTSivI0h",
+      "doc_grade": 1,
+      "doc_strand": 4,
+      "doc_substrand": 3,
+      "lesson_title": "WRITING TO ASK FOR AND TELL THE TIME",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "7abd6e49f0e13857d1fce982e4de7e4c413d8cd7a052e9206592173bd902bccf",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s4_ss4_L1",
+      "source_url": "https://share.gemini.google/j84DIL5EQuQS",
+      "doc_grade": 1,
+      "doc_strand": 4,
+      "doc_substrand": 4,
+      "lesson_title": "LISTENING TO DAILY SCHEDULES AND ROUTINES",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "68cb2389e6a6bf930e4c8fb6b0941113322b96f1cfc49a4026fb63a681607164",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s4_ss4_L2",
+      "source_url": "https://share.gemini.google/j84DIL5EQuQS",
+      "doc_grade": 1,
+      "doc_strand": 4,
+      "doc_substrand": 4,
+      "lesson_title": "SPEAKING ABOUT YOUR DAILY SCHEDULE AND ROUTINE",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "89c5930bebfe28369f6309c67033b3241cd61900ae7d99cc6151542989fe3086",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s4_ss4_L3",
+      "source_url": "https://share.gemini.google/j84DIL5EQuQS",
+      "doc_grade": 1,
+      "doc_strand": 4,
+      "doc_substrand": 4,
+      "lesson_title": "READING AND UNDERSTANDING TIMETABLES AND SCHEDULES",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "e56af995e424d7da27fae0d99b4b479da1211e900eb09f09b587111c0850a9ac",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s4_ss4_L4",
+      "source_url": "https://share.gemini.google/j84DIL5EQuQS",
+      "doc_grade": 1,
+      "doc_strand": 4,
+      "doc_substrand": 4,
+      "lesson_title": "WRITING AND COMMENTING ON A TIMETABLE OR SCHEDULE",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "04a2383cb7c38b0ba62e7bcf56648245474dcfb066f17a8edf8b9cd3d8bfd25b",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s5_ss1_L1",
+      "source_url": "https://share.gemini.google/fsaflmysMscz",
+      "doc_grade": 1,
+      "doc_strand": 5,
+      "doc_substrand": 1,
+      "lesson_title": "Comprendre les nombres et les calculs à l'oral",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "df4f52de7977bb4b893457678ce88f4bbe039b0e05eb4a3c028c560d0500e00a",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s5_ss1_L2",
+      "source_url": "https://share.gemini.google/fsaflmysMscz",
+      "doc_grade": 1,
+      "doc_strand": 5,
+      "doc_substrand": 1,
+      "lesson_title": "Compter de 0 jusqu'à 100+ et faire des calculs à l'oral",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "c2d028eccacf864ee37d0398013435e70256f0ae351df766eb941c30d00b44fb",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s5_ss1_L3",
+      "source_url": "https://share.gemini.google/fsaflmysMscz",
+      "doc_grade": 1,
+      "doc_strand": 5,
+      "doc_substrand": 1,
+      "lesson_title": "Lire, comprendre et réagir à un texte de calculs",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "33d07491e14a25e4300866a4c3162b34913413df67a7368ef877a343aee0ff10",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s5_ss1_L4",
+      "source_url": "https://share.gemini.google/fsaflmysMscz",
+      "doc_grade": 1,
+      "doc_strand": 5,
+      "doc_substrand": 1,
+      "lesson_title": "Écrire les chiffres et les calculs de 0 à 100",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "6b06d9867413b6bc24a8a38d2e794e327ab28f78d58f3b8f5bf7502ed47b61ee",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s6_ss1_L1",
+      "source_url": "https://share.gemini.google/oV1H31kXQI0H",
+      "doc_grade": 1,
+      "doc_strand": 6,
+      "doc_substrand": 1,
+      "lesson_title": "LISTENING AND RESPONDING TO COMMANDS AND PROHIBITIONS",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "90bfc0e46ab98194d9759fd03dd680b5a70f91ada1be9773039402c9fe9ee7b1",
+      "source_bytes_unchanged": false,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s6_ss1_L2",
+      "source_url": "https://share.gemini.google/oV1H31kXQI0H",
+      "doc_grade": 1,
+      "doc_strand": 6,
+      "doc_substrand": 1,
+      "lesson_title": "GIVING AND RESPONDING TO COMMANDS AND PROHIBITIONS IN SPEECH",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "ce083311bebbe649d8f026ca89c9450decbd79a98942201549132b85eade1b37",
+      "source_bytes_unchanged": false,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s6_ss1_L3",
+      "source_url": "https://share.gemini.google/oV1H31kXQI0H",
+      "doc_grade": 1,
+      "doc_strand": 6,
+      "doc_substrand": 1,
+      "lesson_title": "READING AND UNDERSTANDING COMMANDS AND PROHIBITIONS IN TEXTS AND NOTICES",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "bd7b6ee0ce0db9a0fd01eb6ca16a4863ff21f30599092a75e76abcb5665d8ed1",
+      "source_bytes_unchanged": false,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s6_ss1_L4",
+      "source_url": "https://share.gemini.google/oV1H31kXQI0H",
+      "doc_grade": 1,
+      "doc_strand": 6,
+      "doc_substrand": 1,
+      "lesson_title": "WRITING COMMANDS AND PROHIBITIONS FOR SIGNS AND MESSAGES",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "02930acd846f8887f82800248e25bc1dde3f65c2beb48b6561976b515c9a497a",
+      "source_bytes_unchanged": false,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s6_ss2_L1",
+      "source_url": "https://share.gemini.google/e29yTNngIlhd",
+      "doc_grade": 1,
+      "doc_strand": 6,
+      "doc_substrand": 2,
+      "lesson_title": "LISTENING TO REQUESTS AND RESPONSES FOR PERMISSION",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "8c21cf48f285ed93f8df9cdf9c5bb3a4bf07f8fceceda963cb42a6ecd67c1aac",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s6_ss2_L2",
+      "source_url": "https://share.gemini.google/e29yTNngIlhd",
+      "doc_grade": 1,
+      "doc_strand": 6,
+      "doc_substrand": 2,
+      "lesson_title": "ASKING FOR, GIVING, AND REFUSING PERMISSION (SPEAKING & SPOKEN INTERACTION)",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "12fb54821b43968d7b7f4a6fc32937170e8840338f108aefd39bc4b8581aa451",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s6_ss2_L3",
+      "source_url": "https://share.gemini.google/e29yTNngIlhd",
+      "doc_grade": 1,
+      "doc_strand": 6,
+      "doc_substrand": 2,
+      "lesson_title": "READING AND RESPONDING TO WRITTEN REQUESTS AND RULES (RÉCEPTION ÉCRITE)",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "f857a7ea09319e6616dc6f8822ff4fef9b1b98616ee264a392d8c68c91b3660e",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS1_s6_ss2_L4",
+      "source_url": "https://share.gemini.google/e29yTNngIlhd",
+      "doc_grade": 1,
+      "doc_strand": 6,
+      "doc_substrand": 2,
+      "lesson_title": "WRITING TO REQUEST, GRANT, AND REFUSE PERMISSION (PRODUCTION ÉCRITE)",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "17a5edec499952029e7a7b27211e71b2498669a3eec9bf265547a18766726a9e",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s1_ss1_L1",
+      "source_url": "https://share.gemini.google/pETg4ELbzYLg",
+      "doc_grade": 2,
+      "doc_strand": 1,
+      "doc_substrand": 1,
+      "lesson_title": "COMPRENDRE ET PARLER DES PROFESSIONS ET DES MÉTIERS (RÉCEPTION ET INTERACTION ORALE)",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "f64dad70a13c4a0cb2445a9c6745e0f0305a68bf24ca84c4e0e90dca8dbae7ad",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s1_ss1_L2",
+      "source_url": "https://share.gemini.google/pETg4ELbzYLg",
+      "doc_grade": 2,
+      "doc_strand": 1,
+      "doc_substrand": 1,
+      "lesson_title": "LIRE ET COMPRENDRE DES TEXTES SIMPLES SUR LES PROFESSIONS ET LES MÉTIERS (RÉCEPTION ÉCRITE)",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "aed1081fe81574e51a79211ad90cb5879b6c7faf09c4fd980d4580c57758c74f",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s1_ss1_L3",
+      "source_url": "https://share.gemini.google/pETg4ELbzYLg",
+      "doc_grade": 2,
+      "doc_strand": 1,
+      "doc_substrand": 1,
+      "lesson_title": "ÉCRIRE POUR PARLER DES PROFESSIONS ET DES MÉTIERS (PRODUCTION ÉCRITE)",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "4ce9d447960f3dbbdae24b02ab89ce965827cc5ac786ad4f54833564fbfd8414",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s1_ss2_L1",
+      "source_url": "https://share.gemini.google/CuMjuFOcuULO",
+      "doc_grade": 2,
+      "doc_strand": 1,
+      "doc_substrand": 2,
+      "lesson_title": "ÉCOUTER ET RÉAGIR AU TÉLÉPHONE",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "e68e6cc54422ed3e41f35f54d610c7db9310c6e99ef4381465f3d2f4e324b3af",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s1_ss2_L2",
+      "source_url": "https://share.gemini.google/CuMjuFOcuULO",
+      "doc_grade": 2,
+      "doc_strand": 1,
+      "doc_substrand": 2,
+      "lesson_title": "PARLER AVEC QUELQU'UN AU TÉLÉPHONE",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "2cf5ef47e0136f43271f07a3fd383539ff39d03f6679869ec16359ccbb6b8641",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s1_ss2_L3",
+      "source_url": "https://share.gemini.google/CuMjuFOcuULO",
+      "doc_grade": 2,
+      "doc_strand": 1,
+      "doc_substrand": 2,
+      "lesson_title": "LIRE ET COMPRENDRE UNE CONVERSATION TÉLÉPHONIQUE",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "d8a949e8c1c712f3ddf7c9861b9a6192cf611034179839851be1600b9e6bfc47",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s1_ss2_L4",
+      "source_url": "https://share.gemini.google/CuMjuFOcuULO",
+      "doc_grade": 2,
+      "doc_strand": 1,
+      "doc_substrand": 2,
+      "lesson_title": "ENVOYER DES MESSAGES PAR TÉLÉPHONE",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "d62167db13a01bc9367f280ffe5293d4114f87a1eca1ab95b2ea7c844fb56e18",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s1_ss3_L1",
+      "source_url": "https://share.gemini.google/2siqU15r8nUM",
+      "doc_grade": 2,
+      "doc_strand": 1,
+      "doc_substrand": 3,
+      "lesson_title": "ÉCOUTER ET RÉAGIR À UNE INVITATION",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "ff25200322578b68d52f6a3ef90b663719e32e492cef1953d72ab99d1e0ac088",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s1_ss3_L2",
+      "source_url": "https://share.gemini.google/2siqU15r8nUM",
+      "doc_grade": 2,
+      "doc_strand": 1,
+      "doc_substrand": 3,
+      "lesson_title": "INVITER QUELQU'UN ET RÉAGIR ORALEMENT",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "89460be093f580e406e2fc55808400e124308d79f997983e020802978c2f2ed1",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s1_ss3_L3",
+      "source_url": "https://share.gemini.google/2siqU15r8nUM",
+      "doc_grade": 2,
+      "doc_strand": 1,
+      "doc_substrand": 3,
+      "lesson_title": "LIRE ET COMPRENDRE UNE INVITATION ÉCRITE",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "9bbb58ae3a62a3a45355161cb84ab4dd1e50a456cb68b76335d3ce48e9d81485",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s1_ss3_L4",
+      "source_url": "https://share.gemini.google/2siqU15r8nUM",
+      "doc_grade": 2,
+      "doc_strand": 1,
+      "doc_substrand": 3,
+      "lesson_title": "ÉCRIRE POUR INVITER ET RÉPONDRE",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "dd0a18e0ac231459c4a8e906f822e3e99f496069665b763a8e1369f257f57bc4",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s2_ss1_L1",
+      "source_url": "https://share.gemini.google/qWsvn2wy1TUZ",
+      "doc_grade": 2,
+      "doc_strand": 2,
+      "doc_substrand": 1,
+      "lesson_title": "COMPRENDRE UNE CONVERSATION SUR SA VILLE OU SON VILLAGE",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "027b72d9613f6dc9a62dbc0054505f1363015b3d6c3b4ff57919cb081c364963",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s2_ss1_L2",
+      "source_url": "https://share.gemini.google/qWsvn2wy1TUZ",
+      "doc_grade": 2,
+      "doc_strand": 2,
+      "doc_substrand": 1,
+      "lesson_title": "PARLER DE SA VILLE OU DE SON VILLAGE",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "890b8490982e758b118160f40995289bf916edebc0f46cead07384ef2da0d462",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s2_ss1_L3",
+      "source_url": "https://share.gemini.google/qWsvn2wy1TUZ",
+      "doc_grade": 2,
+      "doc_strand": 2,
+      "doc_substrand": 1,
+      "lesson_title": "LIRE, COMPRENDRE ET RÉAGIR À UN TEXTE SUR LA VILLE OU LE VILLAGE",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "edc3cca484d3aecdfbe26d0a429890221b771b36656abd70ec7798aec17c77ee",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s2_ss1_L4",
+      "source_url": "https://share.gemini.google/qWsvn2wy1TUZ",
+      "doc_grade": 2,
+      "doc_strand": 2,
+      "doc_substrand": 1,
+      "lesson_title": "ÉCRIRE UN TEXTE SIMPLE SUR SA VILLE OU SON VILLAGE",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "4ed18fdefc0367df2525a204dc843cf6dd3a684cdcfcdc621168ab92c7ea69e0",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s2_ss2_L1",
+      "source_url": "https://share.gemini.google/0EjQOyXlEDBM",
+      "doc_grade": 2,
+      "doc_strand": 2,
+      "doc_substrand": 2,
+      "lesson_title": "ÉCOUTER ET PARLER DE SON PAYS",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "af74a63d092cf4728209c0f305dff113164960a8de27391250470036d1a1084f",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s2_ss2_L2",
+      "source_url": "https://share.gemini.google/0EjQOyXlEDBM",
+      "doc_grade": 2,
+      "doc_strand": 2,
+      "doc_substrand": 2,
+      "lesson_title": "FAIRE UN EXPOSÉ ET ÉCHANGER SUR SON PAYS",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "dd208f24c6b20c10093e0ae887576a4845315f25870ad4aa71e0346dc956aa58",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s2_ss2_L3",
+      "source_url": "https://share.gemini.google/0EjQOyXlEDBM",
+      "doc_grade": 2,
+      "doc_strand": 2,
+      "doc_substrand": 2,
+      "lesson_title": "LIRE ET COMPRENDRE UN TEXTE SUR SON PAYS",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "575c437d49b862d45987573d2b88377d747be6776fb736e381e24b2f60455e9a",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s2_ss2_L4",
+      "source_url": "https://share.gemini.google/0EjQOyXlEDBM",
+      "doc_grade": 2,
+      "doc_strand": 2,
+      "doc_substrand": 2,
+      "lesson_title": "DÉCRIRE SON PAYS PAR ÉCRIT",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "4e98f6af5a0995d8213c239a74b3c1c1b215379e0a6935c0544d2579f7537b2a",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s2_ss3_L1",
+      "source_url": "https://share.gemini.google/YEtihXzie9VY",
+      "doc_grade": 2,
+      "doc_strand": 2,
+      "doc_substrand": 3,
+      "lesson_title": "COMPRENDRE UNE CONVERSATION ET UN BULLETIN MÉTÉO SUR LE TEMPS QU'IL FAIT",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "50f71f82464f1c313975767097f84407d4d432af526a6de7b44bcc81d9eb99dd",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s2_ss3_L2",
+      "source_url": "https://share.gemini.google/YEtihXzie9VY",
+      "doc_grade": 2,
+      "doc_strand": 2,
+      "doc_substrand": 3,
+      "lesson_title": "S'EXPRIMER ET ÉCHANGER SUR LE TEMPS QU'IL FAIT",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "42090774ecc54c789b0cf9eb8b582ea53a6cace68bde0512ab2b731f1ba31079",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s2_ss3_L3",
+      "source_url": "https://share.gemini.google/YEtihXzie9VY",
+      "doc_grade": 2,
+      "doc_strand": 2,
+      "doc_substrand": 3,
+      "lesson_title": "LIRE ET COMPRENDRE DES TEXTES SUR LE TEMPS QU'IL FAIT ET LE CLIMAT",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "7aeeca35d4f51c4ee4a5e5cc74899633352135669be4ddb85c68fc55963a1c80",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s2_ss3_L4",
+      "source_url": "https://share.gemini.google/YEtihXzie9VY",
+      "doc_grade": 2,
+      "doc_strand": 2,
+      "doc_substrand": 3,
+      "lesson_title": "ÉCRIRE SUR LES DIFFÉRENTS TEMPS QU'IL FAIT ET CRÉER UN DÉPLIANT MÉTÉO",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "98d81bd4f7f594deeb0e7e12142b64d859bd0aee59557e137a4d7de21e0b96a9",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s3_ss1_L1",
+      "source_url": "https://share.gemini.google/ybOK5R7CiYvO",
+      "doc_grade": 2,
+      "doc_strand": 3,
+      "doc_substrand": 1,
+      "lesson_title": "COMPRENDRE UN DIALOGUE SUR LES TRANSPORTS ET LES HORAIRES",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "ea420be315fc607a2becf17b417644ee96252ac622314667261c3aab9ae62fb1",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s3_ss1_L2",
+      "source_url": "https://share.gemini.google/ybOK5R7CiYvO",
+      "doc_grade": 2,
+      "doc_strand": 3,
+      "doc_substrand": 1,
+      "lesson_title": "COMMENTER ET S'EXPRIMER SUR LES HORAIRES DE TRANSPORT",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "b2791ba05b679103e61172c9b782c436d24035283bde1588830288dd06b03fab",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s3_ss1_L3",
+      "source_url": "https://share.gemini.google/ybOK5R7CiYvO",
+      "doc_grade": 2,
+      "doc_strand": 3,
+      "doc_substrand": 1,
+      "lesson_title": "LIRE ET COMPRENDRE UN TEXTE SUR LES TRANSPORTS ET LES HORAIRES",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "7ca654d444a43d4473812ff74e825e8eec72b02b3c0bfe48c7f40e076c73828e",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s3_ss1_L4",
+      "source_url": "https://share.gemini.google/ybOK5R7CiYvO",
+      "doc_grade": 2,
+      "doc_strand": 3,
+      "doc_substrand": 1,
+      "lesson_title": "ÉCRIRE UN TEXTE SIMPLE SUR LES TRANSPORTS ET LES HORAIRES",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "06b9cbaaed5626ad26caf0339be10d72f4c11d45810269f7acd4d744148d4a64",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s4_ss1_L1",
+      "source_url": "https://share.gemini.google/COUHdOzwAl8O",
+      "doc_grade": 2,
+      "doc_strand": 4,
+      "doc_substrand": 1,
+      "lesson_title": "Écouter, comprendre et réagir à la quantité et la qualité des choses",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "32bc9981bcc69863ed2b659659e8f15c8992d21189531dfe2273695b2a803033",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s4_ss1_L2",
+      "source_url": "https://share.gemini.google/COUHdOzwAl8O",
+      "doc_grade": 2,
+      "doc_strand": 4,
+      "doc_substrand": 1,
+      "lesson_title": "Dire la quantité et la qualité des choses",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "4fc01dfef8c5818955952fb29d3865f6a021810f9bc5d6a16260c9a9d806ab67",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s4_ss1_L3",
+      "source_url": "https://share.gemini.google/COUHdOzwAl8O",
+      "doc_grade": 2,
+      "doc_strand": 4,
+      "doc_substrand": 1,
+      "lesson_title": "Lire, comprendre et réagir à un texte sur la quantité et la qualité des choses",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "e98817f562faea05bd58c1434e1ceed04e363513623fb027b53fca05d1b52b9a",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s4_ss1_L4",
+      "source_url": "https://share.gemini.google/COUHdOzwAl8O",
+      "doc_grade": 2,
+      "doc_strand": 4,
+      "doc_substrand": 1,
+      "lesson_title": "Écrire la quantité et la qualité des choses",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "b05eda6426489117b7aafb2f2467c0551137453dc2ed3862d87323f301ff4e63",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s4_ss2_L1",
+      "source_url": "https://share.gemini.google/Tu8i2r5qZeNc",
+      "doc_grade": 2,
+      "doc_strand": 4,
+      "doc_substrand": 2,
+      "lesson_title": "Comprendre une conversation au marché et en ligne",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "68d7cb1c6a0fe011fc29958b8e8e6f18167cff4fd5c066ab39fe861b85fd763f",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s4_ss2_L2",
+      "source_url": "https://share.gemini.google/Tu8i2r5qZeNc",
+      "doc_grade": 2,
+      "doc_strand": 4,
+      "doc_substrand": 2,
+      "lesson_title": "Exprimer ses besoins, demander le prix et marchander",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "ac6b1b837205163dd558934c44ab71a391955b6b4c05441ac4089a50087662a0",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s4_ss2_L3",
+      "source_url": "https://share.gemini.google/Tu8i2r5qZeNc",
+      "doc_grade": 2,
+      "doc_strand": 4,
+      "doc_substrand": 2,
+      "lesson_title": "Lire et comprendre des listes de courses, des rayons et des textes sur les achats",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "d746030d64fe79f6f523028e18eaae69907691ec2461135487e27ef3dbcf1497",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s4_ss2_L4",
+      "source_url": "https://share.gemini.google/Tu8i2r5qZeNc",
+      "doc_grade": 2,
+      "doc_strand": 4,
+      "doc_substrand": 2,
+      "lesson_title": "Décrire une scène de marché et écrire un dialogue d'achat",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "a359635c78b2923c753082343752242905a151b9947dfedf3919eddf1eb7ed3e",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s4_ss3_L1",
+      "source_url": "https://share.gemini.google/rPVHkxuaUDaM",
+      "doc_grade": 2,
+      "doc_strand": 4,
+      "doc_substrand": 3,
+      "lesson_title": "COMPRENDRE UNE RÉSERVATION AU RESTAURANT",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "8946eb331440e0704e26150fa0ce95e92dd95052135e869c73b95655d7152aff",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s4_ss3_L2",
+      "source_url": "https://share.gemini.google/rPVHkxuaUDaM",
+      "doc_grade": 2,
+      "doc_strand": 4,
+      "doc_substrand": 3,
+      "lesson_title": "FAIRE UNE RÉSERVATION PAR TÉLÉPHONE",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "fff640a54a137508321d5b280c040ed51b0df2e7a6a6e7be7df2138f8d238d96",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s4_ss3_L3",
+      "source_url": "https://share.gemini.google/rPVHkxuaUDaM",
+      "doc_grade": 2,
+      "doc_strand": 4,
+      "doc_substrand": 3,
+      "lesson_title": "LIRE ET COMPRENDRE UNE CONVERSATION DE RÉSERVATION",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "8a017cfb518f741209c3c13a950817a44a20f6a15a13d64a43c4e2d8d9073d0d",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s4_ss3_L4",
+      "source_url": "https://share.gemini.google/rPVHkxuaUDaM",
+      "doc_grade": 2,
+      "doc_strand": 4,
+      "doc_substrand": 3,
+      "lesson_title": "ÉCRIRE UN TEXTE SIMPLE POUR FAIRE UNE RÉSERVATION",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "e7b596f817ffbedd96c7a4b8a5569b5439f6c435213a3c84dca5a56ddc3d47af",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s5_ss1_L1",
+      "source_url": "https://share.gemini.google/afftfruXhqVA",
+      "doc_grade": 2,
+      "doc_strand": 5,
+      "doc_substrand": 1,
+      "lesson_title": "COMPRENDRE UNE CONVERSATION SUR L'HABILLEMENT",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "21d79f05fe4f91e80bf2fdc340650a07c1f3f52dcf3a160bc63162695355b1ef",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s5_ss1_L2",
+      "source_url": "https://share.gemini.google/afftfruXhqVA",
+      "doc_grade": 2,
+      "doc_strand": 5,
+      "doc_substrand": 1,
+      "lesson_title": "PARLER DE L'HABILLEMENT ET DE LA MODE",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "d0e16b15eb7e93e49a1dd1516d06900cde44bf9d0adde06103055fe34d828086",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s5_ss1_L3",
+      "source_url": "https://share.gemini.google/afftfruXhqVA",
+      "doc_grade": 2,
+      "doc_strand": 5,
+      "doc_substrand": 1,
+      "lesson_title": "LIRE ET COMPRENDRE UN TEXTE SUR L'HABILLEMENT ET LA MODE",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "91aa8ec0579568a2933c9c495eec5def523c41bc841f960556c754ee94590a85",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s5_ss1_L4",
+      "source_url": "https://share.gemini.google/afftfruXhqVA",
+      "doc_grade": 2,
+      "doc_strand": 5,
+      "doc_substrand": 1,
+      "lesson_title": "ÉCRIRE SUR L'HABILLEMENT ET LA MODE DE LA JEUNESSE",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "0d8c8789176e506280e1eb4883827c4fb7c291d3bdc49b72ce4438ace4b3599b",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s5_ss2_L1",
+      "source_url": "https://share.gemini.google/ZwHnJOwN0uPx",
+      "doc_grade": 2,
+      "doc_strand": 5,
+      "doc_substrand": 2,
+      "lesson_title": "COMPRENDRE UNE CONVERSATION SUR LES SPORTS",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "0c85dfb22e3a4cbdcc6cedb76609250ce879d7fb6815b0103207a2e08da514d5",
+      "source_bytes_unchanged": false,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s5_ss2_L2",
+      "source_url": "https://share.gemini.google/ZwHnJOwN0uPx",
+      "doc_grade": 2,
+      "doc_strand": 5,
+      "doc_substrand": 2,
+      "lesson_title": "PARLER DES SPORTS",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "7f96067bcc0bedd637f53270a30a558e0685ad41a43b9e6ecaf844639c552b32",
+      "source_bytes_unchanged": false,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s5_ss2_L3",
+      "source_url": "https://share.gemini.google/ZwHnJOwN0uPx",
+      "doc_grade": 2,
+      "doc_strand": 5,
+      "doc_substrand": 2,
+      "lesson_title": "LIRE ET COMPRENDRE UN TEXTE SUR LES SPORTS",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "52a1523740f08521488a920e10db206bb25d5ac565ce4b74fd426a1046e15951",
+      "source_bytes_unchanged": false,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s5_ss2_L4",
+      "source_url": "https://share.gemini.google/ZwHnJOwN0uPx",
+      "doc_grade": 2,
+      "doc_strand": 5,
+      "doc_substrand": 2,
+      "lesson_title": "ÉCRIRE SUR LES SPORTS",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "8e0bafbd5a14e1345fa0ce3fa8294649a3e81919f20ef8d7053476cfa7d3d459",
+      "source_bytes_unchanged": false,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s5_ss3_L1",
+      "source_url": "https://share.gemini.google/OcSvr3dks7s8",
+      "doc_grade": 2,
+      "doc_strand": 5,
+      "doc_substrand": 3,
+      "lesson_title": "COMPRÉHENSION ORALE DES PASSE-TEMPS",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "c3c212ef0f9781607b54de3c1f4f73e4515fceca3364995073d0dcc3928b20ca",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s5_ss3_L2",
+      "source_url": "https://share.gemini.google/OcSvr3dks7s8",
+      "doc_grade": 2,
+      "doc_strand": 5,
+      "doc_substrand": 3,
+      "lesson_title": "PRODUCTION ET INTERACTION ORALE SUR LES PASSE-TEMPS",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "f6f33c9365122b18e693141b10c09fa30d79cc72b6f849ef6646aef8621004f6",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s5_ss3_L3",
+      "source_url": "https://share.gemini.google/OcSvr3dks7s8",
+      "doc_grade": 2,
+      "doc_strand": 5,
+      "doc_substrand": 3,
+      "lesson_title": "COMPRÉHENSION ÉCRITE SUR LES PASSE-TEMPS",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "0a192db59d05656db5bbd583f88679d275ff7a8a62f844193ce285bb23393d03",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s5_ss3_L4",
+      "source_url": "https://share.gemini.google/OcSvr3dks7s8",
+      "doc_grade": 2,
+      "doc_strand": 5,
+      "doc_substrand": 3,
+      "lesson_title": "PRODUCTION ÉCRITE ET INTERACTION ÉCRITE SUR LES PASSE-TEMPS",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "5751a6379bac7810764d842a050ec2f8acfe64be9832a8e7807a833d2c4cc71c",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s6_ss1_L1",
+      "source_url": "https://share.gemini.google/9yUROQfSNu7K",
+      "doc_grade": 2,
+      "doc_strand": 6,
+      "doc_substrand": 1,
+      "lesson_title": "Écouter et situer un événement dans le futur",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "65f9cd6b8524c62aa020d7d0f74a911eb99337b92b8a3b3e28e6c0bbc7318247",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s6_ss1_L2",
+      "source_url": "https://share.gemini.google/9yUROQfSNu7K",
+      "doc_grade": 2,
+      "doc_strand": 6,
+      "doc_substrand": 1,
+      "lesson_title": "Parler des événements que l'on va faire bientôt et que l'on fera plus tard dans l'avenir",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "9babb5b5ab190b1efddf37d136d762cc0227e281f8d1d8bf6c12a3205732ed20",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS2_s6_ss1_L3",
+      "source_url": "https://share.gemini.google/9yUROQfSNu7K",
+      "doc_grade": 2,
+      "doc_strand": 6,
+      "doc_substrand": 1,
+      "lesson_title": "Lire, comprendre et réagir à un texte simple dans lequel l'on parle de ce que l'on fera plus tard dans l'avenir",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "be71d4c014f79b50cb80aeef0c8efb741f2a1b5f15f5fd9a5b94e4a5b3ad8197",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS3_s1_ss1_L1",
+      "source_url": "https://share.gemini.google/CuTVYqaTKjgP",
+      "doc_grade": 3,
+      "doc_strand": 1,
+      "doc_substrand": 1,
+      "lesson_title": "ÉCOUTER ET RÉAGIR POUR PROTÉGER NOTRE ENVIRONNEMENT",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "03c449beb66df0a886c54c74893dfef614d201b31716adaee96b50af493f4a05",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS3_s1_ss1_L2",
+      "source_url": "https://share.gemini.google/CuTVYqaTKjgP",
+      "doc_grade": 3,
+      "doc_strand": 1,
+      "doc_substrand": 1,
+      "lesson_title": "S'EXPRIMER POUR PROTÉGER NOTRE ENVIRONNEMENT",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "9f48f6114c18f36445309fb13f64d44149c18c0be80a268ecf77e4c2bbf4bf8a",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS3_s1_ss1_L3",
+      "source_url": "https://share.gemini.google/CuTVYqaTKjgP",
+      "doc_grade": 3,
+      "doc_strand": 1,
+      "doc_substrand": 1,
+      "lesson_title": "LIRE ET RÉAGIR À DES TEXTES SUR LA PROTECTION DE L'ENVIRONNEMENT",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "3b047c907238e1070c07fdce9534d185a7c495511f7503a390b8eaa87d4f5d8b",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS3_s1_ss1_L4",
+      "source_url": "https://share.gemini.google/CuTVYqaTKjgP",
+      "doc_grade": 3,
+      "doc_strand": 1,
+      "doc_substrand": 1,
+      "lesson_title": "ÉCRIRE POUR PROTÉGER NOTRE ENVIRONNEMENT",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "9e6c23d9593c47aca7a0383c9f42d3afe7945153cdd5409bc5214e35f2289beb",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS3_s2_ss1_L1",
+      "source_url": "https://share.gemini.google/4jOABTPN8bO5",
+      "doc_grade": 3,
+      "doc_strand": 2,
+      "doc_substrand": 1,
+      "lesson_title": "COMPRENDRE UNE COMMANDE AU TÉLÉPHONE ET EN LIGNE",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "cb6f11be119bf0b176d8cd2789fe17d8742eb7da82426467a9a72f16c65e0fd6",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS3_s2_ss1_L2",
+      "source_url": "https://share.gemini.google/4jOABTPN8bO5",
+      "doc_grade": 3,
+      "doc_strand": 2,
+      "doc_substrand": 1,
+      "lesson_title": "COMMANDER UN ARTICLE OU UN PRODUIT",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "ca6f2a3127dc75ff29b8a5c589d67a17c53a865fe2b4928b2f559c4fa1c69e98",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS3_s2_ss1_L3",
+      "source_url": "https://share.gemini.google/4jOABTPN8bO5",
+      "doc_grade": 3,
+      "doc_strand": 2,
+      "doc_substrand": 1,
+      "lesson_title": "LIRE ET COMPRENDRE UNE COMMANDE ÉCRITE",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "49885504d0c203108e7dbee39d0ba5f1897e8a6fb475636b29bbc2ac9a4c05c2",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS3_s2_ss1_L4",
+      "source_url": "https://share.gemini.google/4jOABTPN8bO5",
+      "doc_grade": 3,
+      "doc_strand": 2,
+      "doc_substrand": 1,
+      "lesson_title": "ÉCRIRE UN TEXTE SIMPLE POUR PASSER UNE COMMANDE",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "6adee32ec46a49713c2294b1db408cc76f3ef34edf2c3395d976a33ae83ebb63",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS3_s3_ss1_L1",
+      "source_url": "https://share.gemini.google/PNiQSugrqXpk",
+      "doc_grade": 3,
+      "doc_strand": 3,
+      "doc_substrand": 1,
+      "lesson_title": "ÉCOUTER ET COMPRENDRE LE TOURISME AU GHANA",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "2060a3d4c8d6c83af212c540ad7625d8e27e2d956dffd9bbc4477c16de5ff8c2",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS3_s3_ss1_L2",
+      "source_url": "https://share.gemini.google/PNiQSugrqXpk",
+      "doc_grade": 3,
+      "doc_strand": 3,
+      "doc_substrand": 1,
+      "lesson_title": "PARLER DES SITES TOURISTIQUES, DES AVANTAGES ET DES INCONVÉNIENTS",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "6805c6cf1433d2eb5fac404c8c3dc8ea9e636b60ae694224dc2fc30b479c5d96",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS3_s3_ss1_L3",
+      "source_url": "https://share.gemini.google/PNiQSugrqXpk",
+      "doc_grade": 3,
+      "doc_strand": 3,
+      "doc_substrand": 1,
+      "lesson_title": "LIRE ET COMPRENDRE DES TEXTES SUR LE TOURISME",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "7dfaf278a1e0f1d43f1565f2ea031a3a42e56d4b664cc9596cf99dc9bf48d0ca",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS3_s3_ss1_L4",
+      "source_url": "https://share.gemini.google/PNiQSugrqXpk",
+      "doc_grade": 3,
+      "doc_strand": 3,
+      "doc_substrand": 1,
+      "lesson_title": "ÉCRIRE SUR LE TOURISME ET ÉCHANGER DES MESSAGES",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "fb9f907f175e100c65bd3e6c2aef13941904af60d454f482ca2b044d5ca67afe",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS3_s4_ss1_L1",
+      "source_url": "https://share.gemini.google/ZnpaOPe8r5Yu",
+      "doc_grade": 3,
+      "doc_strand": 4,
+      "doc_substrand": 1,
+      "lesson_title": "Écouter et réagir aux souvenirs d'enfance",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "d691d3b37ab21d39de5bde407a1446819f74c6f0f92f08884e07f116d1403122",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS3_s4_ss1_L2",
+      "source_url": "https://share.gemini.google/ZnpaOPe8r5Yu",
+      "doc_grade": 3,
+      "doc_strand": 4,
+      "doc_substrand": 1,
+      "lesson_title": "Raconter des événements du passé et parler de son enfance",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "68026d3ce2cbb04584bec1068f2fdea563d66ebac10ddd996c604b8f5624fbe1",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS3_s4_ss1_L3",
+      "source_url": "https://share.gemini.google/ZnpaOPe8r5Yu",
+      "doc_grade": 3,
+      "doc_strand": 4,
+      "doc_substrand": 1,
+      "lesson_title": "Lire et comprendre des récits sur les événements du passé",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "46f868f3e290141145dd0b856faf4ed421fb45faba2aa136e690d15cbcd477ca",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS3_s4_ss1_L4",
+      "source_url": "https://share.gemini.google/ZnpaOPe8r5Yu",
+      "doc_grade": 3,
+      "doc_strand": 4,
+      "doc_substrand": 1,
+      "lesson_title": "Écrire sur des événements du passé et rédiger son autobiographie",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "841b0754e020cfa7ae1e86f81a2c53f91d96731a51a73fd1965d93552d740576",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS3_s4_ss2_L1",
+      "source_url": "https://share.gemini.google/adovi64g5Ds5",
+      "doc_grade": 3,
+      "doc_strand": 4,
+      "doc_substrand": 2,
+      "lesson_title": "Écouter et réagir aux récits d'événements passés",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "d93a03becc7202705ee6eba5df917aa93b87182806bc7c750337b06172651b05",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS3_s4_ss2_L2",
+      "source_url": "https://share.gemini.google/adovi64g5Ds5",
+      "doc_grade": 3,
+      "doc_strand": 4,
+      "doc_substrand": 2,
+      "lesson_title": "Raconter un événement du passé à l'oral",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "14eb093a01ba92801e9e6893b783da4e93fa2d5eb04e60b88dea2eed0eb3c460",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS3_s4_ss2_L3",
+      "source_url": "https://share.gemini.google/adovi64g5Ds5",
+      "doc_grade": 3,
+      "doc_strand": 4,
+      "doc_substrand": 2,
+      "lesson_title": "Lire et comprendre un récit du passé",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "e7de0b045182f94f5368b26cd3d49aabb024946d4c6263cf562fa3ea19125164",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS3_s4_ss2_L4",
+      "source_url": "https://share.gemini.google/adovi64g5Ds5",
+      "doc_grade": 3,
+      "doc_strand": 4,
+      "doc_substrand": 2,
+      "lesson_title": "Rédiger un texte simple sur un événement passé",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "508907564ec1c856c742245729bbae82d86c2f9fcf92b25c252196a5275dea1d",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS3_s4_ss3_L1",
+      "source_url": "https://share.gemini.google/CSOwatED44s7",
+      "doc_grade": 3,
+      "doc_strand": 4,
+      "doc_substrand": 3,
+      "lesson_title": "COMPRENDRE ET RÉAGIR AU MONDE D'HIER ET D'AUJOURD'HUI",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "d55b2fe796c1ef4494def7204ba0fa99ed788ecb4bbd8aac5cc9c216ce0f8560",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS3_s4_ss3_L2",
+      "source_url": "https://share.gemini.google/CSOwatED44s7",
+      "doc_grade": 3,
+      "doc_strand": 4,
+      "doc_substrand": 3,
+      "lesson_title": "ÉCHANGER DES INFORMATIONS SUR LE MONDE D'HIER ET CELUI D'AUJOURD'HUI",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "6f498fc063f32dd0eaea883aaa2699ce0bff57411484f2d11b78ede44f5a1e7b",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS3_s4_ss3_L3",
+      "source_url": "https://share.gemini.google/CSOwatED44s7",
+      "doc_grade": 3,
+      "doc_strand": 4,
+      "doc_substrand": 3,
+      "lesson_title": "LIRE, COMPRENDRE ET RÉAGIR À UN TEXTE SUR LE MONDE D'HIER ET D'AUJOURD'HUI",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "2c05aec3a571d30c9f3393444d3fe835a175709043fd5d6f7cda3228cc39db47",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS3_s4_ss3_L4",
+      "source_url": "https://share.gemini.google/CSOwatED44s7",
+      "doc_grade": 3,
+      "doc_strand": 4,
+      "doc_substrand": 3,
+      "lesson_title": "ÉCHANGER À L'ÉCRIT SUR LE MONDE D'HIER ET D'AUJOURD'HUI",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "b2ccce8ced9cff625af607868cd79f6691cae311c46049b292b243fa73e83bcc",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS3_s5_ss1_L1",
+      "source_url": "https://share.gemini.google/ov0E6suRnMkQ",
+      "doc_grade": 3,
+      "doc_strand": 5,
+      "doc_substrand": 1,
+      "lesson_title": "Comprendre et réagir aux souhaits du quotidien",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "de2d770b51a407ce83bfb70601bb247e04d22a054d31c74cbeb4322c3ce2f83e",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS3_s5_ss1_L2",
+      "source_url": "https://share.gemini.google/ov0E6suRnMkQ",
+      "doc_grade": 3,
+      "doc_strand": 5,
+      "doc_substrand": 1,
+      "lesson_title": "Exprimer des souhaits à l'oral",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "1f6ead853582380fccd24ae4d5740b4cd62ae4b0c3cf8f680011540b6d5f31d5",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS3_s5_ss1_L3",
+      "source_url": "https://share.gemini.google/ov0E6suRnMkQ",
+      "doc_grade": 3,
+      "doc_strand": 5,
+      "doc_substrand": 1,
+      "lesson_title": "Lire, comprendre et réagir à des souhaits écrits",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "f42715c6799bed963bb7b17392025faa8258ba666ba3e0d62a649fa55cfe9ea4",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS3_s5_ss1_L4",
+      "source_url": "https://share.gemini.google/ov0E6suRnMkQ",
+      "doc_grade": 3,
+      "doc_strand": 5,
+      "doc_substrand": 1,
+      "lesson_title": "Écrire et envoyer des souhaits",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "caeb6a9261710a007a9421238db85d1c678600d10005ead67ae7172f35b67aba",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS3_s6_ss1_L1",
+      "source_url": "https://share.gemini.google/JMvvjp5pOINZ",
+      "doc_grade": 3,
+      "doc_strand": 6,
+      "doc_substrand": 1,
+      "lesson_title": "COMPRENDRE LES SENTIMENTS ET LEURS RAISONS",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "21ee5dadfb979725896902f0f5127c6a243b1df5a4631419919f5f21f84e990f",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS3_s6_ss1_L2",
+      "source_url": "https://share.gemini.google/JMvvjp5pOINZ",
+      "doc_grade": 3,
+      "doc_strand": 6,
+      "doc_substrand": 1,
+      "lesson_title": "EXPRIMER SES SENTIMENTS ET DIRE POURQUOI",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "1b0444653d1094a7f5634a81dc334e866d30fa43e21c6b8f4752744b676c0a92",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS3_s6_ss1_L3",
+      "source_url": "https://share.gemini.google/JMvvjp5pOINZ",
+      "doc_grade": 3,
+      "doc_strand": 6,
+      "doc_substrand": 1,
+      "lesson_title": "LIRE ET RÉAGIR À DES TEXTES SUR LES SENTIMENTS",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "0d547c9d2757e6a0347dfac750764ce4f68ec5096f8f417aa4db7076e2be8e10",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS3_s6_ss1_L4",
+      "source_url": "https://share.gemini.google/JMvvjp5pOINZ",
+      "doc_grade": 3,
+      "doc_strand": 6,
+      "doc_substrand": 1,
+      "lesson_title": "ÉCRIRE POUR EXPRIMER SES SENTIMENTS ET LES JUSTIFIER",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "9cc22475d2a5569678c2f4ae0888799221e982b33fd22009cdf8c88b04a0388f",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS3_s6_ss2_L1",
+      "source_url": "https://share.gemini.google/9dd8ASy2zAdN",
+      "doc_grade": 3,
+      "doc_strand": 6,
+      "doc_substrand": 2,
+      "lesson_title": "Comprendre et réagir aux conseils et aux avertissements à l'oral",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "0e4b24b756f4c3a60dd08e56efe8571497753aa86f119f53d853f89c8f96ac38",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS3_s6_ss2_L2",
+      "source_url": "https://share.gemini.google/9dd8ASy2zAdN",
+      "doc_grade": 3,
+      "doc_strand": 6,
+      "doc_substrand": 2,
+      "lesson_title": "Conseiller ou avertir quelqu'un à l'oral",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "e2d1d9b0661621f0ceb87c7b32c0458b13afa3d6832ed6e9372df4908272a3b5",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS3_s6_ss2_L3",
+      "source_url": "https://share.gemini.google/9dd8ASy2zAdN",
+      "doc_grade": 3,
+      "doc_strand": 6,
+      "doc_substrand": 2,
+      "lesson_title": "Lire un texte simple dans lequel on conseille ou avertit quelqu'un",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "c2752d125a4064783d706f1d06c2db9917ac1f1d24fb9d2d77e924f121b6ce34",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS3_s6_ss2_L4",
+      "source_url": "https://share.gemini.google/9dd8ASy2zAdN",
+      "doc_grade": 3,
+      "doc_strand": 6,
+      "doc_substrand": 2,
+      "lesson_title": "Écrire un texte simple pour conseiller ou avertir",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "d0ecf6af8a374f390c955180a6316c29e5fe0ac1857e50e47ca4496d6e10edc1",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS3_s6_ss3_L1",
+      "source_url": "https://share.gemini.google/fu5RQsjRO0fR",
+      "doc_grade": 3,
+      "doc_strand": 6,
+      "doc_substrand": 3,
+      "lesson_title": "ÉCOUTER ET RÉAGIR À UNE OPINION",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "8b1f9c209f7ca6eae9d31022c7c8b00046d15269e6a43b05c974dda8fe079895",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS3_s6_ss3_L2",
+      "source_url": "https://share.gemini.google/fu5RQsjRO0fR",
+      "doc_grade": 3,
+      "doc_strand": 6,
+      "doc_substrand": 3,
+      "lesson_title": "EXPRIMER ET JUSTIFIER SON OPINION SUR UN ÉVÉNEMENT OU UN FAIT",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "b6bf924f6cbb340d23167dcad6917630441e9c6334b5eed89d33cc8b1e7f7962",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS3_s6_ss3_L3",
+      "source_url": "https://share.gemini.google/fu5RQsjRO0fR",
+      "doc_grade": 3,
+      "doc_strand": 6,
+      "doc_substrand": 3,
+      "lesson_title": "LIRE, COMPRENDRE ET RÉAGIR À UN TEXTE D'OPINION",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "282f79be4de51e43417b703d1cdabdf4fb2ef1c561f171f4c6ce37c4bc5f4628",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS3_s6_ss3_L4",
+      "source_url": "https://share.gemini.google/fu5RQsjRO0fR",
+      "doc_grade": 3,
+      "doc_strand": 6,
+      "doc_substrand": 3,
+      "lesson_title": "ÉCRIRE POUR EXPRIMER ET JUSTIFIER SES OPINIONS",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "558b7229a47579ecdb242020df12d397dc4ef55708f4aee85d4d96b37ce35f62",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS3_s7_ss1_L1",
+      "source_url": "https://share.gemini.google/lPoWUYkqdIoz",
+      "doc_grade": 3,
+      "doc_strand": 7,
+      "doc_substrand": 1,
+      "lesson_title": "COMPRENDRE DES DISCUSSIONS SUR LA PRESSE",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "cc2418a532c4bf28081232eba5793efe3d794920b0f7cef4eb4d1cb339cde420",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS3_s7_ss1_L2",
+      "source_url": "https://share.gemini.google/lPoWUYkqdIoz",
+      "doc_grade": 3,
+      "doc_strand": 7,
+      "doc_substrand": 1,
+      "lesson_title": "ÉCHANGER DES CONVERSATIONS SUR LA PRESSE",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "0db033337eaedb23eabb0fc94f52ddd264ebacf3f5d0335a8b9474cb5de1e8f3",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS3_s7_ss1_L3",
+      "source_url": "https://share.gemini.google/lPoWUYkqdIoz",
+      "doc_grade": 3,
+      "doc_strand": 7,
+      "doc_substrand": 1,
+      "lesson_title": "LIRE ET RÉAGIR À DES TEXTES DE PRESSE",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "a9d8c354c9716feee1a39ed7715d160307495e87a5d269deb098d6a0378752fe",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS3_s7_ss1_L4",
+      "source_url": "https://share.gemini.google/lPoWUYkqdIoz",
+      "doc_grade": 3,
+      "doc_strand": 7,
+      "doc_substrand": 1,
+      "lesson_title": "ÉCRIRE SUR LA PRESSE ET ÉCHANGER DES COMMENTAIRES",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "8e4fc9d981fb8862a79931dae943cb27293c045f6ad2f09498a94fe8d227f70d",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS3_s7_ss2_L1",
+      "source_url": "https://share.gemini.google/QoXOSzUrwwYF",
+      "doc_grade": 3,
+      "doc_strand": 7,
+      "doc_substrand": 2,
+      "lesson_title": "ÉCOUTER ET RÉAGIR À UNE CONVERSATION SUR L'INFORMATIQUE",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "067f2834e3f91b75b1186201a39228db4fd9b899a70c6995a2a520f6ce98aeef",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS3_s7_ss2_L2",
+      "source_url": "https://share.gemini.google/QoXOSzUrwwYF",
+      "doc_grade": 3,
+      "doc_strand": 7,
+      "doc_substrand": 2,
+      "lesson_title": "S'EXPRIMER SUR L'INFORMATIQUE",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "8040074994fd193913946acd957a79251cc91b7aeccb31fa6e0e5ad203560100",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS3_s7_ss2_L3",
+      "source_url": "https://share.gemini.google/QoXOSzUrwwYF",
+      "doc_grade": 3,
+      "doc_strand": 7,
+      "doc_substrand": 2,
+      "lesson_title": "LIRE, COMPRENDRE ET RÉAGIR À UN TEXTE SUR L'INFORMATIQUE",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "5c293b4a42ff987c2ed4e224de8baccfbc7a0018fab179e8e2565b8252c90d33",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    },
+    {
+      "lesson": "JHS3_s7_ss2_L4",
+      "source_url": "https://share.gemini.google/QoXOSzUrwwYF",
+      "doc_grade": 3,
+      "doc_strand": 7,
+      "doc_substrand": 2,
+      "lesson_title": "ÉCRIRE UN TEXTE POUR EXPLIQUER L'INFORMATIQUE",
+      "source_capture": "Fresh public Gemini response",
+      "fresh_sha256": "52f0f8626e8afff10f05c42572543aea261fecd0c1f6b88a302827dc86802603",
+      "source_bytes_unchanged": true,
+      "title_present": true,
+      "parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "expected_parts": [
+        "A",
+        "B",
+        "C"
+      ],
+      "part_order_matches": true
+    }
+  ]
+}

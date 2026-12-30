@@ -120,7 +120,7 @@ void main() {
         .where((entry) => entry.key.startsWith('Computing '))
         .expand((entry) => entry.value.questions);
     final notes = questions.where((q) => q.explanation.isNotEmpty).toList();
-    expect(notes, hasLength(2));
+    expect(notes, hasLength(80));
     expect(
       notes.any((q) => q.explanation.contains('All four options')),
       isTrue,
